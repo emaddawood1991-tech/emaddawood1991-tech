@@ -1,0 +1,35 @@
+{
+ "steps": [
+  [
+   "read",
+   "components.json"
+  ],
+  [
+   "read",
+   "app/page.tsx"
+  ],
+  [
+   "bash",
+   "npx --yes shadcn@latest add @skiper-ui/skiper40 --yes"
+  ],
+  [
+   "bash",
+   "npm run build"
+  ],
+  [
+   "write",
+   "components/contact-links.tsx"
+  ],
+  [
+   "edit",
+   "components/contact-links.tsx"
+  ],
+  [
+   "edit",
+   "app/page.tsx"
+  ]
+ ],
+ "cost": 0.19165566,
+ "turns": 30,
+ "request": "Integrate this authorized UI component into my existing website. Preserve the current layout, verify dependencies, support mobile screens, respect reduced-motion preferences, and test performance."
+}

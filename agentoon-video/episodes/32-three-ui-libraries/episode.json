@@ -1,0 +1,183 @@
+{
+ "total": 88.0,
+ "music": [
+  {
+   "t0": 0,
+   "t1": 9,
+   "mood": "hook"
+  },
+  {
+   "t0": 9,
+   "t1": 47,
+   "mood": "disc"
+  },
+  {
+   "t0": 47,
+   "t1": 76,
+   "mood": "demo"
+  },
+  {
+   "t0": 76,
+   "t1": 88.0,
+   "mood": "result"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "power",
+   "t": 0.05,
+   "gain": 0.3
+  },
+  {
+   "name": "chime",
+   "t": 0.3,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 0.15,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 0.37,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 0.59,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 0.81,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 1.03,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 1.25,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 1.47,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 8.81,
+   "gain": 0.35
+  },
+  {
+   "name": "click",
+   "t": 28.27,
+   "gain": 0.35
+  },
+  {
+   "name": "click",
+   "t": 47.26,
+   "gain": 0.35
+  },
+  {
+   "name": "click",
+   "t": 62.65,
+   "gain": 0.35
+  },
+  {
+   "name": "click",
+   "t": 77.39,
+   "gain": 0.35
+  },
+  {
+   "name": "sparkle",
+   "t": 9.31,
+   "gain": 0.14
+  },
+  {
+   "name": "sparkle",
+   "t": 28.77,
+   "gain": 0.14
+  },
+  {
+   "name": "sparkle",
+   "t": 47.76,
+   "gain": 0.14
+  },
+  {
+   "name": "type",
+   "t": 19.45,
+   "gain": 0.12,
+   "dur": 2.0,
+   "cps": 14
+  },
+  {
+   "name": "type",
+   "t": 66.14,
+   "gain": 0.12,
+   "dur": 3.0,
+   "cps": 14
+  },
+  {
+   "name": "tick",
+   "t": 29.57,
+   "gain": 0.28,
+   "dur": 2.4,
+   "cps": 15
+  },
+  {
+   "name": "click",
+   "t": 38.31,
+   "gain": 0.25
+  },
+  {
+   "name": "click",
+   "t": 40.31,
+   "gain": 0.25
+  },
+  {
+   "name": "click",
+   "t": 42.31,
+   "gain": 0.25
+  },
+  {
+   "name": "pop",
+   "t": 70.2,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 71.2,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 72.2,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 73.2,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 74.2,
+   "gain": 0.2
+  },
+  {
+   "name": "sparkle",
+   "t": 82.19,
+   "gain": 0.16
+  },
+  {
+   "name": "ding",
+   "t": 83.69,
+   "gain": 0.16
+  }
+ ]
+}

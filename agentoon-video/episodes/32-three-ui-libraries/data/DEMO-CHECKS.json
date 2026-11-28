@@ -1,0 +1,22 @@
+{
+ "perf": {
+  "domContentLoadedMs": 83,
+  "loadMs": 437,
+  "transferKB": 5
+ },
+ "lcp": 88,
+ "focusOrder": [
+  "A:See our work",
+  "A:Back to top",
+  "A:Skiper UI",
+  "BODY:Northwind StudioWorkAboutConta",
+  "A:Work"
+ ],
+ "hasH1": 1,
+ "lang": "en",
+ "imagesWithoutAlt": 0,
+ "horizontalScrollDesktop": false,
+ "horizontalScrollMobile": false,
+ "reducedMotionMatches": true,
+ "contrastNote": "Body text #111 on #fafafa (21:1 approx); secondary neutral-600 (#525252) on white = 7.8:1 (WCAG AA pass)"
+}

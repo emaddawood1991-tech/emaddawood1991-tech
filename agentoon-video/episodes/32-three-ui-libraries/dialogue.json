@@ -1,0 +1,92 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_michael",
+   "speed": 1.3
+  }
+ },
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "v1",
+   "who": "A",
+   "scene": "hook",
+   "speak": "If your AI-generated websites all look the same, these three UI libraries can help you build something completely different.",
+   "show": "If your AI-generated websites all look the same, these three UI libraries can help you build something completely different.",
+   "pad": 1.3
+  },
+  {
+   "id": "v2",
+   "who": "A",
+   "scene": "skiper",
+   "speak": "First, Skiper UI. It offers animated React components, interactive cards, creative carousels and smooth scrolling effects.",
+   "show": "First, Skiper UI. It offers animated React components, interactive cards, creative carousels and smooth scrolling effects.",
+   "pad": 0.2
+  },
+  {
+   "id": "v3",
+   "who": "A",
+   "scene": "skiper",
+   "speak": "Browse the components, select a design, and integrate it into your project using the documented installation method. Some components are free, while others need a paid license.",
+   "show": "Browse the components, select a design, and integrate it into your project using the documented installation method. Some components are free, while others need a paid license.",
+   "pad": 1.9
+  },
+  {
+   "id": "v4",
+   "who": "A",
+   "scene": "anim",
+   "speak": "Next, Animmaster Lib. It offers hundreds of animated website components, from creative scrolling and interactive typography to WebGL shaders and page transitions.",
+   "show": "Next, Animmaster Lib. It offers hundreds of animated website components, from creative scrolling and interactive typography to WebGL shaders and page transitions.",
+   "pad": 0.2
+  },
+  {
+   "id": "v5",
+   "who": "A",
+   "scene": "anim",
+   "speak": "It's especially useful for portfolios and visually ambitious landing pages. You get the files through a one-time purchase.",
+   "show": "It's especially useful for portfolios and visually ambitious landing pages. You get the files through a one-time purchase.",
+   "pad": 1.9
+  },
+  {
+   "id": "v6",
+   "who": "A",
+   "scene": "three",
+   "speak": "Finally, ThreeUI, by Meng To. If you want to move beyond traditional website layouts, explore its interactive 3D experiences and immersive visual components.",
+   "show": "Finally, ThreeUI, by Meng To. If you want to move beyond traditional website layouts, explore its interactive 3D experiences and immersive visual components.",
+   "pad": 0.2
+  },
+  {
+   "id": "v7",
+   "who": "A",
+   "scene": "three",
+   "speak": "It's open source, and you'll find it on twenty-first dot dev.",
+   "show": "It's open source, and you'll find it on twenty-first dot dev.",
+   "pad": 1.9
+  },
+  {
+   "id": "v8",
+   "who": "A",
+   "scene": "how",
+   "speak": "Choose a component that fits your design, check its requirements, then ask Claude Code to integrate it into your existing project.",
+   "show": "Choose a component that fits your design, check its requirements, then ask Claude Code to integrate it into your existing project.",
+   "pad": 0.2
+  },
+  {
+   "id": "v9",
+   "who": "A",
+   "scene": "how",
+   "speak": "Here, it added a free Skiper component to a plain site. Test the result on desktop and mobile before deploying.",
+   "show": "Here, it added a free Skiper component to a plain site. Test the result on desktop and mobile before deploying.",
+   "pad": 1.5
+  },
+  {
+   "id": "v10",
+   "who": "A",
+   "scene": "close",
+   "speak": "Stop building every animation from scratch. Save these three libraries for your next website project, and follow Agentoon.ai for more.",
+   "show": "Stop building every animation from scratch. Save these three libraries for your next website project, and follow Agentoon.ai for more.",
+   "pad": 0.0
+  }
+ ]
+}
