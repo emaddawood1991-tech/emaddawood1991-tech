@@ -106,6 +106,16 @@ def sfx(name, sr, seed=1):
         sw = np.sin(np.linspace(0, np.pi, n)) ** 2; return 0.5 * y * sw
     if name == "sparkle":
         return sum(tone(f, 0.35, sr, 0.18, (1, 0.2), 0.002, 0.3) * 1.0 for f in (1568, 2093, 2637))
+    if name == "click":                                         # mouse click: two short damped transients
+        n = int(0.05 * sr); y = np.zeros(n, np.float32); t = np.arange(n) / sr
+        y += np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 260) * 0.5; k = int(0.028 * sr); y[k:] += (np.sin(2 * np.pi * 1100 * t[: n - k]) * np.exp(-t[: n - k] * 300) * 0.35); return y
+    if name == "paper":                                         # soft paper movement: band-limited noise swell
+        n = int(0.7 * sr); y = rs.randn(n).astype(np.float32); k = np.hanning(int(0.004 * sr)); y = np.convolve(y, k / k.sum(), "same")
+        k2 = np.hanning(int(0.0012 * sr)); y = y - np.convolve(y, k2 / k2.sum(), "same") * 0.3; env = np.sin(np.linspace(0, np.pi, n)) ** 1.5 * (0.6 + 0.4 * rs.rand(n)); return 0.22 * y * env
+    if name == "power":                                         # soft monitor activation: gentle rising tone + hum
+        n = int(0.55 * sr); t = np.arange(n) / sr; f = 220 + 520 * (t / 0.55) ** 2; return 0.32 * np.sin(2 * np.pi * np.cumsum(f) / sr) * np.sin(np.pi * t / 0.55) ** 2
+    if name == "chime":                                         # gentle notification, quieter than ding
+        return tone(988, 0.5, sr, 0.28, (1, 0.3), 0.003, 0.45)
     raise KeyError(name)
 
 

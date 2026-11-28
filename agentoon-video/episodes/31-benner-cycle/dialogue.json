@@ -1,0 +1,193 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.18
+  },
+  "C": {
+   "name": "Claude",
+   "voice": "am_michael",
+   "speed": 1.11
+  }
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Claude! A chart from the 1800s says 2026 could be a market peak. Should I stop investing?",
+   "show": "Claude! A chart from the 1800s says 2026 could be a market peak. Should I stop investing?",
+   "pad": 0.17
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "speak": "Let's check the evidence before touching your money.",
+   "show": "Let's check the evidence before touching your money.",
+   "pad": 0.28
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "benner",
+   "speak": "Samuel Benner was an Ohio farmer who studied repeating commodity-price cycles after the panic of 1873.",
+   "show": "Samuel Benner was an Ohio farmer who studied repeating commodity-price cycles after the panic of 1873.",
+   "pad": 0.11
+  },
+  {
+   "id": "l04",
+   "who": "A",
+   "scene": "benner",
+   "speak": "So this wasn't developed for today's stock market?",
+   "show": "So this wasn't developed for today's stock market?",
+   "pad": 0.06
+  },
+  {
+   "id": "l05",
+   "who": "C",
+   "scene": "benner",
+   "speak": "Exactly.",
+   "show": "Exactly.",
+   "pad": 0.28
+  },
+  {
+   "id": "l06",
+   "who": "C",
+   "scene": "cycles",
+   "speak": "The extended chart marks three types of years: financial panics, high prices and low prices.",
+   "show": "The extended chart marks three types of years: financial panics, high prices and low prices.",
+   "pad": 0.17
+  },
+  {
+   "id": "l07",
+   "who": "A",
+   "scene": "cycles",
+   "speak": "High prices to sell, low prices to buy?",
+   "show": "High prices to sell, low prices to buy?",
+   "pad": 0.06
+  },
+  {
+   "id": "l08",
+   "who": "C",
+   "scene": "cycles",
+   "speak": "That was the theory.",
+   "show": "That was the theory.",
+   "pad": 0.28
+  },
+  {
+   "id": "l09",
+   "who": "C",
+   "scene": "right",
+   "speak": "It came close to some major turning points, including 2007 and the market recovery around 2023.",
+   "show": "It came close to some major turning points, including 2007 and the market recovery around 2023.",
+   "pad": 0.17
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "right",
+   "speak": "And the financial crisis?",
+   "show": "And the financial crisis?",
+   "pad": 0.06
+  },
+  {
+   "id": "l11",
+   "who": "C",
+   "scene": "right",
+   "speak": "The S&P 500 fell almost 57 percent from its 2007 peak to its 2009 low.",
+   "show": "The S&P 500 fell almost 57 percent from its 2007 peak to its 2009 low.",
+   "pad": 0.33
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "failed",
+   "speak": "So it predicts everything?",
+   "show": "So it predicts everything?",
+   "pad": 0.06
+  },
+  {
+   "id": "l13",
+   "who": "C",
+   "scene": "failed",
+   "speak": "No. Some predicted panics never arrived. And the major COVID crash happened in 2020, not 2019.",
+   "show": "No. Some predicted panics never arrived. And the major COVID crash happened in 2020, not 2019.",
+   "pad": 0.33
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "y2026",
+   "speak": "Then what does it say about 2026?",
+   "show": "Then what does it say about 2026?",
+   "pad": 0.06
+  },
+  {
+   "id": "l15",
+   "who": "C",
+   "scene": "y2026",
+   "speak": "The cycle marks 2026 as a high-price year, with a projected low in 2032. But that's a historical pattern, not a reliable forecast.",
+   "show": "The cycle marks 2026 as a high-price year, with a projected low in 2032. But that's a historical pattern, not a reliable forecast.",
+   "pad": 0.28
+  },
+  {
+   "id": "l16",
+   "who": "A",
+   "scene": "roadmap",
+   "speak": "So what should investors do over the next five years?",
+   "show": "So what should investors do over the next five years?",
+   "pad": 0.06
+  },
+  {
+   "id": "l17",
+   "who": "C",
+   "scene": "roadmap",
+   "speak": "Review risk, invest systematically, research opportunities, rebalance and prepare for different market conditions. Don't let one historical chart make every decision.",
+   "show": "Review risk, invest systematically, research opportunities, rebalance and prepare for different market conditions. Don't let one historical chart make every decision.",
+   "pad": 0.33
+  },
+  {
+   "id": "l18",
+   "who": "A",
+   "scene": "assets",
+   "speak": "What about AI stocks, gold, property and crypto?",
+   "show": "What about AI stocks, gold, property and crypto?",
+   "pad": 0.06
+  },
+  {
+   "id": "l19",
+   "who": "C",
+   "scene": "assets",
+   "speak": "They have different risks. Research the fundamentals, diversify and avoid investing money you'll need soon.",
+   "show": "They have different risks. Research the fundamentals, diversify and avoid investing money you'll need soon.",
+   "pad": 0.28
+  },
+  {
+   "id": "l20",
+   "who": "A",
+   "scene": "final",
+   "speak": "Can history help us prepare?",
+   "show": "Can history help us prepare?",
+   "pad": 0.06
+  },
+  {
+   "id": "l21",
+   "who": "C",
+   "scene": "final",
+   "speak": "Yes. But it can't guarantee the future.",
+   "show": "Yes. But it can't guarantee the future.",
+   "pad": 0.22
+  },
+  {
+   "id": "l22",
+   "who": "A",
+   "scene": "final",
+   "speak": "Do you think the Benner Cycle will be right again?",
+   "show": "Do you think the Benner Cycle will be right again?",
+   "pad": 0.28
+  }
+ ]
+}

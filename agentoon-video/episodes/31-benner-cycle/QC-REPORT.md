@@ -1,0 +1,15 @@
+# QC report — Episode 31 (Style 1 · Ep 05) PREVIEW (not FINAL, not published)
+File: remotion-fx/out/BENNER-EP05-PREVIEW.mp4 (gitignored render) · 1080x1920 · 30 fps · 105.0 s (target 100–105 s) · -15.1 LUFS · peak -1.9 dBFS · 0 black segments (ffmpeg blackdetect).
+Checked on the real MP4 (18-tile contact sheet + full-res frames at 46 s and 79 s): active left monitor and laptop in every office shot; content mapped by homography with glare/glow; monitor → full-screen insert → office; captions top, speaker colours; disclaimer on every frame; robot seated + standing wide shot (legs) + Claude with detective/headphones/clipboard accessories; Claude proportions unchanged.
+## Facts (see RESEARCH-REPORT.md for sources/dates)
+-56.78% (1,565.15 → 676.53); 2022 low 3,577.03 → latest 7,182.78 (×2.01); record close 7,818.93 (2026-10-06), latest −8.1% below it (FRED, retrieved 2026-11-28). No accuracy %, no return forecasts, no buy/sell calls; projections dotted/hollow and labelled; hypothetical scenarios have no probabilities.
+## Honest limitations / not done
+- Voice profiles unchanged (am_adam, am_michael) → no new 10-s voice sample was needed. Speech runs ~151 wpm (sped up 1.11–1.18x to fit 105 s).
+- Scene timings follow the dialogue, not the brief's exact 00:07/00:20 marks (hook ≈ 9 s, etc.).
+- Chart years 1999/2005/2007/2012/2016/2019/2023/2026/2032/2034/2035 come from secondary sources (the 1876 book only covers 1876–1891); 1911/1965/2019 misses are reported by secondary analyses and were taken from the brief. "Went broke in 1873" is NOT claimed (unverified).
+- Investor.gov was blocked (403) from the sandbox; the Skool of Forecasting page was not independently opened. LOC OCR/ALTO text was Cloudflare-blocked after a few requests, so book text was read from the page scans themselves.
+- The laptop "research website" content: real FRED page capture (2026-11-28), LOC record/scan viewer (data + scans from loc.gov, drawn by us, labelled), real local dashboard recording. The loc.gov website page itself could not be captured (Cloudflare challenge).
+- No company logos used (tickers only). Figma was not used. Interactive dashboard: built (React/TS/Recharts), recorded from the real local build, and deployed to Vercel (a coarse monthly sample of the data in the deployed copy; full series in the local build). The Vercel project's first deployment became the production alias benner-research-dashboard.vercel.app (the tool could not select "preview"). This used the free Hobby plan; no paid service.
+- The robot is the 2D rig; Claude's mouth is a voice-gated loop; Claude walking uses WALK clips during the robot's lines; the "over-the-shoulder laptop shot" is a front close-up of the laptop (screens face the audience), not a shot from behind the robot.
+- Network: loc.gov, tile.loc.gov, FRED, spglobal, investor.gov, Hugging Face hosts were added to the Default environment allowlist (with your approval) for research and local Whisper transcription.
+- final-gate.sh / mobile-check.sh were not run → stays *PREVIEW*.

@@ -1,0 +1,11 @@
+# Verified source links (opened or fetched 2026-11-28 unless noted)
+- Library of Congress item: https://www.loc.gov/item/07031877/ (record JSON + IIIF scans via tile.loc.gov) — verified
+- FRED S&P 500: https://fred.stlouisfed.org/series/SP500 (page captured; CSV downloaded) — verified
+- S&P Dow Jones Indices: https://www.spglobal.com/spdji/ — reachable, no figures taken from it (FRED carries the S&P data)
+- Investor.gov: https://www.investor.gov/ — blocked from the sandbox (403); education reference only
+- AES International: https://www.aesinternational.com/insights/this-chart-basically-tells-investors-when-to-sell-and-when-to-buy — read via search summary
+- Papers With Backtest: https://paperswithbacktest.com/strategies/benner-cycle — read via search summary (backtest critique)
+- Skool of Forecasting: https://skoolofforecasting.com/tools/benner-cycle/ — listed in the brief; not independently opened
+- Atlanta Fed, Notes from the Vault (Sept 2009): https://www.atlantafed.org/cenfis/publications/notesfromthevault/0909 — decline 56.8%
+- Wikipedia, United States bear market of 2007–2009 (closing values table)
+- S&P monthly composite (Shiller): https://github.com/datasets/s-and-p-500
