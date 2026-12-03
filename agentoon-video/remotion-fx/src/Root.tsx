@@ -13,6 +13,7 @@ import { Ep29, EP29_FRAMES } from "./ep29/Ep29";
 import { Ep30, Ep30Cover, EP30_FRAMES } from "./ep30/Ep30";
 import { Ep31, Ep31Cover, EP31_FRAMES } from "./ep31/Ep31";
 import { Ep32, Ep32Cover, EP32_FRAMES } from "./ep32/Ep32";
+import { WinRun6, WIN6_FRAMES } from "./nine/WinRun6";
 import { Gta6Parents, GTA_FRAMES, Gta6RobotTest, ROBOT_TEST_FRAMES } from "./nine/Gta6Parents";
 import { FounderSkill, FSK_FRAMES } from "./nine/FounderSkill";
 import { FindSkills, FS_FRAMES } from "./nine/FindSkills";
@@ -42,6 +43,7 @@ export const Root: React.FC = () => (
     <Composition id="Ep28" component={Ep28} durationInFrames={EP28_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep29" component={Ep29} durationInFrames={EP29_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep30Cover" component={Ep30Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="WinRun6" component={WinRun6} durationInFrames={WIN6_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep32" component={Ep32} durationInFrames={EP32_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep32Cover" component={Ep32Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Ep31" component={Ep31} durationInFrames={EP31_FRAMES} fps={FPS} width={W} height={H} />

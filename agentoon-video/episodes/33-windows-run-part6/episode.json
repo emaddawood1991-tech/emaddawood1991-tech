@@ -1,0 +1,335 @@
+{
+ "voice": "am_adam",
+ "speed": 1.0,
+ "phrases": [
+  {
+   "id": "hook",
+   "speak": "Your Windows laptop has more hidden tools than you think. Here are five powerful Run commands every PC user should know.",
+   "show": "Your Windows laptop has more hidden tools than you think. Here are five powerful Run commands every PC user should know.",
+   "pad": 0.8
+  },
+  {
+   "id": "c46",
+   "speak": "Number forty-six. Want to see which shortcuts launch automatically when you sign in? Press Windows plus R and type shell colon startup. This opens your personal Startup folder. Other startup programs may be registered elsewhere.",
+   "show": "Number 46. Want to see which shortcuts launch automatically when you sign in? Press Windows plus R and type shell:startup. This opens your personal Startup folder. Other startup programs may be registered elsewhere.",
+   "pad": 1.8
+  },
+  {
+   "id": "c47",
+   "speak": "Number forty-seven. Want a detailed health report for your computer? Type perfmon slash report. Windows collects diagnostic information and generates a report about your system's performance.",
+   "show": "Number 47. Want a detailed health report for your computer? Type perfmon /report. Windows collects diagnostic information and generates a report about your system's performance.",
+   "pad": 1.8
+  },
+  {
+   "id": "c48",
+   "speak": "Number forty-eight. Running out of storage? This command opens Windows Storage settings, helping you discover what's taking up space on your computer.",
+   "show": "Number 48. Running out of storage? This command opens Windows Storage settings, helping you discover what's taking up space on your computer.",
+   "pad": 1.8
+  },
+  {
+   "id": "c49",
+   "speak": "Number forty-nine. Want to manage Windows animations and visual effects? Type System Properties Performance to access advanced performance settings.",
+   "show": "Number 49. Want to manage Windows animations and visual effects? Type SystemPropertiesPerformance to access advanced performance settings.",
+   "pad": 1.8
+  },
+  {
+   "id": "c50",
+   "speak": "Number fifty. Having internet connection problems? This command takes you directly to Windows network settings, where you can review your connection and access troubleshooting options.",
+   "show": "Number 50. Having internet connection problems? This command takes you directly to Windows network settings, where you can review your connection and access troubleshooting options.",
+   "pad": 1.8
+  },
+  {
+   "id": "close",
+   "speak": "That's fifty Windows Run commands in our series! Save this video, share it with someone who uses Windows, and follow Agentoon dot A I for more.",
+   "show": "That's fifty Windows Run commands in our series! Save this video, share it with someone who uses Windows, and follow Agentoon.ai for more.",
+   "pad": 0.0
+  }
+ ],
+ "total": 77.0,
+ "music": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "mood": "hook"
+  },
+  {
+   "t0": 7,
+   "t1": 30.8,
+   "mood": "disc"
+  },
+  {
+   "t0": 30.8,
+   "t1": 61.6,
+   "mood": "demo"
+  },
+  {
+   "t0": 61.6,
+   "t1": 77.0,
+   "mood": "result"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "tick",
+   "t": 2.9,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 3.0,
+   "gain": 0.5
+  },
+  {
+   "name": "tick",
+   "t": 3.55,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 3.65,
+   "gain": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 4.6,
+   "gain": 0.3
+  },
+  {
+   "name": "type",
+   "t": 4.85,
+   "gain": 0.22,
+   "dur": 1.0,
+   "cps": 20
+  },
+  {
+   "name": "tick",
+   "t": 6.0,
+   "gain": 0.55
+  },
+  {
+   "name": "ding",
+   "t": 6.3,
+   "gain": 0.22
+  },
+  {
+   "name": "tick",
+   "t": 6.08,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 6.16,
+   "gain": 0.5
+  },
+  {
+   "name": "tick",
+   "t": 6.43,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 6.51,
+   "gain": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 6.78,
+   "gain": 0.3
+  },
+  {
+   "name": "type",
+   "t": 7.03,
+   "gain": 0.22,
+   "dur": 0.96,
+   "cps": 14
+  },
+  {
+   "name": "tick",
+   "t": 8.19,
+   "gain": 0.55
+  },
+  {
+   "name": "ding",
+   "t": 8.39,
+   "gain": 0.22
+  },
+  {
+   "name": "tick",
+   "t": 20.9,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 20.98,
+   "gain": 0.5
+  },
+  {
+   "name": "tick",
+   "t": 21.25,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 21.33,
+   "gain": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 21.6,
+   "gain": 0.3
+  },
+  {
+   "name": "type",
+   "t": 21.85,
+   "gain": 0.22,
+   "dur": 1.1,
+   "cps": 14
+  },
+  {
+   "name": "tick",
+   "t": 23.16,
+   "gain": 0.55
+  },
+  {
+   "name": "ding",
+   "t": 23.36,
+   "gain": 0.22
+  },
+  {
+   "name": "tick",
+   "t": 34.05,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 34.12,
+   "gain": 0.5
+  },
+  {
+   "name": "tick",
+   "t": 34.39,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 34.48,
+   "gain": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 34.74,
+   "gain": 0.3
+  },
+  {
+   "name": "type",
+   "t": 34.99,
+   "gain": 0.22,
+   "dur": 1.76,
+   "cps": 14
+  },
+  {
+   "name": "tick",
+   "t": 36.96,
+   "gain": 0.55
+  },
+  {
+   "name": "ding",
+   "t": 37.16,
+   "gain": 0.22
+  },
+  {
+   "name": "tick",
+   "t": 43.95,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 44.03,
+   "gain": 0.5
+  },
+  {
+   "name": "tick",
+   "t": 44.3,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 44.38,
+   "gain": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 44.65,
+   "gain": 0.3
+  },
+  {
+   "name": "type",
+   "t": 44.9,
+   "gain": 0.22,
+   "dur": 1.99,
+   "cps": 14
+  },
+  {
+   "name": "tick",
+   "t": 47.08,
+   "gain": 0.55
+  },
+  {
+   "name": "ding",
+   "t": 47.28,
+   "gain": 0.22
+  },
+  {
+   "name": "tick",
+   "t": 54.23,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 54.31,
+   "gain": 0.5
+  },
+  {
+   "name": "tick",
+   "t": 54.58,
+   "gain": 0.7
+  },
+  {
+   "name": "tick",
+   "t": 54.66,
+   "gain": 0.5
+  },
+  {
+   "name": "pop",
+   "t": 54.93,
+   "gain": 0.3
+  },
+  {
+   "name": "type",
+   "t": 55.18,
+   "gain": 0.22,
+   "dur": 1.91,
+   "cps": 14
+  },
+  {
+   "name": "tick",
+   "t": 57.29,
+   "gain": 0.55
+  },
+  {
+   "name": "ding",
+   "t": 57.49,
+   "gain": 0.22
+  },
+  {
+   "name": "sparkle",
+   "t": 68.05,
+   "gain": 0.25
+  },
+  {
+   "name": "sparkle",
+   "t": 70.75,
+   "gain": 0.2
+  }
+ ]
+}
