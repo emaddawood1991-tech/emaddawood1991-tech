@@ -1,0 +1,20 @@
+{
+  "slug": "claude-n8n-ai-automation",
+  "title": "Claude × n8n — Build AI Automations",
+  "handle": "@agentoon.ai",
+  "recipe": "workflow",
+  "spellAllow": ["n8n", "Webhook", "webhook", "MCP", "OAuth", "Agentoon", "agentoon", "JSON", "Claude", "Gmail", "Sheets", "mcp", "http", "workflows", "Architect", "URL", "API", "UI", "dedup", "autonomously", "apps", "app", "screenshot", "admin"],
+  "zipExtras": ["deliverables", "video", "assets/poster.png", "video-frame-strip.png", "video-safe-area-check.png", "video-preview-1x1-crop.png", "carousel-compat-check.md", "verified-links.md"],
+  "slides": [
+    { "layout": "poster", "theme": "dark" },
+    { "layout": "bigidea", "theme": "dark", "mood": "wow", "kicker": "The big idea", "title": "Claude + n8n = *Your AI Automation Builder*" },
+    { "layout": "openclaude", "theme": "paper", "mood": "happy", "kicker": "Step 1", "title": "Set Up *Claude*" },
+    { "layout": "createproject", "theme": "dark", "mood": "focus", "kicker": "Step 2", "title": "Create Your *Automation Workspace*" },
+    { "layout": "instructions", "theme": "mint", "mood": "think", "kicker": "Step 3", "title": "Give Claude the *Right Instructions*" },
+    { "layout": "refs", "theme": "dark", "mood": "wink", "kicker": "Step 4", "title": "Give Claude *Real Documentation*" },
+    { "layout": "connect", "theme": "paper", "mood": "focus", "kicker": "Step 5", "title": "Connect Claude to *n8n*" },
+    { "layout": "promptchat", "theme": "dark", "mood": "happy", "kicker": "Step 6", "title": "Describe *What You Want*" },
+    { "layout": "buildtest", "theme": "paper", "mood": "think", "kicker": "Step 7", "title": "From AI Plan to *Working Workflow*" },
+    { "layout": "finale", "theme": "coral", "mood": "cheer", "kicker": "Recap", "title": "Your Next Automation Starts With *One Prompt.*" }
+  ]
+}

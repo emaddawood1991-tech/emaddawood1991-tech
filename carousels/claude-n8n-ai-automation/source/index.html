@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Claude × n8n — Build AI Automations — Agentoon.ai carousel</title>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/extra.css">
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+  <!-- Agentoon robot mascot. Colours come from CSS vars: --m-head --m-screen --m-eye --m-body --m-ear --accent
+       Moods: happy · wow · think · wink · focus · cheer · dizzy · oops · proud  (use mascot(width, mood)) -->
+  <defs>
+    <g id="m-base">
+      <line x1="100" y1="22" x2="100" y2="50" stroke="var(--m-head)" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="100" cy="16" r="10" fill="var(--accent)"/>
+      <rect x="14" y="88" width="20" height="40" rx="10" fill="var(--m-ear)"/>
+      <rect x="166" y="88" width="20" height="40" rx="10" fill="var(--m-ear)"/>
+      <rect x="28" y="48" width="144" height="116" rx="38" fill="var(--m-head)"/>
+      <rect x="46" y="68" width="108" height="76" rx="26" fill="var(--m-screen)"/>
+      <rect x="58" y="170" width="84" height="50" rx="20" fill="var(--m-body)"/>
+      <rect x="86" y="184" width="28" height="22" rx="8" fill="var(--accent)"/>
+    </g>
+    <g id="m-eyes-happy"><rect x="70" y="88" width="16" height="26" rx="8" fill="var(--m-eye)"/><rect x="114" y="88" width="16" height="26" rx="8" fill="var(--m-eye)"/></g>
+    <g id="m-eyes-arc" fill="none" stroke="var(--m-eye)" stroke-width="7" stroke-linecap="round"><path d="M66 108 Q78 90 90 108"/><path d="M110 108 Q122 90 134 108"/></g>
+  </defs>
+
+  <symbol id="mascot-happy" viewBox="0 0 200 230"><use href="#m-base"/><use href="#m-eyes-happy"/>
+    <path d="M82 126 Q100 140 118 126" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+  <symbol id="mascot" viewBox="0 0 200 230"><use href="#mascot-happy"/></symbol>
+
+  <symbol id="mascot-wow" viewBox="0 0 200 230"><use href="#m-base"/>
+    <ellipse cx="78" cy="98" rx="12" ry="19" fill="var(--m-eye)"/><ellipse cx="122" cy="98" rx="12" ry="19" fill="var(--m-eye)"/>
+    <circle cx="82" cy="91" r="4.5" fill="var(--m-screen)"/><circle cx="126" cy="91" r="4.5" fill="var(--m-screen)"/>
+    <ellipse cx="100" cy="130" rx="13" ry="10" fill="var(--m-eye)"/>
+    <g stroke="var(--accent)" stroke-width="5" stroke-linecap="round"><path d="M178 28v18M169 37h18"/><path d="M22 36v14M15 43h14"/><path d="M164 6v10M159 11h10"/></g></symbol>
+
+  <symbol id="mascot-think" viewBox="0 0 200 230"><use href="#m-base"/>
+    <circle cx="82" cy="96" r="12" fill="var(--m-eye)"/><circle cx="126" cy="96" r="12" fill="var(--m-eye)"/>
+    <circle cx="86" cy="92" r="5" fill="var(--m-screen)"/><circle cx="130" cy="92" r="5" fill="var(--m-screen)"/>
+    <path d="M112 78 L140 72" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M84 130 H112" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="176" cy="30" r="6" fill="var(--accent)"/><circle cx="190" cy="12" r="4" fill="var(--accent)"/></symbol>
+
+  <symbol id="mascot-wink" viewBox="0 0 200 230"><use href="#m-base"/>
+    <rect x="70" y="88" width="16" height="26" rx="8" fill="var(--m-eye)"/>
+    <path d="M110 102 H134" stroke="var(--m-eye)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M78 122 Q100 148 122 122 Z" fill="var(--m-eye)"/>
+    <g stroke="var(--accent)" stroke-width="5" stroke-linecap="round"><path d="M178 30v16M170 38h16"/></g></symbol>
+
+  <symbol id="mascot-focus" viewBox="0 0 200 230"><use href="#m-base"/>
+    <rect x="68" y="96" width="20" height="10" rx="5" fill="var(--m-eye)"/>
+    <circle cx="124" cy="100" r="16" fill="none" stroke="var(--m-eye)" stroke-width="6"/><circle cx="124" cy="100" r="6" fill="var(--m-eye)"/>
+    <path d="M136 112 L150 126" stroke="var(--m-eye)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M86 130 H110" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+
+  <symbol id="mascot-cheer" viewBox="0 0 200 230"><use href="#m-base"/>
+    <g stroke="var(--m-ear)" stroke-width="16" stroke-linecap="round" fill="none"><path d="M62 186 L22 142"/><path d="M138 186 L178 142"/></g>
+    <circle cx="20" cy="138" r="11" fill="var(--m-ear)"/><circle cx="180" cy="138" r="11" fill="var(--m-ear)"/>
+    <use href="#m-eyes-arc"/>
+    <path d="M78 120 Q100 150 122 120 Z" fill="var(--m-eye)"/>
+    <circle cx="62" cy="124" r="6" fill="var(--accent)" opacity=".7"/><circle cx="138" cy="124" r="6" fill="var(--accent)" opacity=".7"/></symbol>
+
+  <symbol id="mascot-dizzy" viewBox="0 0 200 230"><use href="#m-base"/>
+    <g fill="none" stroke="var(--m-eye)" stroke-width="5" stroke-linecap="round"><circle cx="78" cy="100" r="15"/><circle cx="78" cy="100" r="6"/><circle cx="122" cy="100" r="15"/><circle cx="122" cy="100" r="6"/></g>
+    <path d="M84 130 Q92 122 100 130 T116 130" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+
+  <symbol id="mascot-oops" viewBox="0 0 200 230"><use href="#m-base"/>
+    <circle cx="78" cy="98" r="10" fill="var(--m-eye)"/><circle cx="122" cy="98" r="10" fill="var(--m-eye)"/>
+    <path d="M66 80 L88 86 M134 80 L112 86" stroke="var(--m-eye)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M82 134 Q100 122 118 134" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M168 56 q8 14 0 22 q-8 -8 0 -22z" fill="var(--accent)"/></symbol>
+
+  <symbol id="mascot-proud" viewBox="0 0 200 230"><use href="#m-base"/>
+    <path d="M138 186 L176 150" stroke="var(--m-ear)" stroke-width="16" stroke-linecap="round" fill="none"/><circle cx="178" cy="146" r="12" fill="var(--m-ear)"/>
+    <use href="#m-eyes-arc"/>
+    <path d="M82 126 Q100 142 118 126" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M6 7.2v9.6M18 10.2c0 4-6 3-11 7"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4M4 4v4h4M4 13a8 8 0 0 0 14 4M20 20v-4h-4"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><rect x="8" y="8" width="8" height="12" rx="4"/><path d="M9 8a3 3 0 0 1 6 0M3 12h5M16 12h5M4 19l4-2M20 19l-4-2M4 5l4 3M20 5l-4 3"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/></symbol>
+  <symbol id="i-follow" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5S14.900 16.400 15.500 20M19 8v6M16 11h6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.200 9.500l6.100-.9z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></symbol>
+</svg>
+
+<main class="deck">
+<section class="slide dark" id="slide-01" data-slide="1"><img src="assets/media/poster.png" alt="Intro video poster frame" data-decor style="position:absolute;left:0;top:0;width:1080px;height:1350px;z-index:0"><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>01</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide dark" id="slide-02" data-slide="2"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-wow"/></svg><div class="kicker"><span class="bar"></span>The big idea</div>
+    <h2 class="h2" style="margin-top:12px;font-size:58px;max-width:790px">Claude + n8n = <em>Your AI Automation Builder</em></h2>
+        <div class="row" style="gap:12px;margin-top:14px;align-items:stretch;flex-wrap:nowrap">
+          <div class="n8-role"><div class="n8-rh"><svg width="46" height="46" viewBox="-50 -50 100 100" data-decor><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(0)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(30)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(60)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(90)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(120)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(150)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(180)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(210)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(240)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(270)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(300)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(330)"/></svg><span class="n8-rn src">Claude</span></div><div class="n8-ri">Understands the goal</div><div class="n8-ri">Drafts and explains</div></div>
+          <div class="n8-role"><div class="n8-rh"><span class="n8-logo" data-decor><img src="assets/media/brand-n8n.png" alt="n8n logo" style="height:34px;display:block"></span><span class="n8-rn src">n8n</span></div><div class="n8-ri">Runs the workflow</div><div class="n8-ri">Connects your apps</div></div></div>
+        <div style="margin-top:12px"><div class="n8-st "><span class="n8-sn">1</span><div><div class="n8-sl src">USER PROMPT</div><div class="n8-sd">You describe the goal</div></div></div><div class="n8-ar" data-decor>▼</div><div class="n8-st "><span class="n8-sn">2</span><div><div class="n8-sl src">CLAUDE</div><div class="n8-sd">Plans and drafts the workflow</div></div></div><div class="n8-ar" data-decor>▼</div><div class="n8-st hot"><span class="n8-sn">3</span><div><div class="n8-sl src">AUTHORIZED N8N INTEGRATION</div><div class="n8-sd">Only what you approve</div></div></div><div class="n8-ar" data-decor>▼</div><div class="n8-st "><span class="n8-sn">4</span><div><div class="n8-sl src">WORKFLOW</div><div class="n8-sd">Built in your n8n instance</div></div></div><div class="n8-ar" data-decor>▼</div><div class="n8-st "><span class="n8-sn">5</span><div><div class="n8-sl src">TEST</div><div class="n8-sd">You review the result</div></div></div></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Important</span><span>Claude can only change a real n8n instance through an integration you authorize yourself.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>02</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide paper" id="slide-03" data-slide="3"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-happy"/></svg><div class="kicker"><span class="bar"></span>Step 1</div>
+    <h2 class="h2" style="margin-top:12px;font-size:60px;max-width:790px">Set Up <em>Claude</em></h2>
+        <p class="body" style="margin-top:8px;font-size:32px;color:var(--muted);max-width:800px">Pick where you will work. n8n lists all three as supported clients.</p>
+        <div style="margin-top:12px"><div class="n8-opt"><svg width="40" height="40" viewBox="-50 -50 100 100" data-decor><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(0)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(30)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(60)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(90)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(120)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(150)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(180)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(210)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(240)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(270)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(300)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(330)"/></svg><div><div class="n8-ot">Claude on the web</div><div class="n8-od">claude.ai in your browser</div></div></div><div class="n8-opt"><svg width="40" height="40" viewBox="-50 -50 100 100" data-decor><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(0)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(30)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(60)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(90)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(120)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(150)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(180)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(210)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(240)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(270)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(300)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(330)"/></svg><div><div class="n8-ot">Claude Desktop</div><div class="n8-od">The desktop app</div></div></div><div class="n8-opt"><svg width="40" height="40" viewBox="-50 -50 100 100" data-decor><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(0)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(30)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(60)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(90)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(120)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(150)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(180)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(210)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(240)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(270)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(300)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(330)"/></svg><div><div class="n8-ot">Claude Code</div><div class="n8-od">Terminal-based coding agent</div></div></div></div>
+        <div class="n8-win" style="margin-top:14px"><div class="n8-wh"><i></i><i></i><i></i><span class="n8-demo src">Illustrative layout, not a screenshot</span></div>
+          <div class="n8-wb"><svg width="44" height="44" viewBox="-50 -50 100 100" data-decor><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(0)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(30)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(60)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(90)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(120)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(150)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(180)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(210)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(240)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(270)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(300)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(330)"/></svg><div class="n8-comp src">Ask Claude to design an n8n workflow…</div></div></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Check</span><span>Sign in, then check your plan: custom connectors are on Free (one), Pro, Max, Team and Enterprise. Menu names can vary by product.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>03</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide dark" id="slide-04" data-slide="4"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-focus"/></svg><div class="kicker"><span class="bar"></span>Step 2</div>
+    <h2 class="h2" style="margin-top:12px;font-size:60px;max-width:790px">Create Your <em>Automation Workspace</em></h2>
+        <div class="n8-win dk" style="margin-top:14px"><div class="n8-wh"><i></i><i></i><i></i><span class="n8-demo src">Illustrative layout, not a screenshot</span></div>
+          <div class="n8-wb col"><div class="n8-lbl src">Open Projects → Create project</div>
+            <div class="n8-fld"><span class="n8-fl src">Name</span><span class="n8-fv">n8n Automation Architect</span></div>
+            <div class="n8-fld"><span class="n8-fl src">Description</span><span class="n8-fv">Designs, builds and tests reliable n8n workflows.</span></div></div></div>
+        <div class="label" style="margin-top:14px;color:var(--accent-t)">Why a dedicated project helps</div>
+        <div class="n8-b"><span class="n8-bd" data-decor></span>One place for instructions and reference files</div><div class="n8-b"><span class="n8-bd" data-decor></span>Every chat starts with the same rules</div><div class="n8-b"><span class="n8-bd" data-decor></span>Keeps automation work apart from other chats</div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Plan note</span><span>Projects availability and labels depend on your Claude plan and app version.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>04</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide mint" id="slide-05" data-slide="5"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-think"/></svg><div class="kicker"><span class="bar"></span>Step 3</div>
+    <h2 class="h2" style="margin-top:12px;font-size:58px;max-width:790px">Give Claude the <em>Right Instructions</em></h2>
+        <div class="n8-win" style="margin-top:14px"><div class="n8-wh"><i></i><i></i><i></i><span class="n8-demo src">Illustrative project-settings panel</span></div>
+          <div class="n8-wb col"><div class="n8-lbl src">Project instructions</div>
+            <div class="n8-ins">You are an n8n automation architect. Design reliable, maintainable workflows using supported n8n nodes. Confirm node versions, explain credentials and dependencies, include error handling, and provide a testing plan. Never invent integrations or claim an untested workflow is working.</div></div></div>
+        <div class="row" style="gap:10px;margin-top:14px;flex-wrap:wrap"><span class="pill solid" style="font-size:30px;padding:8px 16px;white-space:nowrap">Supported nodes only</span><span class="pill solid" style="font-size:30px;padding:8px 16px;white-space:nowrap">Credentials explained</span><span class="pill solid" style="font-size:30px;padding:8px 16px;white-space:nowrap">Error handling</span><span class="pill solid" style="font-size:30px;padding:8px 16px;white-space:nowrap">Testing plan</span></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Copy it</span><span>Paste this text into your project's instructions, then adjust it to your own standards.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>05</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide dark" id="slide-06" data-slide="6"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-wink"/></svg><div class="kicker"><span class="bar"></span>Step 4</div>
+    <h2 class="h2" style="margin-top:12px;font-size:60px;max-width:790px">Give Claude <em>Real Documentation</em></h2>
+        <div style="margin-top:12px">
+          <div class="n8-file"><span class="n8-fi"><svg class="ic" style="width:34px;height:34px"><use href="#i-file"/></svg></span><div><div class="n8-ft">n8n documentation</div><div class="n8-fd">Pages you rely on</div></div></div><div class="n8-file"><span class="n8-fi"><svg class="ic" style="width:34px;height:34px"><use href="#i-layers"/></svg></span><div><div class="n8-ft">Supported node references</div><div class="n8-fd">Names, parameters, versions</div></div></div><div class="n8-file"><span class="n8-fi"><svg class="ic" style="width:34px;height:34px"><use href="#i-code"/></svg></span><div><div class="n8-ft">Workflow JSON examples</div><div class="n8-fd">Patterns you already trust</div></div></div><div class="n8-file"><span class="n8-fi"><svg class="ic" style="width:34px;height:34px"><use href="#i-shield"/></svg></span><div><div class="n8-ft">API docs and internal requirements</div><div class="n8-fd">Your rules, your systems</div></div></div></div>
+        <div class="n8-tip"><span class="label" style="color:var(--accent-t)">Handy, verified</span><div class="n8-tt">Add <code>.md</code> to a docs.n8n.io page URL to get the same page as Markdown.</div></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Stay current</span><span>Uploaded files are a snapshot. Re-upload when the docs change, and never assume they are up to date.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>06</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide paper" id="slide-07" data-slide="7"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-focus"/></svg><div class="kicker"><span class="bar"></span>Step 5</div>
+    <h2 class="h2" style="margin-top:12px;font-size:58px;max-width:790px">Connect Claude to <em>n8n</em></h2>
+        <div style="margin-top:46px">
+          <div class="n8-cs"><span class="n8-sn">1</span><div><div class="n8-sl src">IN N8N · OWNER OR ADMIN</div><div class="n8-ct"><em>Settings &gt; Instance-level MCP</em> → <em>Enable MCP access</em></div></div></div>
+          <div class="n8-cs"><span class="n8-sn">2</span><div><div class="n8-sl src">IN N8N</div><div class="n8-ct"><em>Connect</em> → copy the <em>Server URL</em></div><div class="n8-cd">It ends in <code class="mono">/mcp-server/http</code>.</div></div></div>
+          <div class="n8-cs"><span class="n8-sn">3</span><div><div class="n8-sl src">IN CLAUDE</div><div class="n8-ct"><em>Settings &gt; Connectors</em> → <em>Add custom connector</em></div><div class="n8-cd">Paste the URL. Menu names can vary.</div></div></div>
+          <div class="n8-cs"><span class="n8-sn">4</span><div><div class="n8-sl src">IN N8N</div><div class="n8-ct">Approve access when Claude redirects you</div><div class="n8-cd">OAuth is recommended. No secret in chat.</div></div></div>
+          <div class="n8-cs"><span class="n8-sn">5</span><div><div class="n8-sl src">VERIFY</div><div class="n8-ct">Ask Claude to search your workflows</div></div></div></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Limits</span><span>Needs n8n 2.33+ for this dialog. Claude connects from the cloud, so your n8n must be reachable. Workflows are opt-in.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>07</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide dark" id="slide-08" data-slide="8"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-happy"/></svg><div class="kicker"><span class="bar"></span>Step 6</div>
+    <h2 class="h2" style="margin-top:12px;font-size:58px;max-width:790px">Describe <em>What You Want</em></h2>
+        <div class="n8-chat" style="margin-top:34px"><div class="n8-wh"><i></i><i></i><i></i><span class="n8-demo src">Illustrative layout, not a screenshot</span></div>
+          <div class="n8-user">Build an n8n workflow that receives a website contact form submission through a webhook, validates the required fields, stores the lead in Google Sheets, and sends a notification email. Include error handling, duplicate prevention, credential placeholders, and a testing checklist. Do not activate it until I approve.</div>
+          <div class="n8-ai"><svg width="36" height="36" viewBox="-50 -50 100 100" data-decor><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(0)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(30)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(60)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(90)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(120)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(150)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(180)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(210)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(240)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(270)"/><rect x="-5" y="-42" width="10" height="34" rx="5" fill="#E8613A" transform="rotate(300)"/><rect x="-5" y="-30" width="10" height="22" rx="5" fill="#E8613A" transform="rotate(330)"/></svg><div><div class="n8-ah src">Claude · example reply outline</div><div class="n8-ai-i">Proposed nodes and flow</div><div class="n8-ai-i">Credentials you must connect</div><div class="n8-ai-i">Error and duplicate handling</div><div class="n8-ai-i">Test checklist</div><div class="n8-ai-i">Waiting for your approval</div></div></div></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Tip</span><span>Name the trigger, the apps, the checks and the approval rule. Specific prompts give reviewable plans.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>08</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide paper" id="slide-09" data-slide="9"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-think"/></svg><div class="kicker"><span class="bar"></span>Step 7</div>
+    <h2 class="h2" style="margin-top:12px;font-size:58px;max-width:790px">From AI Plan to <em>Working Workflow</em></h2>
+        <div style="margin-top:10px"><svg viewBox="0 0 936 250" width="936" height="250"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke="var(--accent-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+        <g><rect x="0" y="10" width="164" height="88" rx="16" fill="var(--card)" stroke="var(--accent-t)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="82" y="50" font-family="var(--sans)" font-size="28" font-weight="800" fill="var(--fg)" text-anchor="middle">Webhook</text><text x="82" y="82" font-family="var(--sans)" font-size="28" font-weight="600" fill="var(--muted)" text-anchor="middle">Trigger</text></g><g><rect x="194" y="10" width="164" height="88" rx="16" fill="var(--card)" stroke="var(--accent-t)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="276" y="50" font-family="var(--sans)" font-size="28" font-weight="800" fill="var(--fg)" text-anchor="middle">Validate</text><text x="276" y="82" font-family="var(--sans)" font-size="28" font-weight="600" fill="var(--muted)" text-anchor="middle">Data</text></g><g><rect x="388" y="10" width="164" height="88" rx="16" fill="var(--card)" stroke="var(--accent-t)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="470" y="50" font-family="var(--sans)" font-size="28" font-weight="800" fill="var(--fg)" text-anchor="middle">Check</text><text x="470" y="82" font-family="var(--sans)" font-size="28" font-weight="600" fill="var(--muted)" text-anchor="middle">Duplicate</text></g><g><rect x="582" y="10" width="164" height="88" rx="16" fill="var(--card)" stroke="var(--accent-t)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="664" y="50" font-family="var(--sans)" font-size="28" font-weight="800" fill="var(--fg)" text-anchor="middle">Google</text><text x="664" y="82" font-family="var(--sans)" font-size="28" font-weight="600" fill="var(--muted)" text-anchor="middle">Sheets</text></g><g><rect x="772" y="10" width="164" height="88" rx="16" fill="var(--card)" stroke="var(--accent-t)" stroke-width="2.5" stroke-dasharray="7 5"/><text x="854" y="50" font-family="var(--sans)" font-size="28" font-weight="800" fill="var(--fg)" text-anchor="middle">Email</text><text x="854" y="82" font-family="var(--sans)" font-size="28" font-weight="600" fill="var(--muted)" text-anchor="middle">Notify</text></g>
+        <path d="M164 54 L194 54" stroke="var(--accent-t)" stroke-width="4" stroke-linecap="round" fill="none" marker-end="url(#ah)"/><path d="M358 54 L388 54" stroke="var(--accent-t)" stroke-width="4" stroke-linecap="round" fill="none" marker-end="url(#ah)"/><path d="M552 54 L582 54" stroke="var(--accent-t)" stroke-width="4" stroke-linecap="round" fill="none" marker-end="url(#ah)"/><path d="M746 54 L772 54" stroke="var(--accent-t)" stroke-width="4" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+        <rect x="0" y="130" width="22" height="22" rx="6" fill="none" stroke="var(--accent-t)" stroke-width="3" stroke-dasharray="5 4"/><text x="34" y="148" font-family="var(--sans)" font-size="28" font-weight="700" fill="var(--fg)" text-anchor="start">PROPOSED: drafted, not yet run</text>
+        <rect x="0" y="176" width="22" height="22" rx="6" fill="#2FE3B2"/><text x="34" y="194" font-family="var(--sans)" font-size="28" font-weight="700" fill="var(--fg)" text-anchor="start">TESTED: you inspected a real execution</text>
+        <text x="0" y="236" font-family="var(--mono)" font-size="28" font-weight="700" fill="var(--muted)" text-anchor="start">Illustrative layout, not a screenshot</text></svg></div>
+        <div class="n8-pg" style="margin-top:22px"><div class="n8-ps"><span class="n8-sn ">1</span><span class="n8-pt">Claude generates the workflow</span></div><div class="n8-ps"><span class="n8-sn ">2</span><span class="n8-pt">You review node settings</span></div><div class="n8-ps"><span class="n8-sn ">3</span><span class="n8-pt">Connect credentials in n8n</span></div><div class="n8-ps"><span class="n8-sn ">4</span><span class="n8-pt">Run a test, then inspect outputs</span></div><div class="n8-ps"><span class="n8-sn ">5</span><span class="n8-pt">Fix errors, test again</span></div><div class="n8-ps"><span class="n8-sn ok">6</span><span class="n8-pt">Activate only after approval</span></div></div>
+        <div class="grow"></div><div class="watch" style="padding:14px 22px;font-size:30px;"><span class="tag">Honest</span><span>A workflow is only “working” after a test you inspected. n8n can test with pinned data first.</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>09</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+<section class="slide coral" id="slide-10" data-slide="10"><svg class="mascot" viewBox="0 0 200 230" width="104" height="120" style="position:absolute;right:var(--safe-x);top:var(--mascot-top)" data-decor data-mascot><use href="#mascot-cheer"/></svg><div class="kicker"><span class="bar"></span>Recap</div>
+    <h2 class="h2" style="margin-top:12px;font-size:56px;max-width:790px">Your Next Automation Starts With <em>One Prompt.</em></h2>
+        <div class="n8-wfrow" data-decor><span class="n8-logo" data-decor><img src="assets/media/brand-n8n.png" alt="n8n logo" style="height:36px;display:block"></span><span class="n8-chain src">Webhook → AI → Sheets → Email</span></div>
+        <div class="n8-pts"><div class="n8-pt2"><span class="n8-sn">1</span><span>Create a Claude project</span></div><div class="n8-pt2"><span class="n8-sn">2</span><span>Add instructions</span></div><div class="n8-pt2"><span class="n8-sn">3</span><span>Supply documentation</span></div><div class="n8-pt2"><span class="n8-sn">4</span><span>Connect n8n</span></div><div class="n8-pt2"><span class="n8-sn">5</span><span>Describe the workflow</span></div><div class="n8-pt2"><span class="n8-sn">6</span><span>Review and test</span></div><div class="n8-pt2"><span class="n8-sn">7</span><span>Activate after approval</span></div></div>
+        <div class="row center" style="gap:10px;margin-top:14px;flex-wrap:nowrap"><span class="pill solid" style="font-size:30px;padding:12px 20px;white-space:nowrap">SAVE THIS TUTORIAL</span><span class="pill" style="font-size:30px;padding:12px 20px;white-space:nowrap">FOLLOW @AGENTOON.AI</span></div><div class="footer">
+    <div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" style="" data-decor data-mascot><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div>
+    <div class="pg"><i>10</i> / 10</div>
+    <div>@agentoon.ai</div>
+  </div></section>
+</main></body></html>

@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Agentoon.ai — Claude x n8n intro, 8s, 1080x1350, 30fps (deterministic: window.renderFrame(t))</title>
+<link rel="stylesheet" href="assets/base.css">
+<style>
+html,body{margin:0;background:#05070F;overflow:hidden}
+#slide-01{width:1080px;height:1350px;position:relative;overflow:hidden;background:#05070F;perspective:1500px;perspective-origin:50% 46%}
+#slide-01::before{opacity:0}
+.abs{position:absolute}
+/* ---- environment layer (scales for the push-in; decorative only) ---- */
+#cam{position:absolute;inset:0;transform-style:preserve-3d;transform-origin:540px 640px}
+#glow{left:90px;top:300px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,61,.28),rgba(111,168,255,.14) 48%,transparent 70%)}
+#beam{left:240px;top:-120px;width:600px;height:1100px;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(111,168,255,.05) 70%,transparent);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);mix-blend-mode:screen}
+#floor{left:-200px;top:960px;width:1480px;height:620px;transform:rotateX(68deg);transform-origin:50% 0;opacity:.5}
+.rack{position:absolute;top:150px;width:120px;height:760px;border-radius:18px;background:linear-gradient(180deg,rgba(20,27,51,.9),rgba(8,12,26,.9));border:2px solid rgba(111,168,255,.22);opacity:.55}
+.rack i{display:block;height:10px;margin:22px 16px 0;border-radius:5px;background:rgba(111,168,255,.35)}
+.rack i:nth-child(3n){background:rgba(47,227,178,.55)}.rack i:nth-child(5n){background:rgba(255,106,61,.55)}
+/* ---- critical content (never scaled by the camera) ---- */
+.pn{position:absolute;border-radius:26px;overflow:hidden}
+#pc{left:70px;top:430px;width:300px;height:300px;background:linear-gradient(160deg,#1B1530,#0B0F22);border:2.5px solid #FF6A3D;box-shadow:0 0 50px rgba(255,106,61,.45),inset 0 0 40px rgba(255,106,61,.10);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+#pc .nm{font:800 36px/1 var(--mono);color:#F4F1EA;letter-spacing:.14em}
+#pn{left:710px;top:430px;width:300px;height:300px;background:linear-gradient(160deg,#141B33,#0A0F20);border:2.5px solid rgba(111,168,255,.55);box-shadow:0 0 50px rgba(111,168,255,.32),inset 0 0 40px rgba(111,168,255,.08)}
+#pn .hd{height:74px;background:#F5F0E6;display:flex;align-items:center;justify-content:center}
+#pn .hd img{height:50px;display:block}
+#pn .cv{position:absolute;left:0;right:0;top:74px;bottom:0;background-image:radial-gradient(rgba(111,168,255,.28) 2px,transparent 2px);background-size:26px 26px}
+.gn{position:absolute;width:64px;height:48px;border-radius:12px;border:2.5px dashed rgba(180,190,230,.6);background:rgba(20,27,51,.8)}
+.ln{position:absolute;width:56px;height:56px;border-radius:14px;border:2.5px solid var(--c);background:linear-gradient(160deg,#172040,#0A0F22);box-shadow:0 0 22px var(--cg);display:flex;align-items:center;justify-content:center;color:var(--c)}
+.ln svg{width:30px;height:30px;stroke-width:2.2}
+#links{left:0;top:0}
+#robot{width:300px;opacity:0;transform-origin:50% 100%}
+#ring{left:395px;top:1010px;width:290px;height:56px;border-radius:50%;border:4px solid #2FE3B2;box-shadow:0 0 36px #2FE3B2;opacity:0;transform:rotateX(68deg)}
+#rbeam{left:455px;top:600px;width:170px;height:210px;background:linear-gradient(0deg,rgba(47,227,178,.55),rgba(47,227,178,.05));clip-path:polygon(34% 0,66% 0,100% 100%,0 100%);mix-blend-mode:screen;opacity:0}
+#t1,#tc,#t2,#t1b{position:absolute;left:70px;width:max-content;max-width:940px;text-align:left;will-change:transform,opacity}
+#t1{top:150px;font:800 104px/1 var(--serif);color:#F4F1EA;letter-spacing:-.02em}
+#t1 em{color:#FF8A60;font-style:italic;font-weight:900;padding:0 .08em}
+#t1b{top:290px;font:700 42px/1 var(--mono);color:#FF9A78;letter-spacing:.16em}
+#tc{top:158px;font:700 44px/1 var(--mono);color:#2FE3B2;letter-spacing:.12em}
+#t2{top:138px;font:800 76px/1.02 var(--serif);color:#F4F1EA}
+#t2 em{color:#FF6A3D;font-style:italic}
+#swipe{position:absolute;left:70px;top:1018px;display:flex;align-items:center;gap:18px;background:#FF6A3D;color:#0C1020;border-radius:999px;padding:16px 34px;font:800 34px/1 var(--mono);letter-spacing:.05em;opacity:0;white-space:nowrap}
+#wf{left:70px;top:400px;width:940px;height:500px;border-radius:26px;background:linear-gradient(160deg,#141B33,#0A0F20);border:2px solid rgba(111,168,255,.4);box-shadow:0 0 70px rgba(111,168,255,.3),inset 0 0 40px rgba(111,168,255,.08);opacity:0;overflow:hidden}
+#wf .bar{height:50px;background:rgba(255,255,255,.06);display:flex;align-items:center;gap:8px;padding:0 18px}
+#wf .bar i{width:12px;height:12px;border-radius:50%;background:#FF6A3D}#wf .bar i:nth-child(2){background:#FFC83D}#wf .bar i:nth-child(3){background:#2FE3B2}
+#wf .bar span{margin-left:14px;font:700 26px/1 var(--mono);color:#B9C0DA}
+#wf .grid{position:absolute;left:0;right:0;top:50px;bottom:0;background-image:radial-gradient(rgba(111,168,255,.22) 2px,transparent 2px);background-size:30px 30px}
+.nd{position:absolute;width:250px;height:122px;border-radius:22px;background:linear-gradient(160deg,rgba(23,32,64,.98),rgba(10,15,34,.98));border:2.5px solid var(--c);box-shadow:0 0 30px var(--cg);padding:0 14px;display:flex;flex-direction:column;justify-content:center;gap:8px;opacity:0}
+.nd .r1{display:flex;align-items:center;gap:12px}
+.nd svg{position:absolute;right:12px;top:10px;width:28px;height:28px;color:var(--c);stroke-width:2.2}
+.nd .nm{font:800 27px/1 var(--mono);color:#F4F1EA;letter-spacing:.02em;white-space:nowrap}
+.nd .sb{font:600 26px/1 var(--sans);color:#B9C0DA;white-space:nowrap}
+.nd.ok{border-color:#2FE3B2;box-shadow:0 0 44px rgba(47,227,178,.7);background:linear-gradient(160deg,rgba(12,52,46,.98),rgba(8,26,28,.98))}
+.nd.ok .nm{color:#2FE3B2}
+#cap{position:absolute;left:70px;top:926px;font:700 26px/1 var(--mono);color:#B9C0DA;letter-spacing:.06em;opacity:0;white-space:nowrap}
+#sweep{position:absolute;top:-100px;bottom:-100px;width:380px;left:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.26),transparent);mix-blend-mode:screen;opacity:0;transform:skewX(-14deg) translateX(-500px)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#fbar{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,transparent,#05070F 70%);pointer-events:none}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(0,0,0,.65));pointer-events:none}
+.p{position:absolute;border-radius:50%;background:#9bd0ff}
+</style></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+  <!-- Agentoon robot mascot. Colours come from CSS vars: --m-head --m-screen --m-eye --m-body --m-ear --accent
+       Moods: happy · wow · think · wink · focus · cheer · dizzy · oops · proud  (use mascot(width, mood)) -->
+  <defs>
+    <g id="m-base">
+      <line x1="100" y1="22" x2="100" y2="50" stroke="var(--m-head)" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="100" cy="16" r="10" fill="var(--accent)"/>
+      <rect x="14" y="88" width="20" height="40" rx="10" fill="var(--m-ear)"/>
+      <rect x="166" y="88" width="20" height="40" rx="10" fill="var(--m-ear)"/>
+      <rect x="28" y="48" width="144" height="116" rx="38" fill="var(--m-head)"/>
+      <rect x="46" y="68" width="108" height="76" rx="26" fill="var(--m-screen)"/>
+      <rect x="58" y="170" width="84" height="50" rx="20" fill="var(--m-body)"/>
+      <rect x="86" y="184" width="28" height="22" rx="8" fill="var(--accent)"/>
+    </g>
+    <g id="m-eyes-happy"><rect x="70" y="88" width="16" height="26" rx="8" fill="var(--m-eye)"/><rect x="114" y="88" width="16" height="26" rx="8" fill="var(--m-eye)"/></g>
+    <g id="m-eyes-arc" fill="none" stroke="var(--m-eye)" stroke-width="7" stroke-linecap="round"><path d="M66 108 Q78 90 90 108"/><path d="M110 108 Q122 90 134 108"/></g>
+  </defs>
+
+  <symbol id="mascot-happy" viewBox="0 0 200 230"><use href="#m-base"/><use href="#m-eyes-happy"/>
+    <path d="M82 126 Q100 140 118 126" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+  <symbol id="mascot" viewBox="0 0 200 230"><use href="#mascot-happy"/></symbol>
+
+  <symbol id="mascot-wow" viewBox="0 0 200 230"><use href="#m-base"/>
+    <ellipse cx="78" cy="98" rx="12" ry="19" fill="var(--m-eye)"/><ellipse cx="122" cy="98" rx="12" ry="19" fill="var(--m-eye)"/>
+    <circle cx="82" cy="91" r="4.5" fill="var(--m-screen)"/><circle cx="126" cy="91" r="4.5" fill="var(--m-screen)"/>
+    <ellipse cx="100" cy="130" rx="13" ry="10" fill="var(--m-eye)"/>
+    <g stroke="var(--accent)" stroke-width="5" stroke-linecap="round"><path d="M178 28v18M169 37h18"/><path d="M22 36v14M15 43h14"/><path d="M164 6v10M159 11h10"/></g></symbol>
+
+  <symbol id="mascot-think" viewBox="0 0 200 230"><use href="#m-base"/>
+    <circle cx="82" cy="96" r="12" fill="var(--m-eye)"/><circle cx="126" cy="96" r="12" fill="var(--m-eye)"/>
+    <circle cx="86" cy="92" r="5" fill="var(--m-screen)"/><circle cx="130" cy="92" r="5" fill="var(--m-screen)"/>
+    <path d="M112 78 L140 72" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M84 130 H112" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="176" cy="30" r="6" fill="var(--accent)"/><circle cx="190" cy="12" r="4" fill="var(--accent)"/></symbol>
+
+  <symbol id="mascot-wink" viewBox="0 0 200 230"><use href="#m-base"/>
+    <rect x="70" y="88" width="16" height="26" rx="8" fill="var(--m-eye)"/>
+    <path d="M110 102 H134" stroke="var(--m-eye)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M78 122 Q100 148 122 122 Z" fill="var(--m-eye)"/>
+    <g stroke="var(--accent)" stroke-width="5" stroke-linecap="round"><path d="M178 30v16M170 38h16"/></g></symbol>
+
+  <symbol id="mascot-focus" viewBox="0 0 200 230"><use href="#m-base"/>
+    <rect x="68" y="96" width="20" height="10" rx="5" fill="var(--m-eye)"/>
+    <circle cx="124" cy="100" r="16" fill="none" stroke="var(--m-eye)" stroke-width="6"/><circle cx="124" cy="100" r="6" fill="var(--m-eye)"/>
+    <path d="M136 112 L150 126" stroke="var(--m-eye)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M86 130 H110" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+
+  <symbol id="mascot-cheer" viewBox="0 0 200 230"><use href="#m-base"/>
+    <g stroke="var(--m-ear)" stroke-width="16" stroke-linecap="round" fill="none"><path d="M62 186 L22 142"/><path d="M138 186 L178 142"/></g>
+    <circle cx="20" cy="138" r="11" fill="var(--m-ear)"/><circle cx="180" cy="138" r="11" fill="var(--m-ear)"/>
+    <use href="#m-eyes-arc"/>
+    <path d="M78 120 Q100 150 122 120 Z" fill="var(--m-eye)"/>
+    <circle cx="62" cy="124" r="6" fill="var(--accent)" opacity=".7"/><circle cx="138" cy="124" r="6" fill="var(--accent)" opacity=".7"/></symbol>
+
+  <symbol id="mascot-dizzy" viewBox="0 0 200 230"><use href="#m-base"/>
+    <g fill="none" stroke="var(--m-eye)" stroke-width="5" stroke-linecap="round"><circle cx="78" cy="100" r="15"/><circle cx="78" cy="100" r="6"/><circle cx="122" cy="100" r="15"/><circle cx="122" cy="100" r="6"/></g>
+    <path d="M84 130 Q92 122 100 130 T116 130" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+
+  <symbol id="mascot-oops" viewBox="0 0 200 230"><use href="#m-base"/>
+    <circle cx="78" cy="98" r="10" fill="var(--m-eye)"/><circle cx="122" cy="98" r="10" fill="var(--m-eye)"/>
+    <path d="M66 80 L88 86 M134 80 L112 86" stroke="var(--m-eye)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M82 134 Q100 122 118 134" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M168 56 q8 14 0 22 q-8 -8 0 -22z" fill="var(--accent)"/></symbol>
+
+  <symbol id="mascot-proud" viewBox="0 0 200 230"><use href="#m-base"/>
+    <path d="M138 186 L176 150" stroke="var(--m-ear)" stroke-width="16" stroke-linecap="round" fill="none"/><circle cx="178" cy="146" r="12" fill="var(--m-ear)"/>
+    <use href="#m-eyes-arc"/>
+    <path d="M82 126 Q100 142 118 126" fill="none" stroke="var(--m-eye)" stroke-width="6" stroke-linecap="round"/></symbol>
+
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.2"/><circle cx="6" cy="19" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M6 7.2v9.6M18 10.2c0 4-6 3-11 7"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4M4 4v4h4M4 13a8 8 0 0 0 14 4M20 20v-4h-4"/></symbol>
+  <symbol id="i-bug" viewBox="0 0 24 24"><rect x="8" y="8" width="8" height="12" rx="4"/><path d="M9 8a3 3 0 0 1 6 0M3 12h5M16 12h5M4 19l4-2M20 19l-4-2M4 5l4 3M20 5l-4 3"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h6l2 2h10v11H3z"/></symbol>
+  <symbol id="i-follow" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5S14.900 16.400 15.500 20M19 8v6M16 11h6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.200 9.500l6.100-.9z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4"/></symbol>
+</svg>
+
+<section class="slide dark" id="slide-01">
+  <div id="cam">
+    <div class="abs" id="glow"></div>
+    <div class="abs" id="beam"></div>
+    <svg class="abs" id="floor" viewBox="0 0 1480 620" width="1480" height="620"><g stroke="rgba(47,227,178,.35)" stroke-width="2" id="floorlines"></g></svg>
+    <div class="rack" id="rkL" style="left:-18px"></div><div class="rack" id="rkR" style="right:-18px"></div>
+    <div id="parts"></div>
+  </div>
+  <!-- Claude panel: simplified spark glyph, NOT the official logo -->
+  <div class="pn crit" id="pc">
+    <svg width="150" height="150" viewBox="-50 -50 100 100" id="spark"></svg>
+    <div class="nm">CLAUDE</div>
+  </div>
+  <!-- n8n canvas panel: official n8n logo file (n8n-io/n8n repo assets) on a cream header -->
+  <div class="pn crit" id="pn"><div class="hd"><img src="assets/media/brand-n8n.png" alt="n8n logo"></div><div class="cv"></div></div>
+  <svg class="abs" id="links" viewBox="0 0 1080 1350" width="1080" height="1350"></svg>
+  <div id="loose"></div>
+  <div class="abs" id="rbeam"></div>
+  <div class="abs" id="ring"></div>
+  <svg class="abs mascot crit" id="robot" viewBox="0 0 200 230" width="300" height="345"><use id="robotuse" href="#mascot-wow"/></svg>
+  <div class="pn crit" id="wf"><div class="bar"><i></i><i></i><i></i><span>lead-intake · example workflow</span></div><div class="grid"></div>
+    <svg class="abs" id="wfl" viewBox="0 0 940 500" width="940" height="500" style="left:0;top:0"></svg>
+    <div id="nds"></div></div>
+  <div id="cap" class="crit">CONCEPT ANIMATION · NOT A LIVE RUN</div>
+  <div id="t1" class="crit">CLAUDE <em>×</em> N8N</div>
+  <div id="t1b" class="crit">NOT CONNECTED YET</div>
+  <div id="tc" class="crit">STRUCTURED WORKFLOW</div>
+  <div id="t2" class="crit">BUILD AUTOMATIONS<br>WITH <em>AI</em></div>
+  <div id="swipe" class="crit"><span>SWIPE FOR THE SETUP</span><svg width="44" height="30" viewBox="0 0 44 30"><path d="M2 15h36M26 3l12 12-12 12" fill="none" stroke="#0C1020" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div id="fbar"></div><div class="footer"><div class="brand"><svg class="mascot" viewBox="0 0 200 230" width="38" height="44" data-decor><use href="#mascot-happy"/></svg><span>agentoon<b>.ai</b></span></div><div class="pg"><i>01</i> / 10</div><div>@agentoon.ai</div></div>
+  <div id="vig"></div><div id="sweep"></div><div id="flash"></div>
+</section>
+<script>
+const $=(id)=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const eo=(x)=>1-Math.pow(1-x,3), eio=(x)=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=(x)=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,x)=>a+(b-a)*x;
+const rnd=(s)=>{let x=Math.sin(s*127.1)*43758.5453;return x-Math.floor(x)};
+/* floor grid */
+(()=>{let g="";for(let i=-14;i<=14;i++)g+=`<line x1="${740+i*60}" y1="0" x2="${740+i*210}" y2="620"/>`;for(let j=0;j<9;j++){const y=Math.pow(j/8,1.7)*620;g+=`<line x1="0" y1="${y}" x2="1480" y2="${y}"/>`}$("floorlines").innerHTML=g})();
+$("rkL").innerHTML=$("rkR").innerHTML="<i></i>".repeat(24);
+/* simplified Claude-style spark glyph (generic rounded rays; NOT the official mark) */
+$("spark").innerHTML=Array.from({length:12},(_,i)=>{const a=i*30,l=i%2?30:42;return `<rect x="-5" y="${-l}" width="10" height="${l-8}" rx="5" fill="#FF6A3D" transform="rotate(${a})"/>`}).join("");
+/* ---- nodes: real n8n node names (see sources.md) ---- */
+const IC=(n)=>`<svg><use href="#i-${n}"/></svg>`;
+const NODES=[
+ {nm:"Webhook",sb:"Trigger",ic:"bolt",c:"#FF6A3D",cg:"rgba(255,106,61,.5)",x:30,y:78,t:4.15},
+ {nm:"AI Agent",sb:"AI processing",ic:"spark",c:"#6FA8FF",cg:"rgba(111,168,255,.5)",x:345,y:78,t:4.5},
+ {nm:"Edit Fields",sb:"Transform data",ic:"layers",c:"#FFC83D",cg:"rgba(255,200,61,.5)",x:660,y:78,t:4.85},
+ {nm:"Google Sheets",sb:"Save row",ic:"file",c:"#2FE3B2",cg:"rgba(47,227,178,.5)",x:660,y:288,t:5.2},
+ {nm:"Send Email",sb:"Notify",ic:"send",c:"#FF9A78",cg:"rgba(255,154,120,.5)",x:345,y:288,t:5.55},
+ {nm:"TEST PASSED",sb:"Illustrative",ic:"check",c:"#2FE3B2",cg:"rgba(47,227,178,.5)",x:30,y:288,t:6.1,ok:true},
+];
+$("nds").innerHTML=NODES.map((n,i)=>`<div class="nd crit${n.ok?" ok":""}" id="n${i}" style="left:${n.x}px;top:${n.y}px;--c:${n.c};--cg:${n.cg}"><div class="r1">${IC(n.ic)}<div class="nm">${n.nm}</div></div><div class="sb">${n.sb}</div></div>`).join("");
+/* workflow connectors (card edges): 0>1, 1>2, 2>3 (down), 3>4 (left), 4>5 (left) */
+const CON=[[280,139,345,139],[595,139,660,139],[785,200,785,288],[660,349,595,349],[345,349,280,349]];
+$("wfl").innerHTML=`<defs><linearGradient id="lg2" x1="0" x2="1"><stop offset="0" stop-color="#FF6A3D"/><stop offset="1" stop-color="#2FE3B2"/></linearGradient></defs>`+CON.map((c,i)=>`<line id="c${i}" x1="${c[0]}" y1="${c[1]}" x2="${c[2]}" y2="${c[3]}" stroke="url(#lg2)" stroke-width="5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 6px rgba(47,227,178,.6))"/>`).join("");
+/* ---- loose nodes between Claude and n8n ---- */
+const LI=["bolt","spark","layers","send"],LC=["#FF6A3D","#6FA8FF","#FFC83D","#2FE3B2"],LG=["rgba(255,106,61,.5)","rgba(111,168,255,.5)","rgba(255,200,61,.5)","rgba(47,227,178,.5)"];
+const LS=[[404,660],[486,470],[568,700],[650,500]];           // scattered start (centres, y 470-700)
+const LE=[[420,580],[500,580],[580,580],[660,580]];           // snapped onto the link line
+$("loose").innerHTML=LI.map((ic,i)=>`<div class="gn" id="g${i}"></div><div class="ln crit" id="l${i}" style="--c:${LC[i]};--cg:${LG[i]}">${IC(ic)}</div>`).join("");
+/* main link line + data packets */
+$("links").innerHTML=`<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#FF6A3D"/><stop offset="1" stop-color="#6FA8FF"/></linearGradient></defs>
+<path id="lk" d="M370 580 L710 580" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="filter:drop-shadow(0 0 9px rgba(255,106,61,.7))"/>`+Array.from({length:5},(_,i)=>`<circle id="pk${i}" r="7" fill="#fff" opacity="0" style="filter:drop-shadow(0 0 8px #fff)"/>`).join("");
+$("parts").innerHTML=Array.from({length:44},(_,i)=>`<div class="p" id="pt${i}" style="width:${2+rnd(i)*4}px;height:${2+rnd(i)*4}px;left:${rnd(i+9)*1080}px;top:${rnd(i+3)*1350}px;opacity:0"></div>`).join("");
+/* ---- timeline ---- */
+window.renderFrame=function(t){
+  /* environment push-in (0-2s) then settles; critical layers are never scaled */
+  const push=eio(prog(t,0,2)), ease=eio(prog(t,2,4.2));
+  $("cam").style.transform=`scale(${1+0.09*push-0.07*ease}) rotateY(${Math.sin(t*0.8)*1.2}deg)`;
+  $("glow").style.opacity=.55+.4*eo(prog(t,2,3.2));
+  $("beam").style.opacity=.85;
+  $("floor").style.opacity=.35+.3*eo(prog(t,1.5,2.5));
+  /* 0-2: hook — headline already on screen at frame 0 (works as a cover) */
+  const h=eb(prog(t,0,0.55));
+  $("t1").style.opacity=1-eo(prog(t,1.85,2.25));
+  $("t1").style.transform=`scale(${1.06-0.06*h})`;$("t1").style.transformOrigin="0 50%";
+  $("t1b").style.opacity=eo(prog(t,0.35,0.7))*(1-eo(prog(t,1.85,2.25)));
+  /* panels */
+  const pcGlow=0.7+0.3*Math.sin(t*3);
+  const panelsOut=1-eo(prog(t,3.95,4.45));
+  $("pc").style.opacity=panelsOut;$("pn").style.opacity=panelsOut;
+  $("pc").style.boxShadow=`0 0 ${40+30*pcGlow*(t>2.3?1:0.4)}px rgba(255,106,61,.5),inset 0 0 40px rgba(255,106,61,.10)`;
+  $("spark").style.transform=`rotate(${t*14}deg)`;
+  /* loose nodes: scattered (0-2.5) -> snap onto the link line (2.55-3.6) -> fade into the workflow (4.0-4.45) */
+  for(let i=0;i<4;i++){
+    const s=eio(prog(t,2.55+i*0.18,3.1+i*0.18));
+    const fx=Math.sin(t*1.7+i*2)*8,fy=Math.cos(t*1.3+i*1.4)*8;
+    const x=lerp(LS[i][0]+fx,LE[i][0],s),y=lerp(LS[i][1]+fy,LE[i][1],s);
+    const l=$("l"+i),g=$("g"+i);
+    l.style.left=(x-28)+"px";l.style.top=(y-28)+"px";l.style.opacity=panelsOut*eo(prog(t,0.2+i*0.05,0.6+i*0.05));
+    g.style.left=(LS[i][0]-32)+"px";g.style.top=(LS[i][1]-24)+"px";g.style.opacity=(1-s)*panelsOut*0.9;
+    l.style.boxShadow=`0 0 ${18+22*s}px ${LG[i]}`;
+  }
+  /* link + packets */
+  $("lk").style.strokeDashoffset=1-eo(prog(t,2.4,3.5));
+  $("lk").style.opacity=panelsOut;
+  for(let i=0;i<5;i++){const p=$("pk"+i);const ph=((t*0.55+i*0.2)%1);const x=370+340*ph;
+    p.setAttribute("cx",x);p.setAttribute("cy",580);p.setAttribute("opacity",eo(prog(t,3.2,3.6))*panelsOut*(0.4+0.6*Math.sin(Math.PI*ph)))}
+  /* robot: rises 2.0-2.55, activates link (beam + ring), then slides to the lower right (4.1-4.75) */
+  const ra=eb(prog(t,2.0,2.6)), mv=eio(prog(t,4.1,4.75)), fin=eio(prog(t,5.8,6.2));
+  const rw=lerp(300,150,mv),rl=lerp(390,860,mv),rt=lerp(800,918,mv);
+  const r=$("robot");r.style.opacity=prog(t,2.0,2.2);
+  r.style.width=rw+"px";r.style.height=(rw*1.15)+"px";
+  r.style.left=rl+"px";r.style.top=(rt+(1-ra)*70+Math.sin(t*3)*6*(1-mv))+"px";
+  r.style.transform=`scale(${0.35+0.65*ra})`;r.style.transformOrigin="50% 100%";
+  const mood=t<2.0?"wow":(t<4.0?"wow":(t<6.0?"focus":"cheer"));
+  if($("robotuse").getAttribute("href")!=="#mascot-"+mood)$("robotuse").setAttribute("href","#mascot-"+mood);
+  r.style.filter=`drop-shadow(0 0 ${22+14*Math.sin(t*4)}px rgba(255,106,61,.65))`;
+  $("ring").style.opacity=.9*prog(t,2.1,2.6)*(1-eo(prog(t,3.9,4.4)));
+  $("ring").style.transform=`rotateX(68deg) scale(${1+0.06*Math.sin(t*3)})`;
+  $("rbeam").style.opacity=.9*eo(prog(t,2.35,2.8))*(1-eo(prog(t,3.8,4.2)))*(0.75+0.25*Math.sin(t*8));
+  /* 2.0-4.0 caption: authorised link (top slot, mint) */
+  $("tc").textContent=t<3.9?"AUTHORIZED LINK":"STRUCTURED WORKFLOW";
+  $("tc").style.opacity=t<3.9?eo(prog(t,2.9,3.3))*(1-eo(prog(t,3.7,3.9))):eo(prog(t,4.1,4.5))*(1-eo(prog(t,5.75,6.0)));
+  /* 4-6 structured workflow on the holographic screen */
+  const wf=$("wf");const wi=eo(prog(t,3.95,4.5));
+  wf.style.opacity=wi;
+  const reveal=eio(prog(t,6.0,7.2));
+  wf.style.transform=`translateY(${(1-wi)*30-8*reveal}px) scale(${0.96+0.04*wi})`;wf.style.transformOrigin="50% 50%";
+  NODES.forEach((n,i)=>{const e=$("n"+i);const a=eb(prog(t,n.t,n.t+0.35));e.style.opacity=prog(t,n.t,n.t+0.12);
+    e.style.transform=`scale(${0.88+0.12*Math.min(1,a)})`;
+    if(i>0){const c=$("c"+(i-1));c.style.strokeDashoffset=1-eo(prog(t,n.t-0.2,n.t+0.2))}
+    if(n.ok){e.style.boxShadow=`0 0 ${36+22*Math.sin(t*5)}px rgba(47,227,178,.7)`}
+  });
+  $("cap").style.opacity=eo(prog(t,6.3,6.7));
+  /* 6-8 result: headline + CTA */
+  const a2=eo(prog(t,6.0,6.45));
+  $("t2").style.opacity=prog(t,6.0,6.15);$("t2").style.transform=`translateY(${(1-a2)*34}px) scale(${0.95+0.05*a2})`;$("t2").style.transformOrigin="0 0";
+  const sa=eo(prog(t,6.65,7.0));
+  $("swipe").style.opacity=sa;$("swipe").style.transform=`translateX(${(1-sa)*60+(t>7.2?(0.5+0.5*Math.sin((t-7.2)*9))*8:0)}px)`;
+  /* footer visible from frame 0 */
+  const ft=document.querySelector(".footer");if(ft){ft.style.opacity=new URLSearchParams(location.search).has("nofooter")?0:1}
+  /* one restrained impact at 6.0, a soft light sweep as the polished transition (7.0-7.45) */
+  $("flash").style.opacity=Math.min(.32,.32*Math.max(0,1-Math.abs(t-6.02)/0.12)+.2*Math.max(0,1-Math.abs(t-2.5)/0.12));
+  const sw=prog(t,7.0,7.45);$("sweep").style.opacity=sw>0&&sw<1?1:0;$("sweep").style.transform=`skewX(-14deg) translateX(${-500+eio(sw)*1700}px)`;
+  $("vig").style.opacity=1;
+  for(let i=0;i<44;i++){const p=$("pt"+i);const sp=10+rnd(i+30)*30;p.style.opacity=.5*(0.4+0.6*Math.sin(t*2+i));p.style.transform=`translateY(${-(t*sp)%1350}px)`}
+};
+window.renderFrame(0);
+</script></body></html>
