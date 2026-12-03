@@ -17,7 +17,7 @@ Output goes to `./carousels/<slug>/` in the current project. Never overwrite or 
 
 ## Always deliver (all of it, every time)
 
-`png/slide-NN.png` (1080×1350, 7–9 slides, identical size) · `contact-sheet.png` · `mobile-preview.png` · `safe-area-check.png` (4:5) · `preview-1x1-crop.png` · `sources.md` (fact-check log) · `verified-links.md` (tool/repo carousels: verified URLs + install commands) · `source/` + `carousel.json` (+ `extras.mjs` if bespoke) · `qa-report.md` · `caption.md` · `<slug>.zip`. `render.mjs --zip` refuses to package without a valid `caption.md`.
+`png/slide-NN.png` (1080×1350, 7–11 slides, identical size; slide 1 may be a video) · `contact-sheet.png` · `mobile-preview.png` · `safe-area-check.png` (4:5) · `preview-1x1-crop.png` · `sources.md` (fact-check log) · `verified-links.md` (tool/repo carousels: verified URLs + install commands) · `source/` + `carousel.json` (+ `extras.mjs` if bespoke) · `qa-report.md` · `caption.md` · `<slug>.zip`. `render.mjs --zip` refuses to package without a valid `caption.md`.
 
 ## Workflow
 
@@ -58,6 +58,16 @@ Instagram's editor and grid can cover or crop the edges of a 4:5 image. Every sl
 
 - **Custom CSS class names must not collide with base.css** (e.g. `.pg` is the footer page counter and silently broke the safe-area check). Prefix bespoke classes and grep `assets/base.css` first.
 - **Unverifiable prices/plans:** if the vendor's pricing page cannot be opened, show no tiers or numbers; show the cost layers and send readers to the live page, and ask the user for the current table. Brand logos: use simplified glyphs unless official files are in `assets/brand-*.svg` (see `carousels/claude-code-whatsapp-kapso/extras.mjs`).
+
+## Video as slide 1 (optional)
+
+When the brief asks for an intro video: **the video and the PNG slides must share one canvas, 1080×1350 (4:5), exactly.**
+- Engine: `scripts/video/capture-frames.mjs` renders a deterministic HTML scene (`window.renderFrame(t)`, 30 fps) to PNG frames with Playwright; encode with ffmpeg (`libx264 -profile:v high -pix_fmt yuv420p -r 30 -movflags +faststart`, AAC 48 kHz). Example project: `carousels/claude-content-skills-ai-team/video/` (scene, `audio.py` synth, `make-video.sh`). Remotion/Three.js/Blender are optional upgrades when installed.
+- **Safe area applies to video:** mark every critical element (titles, cards/modules, mascot, CTA, footer) with `class="crit"`; the capture script checks x 70–1010 / y 100–1170 on every frame (`--check-every 1`) and fails on violations. Camera moves must not push critical elements outside; keep text boxes `width:max-content` so entrance scale doesn't leak.
+- Must work with sound off (all messages on screen). Audio is original/synthesised, low music level, no copyrighted tracks.
+- Slide 1 in `carousel.json` = a `poster` layout (still of the final frame, from `--poster <t> <png>`); `zipExtras` in carousel.json adds the video folder, `deliverables/` and previews to the ZIP.
+- Previews to produce and look at: frame strip, safe-area overlay on a hero frame, centred 1:1 crop (**preview only, never exported**). Write `carousel-compat-check.md` (ffprobe + PNG headers). Never claim Instagram acceptance was tested.
+- Facts: if a skill/repo count can't be verified, say "N+" using only what was confirmed; document it in `sources.md`. Don't show install commands that the official README doesn't document.
 
 ## Variation rules (same brand, different look every time)
 

@@ -1,0 +1,216 @@
+{
+  "slug": "claude-content-skills-ai-team",
+  "title": "Claude Content Skills \u2014 Build Your AI Content Team",
+  "handle": "@agentoon.ai",
+  "recipe": "how-to",
+  "slides": [
+    {
+      "layout": "poster",
+      "theme": "dark"
+    },
+    {
+      "layout": "install",
+      "theme": "dark",
+      "mood": "wink",
+      "kicker": "Installation",
+      "title": "One Install. *50+ Skills.*",
+      "code": [
+        "{{m:# Claude Code plugin marketplace (recommended)}}",
+        "{{p:>}} {{c:/plugin}} marketplace add Ootto-AI/claude-content-skills",
+        "{{p:>}} {{c:/plugin}} install claude-content-skills@ootto-content-skills",
+        "{{m:# or manual, macOS / Linux}}",
+        "{{p:$}} git clone --depth 1 https://github.com/Ootto-AI/claude-content-skills.git",
+        "{{p:$}} bash claude-content-skills/install.sh"
+      ],
+      "chips": [
+        "MIT license",
+        "Free",
+        "Restart Claude Code"
+      ],
+      "repo": "github.com/Ootto-AI/claude-content-skills",
+      "watch": "The README documents these two routes. Then run a skill, e.g. `/content-factory`."
+    },
+    {
+      "layout": "reformatter",
+      "theme": "paper",
+      "mood": "focus",
+      "kicker": "Skill 01",
+      "title": "One Video. *Three Platforms.*",
+      "lede": "It reshapes one Instagram reel into a TikTok and a YouTube Short.",
+      "skill": "cross-platform-reformatter",
+      "watch": "Don't just re-upload. Check the export has no other platform's watermark."
+    },
+    {
+      "layout": "captions",
+      "theme": "mint",
+      "mood": "happy",
+      "kicker": "Skill 02",
+      "title": "Never Start With an *Empty Caption.*",
+      "watch": "`caption-and-hashtags` writes the caption, tiered hashtags, first comment and alt text."
+    },
+    {
+      "layout": "keywords",
+      "theme": "dark",
+      "mood": "think",
+      "kicker": "Skill 03",
+      "title": "Create Content People *Can Find.*",
+      "watch": "`hashtag-keyword-research` helps discovery. No guaranteed reach or rankings."
+    },
+    {
+      "layout": "covers",
+      "theme": "paper",
+      "mood": "wow",
+      "kicker": "Skill 04",
+      "title": "Your Cover Has *One Job: Get Attention.*",
+      "watch": "Three example concepts. `cover-thumbnail-brief` gives text options, a visual brief and a safe-area check."
+    },
+    {
+      "layout": "scheduler",
+      "theme": "mint",
+      "mood": "focus",
+      "kicker": "Skill 05",
+      "title": "Stop Guessing *When to Post.*",
+      "watch": "`best-time-scheduler` uses the insights you paste. It has no live Instagram access."
+    },
+    {
+      "layout": "distribution",
+      "theme": "dark",
+      "mood": "cheer",
+      "kicker": "Skill 06",
+      "title": "One Idea. A Different Strategy *for Every Platform.*",
+      "steps": [
+        [
+          "Lock the approved source",
+          "Start from an approved brief or asset."
+        ],
+        [
+          "Give each channel a job",
+          "Audience, role, format, action."
+        ],
+        [
+          "Adapt format, not the truth",
+          "Same claim, channel-native angle."
+        ],
+        [
+          "Sequence and review",
+          "Order, owner, metric, decision."
+        ]
+      ],
+      "watch": "`cross-platform-distribution` plans. It does not post for you."
+    },
+    {
+      "layout": "finale",
+      "theme": "coral",
+      "mood": "proud",
+      "kicker": "Your toolkit",
+      "title": "Your AI Content Team *Is Ready.*",
+      "cards": [
+        {
+          "n": "cross-platform-reformatter",
+          "icon": "refresh",
+          "d": "One reel to TikTok + Shorts"
+        },
+        {
+          "n": "caption-and-hashtags",
+          "icon": "file",
+          "d": "Caption, tags, first comment"
+        },
+        {
+          "n": "hashtag-keyword-research",
+          "icon": "spark",
+          "d": "Searchable keywords + tags"
+        },
+        {
+          "n": "cover-thumbnail-brief",
+          "icon": "star",
+          "d": "Cover text + visual brief"
+        },
+        {
+          "n": "best-time-scheduler",
+          "icon": "clock",
+          "d": "Posting windows from your data"
+        },
+        {
+          "n": "cross-platform-distribution",
+          "icon": "branch",
+          "d": "A role for every channel"
+        }
+      ],
+      "repo": "github.com/Ootto-AI/claude-content-skills",
+      "cta": [
+        "SAVE THIS GUIDE.",
+        "FOLLOW @AGENTOON.AI."
+      ],
+      "disclaimer": "Skills help create and plan content. Publishing and live analytics require separately configured integrations."
+    }
+  ],
+  "spellAllow": [
+    "ootto",
+    "claude",
+    "reformatter",
+    "hashtags",
+    "hashtag",
+    "hashtags",
+    "keyword",
+    "keywords",
+    "thumbnail",
+    "tiktok",
+    "instagram",
+    "youtube",
+    "reels",
+    "reel",
+    "aitools",
+    "aicaptions",
+    "reelcaptions",
+    "content",
+    "install",
+    "skills",
+    "plugin",
+    "marketplace",
+    "github",
+    "readme",
+    "agentoon",
+    "mit",
+    "cta",
+    "alt",
+    "ctas",
+    "timezone",
+    "aicontent",
+    "claudeai",
+    "socialmediatips",
+    "contentcreation",
+    "dh",
+    "msg",
+    "watermark",
+    "hashtag-keyword-research",
+    "txt",
+    "wc",
+    "idx",
+    "caption",
+    "captions",
+    "thumbnails",
+    "scheduler",
+    "platforms",
+    "roundup",
+    "repurpose",
+    "cross",
+    "platform",
+    "distribution",
+    "apps",
+    "app",
+    "ai",
+    "searchable",
+    "analytics",
+    "colour",
+    "analytic"
+  ],
+  "zipExtras": [
+    "deliverables",
+    "video",
+    "assets/poster.png",
+    "video-safe-area-check.png",
+    "video-preview-1x1-crop.png",
+    "video-frame-strip.png",
+    "carousel-compat-check.md"
+  ]
+}
