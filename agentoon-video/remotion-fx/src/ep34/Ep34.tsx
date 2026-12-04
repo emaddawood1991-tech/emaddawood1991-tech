@@ -148,9 +148,11 @@ const Screens: React.FC = () => {
   const xf = (q: P2[]): P2[] => q.map(([x, y]) => [cam.ox + (x - cam.ox) * cam.s, cam.oy + (y - cam.oy) * cam.s] as P2);
   const qm = xf(mq(pk, "screen_mon")); const ql = xf(mq(pk, "screen_lap")); const on = pr(f, 0, 14); const qIns = lerpQ(qm, INSQ, ins);
   const swap = pr(f, cam.a, cam.a + 8);
+  const monBody = (<>{blend < 1 && m !== prev ? <div style={{ position: "absolute", inset: 0, opacity: 1 - blend }}><MonContent f={f} m={prev} /></div> : null}<div style={{ position: "absolute", inset: 0, opacity: m === prev ? 1 : blend }}><MonContent f={f} m={m} /></div></>);
   return (<div style={{ position: "absolute", inset: 0, opacity: 0.55 + 0.45 * swap }}>
-    {pk !== "L" || ins > 0 ? (<ScreenSurface quad={qIns} w={1600} h={900} glow={GLOW[m]} on={on} z={24} flat={ins > 0.98}>
-      {blend < 1 && m !== prev ? <div style={{ position: "absolute", inset: 0, opacity: 1 - blend }}><MonContent f={f} m={prev} /></div> : null}<div style={{ position: "absolute", inset: 0, opacity: m === prev ? 1 : blend }}><MonContent f={f} m={m} /></div></ScreenSurface>) : null}
+    {/* FIX (screen check): the physical monitor keeps showing its content at all times; before, the surface flew out to the full-screen insert and the real monitor went blank blue. */}
+    {pk !== "L" ? (<ScreenSurface quad={qm} w={1600} h={900} glow={GLOW[m]} on={on} z={23} flat={false}>{monBody}</ScreenSurface>) : null}
+    {ins > 0.02 ? (<ScreenSurface quad={qIns} w={1600} h={900} glow={GLOW[m]} on={on} z={24} flat={ins > 0.98}>{monBody}</ScreenSurface>) : null}
     {pk !== "C" || true ? <ScreenSurface quad={ql} w={1500} h={955} glow="#7EA8FF" on={on} z={23}><LapContent f={f} m={m} /></ScreenSurface> : null}
     {ins > 0.02 ? <div style={{ position: "absolute", inset: 0, background: `rgba(4,6,14,${0.45 * ins})`, zIndex: 22 }} /> : null}</div>);
 };
