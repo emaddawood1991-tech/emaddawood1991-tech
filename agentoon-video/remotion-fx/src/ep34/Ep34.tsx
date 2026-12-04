@@ -23,11 +23,11 @@ const LA = TL.lipA as { fps: number; a: number[] }, LC = TL.lipC as { fps: numbe
 type PK = "A" | "B" | "C" | "M" | "L";
 const QN: Record<PK, string> = { A: "S_A_wide", B: "S_B_medium", C: "S_C_door", M: "S_M_monitor", L: "S_L_laptop" };
 const PL: Record<PK, { img: string; fg: string; robot: { cx: number; top: number; w: number }; claude: { xr: [number, number]; feet: number; size: number } }> = {
-  A: { img: "ep31/plates/S_A_wide.png", fg: "ep31/plates/S_A_wide_fg.png", robot: { cx: 540, top: 994, w: 270 }, claude: { xr: [380, 745], feet: 1272, size: 147 } },
-  B: { img: "ep31/plates/S_B_medium.png", fg: "ep31/plates/S_B_medium_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [600, 756], feet: 1404, size: 265 } },
-  C: { img: "ep31/plates/S_C_door.png", fg: "ep31/plates/S_C_door_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [560, 735], feet: 1062, size: 118 } },
-  M: { img: "ep31/plates/S_M_monitor.png", fg: "ep31/plates/S_M_monitor_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [790, 790], feet: 1640, size: 430 } },
-  L: { img: "ep31/plates/S_L_laptop.png", fg: "ep31/plates/S_L_laptop_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [830, 830], feet: 1700, size: 460 } },
+  A: { img: "ep34/plates/S_A_wide.png", fg: "ep34/plates/S_A_wide_fg.png", robot: { cx: 540, top: 994, w: 270 }, claude: { xr: [380, 745], feet: 1272, size: 147 } },
+  B: { img: "ep34/plates/S_B_medium.png", fg: "ep34/plates/S_B_medium_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [600, 756], feet: 1404, size: 265 } },
+  C: { img: "ep34/plates/S_C_door.png", fg: "ep34/plates/S_C_door_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [560, 735], feet: 1062, size: 118 } },
+  M: { img: "ep34/plates/S_M_monitor.png", fg: "ep34/plates/S_M_monitor_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [790, 790], feet: 1640, size: 430 } },
+  L: { img: "ep34/plates/S_L_laptop.png", fg: "ep34/plates/S_L_laptop_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [830, 830], feet: 1700, size: 460 } },
 };
 type Cam = { s: number; ox: number; oy: number };
 type Seg = { a: number; b: number; pk: PK; c0: Cam; c1: Cam };
