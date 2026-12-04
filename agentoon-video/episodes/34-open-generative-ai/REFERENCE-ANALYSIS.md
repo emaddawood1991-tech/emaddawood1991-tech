@@ -1,0 +1,6 @@
+# Reference video analysis — alok.ai mp4 (1000292435.mp4 as named in the brief)
+File: 716×1274, 30 fps, 41.0 s, has audio. Method: frame sheet every 2.5 s + on-screen captions. **Limit:** no local speech-to-text model was available (faster-whisper not installed), so the narration is NOT transcribed; only visible captions are quoted. Nothing from the reference (characters, narration, watermark, branding) was copied.
+
+Structure observed (captions as shown): hook "Forty-nine dollars … you're still paying" (a subscription-price card, Higgsfield $49/month) → "What else is there?" → GitHub page with "32.2k" star burst → "600+ models" counter, "Where's the catch?" → "no restrictions" model-card wall → "so no API credits" 930-credit counter → "…but do I share … to your friend" → follow CTA ("Following" chip, "STUDIO" prompt bar).
+Techniques worth learning (re-implemented in our own style): price card → counter payoff; real GitHub screenshot with star burst; counter-driven proof ("600+ models", credits); a "catch" question beat; mascot reacting beside the proof; single follow CTA.
+Differences in ours: original robot + Claude mascot in our Blender office, real screen planes, local-vs-cloud honesty beat, verified (not copied) numbers.

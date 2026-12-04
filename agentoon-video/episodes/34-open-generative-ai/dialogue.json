@@ -1,0 +1,161 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.18
+  },
+  "C": {
+   "name": "Claude",
+   "voice": "am_michael",
+   "speed": 1.11
+  }
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Another subscription? Images, videos, audio... Claude, why am I paying for so many different AI tools?",
+   "show": "Another subscription? Images, videos, audio... Claude, why am I paying for so many different AI tools?",
+   "pad": 0.17
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "speak": "What if you could bring them together in one open-source studio?",
+   "show": "What if you could bring them together in one open-source studio?",
+   "pad": 0.28
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "github",
+   "speak": "Meet Open Generative AI, created by Anil Matcha. An open-source creative studio that combines multiple AI generation tools in one place.",
+   "show": "Meet Open Generative AI, created by Anil Matcha. An open-source creative studio that combines multiple AI generation tools in one place.",
+   "pad": 0.12
+  },
+  {
+   "id": "l04",
+   "who": "C",
+   "scene": "github",
+   "speak": "It has over thirty-seven thousand GitHub stars and an MIT license.",
+   "show": "It has over thirty-seven thousand GitHub stars and an MIT license.",
+   "pad": 0.2
+  },
+  {
+   "id": "l05",
+   "who": "A",
+   "scene": "image",
+   "speak": "So I can create images without switching between different websites?",
+   "show": "So I can create images without switching between different websites?",
+   "pad": 0.1
+  },
+  {
+   "id": "l06",
+   "who": "C",
+   "scene": "image",
+   "speak": "Exactly. Pick a model, enter your prompt and generate right inside the studio.",
+   "show": "Exactly. Pick a model, enter your prompt and generate right inside the studio.",
+   "pad": 0.2
+  },
+  {
+   "id": "l07",
+   "who": "A",
+   "scene": "video",
+   "speak": "Images and videos in the same workspace? That's useful.",
+   "show": "Images and videos in the same workspace? That's useful.",
+   "pad": 0.1
+  },
+  {
+   "id": "l08",
+   "who": "C",
+   "scene": "video",
+   "speak": "You can also turn text or images into video, using supported video models.",
+   "show": "You can also turn text or images into video, using supported video models.",
+   "pad": 0.2
+  },
+  {
+   "id": "l09",
+   "who": "A",
+   "scene": "audio",
+   "speak": "What about voices and talking characters?",
+   "show": "What about voices and talking characters?",
+   "pad": 0.08
+  },
+  {
+   "id": "l10",
+   "who": "C",
+   "scene": "audio",
+   "speak": "The studio also supports audio and lip-sync workflows, depending on the model you choose.",
+   "show": "The studio also supports audio and lip-sync workflows, depending on the model you choose.",
+   "pad": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "A",
+   "scene": "free",
+   "speak": "So everything is completely free?",
+   "show": "So everything is completely free?",
+   "pad": 0.08
+  },
+  {
+   "id": "l12",
+   "who": "C",
+   "scene": "free",
+   "speak": "The software is open-source. Compatible local models can run on your hardware without cloud API credits. But commercial cloud models can still cost money.",
+   "show": "The software is open-source. Compatible local models can run on your hardware without cloud API credits. But commercial cloud models can still cost money.",
+   "pad": 0.15
+  },
+  {
+   "id": "l13",
+   "who": "C",
+   "scene": "free",
+   "speak": "Right. Local video needs a strong GPU, and cloud models need an API key and credits.",
+   "show": "Right. Local video needs a strong GPU, and cloud models need an API key and credits.",
+   "pad": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "install",
+   "speak": "How do I get started?",
+   "show": "How do I get started?",
+   "pad": 0.08
+  },
+  {
+   "id": "l15",
+   "who": "C",
+   "scene": "install",
+   "speak": "Open the official GitHub repository, download the desktop app for your system, or follow the developer setup.",
+   "show": "Open the official GitHub repository, download the desktop app for your system, or follow the developer setup.",
+   "pad": 0.2
+  },
+  {
+   "id": "l16",
+   "who": "A",
+   "scene": "final",
+   "speak": "One creative workspace. More control over my workflow.",
+   "show": "One creative workspace. More control over my workflow.",
+   "pad": 0.1
+  },
+  {
+   "id": "l17",
+   "who": "C",
+   "scene": "final",
+   "speak": "Exactly. Just choose the right models for your needs.",
+   "show": "Exactly. Just choose the right models for your needs.",
+   "pad": 0.15
+  },
+  {
+   "id": "l18",
+   "who": "A",
+   "scene": "final",
+   "speak": "Save this project and follow Agentoon dot A I for more open-source AI tools.",
+   "show": "Save this project and follow Agentoon.ai for more open-source AI tools.",
+   "pad": 0.1
+  }
+ ]
+}

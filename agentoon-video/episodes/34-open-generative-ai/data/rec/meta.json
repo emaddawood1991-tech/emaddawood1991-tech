@@ -1,0 +1,8 @@
+{
+ "stars": null,
+ "forks": null,
+ "about": null,
+ "license": "LICENSE",
+ "rel": "v2.1.0 — Expanded Models & Studio Workflows\nLatest",
+ "relText": "Anil-matcha\nOpen-Generative-AI\nRepository navigation\nCode\nIssues\n21\n (21)\nPull requests\n12\n (12)\nActions\nProjects\nSecurity and quality\nInsights\nReleases\nTags\nOn this page\nv2.1.0 — Expanded Models & Studio Workflows\nv2.0.0 — Audio Studio, Vibe Motion, Clipping, Design Agent & more\nv1.0.11 — Wan2GP end-frame upload skips API-key prompt\nv1.0.10 — Lipsync Infinite Talk null-prompt fix\nv1.0.9 — Local Wan2GP video generation\nv1.0.8 — Windows build restored (Tailwind v3 revert)\nv1.0.7 — Wan2GP local engine + Dreamshaper URL fix\nv1.0.6 — Local inference works on Linux & Windows again\nv1.0.5 — Settings button + submodule setup fix\nv1.0.4 — Agents & Workflows tabs\nCollapse sidebar\nReleases\nv2.1.0 — Expanded Models & Studio Workflows\nv2.1.0 — Expanded Models & Studio Workflows Latest\nCompare\n Anil-matcha released this \n v2.1.0\n 4797635\nWhat's New in v2.1.0\nStudio and model updates\nExpanded the catalog across 14 studios with 600+ image, video, audio, lip-sync, and editing models, including LTX 2.5, Nano Banana, Vidu Q4, and MiniMax additions.\nAdded local Wan2GP video workflows and improved reference image handling, video tool modes, and model parameter constraints.\nImproved studio navigation and workflows with image drop-to-reference, reference drawing, camera controls, and audio previews.\nImprovements and fixes\nAdded Chinese localization and improved light/dark theme consistency across studios.\nImproved Windows local inference, download recovery, and generation-stage handling.\nHardened "
+}

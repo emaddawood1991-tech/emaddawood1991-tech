@@ -1,0 +1,1684 @@
+{
+ "total": 90.904,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "show": "Another subscription? Images, videos, audio... Claude, why am I paying for so many different AI tools?",
+   "start": 0.15,
+   "end": 5.742
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "show": "What if you could bring them together in one open-source studio?",
+   "start": 6.132,
+   "end": 9.509
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "github",
+   "show": "Meet Open Generative AI, created by Anil Matcha. An open-source creative studio that combines multiple AI generation tools in one place.",
+   "start": 10.009,
+   "end": 20.055
+  },
+  {
+   "id": "l04",
+   "who": "C",
+   "scene": "github",
+   "show": "It has over thirty-seven thousand GitHub stars and an MIT license.",
+   "start": 20.395,
+   "end": 24.903
+  },
+  {
+   "id": "l05",
+   "who": "A",
+   "scene": "image",
+   "show": "So I can create images without switching between different websites?",
+   "start": 25.323,
+   "end": 28.374
+  },
+  {
+   "id": "l06",
+   "who": "C",
+   "scene": "image",
+   "show": "Exactly. Pick a model, enter your prompt and generate right inside the studio.",
+   "start": 28.694,
+   "end": 33.242
+  },
+  {
+   "id": "l07",
+   "who": "A",
+   "scene": "video",
+   "show": "Images and videos in the same workspace? That's useful.",
+   "start": 33.662,
+   "end": 36.54
+  },
+  {
+   "id": "l08",
+   "who": "C",
+   "scene": "video",
+   "show": "You can also turn text or images into video, using supported video models.",
+   "start": 36.86,
+   "end": 41.785
+  },
+  {
+   "id": "l09",
+   "who": "A",
+   "scene": "audio",
+   "show": "What about voices and talking characters?",
+   "start": 42.205,
+   "end": 44.074
+  },
+  {
+   "id": "l10",
+   "who": "C",
+   "scene": "audio",
+   "show": "The studio also supports audio and lip-sync workflows, depending on the model you choose.",
+   "start": 44.374,
+   "end": 49.834
+  },
+  {
+   "id": "l11",
+   "who": "A",
+   "scene": "free",
+   "show": "So everything is completely free?",
+   "start": 50.254,
+   "end": 51.845
+  },
+  {
+   "id": "l12",
+   "who": "C",
+   "scene": "free",
+   "show": "The software is open-source. Compatible local models can run on your hardware without cloud API credits. But commercial cloud models can still cost money.",
+   "start": 52.145,
+   "end": 62.432
+  },
+  {
+   "id": "l13",
+   "who": "C",
+   "scene": "free",
+   "show": "Right. Local video needs a strong GPU, and cloud models need an API key and credits.",
+   "start": 62.802,
+   "end": 68.999
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "install",
+   "show": "How do I get started?",
+   "start": 69.419,
+   "end": 70.519
+  },
+  {
+   "id": "l15",
+   "who": "C",
+   "scene": "install",
+   "show": "Open the official GitHub repository, download the desktop app for your system, or follow the developer setup.",
+   "start": 70.819,
+   "end": 77.973
+  },
+  {
+   "id": "l16",
+   "who": "A",
+   "scene": "final",
+   "show": "One creative workspace. More control over my workflow.",
+   "start": 78.393,
+   "end": 81.387
+  },
+  {
+   "id": "l17",
+   "who": "C",
+   "scene": "final",
+   "show": "Exactly. Just choose the right models for your needs.",
+   "start": 81.707,
+   "end": 84.853
+  },
+  {
+   "id": "l18",
+   "who": "A",
+   "scene": "final",
+   "show": "Save this project and follow Agentoon.ai for more open-source AI tools.",
+   "start": 85.223,
+   "end": 90.084
+  }
+ ],
+ "words": [
+  {
+   "w": "Another",
+   "who": "A",
+   "line": "l01",
+   "s": 0.15,
+   "e": 0.573
+  },
+  {
+   "w": "subscription?",
+   "who": "A",
+   "line": "l01",
+   "s": 0.573,
+   "e": 1.278
+  },
+  {
+   "w": "Images,",
+   "who": "A",
+   "line": "l01",
+   "s": 1.278,
+   "e": 1.701
+  },
+  {
+   "w": "videos,",
+   "who": "A",
+   "line": "l01",
+   "s": 1.701,
+   "e": 2.124
+  },
+  {
+   "w": "audio...",
+   "who": "A",
+   "line": "l01",
+   "s": 2.124,
+   "e": 2.594
+  },
+  {
+   "w": "Claude,",
+   "who": "A",
+   "line": "l01",
+   "s": 2.594,
+   "e": 3.016
+  },
+  {
+   "w": "why",
+   "who": "A",
+   "line": "l01",
+   "s": 3.016,
+   "e": 3.251
+  },
+  {
+   "w": "am",
+   "who": "A",
+   "line": "l01",
+   "s": 3.251,
+   "e": 3.439
+  },
+  {
+   "w": "I",
+   "who": "A",
+   "line": "l01",
+   "s": 3.439,
+   "e": 3.58
+  },
+  {
+   "w": "paying",
+   "who": "A",
+   "line": "l01",
+   "s": 3.58,
+   "e": 3.956
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "l01",
+   "s": 3.956,
+   "e": 4.191
+  },
+  {
+   "w": "so",
+   "who": "A",
+   "line": "l01",
+   "s": 4.191,
+   "e": 4.379
+  },
+  {
+   "w": "many",
+   "who": "A",
+   "line": "l01",
+   "s": 4.379,
+   "e": 4.661
+  },
+  {
+   "w": "different",
+   "who": "A",
+   "line": "l01",
+   "s": 4.661,
+   "e": 5.178
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "l01",
+   "s": 5.178,
+   "e": 5.366
+  },
+  {
+   "w": "tools?",
+   "who": "A",
+   "line": "l01",
+   "s": 5.366,
+   "e": 5.742
+  },
+  {
+   "w": "What",
+   "who": "C",
+   "line": "l02",
+   "s": 6.132,
+   "e": 6.399
+  },
+  {
+   "w": "if",
+   "who": "C",
+   "line": "l02",
+   "s": 6.399,
+   "e": 6.576
+  },
+  {
+   "w": "you",
+   "who": "C",
+   "line": "l02",
+   "s": 6.576,
+   "e": 6.799
+  },
+  {
+   "w": "could",
+   "who": "C",
+   "line": "l02",
+   "s": 6.799,
+   "e": 7.11
+  },
+  {
+   "w": "bring",
+   "who": "C",
+   "line": "l02",
+   "s": 7.11,
+   "e": 7.421
+  },
+  {
+   "w": "them",
+   "who": "C",
+   "line": "l02",
+   "s": 7.421,
+   "e": 7.687
+  },
+  {
+   "w": "together",
+   "who": "C",
+   "line": "l02",
+   "s": 7.687,
+   "e": 8.132
+  },
+  {
+   "w": "in",
+   "who": "C",
+   "line": "l02",
+   "s": 8.132,
+   "e": 8.309
+  },
+  {
+   "w": "one",
+   "who": "C",
+   "line": "l02",
+   "s": 8.309,
+   "e": 8.531
+  },
+  {
+   "w": "open-source",
+   "who": "C",
+   "line": "l02",
+   "s": 8.531,
+   "e": 9.109
+  },
+  {
+   "w": "studio?",
+   "who": "C",
+   "line": "l02",
+   "s": 9.109,
+   "e": 9.509
+  },
+  {
+   "w": "Meet",
+   "who": "C",
+   "line": "l03",
+   "s": 10.009,
+   "e": 10.39
+  },
+  {
+   "w": "Open",
+   "who": "C",
+   "line": "l03",
+   "s": 10.39,
+   "e": 10.772
+  },
+  {
+   "w": "Generative",
+   "who": "C",
+   "line": "l03",
+   "s": 10.772,
+   "e": 11.535
+  },
+  {
+   "w": "AI,",
+   "who": "C",
+   "line": "l03",
+   "s": 11.535,
+   "e": 11.853
+  },
+  {
+   "w": "created",
+   "who": "C",
+   "line": "l03",
+   "s": 11.853,
+   "e": 12.425
+  },
+  {
+   "w": "by",
+   "who": "C",
+   "line": "l03",
+   "s": 12.425,
+   "e": 12.679
+  },
+  {
+   "w": "Anil",
+   "who": "C",
+   "line": "l03",
+   "s": 12.679,
+   "e": 13.061
+  },
+  {
+   "w": "Matcha.",
+   "who": "C",
+   "line": "l03",
+   "s": 13.061,
+   "e": 13.633
+  },
+  {
+   "w": "An",
+   "who": "C",
+   "line": "l03",
+   "s": 13.633,
+   "e": 13.888
+  },
+  {
+   "w": "open-source",
+   "who": "C",
+   "line": "l03",
+   "s": 13.888,
+   "e": 14.714
+  },
+  {
+   "w": "creative",
+   "who": "C",
+   "line": "l03",
+   "s": 14.714,
+   "e": 15.35
+  },
+  {
+   "w": "studio",
+   "who": "C",
+   "line": "l03",
+   "s": 15.35,
+   "e": 15.859
+  },
+  {
+   "w": "that",
+   "who": "C",
+   "line": "l03",
+   "s": 15.859,
+   "e": 16.24
+  },
+  {
+   "w": "combines",
+   "who": "C",
+   "line": "l03",
+   "s": 16.24,
+   "e": 16.876
+  },
+  {
+   "w": "multiple",
+   "who": "C",
+   "line": "l03",
+   "s": 16.876,
+   "e": 17.512
+  },
+  {
+   "w": "AI",
+   "who": "C",
+   "line": "l03",
+   "s": 17.512,
+   "e": 17.766
+  },
+  {
+   "w": "generation",
+   "who": "C",
+   "line": "l03",
+   "s": 17.766,
+   "e": 18.529
+  },
+  {
+   "w": "tools",
+   "who": "C",
+   "line": "l03",
+   "s": 18.529,
+   "e": 18.974
+  },
+  {
+   "w": "in",
+   "who": "C",
+   "line": "l03",
+   "s": 18.974,
+   "e": 19.228
+  },
+  {
+   "w": "one",
+   "who": "C",
+   "line": "l03",
+   "s": 19.228,
+   "e": 19.546
+  },
+  {
+   "w": "place.",
+   "who": "C",
+   "line": "l03",
+   "s": 19.546,
+   "e": 20.055
+  },
+  {
+   "w": "It",
+   "who": "C",
+   "line": "l04",
+   "s": 20.395,
+   "e": 20.626
+  },
+  {
+   "w": "has",
+   "who": "C",
+   "line": "l04",
+   "s": 20.626,
+   "e": 20.915
+  },
+  {
+   "w": "over",
+   "who": "C",
+   "line": "l04",
+   "s": 20.915,
+   "e": 21.262
+  },
+  {
+   "w": "thirty-seven",
+   "who": "C",
+   "line": "l04",
+   "s": 21.262,
+   "e": 22.071
+  },
+  {
+   "w": "thousand",
+   "who": "C",
+   "line": "l04",
+   "s": 22.071,
+   "e": 22.649
+  },
+  {
+   "w": "GitHub",
+   "who": "C",
+   "line": "l04",
+   "s": 22.649,
+   "e": 23.111
+  },
+  {
+   "w": "stars",
+   "who": "C",
+   "line": "l04",
+   "s": 23.111,
+   "e": 23.516
+  },
+  {
+   "w": "and",
+   "who": "C",
+   "line": "l04",
+   "s": 23.516,
+   "e": 23.805
+  },
+  {
+   "w": "an",
+   "who": "C",
+   "line": "l04",
+   "s": 23.805,
+   "e": 24.036
+  },
+  {
+   "w": "MIT",
+   "who": "C",
+   "line": "l04",
+   "s": 24.036,
+   "e": 24.325
+  },
+  {
+   "w": "license.",
+   "who": "C",
+   "line": "l04",
+   "s": 24.325,
+   "e": 24.903
+  },
+  {
+   "w": "So",
+   "who": "A",
+   "line": "l05",
+   "s": 25.323,
+   "e": 25.477
+  },
+  {
+   "w": "I",
+   "who": "A",
+   "line": "l05",
+   "s": 25.477,
+   "e": 25.593
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "l05",
+   "s": 25.593,
+   "e": 25.786
+  },
+  {
+   "w": "create",
+   "who": "A",
+   "line": "l05",
+   "s": 25.786,
+   "e": 26.095
+  },
+  {
+   "w": "images",
+   "who": "A",
+   "line": "l05",
+   "s": 26.095,
+   "e": 26.404
+  },
+  {
+   "w": "without",
+   "who": "A",
+   "line": "l05",
+   "s": 26.404,
+   "e": 26.752
+  },
+  {
+   "w": "switching",
+   "who": "A",
+   "line": "l05",
+   "s": 26.752,
+   "e": 27.177
+  },
+  {
+   "w": "between",
+   "who": "A",
+   "line": "l05",
+   "s": 27.177,
+   "e": 27.524
+  },
+  {
+   "w": "different",
+   "who": "A",
+   "line": "l05",
+   "s": 27.524,
+   "e": 27.949
+  },
+  {
+   "w": "websites?",
+   "who": "A",
+   "line": "l05",
+   "s": 27.949,
+   "e": 28.374
+  },
+  {
+   "w": "Exactly.",
+   "who": "C",
+   "line": "l06",
+   "s": 28.694,
+   "e": 29.188
+  },
+  {
+   "w": "Pick",
+   "who": "C",
+   "line": "l06",
+   "s": 29.188,
+   "e": 29.485
+  },
+  {
+   "w": "a",
+   "who": "C",
+   "line": "l06",
+   "s": 29.485,
+   "e": 29.633
+  },
+  {
+   "w": "model,",
+   "who": "C",
+   "line": "l06",
+   "s": 29.633,
+   "e": 30.029
+  },
+  {
+   "w": "enter",
+   "who": "C",
+   "line": "l06",
+   "s": 30.029,
+   "e": 30.375
+  },
+  {
+   "w": "your",
+   "who": "C",
+   "line": "l06",
+   "s": 30.375,
+   "e": 30.671
+  },
+  {
+   "w": "prompt",
+   "who": "C",
+   "line": "l06",
+   "s": 30.671,
+   "e": 31.067
+  },
+  {
+   "w": "and",
+   "who": "C",
+   "line": "l06",
+   "s": 31.067,
+   "e": 31.314
+  },
+  {
+   "w": "generate",
+   "who": "C",
+   "line": "l06",
+   "s": 31.314,
+   "e": 31.808
+  },
+  {
+   "w": "right",
+   "who": "C",
+   "line": "l06",
+   "s": 31.808,
+   "e": 32.154
+  },
+  {
+   "w": "inside",
+   "who": "C",
+   "line": "l06",
+   "s": 32.154,
+   "e": 32.55
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l06",
+   "s": 32.55,
+   "e": 32.797
+  },
+  {
+   "w": "studio.",
+   "who": "C",
+   "line": "l06",
+   "s": 32.797,
+   "e": 33.242
+  },
+  {
+   "w": "Images",
+   "who": "A",
+   "line": "l07",
+   "s": 33.662,
+   "e": 34.016
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l07",
+   "s": 34.016,
+   "e": 34.238
+  },
+  {
+   "w": "videos",
+   "who": "A",
+   "line": "l07",
+   "s": 34.238,
+   "e": 34.592
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "l07",
+   "s": 34.592,
+   "e": 34.769
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l07",
+   "s": 34.769,
+   "e": 34.99
+  },
+  {
+   "w": "same",
+   "who": "A",
+   "line": "l07",
+   "s": 34.99,
+   "e": 35.256
+  },
+  {
+   "w": "workspace?",
+   "who": "A",
+   "line": "l07",
+   "s": 35.256,
+   "e": 35.787
+  },
+  {
+   "w": "That's",
+   "who": "A",
+   "line": "l07",
+   "s": 35.787,
+   "e": 36.142
+  },
+  {
+   "w": "useful.",
+   "who": "A",
+   "line": "l07",
+   "s": 36.142,
+   "e": 36.54
+  },
+  {
+   "w": "You",
+   "who": "C",
+   "line": "l08",
+   "s": 36.86,
+   "e": 37.14
+  },
+  {
+   "w": "can",
+   "who": "C",
+   "line": "l08",
+   "s": 37.14,
+   "e": 37.42
+  },
+  {
+   "w": "also",
+   "who": "C",
+   "line": "l08",
+   "s": 37.42,
+   "e": 37.755
+  },
+  {
+   "w": "turn",
+   "who": "C",
+   "line": "l08",
+   "s": 37.755,
+   "e": 38.091
+  },
+  {
+   "w": "text",
+   "who": "C",
+   "line": "l08",
+   "s": 38.091,
+   "e": 38.427
+  },
+  {
+   "w": "or",
+   "who": "C",
+   "line": "l08",
+   "s": 38.427,
+   "e": 38.651
+  },
+  {
+   "w": "images",
+   "who": "C",
+   "line": "l08",
+   "s": 38.651,
+   "e": 39.099
+  },
+  {
+   "w": "into",
+   "who": "C",
+   "line": "l08",
+   "s": 39.099,
+   "e": 39.434
+  },
+  {
+   "w": "video,",
+   "who": "C",
+   "line": "l08",
+   "s": 39.434,
+   "e": 39.882
+  },
+  {
+   "w": "using",
+   "who": "C",
+   "line": "l08",
+   "s": 39.882,
+   "e": 40.274
+  },
+  {
+   "w": "supported",
+   "who": "C",
+   "line": "l08",
+   "s": 40.274,
+   "e": 40.89
+  },
+  {
+   "w": "video",
+   "who": "C",
+   "line": "l08",
+   "s": 40.89,
+   "e": 41.281
+  },
+  {
+   "w": "models.",
+   "who": "C",
+   "line": "l08",
+   "s": 41.281,
+   "e": 41.785
+  },
+  {
+   "w": "What",
+   "who": "A",
+   "line": "l09",
+   "s": 42.205,
+   "e": 42.439
+  },
+  {
+   "w": "about",
+   "who": "A",
+   "line": "l09",
+   "s": 42.439,
+   "e": 42.711
+  },
+  {
+   "w": "voices",
+   "who": "A",
+   "line": "l09",
+   "s": 42.711,
+   "e": 43.023
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l09",
+   "s": 43.023,
+   "e": 43.217
+  },
+  {
+   "w": "talking",
+   "who": "A",
+   "line": "l09",
+   "s": 43.217,
+   "e": 43.568
+  },
+  {
+   "w": "characters?",
+   "who": "A",
+   "line": "l09",
+   "s": 43.568,
+   "e": 44.074
+  },
+  {
+   "w": "The",
+   "who": "C",
+   "line": "l10",
+   "s": 44.374,
+   "e": 44.637
+  },
+  {
+   "w": "studio",
+   "who": "C",
+   "line": "l10",
+   "s": 44.637,
+   "e": 45.057
+  },
+  {
+   "w": "also",
+   "who": "C",
+   "line": "l10",
+   "s": 45.057,
+   "e": 45.372
+  },
+  {
+   "w": "supports",
+   "who": "C",
+   "line": "l10",
+   "s": 45.372,
+   "e": 45.897
+  },
+  {
+   "w": "audio",
+   "who": "C",
+   "line": "l10",
+   "s": 45.897,
+   "e": 46.264
+  },
+  {
+   "w": "and",
+   "who": "C",
+   "line": "l10",
+   "s": 46.264,
+   "e": 46.527
+  },
+  {
+   "w": "lip-sync",
+   "who": "C",
+   "line": "l10",
+   "s": 46.527,
+   "e": 47.052
+  },
+  {
+   "w": "workflows,",
+   "who": "C",
+   "line": "l10",
+   "s": 47.052,
+   "e": 47.682
+  },
+  {
+   "w": "depending",
+   "who": "C",
+   "line": "l10",
+   "s": 47.682,
+   "e": 48.259
+  },
+  {
+   "w": "on",
+   "who": "C",
+   "line": "l10",
+   "s": 48.259,
+   "e": 48.469
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l10",
+   "s": 48.469,
+   "e": 48.732
+  },
+  {
+   "w": "model",
+   "who": "C",
+   "line": "l10",
+   "s": 48.732,
+   "e": 49.099
+  },
+  {
+   "w": "you",
+   "who": "C",
+   "line": "l10",
+   "s": 49.099,
+   "e": 49.362
+  },
+  {
+   "w": "choose.",
+   "who": "C",
+   "line": "l10",
+   "s": 49.362,
+   "e": 49.834
+  },
+  {
+   "w": "So",
+   "who": "A",
+   "line": "l11",
+   "s": 50.254,
+   "e": 50.417
+  },
+  {
+   "w": "everything",
+   "who": "A",
+   "line": "l11",
+   "s": 50.417,
+   "e": 50.907
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l11",
+   "s": 50.907,
+   "e": 51.07
+  },
+  {
+   "w": "completely",
+   "who": "A",
+   "line": "l11",
+   "s": 51.07,
+   "e": 51.559
+  },
+  {
+   "w": "free?",
+   "who": "A",
+   "line": "l11",
+   "s": 51.559,
+   "e": 51.845
+  },
+  {
+   "w": "The",
+   "who": "C",
+   "line": "l12",
+   "s": 52.145,
+   "e": 52.432
+  },
+  {
+   "w": "software",
+   "who": "C",
+   "line": "l12",
+   "s": 52.432,
+   "e": 53.007
+  },
+  {
+   "w": "is",
+   "who": "C",
+   "line": "l12",
+   "s": 53.007,
+   "e": 53.237
+  },
+  {
+   "w": "open-source.",
+   "who": "C",
+   "line": "l12",
+   "s": 53.237,
+   "e": 54.041
+  },
+  {
+   "w": "Compatible",
+   "who": "C",
+   "line": "l12",
+   "s": 54.041,
+   "e": 54.731
+  },
+  {
+   "w": "local",
+   "who": "C",
+   "line": "l12",
+   "s": 54.731,
+   "e": 55.133
+  },
+  {
+   "w": "models",
+   "who": "C",
+   "line": "l12",
+   "s": 55.133,
+   "e": 55.593
+  },
+  {
+   "w": "can",
+   "who": "C",
+   "line": "l12",
+   "s": 55.593,
+   "e": 55.881
+  },
+  {
+   "w": "run",
+   "who": "C",
+   "line": "l12",
+   "s": 55.881,
+   "e": 56.168
+  },
+  {
+   "w": "on",
+   "who": "C",
+   "line": "l12",
+   "s": 56.168,
+   "e": 56.398
+  },
+  {
+   "w": "your",
+   "who": "C",
+   "line": "l12",
+   "s": 56.398,
+   "e": 56.743
+  },
+  {
+   "w": "hardware",
+   "who": "C",
+   "line": "l12",
+   "s": 56.743,
+   "e": 57.317
+  },
+  {
+   "w": "without",
+   "who": "C",
+   "line": "l12",
+   "s": 57.317,
+   "e": 57.834
+  },
+  {
+   "w": "cloud",
+   "who": "C",
+   "line": "l12",
+   "s": 57.834,
+   "e": 58.237
+  },
+  {
+   "w": "API",
+   "who": "C",
+   "line": "l12",
+   "s": 58.237,
+   "e": 58.524
+  },
+  {
+   "w": "credits.",
+   "who": "C",
+   "line": "l12",
+   "s": 58.524,
+   "e": 59.099
+  },
+  {
+   "w": "But",
+   "who": "C",
+   "line": "l12",
+   "s": 59.099,
+   "e": 59.386
+  },
+  {
+   "w": "commercial",
+   "who": "C",
+   "line": "l12",
+   "s": 59.386,
+   "e": 60.076
+  },
+  {
+   "w": "cloud",
+   "who": "C",
+   "line": "l12",
+   "s": 60.076,
+   "e": 60.478
+  },
+  {
+   "w": "models",
+   "who": "C",
+   "line": "l12",
+   "s": 60.478,
+   "e": 60.938
+  },
+  {
+   "w": "can",
+   "who": "C",
+   "line": "l12",
+   "s": 60.938,
+   "e": 61.225
+  },
+  {
+   "w": "still",
+   "who": "C",
+   "line": "l12",
+   "s": 61.225,
+   "e": 61.627
+  },
+  {
+   "w": "cost",
+   "who": "C",
+   "line": "l12",
+   "s": 61.627,
+   "e": 61.972
+  },
+  {
+   "w": "money.",
+   "who": "C",
+   "line": "l12",
+   "s": 61.972,
+   "e": 62.432
+  },
+  {
+   "w": "Right.",
+   "who": "C",
+   "line": "l13",
+   "s": 62.802,
+   "e": 63.293
+  },
+  {
+   "w": "Local",
+   "who": "C",
+   "line": "l13",
+   "s": 63.293,
+   "e": 63.722
+  },
+  {
+   "w": "video",
+   "who": "C",
+   "line": "l13",
+   "s": 63.722,
+   "e": 64.152
+  },
+  {
+   "w": "needs",
+   "who": "C",
+   "line": "l13",
+   "s": 64.152,
+   "e": 64.581
+  },
+  {
+   "w": "a",
+   "who": "C",
+   "line": "l13",
+   "s": 64.581,
+   "e": 64.765
+  },
+  {
+   "w": "strong",
+   "who": "C",
+   "line": "l13",
+   "s": 64.765,
+   "e": 65.256
+  },
+  {
+   "w": "GPU,",
+   "who": "C",
+   "line": "l13",
+   "s": 65.256,
+   "e": 65.624
+  },
+  {
+   "w": "and",
+   "who": "C",
+   "line": "l13",
+   "s": 65.624,
+   "e": 65.931
+  },
+  {
+   "w": "cloud",
+   "who": "C",
+   "line": "l13",
+   "s": 65.931,
+   "e": 66.361
+  },
+  {
+   "w": "models",
+   "who": "C",
+   "line": "l13",
+   "s": 66.361,
+   "e": 66.852
+  },
+  {
+   "w": "need",
+   "who": "C",
+   "line": "l13",
+   "s": 66.852,
+   "e": 67.22
+  },
+  {
+   "w": "an",
+   "who": "C",
+   "line": "l13",
+   "s": 67.22,
+   "e": 67.465
+  },
+  {
+   "w": "API",
+   "who": "C",
+   "line": "l13",
+   "s": 67.465,
+   "e": 67.772
+  },
+  {
+   "w": "key",
+   "who": "C",
+   "line": "l13",
+   "s": 67.772,
+   "e": 68.079
+  },
+  {
+   "w": "and",
+   "who": "C",
+   "line": "l13",
+   "s": 68.079,
+   "e": 68.385
+  },
+  {
+   "w": "credits.",
+   "who": "C",
+   "line": "l13",
+   "s": 68.385,
+   "e": 68.999
+  },
+  {
+   "w": "How",
+   "who": "A",
+   "line": "l14",
+   "s": 69.419,
+   "e": 69.623
+  },
+  {
+   "w": "do",
+   "who": "A",
+   "line": "l14",
+   "s": 69.623,
+   "e": 69.786
+  },
+  {
+   "w": "I",
+   "who": "A",
+   "line": "l14",
+   "s": 69.786,
+   "e": 69.908
+  },
+  {
+   "w": "get",
+   "who": "A",
+   "line": "l14",
+   "s": 69.908,
+   "e": 70.112
+  },
+  {
+   "w": "started?",
+   "who": "A",
+   "line": "l14",
+   "s": 70.112,
+   "e": 70.519
+  },
+  {
+   "w": "Open",
+   "who": "C",
+   "line": "l15",
+   "s": 70.819,
+   "e": 71.157
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l15",
+   "s": 71.157,
+   "e": 71.439
+  },
+  {
+   "w": "official",
+   "who": "C",
+   "line": "l15",
+   "s": 71.439,
+   "e": 72.002
+  },
+  {
+   "w": "GitHub",
+   "who": "C",
+   "line": "l15",
+   "s": 72.002,
+   "e": 72.453
+  },
+  {
+   "w": "repository,",
+   "who": "C",
+   "line": "l15",
+   "s": 72.453,
+   "e": 73.185
+  },
+  {
+   "w": "download",
+   "who": "C",
+   "line": "l15",
+   "s": 73.185,
+   "e": 73.748
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l15",
+   "s": 73.748,
+   "e": 74.03
+  },
+  {
+   "w": "desktop",
+   "who": "C",
+   "line": "l15",
+   "s": 74.03,
+   "e": 74.537
+  },
+  {
+   "w": "app",
+   "who": "C",
+   "line": "l15",
+   "s": 74.537,
+   "e": 74.818
+  },
+  {
+   "w": "for",
+   "who": "C",
+   "line": "l15",
+   "s": 74.818,
+   "e": 75.1
+  },
+  {
+   "w": "your",
+   "who": "C",
+   "line": "l15",
+   "s": 75.1,
+   "e": 75.438
+  },
+  {
+   "w": "system,",
+   "who": "C",
+   "line": "l15",
+   "s": 75.438,
+   "e": 75.945
+  },
+  {
+   "w": "or",
+   "who": "C",
+   "line": "l15",
+   "s": 75.945,
+   "e": 76.17
+  },
+  {
+   "w": "follow",
+   "who": "C",
+   "line": "l15",
+   "s": 76.17,
+   "e": 76.621
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l15",
+   "s": 76.621,
+   "e": 76.903
+  },
+  {
+   "w": "developer",
+   "who": "C",
+   "line": "l15",
+   "s": 76.903,
+   "e": 77.522
+  },
+  {
+   "w": "setup.",
+   "who": "C",
+   "line": "l15",
+   "s": 77.522,
+   "e": 77.973
+  },
+  {
+   "w": "One",
+   "who": "A",
+   "line": "l16",
+   "s": 78.393,
+   "e": 78.631
+  },
+  {
+   "w": "creative",
+   "who": "A",
+   "line": "l16",
+   "s": 78.631,
+   "e": 79.106
+  },
+  {
+   "w": "workspace.",
+   "who": "A",
+   "line": "l16",
+   "s": 79.106,
+   "e": 79.676
+  },
+  {
+   "w": "More",
+   "who": "A",
+   "line": "l16",
+   "s": 79.676,
+   "e": 79.961
+  },
+  {
+   "w": "control",
+   "who": "A",
+   "line": "l16",
+   "s": 79.961,
+   "e": 80.389
+  },
+  {
+   "w": "over",
+   "who": "A",
+   "line": "l16",
+   "s": 80.389,
+   "e": 80.674
+  },
+  {
+   "w": "my",
+   "who": "A",
+   "line": "l16",
+   "s": 80.674,
+   "e": 80.864
+  },
+  {
+   "w": "workflow.",
+   "who": "A",
+   "line": "l16",
+   "s": 80.864,
+   "e": 81.387
+  },
+  {
+   "w": "Exactly.",
+   "who": "C",
+   "line": "l17",
+   "s": 81.707,
+   "e": 82.206
+  },
+  {
+   "w": "Just",
+   "who": "C",
+   "line": "l17",
+   "s": 82.206,
+   "e": 82.506
+  },
+  {
+   "w": "choose",
+   "who": "C",
+   "line": "l17",
+   "s": 82.506,
+   "e": 82.905
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l17",
+   "s": 82.905,
+   "e": 83.155
+  },
+  {
+   "w": "right",
+   "who": "C",
+   "line": "l17",
+   "s": 83.155,
+   "e": 83.505
+  },
+  {
+   "w": "models",
+   "who": "C",
+   "line": "l17",
+   "s": 83.505,
+   "e": 83.904
+  },
+  {
+   "w": "for",
+   "who": "C",
+   "line": "l17",
+   "s": 83.904,
+   "e": 84.154
+  },
+  {
+   "w": "your",
+   "who": "C",
+   "line": "l17",
+   "s": 84.154,
+   "e": 84.454
+  },
+  {
+   "w": "needs.",
+   "who": "C",
+   "line": "l17",
+   "s": 84.454,
+   "e": 84.853
+  },
+  {
+   "w": "Save",
+   "who": "A",
+   "line": "l18",
+   "s": 85.223,
+   "e": 85.574
+  },
+  {
+   "w": "this",
+   "who": "A",
+   "line": "l18",
+   "s": 85.574,
+   "e": 85.926
+  },
+  {
+   "w": "project",
+   "who": "A",
+   "line": "l18",
+   "s": 85.926,
+   "e": 86.453
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l18",
+   "s": 86.453,
+   "e": 86.746
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "l18",
+   "s": 86.746,
+   "e": 87.214
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "l18",
+   "s": 87.214,
+   "e": 87.976
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "l18",
+   "s": 87.976,
+   "e": 88.268
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "l18",
+   "s": 88.268,
+   "e": 88.62
+  },
+  {
+   "w": "open-source",
+   "who": "A",
+   "line": "l18",
+   "s": 88.62,
+   "e": 89.381
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "l18",
+   "s": 89.381,
+   "e": 89.615
+  },
+  {
+   "w": "tools.",
+   "who": "A",
+   "line": "l18",
+   "s": 89.615,
+   "e": 90.084
+  }
+ ]
+}
