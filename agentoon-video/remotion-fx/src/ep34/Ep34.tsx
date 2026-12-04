@@ -4,6 +4,7 @@ import { Robot2, pose2, Gest2 } from "../fx/RobotRig2";
 import { clamp } from "../fx/math";
 import TL from "../../public/data/ep34-timeline.json";
 import QD from "../../public/data/ep31-quads.json";
+import { RainWindow, RainPlate } from "../fx/RainWindow";
 import { K, sans, pr, ScreenSurface, lerpQ, P2 } from "../ep31/screens";
 import { ScrSubs, ScrGH, ScrImg, ScrVid, ScrAud, ScrFree, ScrInst, ScrFinal, LapSubs, LapRepo, LapTerm } from "./screens34";
 
@@ -23,11 +24,20 @@ const LA = TL.lipA as { fps: number; a: number[] }, LC = TL.lipC as { fps: numbe
 type PK = "A" | "B" | "C" | "M" | "L";
 const QN: Record<PK, string> = { A: "S_A_wide", B: "S_B_medium", C: "S_C_door", M: "S_M_monitor", L: "S_L_laptop" };
 const PL: Record<PK, { img: string; fg: string; robot: { cx: number; top: number; w: number }; claude: { xr: [number, number]; feet: number; size: number } }> = {
-  A: { img: "ep34/plates/S_A_wide.png", fg: "ep34/plates/S_A_wide_fg.png", robot: { cx: 540, top: 994, w: 270 }, claude: { xr: [380, 745], feet: 1272, size: 147 } },
-  B: { img: "ep34/plates/S_B_medium.png", fg: "ep34/plates/S_B_medium_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [600, 756], feet: 1404, size: 265 } },
-  C: { img: "ep34/plates/S_C_door.png", fg: "ep34/plates/S_C_door_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [560, 735], feet: 1062, size: 118 } },
-  M: { img: "ep34/plates/S_M_monitor.png", fg: "ep34/plates/S_M_monitor_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [790, 790], feet: 1640, size: 430 } },
-  L: { img: "ep34/plates/S_L_laptop.png", fg: "ep34/plates/S_L_laptop_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [830, 830], feet: 1700, size: 460 } },
+  A: { img: "ep34/plates_fix/S_A_wide.png", fg: "ep34/plates_fix/S_A_wide_fg.png", robot: { cx: 540, top: 994, w: 270 }, claude: { xr: [380, 745], feet: 1272, size: 147 } },
+  B: { img: "ep34/plates_fix/S_B_medium.png", fg: "ep34/plates_fix/S_B_medium_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [600, 756], feet: 1404, size: 265 } },
+  C: { img: "ep34/plates_fix/S_C_door.png", fg: "ep34/plates_fix/S_C_door_fg.png", robot: { cx: 480, top: 916, w: 486 }, claude: { xr: [560, 735], feet: 1062, size: 118 } },
+  M: { img: "ep34/plates_fix/S_M_monitor.png", fg: "ep34/plates_fix/S_M_monitor_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [790, 790], feet: 1640, size: 430 } },
+  L: { img: "ep34/plates_fix/S_L_laptop.png", fg: "ep34/plates_fix/S_L_laptop_fg.png", robot: { cx: 0, top: 0, w: 0 }, claude: { xr: [830, 830], feet: 1700, size: 460 } },
+};
+/** Rain outside the window (visual only). Switch off with RAIN_ENABLED=false; masks come from the Blender window-glass pass (plates_fix/*_glass.png). */
+const RAIN_ENABLED = true;
+const RAIN: Record<PK, RainPlate> = {
+  A: { mask: "ep34/plates_fix/S_A_wide_glass.png", scale: 1.0, seed: 11, box: { x: 117, y: 860, w: 846, h: 344 } },
+  B: { mask: "ep34/plates_fix/S_B_medium_glass.png", scale: 1.47, seed: 23, box: { x: 0, y: 767, w: 1080, h: 503 } },
+  C: { mask: "ep34/plates_fix/S_C_door_glass.png", scale: 1.03, seed: 37, box: { x: 610, y: 572, w: 470, h: 404 } },
+  M: { mask: "ep34/plates_fix/S_M_monitor_glass.png", scale: 2.76, seed: 41, box: { x: 323, y: 0, w: 757, h: 980 } },
+  L: { mask: "ep34/plates_fix/S_L_laptop_glass.png", scale: 2.94, seed: 53, box: { x: 0, y: 0, w: 1080, h: 787 } },
 };
 type Cam = { s: number; ox: number; oy: number };
 type Seg = { a: number; b: number; pk: PK; c0: Cam; c1: Cam };
@@ -56,6 +66,9 @@ const SEGS: Seg[] = [
   { a: LN("l16").sf - 4, b: LN("l17").sf - 4, pk: "C", c0: { s: 1.0, ox: 540, oy: 1100 }, c1: { s: 1.1, ox: 560, oy: 1100 } },
   { a: LN("l17").sf - 4, b: EV_END + 10, pk: "C", c0: { s: 1.1, ox: 560, oy: 1100 }, c1: { s: 1.0, ox: 540, oy: 1100 } },
 ];
+/** QC only: lets a still be rendered from a fixed camera (Ep34QC). With no override the video uses the original camAt(f) untouched. */
+const CamCtx = React.createContext<null | { pk: PK; s: number; ox: number; oy: number; a: number }>(null);
+const useCam = (f: number) => { const o = React.useContext(CamCtx); return o ?? camAt(f); };
 const segAt = (f: number) => { let s = SEGS[0]; for (const g of SEGS) if (f >= g.a) s = g; return s; };
 const camAt = (f: number) => { const g = segAt(f); const t = E((f - g.a) / Math.max(1, g.b - g.a)); return { s: g.c0.s + (g.c1.s - g.c0.s) * t, ox: g.c0.ox + (g.c1.ox - g.c0.ox) * t, oy: g.c0.oy + (g.c1.oy - g.c0.oy) * t, pk: g.pk, a: g.a }; };
 
@@ -144,15 +157,13 @@ const MonInner: React.FC<{ f: number; m: Mode }> = ({ f, m }) => {
 const LapContent: React.FC<{ f: number; m: Mode }> = ({ f, m }) => { const t = f - M0[m]; return m === "subs" ? <LapSubs t={t} /> : m === "inst" ? <LapTerm t={t} tt={LN("l15").sf + 104 - M0.inst} /> : <LapRepo t={t} />; };
 const GLOW: Record<Mode, string> = { subs: "#FF5D6C", gh: "#6EA8FF", img: "#FFB454", vid: "#38D6F5", aud: "#3DDC97", free: "#8B5CF6", inst: "#3DDC97", final: "#C6FF3D" };
 const Screens: React.FC = () => {
-  const f = useCurrentFrame(); const cam = camAt(f); const pk = cam.pk; const m = modeAt(f); const prev = MODES[Math.max(0, MODES.indexOf(m) - 1)]; const blend = pr(f, M0[m], M0[m] + 10); const ins = insAt(f);
+  const f = useCurrentFrame(); const cam = useCam(f); const pk = cam.pk; const m = modeAt(f); const prev = MODES[Math.max(0, MODES.indexOf(m) - 1)]; const blend = pr(f, M0[m], M0[m] + 10); const ins = insAt(f);
   const xf = (q: P2[]): P2[] => q.map(([x, y]) => [cam.ox + (x - cam.ox) * cam.s, cam.oy + (y - cam.oy) * cam.s] as P2);
   const qm = xf(mq(pk, "screen_mon")); const ql = xf(mq(pk, "screen_lap")); const on = pr(f, 0, 14); const qIns = lerpQ(qm, INSQ, ins);
   const swap = pr(f, cam.a, cam.a + 8);
-  const monBody = (<>{blend < 1 && m !== prev ? <div style={{ position: "absolute", inset: 0, opacity: 1 - blend }}><MonContent f={f} m={prev} /></div> : null}<div style={{ position: "absolute", inset: 0, opacity: m === prev ? 1 : blend }}><MonContent f={f} m={m} /></div></>);
   return (<div style={{ position: "absolute", inset: 0, opacity: 0.55 + 0.45 * swap }}>
-    {/* FIX (screen check): the physical monitor keeps showing its content at all times; before, the surface flew out to the full-screen insert and the real monitor went blank blue. */}
-    {pk !== "L" ? (<ScreenSurface quad={qm} w={1600} h={900} glow={GLOW[m]} on={on} z={23} flat={false}>{monBody}</ScreenSurface>) : null}
-    {ins > 0.02 ? (<ScreenSurface quad={qIns} w={1600} h={900} glow={GLOW[m]} on={on} z={24} flat={ins > 0.98}>{monBody}</ScreenSurface>) : null}
+    {pk !== "L" || ins > 0 ? (<ScreenSurface quad={qIns} w={1600} h={900} glow={GLOW[m]} on={on} z={24} flat={ins > 0.98}>
+      {blend < 1 && m !== prev ? <div style={{ position: "absolute", inset: 0, opacity: 1 - blend }}><MonContent f={f} m={prev} /></div> : null}<div style={{ position: "absolute", inset: 0, opacity: m === prev ? 1 : blend }}><MonContent f={f} m={m} /></div></ScreenSurface>) : null}
     {pk !== "C" || true ? <ScreenSurface quad={ql} w={1500} h={955} glow="#7EA8FF" on={on} z={23}><LapContent f={f} m={m} /></ScreenSurface> : null}
     {ins > 0.02 ? <div style={{ position: "absolute", inset: 0, background: `rgba(4,6,14,${0.45 * ins})`, zIndex: 22 }} /> : null}</div>);
 };
@@ -170,14 +181,15 @@ const Caps: React.FC = () => {
 
 /* ============ world ============ */
 const WorldBack: React.FC = () => {
-  const f = useCurrentFrame(); const cam = camAt(f); const pk = cam.pk; const lf = f - cam.a; const IN = 8; const tin = E(lf / IN);
+  const f = useCurrentFrame(); const cam = useCam(f); const pk = cam.pk; const lf = f - cam.a; const IN = 8; const tin = E(lf / IN);
   return (<div style={{ position: "absolute", inset: 0, opacity: 0.6 + 0.4 * tin, transform: `scale(${cam.s})`, transformOrigin: `${cam.ox}px ${cam.oy}px`, filter: lf < IN && f > 10 ? `blur(${(1 - tin) * 6}px)` : undefined }}>
     <Img src={staticFile(PL[pk].img)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />
+    {RAIN_ENABLED ? <RainWindow key={pk} plate={RAIN[pk]} /> : null}
     {pk === "A" || pk === "B" ? <RobotSeated pk={pk} /> : null}
     <Img src={staticFile(PL[pk].fg)} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, zIndex: 20 }} />
     {pk === "C" ? <RobotStanding /> : null}</div>);
 };
-const WorldFront: React.FC = () => { const f = useCurrentFrame(); const cam = camAt(f); const pk = cam.pk; return (<div style={{ position: "absolute", inset: 0, zIndex: 30, transform: `scale(${cam.s})`, transformOrigin: `${cam.ox}px ${cam.oy}px`, pointerEvents: "none" }}><ClaudeLayer pk={pk} /></div>); };
+const WorldFront: React.FC = () => { const f = useCurrentFrame(); const cam = useCam(f); const pk = cam.pk; return (<div style={{ position: "absolute", inset: 0, zIndex: 30, transform: `scale(${cam.s})`, transformOrigin: `${cam.ox}px ${cam.oy}px`, pointerEvents: "none" }}><ClaudeLayer pk={pk} /></div>); };
 
 const Over: React.FC = () => { const f = useCurrentFrame(); const W = (i: number) => ({ a: INS[i][0] + 4, out: INS[i][1] - 4 }); const Y = 1034; return (<>
   <Kin text="ANOTHER SUBSCRIPTION?" a={1} y={450} size={74} c={K.white} out={LN("l02").sf - 4} />
@@ -204,6 +216,8 @@ export const Ep34: React.FC = () => (
     <div style={{ position: "absolute", left: 30, right: 30, top: 1820, textAlign: "center", fontFamily: sans, fontWeight: 700, fontSize: 18, color: "rgba(242,245,255,.72)", zIndex: 96 }}>Screens: real GitHub + studio captures; project demo footage; labelled concept graphics. Prices: approximate README ranges. Agentoon.ai animated interpretation of the Claude Code mascot · not an official Anthropic production</div>
   </AbsoluteFill>
 );
+
+export const Ep34QC: React.FC<{ pk?: PK; s?: number; ox?: number; oy?: number }> = ({ pk = "A", s = 1.7, ox = 450, oy = 1250 }) => (<CamCtx.Provider value={{ pk, s, ox, oy, a: -100 }}><Ep34 /></CamCtx.Provider>);
 
 /* ============ Instagram cover (1080x1920) ============ */
 const CF = 884;

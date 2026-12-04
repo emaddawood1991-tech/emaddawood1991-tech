@@ -74,18 +74,8 @@ m3 = box("mon_body", (0.64, 0.025, 0.39), mc, M["dark"], 0.01, fg=True, rot=(mt,
 mn = Vector((0, -1, 0)); mn.rotate(__import__("mathutils").Euler((mt, 0, 0))); msc = Vector(mc) + mn * 0.0135
 screen_plane("screen_mon", msc, 0.60, 0.345, mt, myaw, mpiv)
 # lamp, cup, plant, books
-# EP34 lamp fix: proper desk lamp (weighted base, two arm segments, teal cone shade, small warm bulb) instead of a blown-out white cylinder
-M["shade"] = mat("shade", (0.10, 0.62, 0.55), 0.35, 0.2); M["shade_in"] = mat("shade_in", (1, 0.78, 0.45), 0.6, 0, 1.4, (1, 0.72, 0.38)); M["bulb"] = mat("bulb", (1, 0.85, 0.55), 0.3, 0, 7.0, (1, 0.78, 0.42))
-cyl("lamp_base", 0.085, 0.022, (-1.1, -0.1, 0.791), M["metal"], fg=True); cyl("lamp_base_top", 0.05, 0.012, (-1.1, -0.1, 0.808), M["shade"], fg=True)
-cyl("lamp_arm", 0.009, 0.40, (-1.1, -0.1, 1.0), M["metal"], fg=True)
-cyl("lamp_arm2", 0.008, 0.20, (-1.07, -0.12, 1.2), M["metal"], fg=True, rot=(math.radians(-25), 0, math.radians(-8)))
-bpy.ops.mesh.primitive_cone_add(radius1=0.095, radius2=0.03, depth=0.13, location=(-1.045, -0.155, 1.27), rotation=(math.radians(140), 0, math.radians(-8))); sh = bpy.context.active_object; sh.name = "lamp_shade"; sh.data.materials.append(M["shade"]); bpy.ops.object.shade_smooth()
-for c in sh.users_collection: c.objects.unlink(c) if False else None
-for c in list(sh.users_collection): c.objects.unlink(sh)
-col_fg.objects.link(sh)
-bpy.ops.mesh.primitive_uv_sphere_add(radius=0.034, location=(-1.045, -0.185, 1.235)); bu = bpy.context.active_object; bu.name = "lamp_bulb"; bu.data.materials.append(M["bulb"]); bpy.ops.object.shade_smooth()
-for c in list(bu.users_collection): c.objects.unlink(bu)
-col_fg.objects.link(bu)
+LDX, LDY = float(os.environ.get("LDX", "-0.01")), float(os.environ.get("LDY", "-0.31"))  # EP06 correction: lamp translation only (original model untouched)
+cyl("lamp_base", 0.08, 0.02, (-1.1 + LDX, -0.1 + LDY, 0.79), M["metal"], fg=True); cyl("lamp_arm", 0.012, 0.45, (-1.1 + LDX, -0.1 + LDY, 1.02), M["metal"], fg=True); cyl("lamp_head", 0.07, 0.1, (-1.04 + LDX, -0.14 + LDY, 1.26), M["lamp"], fg=True, rot=(math.radians(35), 0, 0))
 cyl("cup", 0.045, 0.09, (0.25, -0.2, 0.82), M["cup"], fg=True); cyl("coffee", 0.04, 0.005, (0.25, -0.2, 0.865), M["coffee"], fg=True)
 cyl("pot", 0.1, 0.16, (1.0, 0.25, 0.86), M["pot"], fg=True); cyl("plant", 0.12, 0.25, (1.0, 0.25, 1.05), M["plant"], fg=True)
 for i in range(3): box(f"book{i}", (0.2, 0.15, 0.03), (0.95, -0.15, 0.80 + i * 0.03), mat(f"bk{i}", (0.5 - 0.1 * i, 0.2 + 0.2 * i, 0.3 + 0.1 * i), 0.6), 0.004, fg=True)
@@ -94,7 +84,7 @@ def area(n, loc, tgt, e, col, size):
     L = bpy.data.lights.new(n, "AREA"); L.energy = e; L.color = col; L.size = size; o = bpy.data.objects.new(n, L); o.location = loc; sc.collection.objects.link(o)
     o.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
 area("window_key", (0, 3.0, 2.2), (0, 0, 1.0), 120 if EV else 500, (0.55, 0.62, 0.95) if EV else (1.0, 0.82, 0.62), 4.0); area("fill", (0, -3, 2.5), (0, 0.5, 1), 50 if EV else 220, (0.8, 0.88, 1.0), 4.0)
-sp = bpy.data.lights.new("lamp", "SPOT"); sp.energy = 2500 if EV else 300; sp.color = (1, 0.7, 0.4); sp.spot_size = math.radians(70); o = bpy.data.objects.new("lamp", sp); o.location = (-1.045, -0.19, 1.23); sc.collection.objects.link(o); o.rotation_euler = (math.radians(150), 0, math.radians(-8)); sp.spot_blend = 0.6
+sp = bpy.data.lights.new("lamp", "SPOT"); sp.energy = 2500 if EV else 300; sp.color = (1, 0.7, 0.4); sp.spot_size = math.radians(70); o = bpy.data.objects.new("lamp", sp); o.location = (-1.04 + LDX, -0.14 + LDY, 1.25); sc.collection.objects.link(o); o.rotation_euler = (math.radians(120), 0, 0)
 if EV:
     pl = bpy.data.lights.new("deskwarm", "POINT"); pl.energy = 220; pl.color = (1, 0.7, 0.4); pl.shadow_soft_size = 0.3; po = bpy.data.objects.new("deskwarm", pl); po.location = (-0.35, -0.2, 1.45); sc.collection.objects.link(po)
 w = bpy.data.worlds.new("W"); w.use_nodes = True; w.node_tree.nodes["Background"].inputs[1].default_value = 0.05 if EV else 0.25; w.node_tree.nodes["Background"].inputs[0].default_value = (0.2, 0.22, 0.3, 1); sc.world = w
@@ -121,7 +111,22 @@ def quads(name):
         out[sn] = [[round(world_to_camera_view(sc, cam, p).x * 1080, 1), round((1 - world_to_camera_view(sc, cam, p).y) * 1920, 1)] for p in pts]
     f_px = cam.data.lens / cam.data.sensor_width * 1080
     QUADS[name] = {"screens": out, "f_px": f_px, "cam": list(cam.location)}
+ONLY = [s for s in os.environ.get("ONLY", "").split(",") if s]; MASK = os.environ.get("MASK") == "1"
+def shotmask(name, loc, tgt, lens, fstop=None):
+    """Alpha mask of the window glass: everything in the scene is a holdout, an emissive plane just behind the window hole is the only visible thing."""
+    cam.location = loc; cam.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat("-Z", "Y").to_euler(); cam.data.lens = lens; cam.data.sensor_fit = "HORIZONTAL"; cam.data.sensor_width = 24
+    if fstop: cam.data.dof.use_dof = True; cam.data.dof.focus_distance = (Vector(tgt) - Vector(loc)).length; cam.data.dof.aperture_fstop = fstop
+    else: cam.data.dof.use_dof = False
+    if "glass_mask" not in bpy.data.objects:
+        pm = bpy.data.materials.new("gm"); pm.use_nodes = True; nt = pm.node_tree; [nt.nodes.remove(n) for n in list(nt.nodes)]; e = nt.nodes.new("ShaderNodeEmission"); o_ = nt.nodes.new("ShaderNodeOutputMaterial"); nt.links.new(e.outputs[0], o_.inputs[0])
+        bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 3.5, 2.0), rotation=(math.radians(90), 0, 0)); gp = bpy.context.active_object; gp.name = "glass_mask"; gp.scale = (5.4, 2.4, 1); gp.data.materials.append(pm)
+    for o_ in list(col_main.objects) + list(col_fg.objects): o_.is_holdout = True
+    bpy.data.objects["glass_mask"].is_holdout = False
+    sc.render.film_transparent = True; sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.cycles.samples = 24
+    sc.render.filepath = os.path.join(out, f"{name}_glass.png"); bpy.ops.render.render(write_still=True)
 def shotq(name, loc, tgt, lens, fstop=None):
+    if ONLY and name not in ONLY: return
+    if MASK: shotmask(name, loc, tgt, lens, fstop); return
     shot(name, loc, tgt, lens, fstop); quads(name)
 shotq("S_A_wide", (0, -3.4, 1.0), (0, 0.4, 1.8), 24)
 shotq("S_B_medium", (0.1, -2.4, 1.0), (0.15, 0.2, 1.55), 30, 2.8)
@@ -130,5 +135,5 @@ box("door_panel", (0.05, 1.1, 2.1), (-3.1, 1.2, 1.05), mat("door", (0.55, 0.22, 
 shotq("S_C_door", (2.2, -3.0, 1.15), (-1.4, 1.2, 1.0), 24)
 shotq("S_M_monitor", (-0.15, -1.75, 1.18), (-0.88, 0.25, 1.08), 50, 4.0)
 shotq("S_L_laptop", (0.05, -1.45, 1.12), (-0.25, 0.07, 0.93), 50, 4.0)
-json.dump(QUADS, open(os.path.join(out, "screen_quads.json"), "w"), indent=1)
-bpy.ops.wm.save_as_mainfile(filepath=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "office_screens_ep34.blend"))
+json.dump(QUADS, open(os.path.join(out, "screen_quads_lampfix.json" if (ONLY or MASK) else "screen_quads.json"), "w"), indent=1)
+bpy.ops.wm.save_as_mainfile(filepath=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "office_screens_lampfix.blend"))
