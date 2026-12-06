@@ -1,0 +1,83 @@
+[
+ {
+  "id": "ba-hook",
+  "skill": "/agentoon-morph",
+  "comp": "ScrBA",
+  "start": 0,
+  "end": 2.6,
+  "clip": "remotion Ep35 frame 0-78",
+  "note": "before/after slider, real captures"
+ },
+ {
+  "id": "flow",
+  "skill": "/agentoon-data-flow",
+  "comp": "ScrFlow",
+  "start": 8.6,
+  "end": 13.2,
+  "clip": "remotion",
+  "note": "workflow nodes build on words"
+ },
+ {
+  "id": "gh-taste",
+  "skill": "/explainer-panel-reel",
+  "comp": "ScrShot",
+  "start": 14.0,
+  "end": 22,
+  "clip": "remotion",
+  "note": "real GitHub capture with drawn highlights + zoom"
+ },
+ {
+  "id": "kinetic-lt",
+  "skill": "/agentoon-kinetic-type",
+  "comp": "Kin",
+  "start": 0,
+  "end": 84,
+  "clip": "remotion",
+  "note": "per-letter 3D lower-thirds per resource"
+ },
+ {
+  "id": "ba-polish",
+  "skill": "/agentoon-morph",
+  "comp": "ScrBA",
+  "start": 40.6,
+  "end": 44,
+  "clip": "remotion",
+  "note": "before/after polish + a11y"
+ },
+ {
+  "id": "shader",
+  "skill": "/agentoon-cinematic-fx",
+  "comp": "ScrRec",
+  "start": 52.4,
+  "end": 58.4,
+  "clip": "public/ep35/rec/shader_hero.mp4",
+  "note": "own shader, real recording"
+ },
+ {
+  "id": "checks",
+  "skill": "/agentoon-data-motion",
+  "comp": "ScrChecks",
+  "start": 65.8,
+  "end": 70.6,
+  "clip": "remotion",
+  "note": "verbatim test report 10/12 \u2192 12/12"
+ },
+ {
+  "id": "bipf",
+  "skill": "/agentoon-kinetic-type",
+  "comp": "Over",
+  "start": 70.6,
+  "end": 72.4,
+  "clip": "remotion",
+  "note": "BUILD \u2192 INSPECT \u2192 FIX \u2192 TEST"
+ },
+ {
+  "id": "final",
+  "skill": "/agentoon-logo-motion",
+  "comp": "ScrCta",
+  "start": 80.1,
+  "end": 86.9,
+  "clip": "remotion",
+  "note": "agentoon.ai logo + CTA"
+ }
+]

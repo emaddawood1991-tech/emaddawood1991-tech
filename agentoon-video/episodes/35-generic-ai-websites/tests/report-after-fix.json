@@ -1,0 +1,103 @@
+{
+ "label": "after-fix",
+ "stage": "5",
+ "url": "http://localhost:8735/?stage=5",
+ "checks": [
+  {
+   "name": "no horizontal overflow @390px",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "off": []
+   }
+  },
+  {
+   "name": "tap targets >= 40px high @390",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "no horizontal overflow @768px",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "off": []
+   }
+  },
+  {
+   "name": "no horizontal overflow @1280px",
+   "pass": true,
+   "detail": {
+    "sw": 1280,
+    "cw": 1280,
+    "off": []
+   }
+  },
+  {
+   "name": "no console errors",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "text contrast WCAG AA incl. shader worst case",
+   "pass": true,
+   "detail": {
+    "failing": [],
+    "checked": 37
+   }
+  },
+  {
+   "name": "first Tab stop is the skip link",
+   "pass": true,
+   "detail": "skip|Skip to content"
+  },
+  {
+   "name": "every focused control has a visible focus ring",
+   "pass": true,
+   "detail": {
+    "badFocus": [],
+    "order": [
+     "Features",
+     "Pricing",
+     "About",
+     "Sign in",
+     "Get started free",
+     "See how it works",
+     "Monthly",
+     "Yearly −20%",
+     "Choose Starter",
+     "Choose Team"
+    ]
+   }
+  },
+  {
+   "name": "all links/buttons have accessible names",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "billing toggle updates prices (monthly 12 -> yearly 10)",
+   "pass": true,
+   "detail": [
+    "0",
+    "10"
+   ]
+  },
+  {
+   "name": "rAF rate with shader >= 30 fps (software GL in sandbox)",
+   "pass": true,
+   "detail": {
+    "fps": 61
+   }
+  },
+  {
+   "name": "prefers-reduced-motion: shader frozen",
+   "pass": true,
+   "detail": "two frames 0.9s apart identical"
+  }
+ ],
+ "passed": 12,
+ "total": 12
+}

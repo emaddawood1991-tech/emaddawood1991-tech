@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-06T19:46:35.398Z",
+ "gh_taste": {
+  "status": 200,
+  "title": "GitHub - Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages · GitHub"
+ },
+ "gh_imp": {
+  "status": 200,
+  "title": "GitHub - pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. · GitHub"
+ },
+ "imp_site": {
+  "error": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://impeccable.style/\nCall log:\n\u001b[2m  - n"
+ },
+ "vercel_gl": {
+  "error": "Error: page.goto: net::ERR_TUNNEL_CONNECTION_FAILED at https://vercel.com/design/guidelines\nCall log"
+ },
+ "gh_vercel": {
+  "status": 200,
+  "title": "GitHub - vercel-labs/agent-skills: Vercel's official collection of agent skills · GitHub"
+ },
+ "s21": {
+  "status": 200,
+  "title": "React Components, Templates & Themes — 12,000+ Crafted UI | 21st"
+ },
+ "s21_shader": {
+  "status": 200,
+  "title": "Shader Animation | Community Components | 21st"
+ },
+ "gh_pw": {
+  "status": 200,
+  "title": "GitHub - microsoft/playwright-mcp: Playwright MCP server · GitHub"
+ }
+}

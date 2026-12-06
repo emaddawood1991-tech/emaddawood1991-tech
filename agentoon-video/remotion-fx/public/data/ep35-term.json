@@ -1,0 +1,48 @@
+{
+ "before-fix": [
+  "PASS no horizontal overflow @390px",
+  "FAIL tap targets >= 40px high @390  -> [\"Monthly:39\", \"Yearly \\u221220%:39\"]",
+  "PASS no horizontal overflow @768px",
+  "PASS no horizontal overflow @1280px",
+  "PASS no console errors",
+  "FAIL text contrast WCAG AA incl. shader worst case  -> Features 2.91, Pricing 2.91, About 2.91 (+7 more)",
+  "PASS first Tab stop is the skip link",
+  "PASS every focused control has a visible focus ring",
+  "PASS all links/buttons have accessible names",
+  "PASS billing toggle updates prices (monthly 12 -> yearly 10)",
+  "PASS rAF rate with shader >= 30 fps (software GL in sandbox)",
+  "PASS prefers-reduced-motion: shader frozen",
+  "10/12 passed"
+ ],
+ "after-fix": [
+  "PASS no horizontal overflow @390px",
+  "PASS tap targets >= 40px high @390",
+  "PASS no horizontal overflow @768px",
+  "PASS no horizontal overflow @1280px",
+  "PASS no console errors",
+  "PASS text contrast WCAG AA incl. shader worst case",
+  "PASS first Tab stop is the skip link",
+  "PASS every focused control has a visible focus ring",
+  "PASS all links/buttons have accessible names",
+  "PASS billing toggle updates prices (monthly 12 -> yearly 10)",
+  "PASS rAF rate with shader >= 30 fps (software GL in sandbox)",
+  "PASS prefers-reduced-motion: shader frozen",
+  "12/12 passed"
+ ],
+ "diff": [
+  "-.st1,.st2,.st3,.st4,.st5{--paper:#F3EEE4;--ink:#17140F;--mute:#5E574B;--acc:#D8431F;--line:#D9D1C0;--card:#FBF8F1}",
+  "+.st1,.st2,.st3,.st4,.st5{--paper:#F3EEE4;--ink:#17140F;--mute:#4A4439;--acc:#D8431F;--acc-text:#A92E0C;--acc-fill:#BF3615;--line:#D9D1C0;--card:#FBF8",
+  "-html:is(.st1,.st2,.st3,.st4,.st5) .eyebrow{display:block;font-family:\"JetBrains Mono\",monospace;font-size:13px;letter-spacing:.14em;text-transform:up",
+  "+html:is(.st1,.st2,.st3,.st4,.st5) .eyebrow{display:block;font-family:\"JetBrains Mono\",monospace;font-size:13px;letter-spacing:.14em;text-transform:up",
+  "-html:is(.st1,.st2,.st3,.st4,.st5) .btn-primary{background:var(--acc);color:#fff}",
+  "+html:is(.st1,.st2,.st3,.st4,.st5) .btn-primary{background:var(--acc-fill);color:#fff}",
+  "-.seg button{font:600 15px Inter,sans-serif;padding:10px 18px;border:0;border-radius:9px;background:transparent;color:var(--mute);cursor:pointer}",
+  "-.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.seg small{color:var(--acc);font-weight:700}",
+  "+.seg button{font:600 15px Inter,sans-serif;min-height:44px;padding:10px 18px;border:0;border-radius:9px;background:transparent;color:var(--mute);curs",
+  "+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.seg small{color:var(--acc-text);font-weight:700}",
+  "-.plan .btn{align-self:flex-start}.plan.hot .btn-primary{background:var(--acc)}",
+  "+.plan .btn{align-self:flex-start}.plan.hot .btn-primary{background:var(--acc-fill);color:#fff}",
+  "-html.st5 #shader{display:block;position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}",
+  "+html.st5 #shader{display:block;position:fixed;inset:0;width:100%;height:100%;z-index:-1;opacity:.2;-webkit-mask-image:linear-gradient(90deg,transpare"
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "total": 86.933,
+ "music": [
+  {
+   "t0": 0,
+   "t1": 13.6,
+   "mood": "hook"
+  },
+  {
+   "t0": 13.6,
+   "t1": 58.7,
+   "mood": "disc"
+  },
+  {
+   "t0": 58.7,
+   "t1": 77.3,
+   "mood": "demo"
+  },
+  {
+   "t0": 77.3,
+   "t1": 86.9,
+   "mood": "result"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "power",
+   "t": 0.05,
+   "gain": 0.3
+  },
+  {
+   "name": "tick",
+   "t": 0.12,
+   "dur": 1.4,
+   "cps": 9,
+   "gain": 0.12
+  },
+  {
+   "name": "click",
+   "t": 0.45,
+   "gain": 0.3
+  },
+  {
+   "name": "chime",
+   "t": 0.55,
+   "gain": 0.16
+  },
+  {
+   "name": "paper",
+   "t": 1.0,
+   "gain": 0.12
+  },
+  {
+   "name": "chime",
+   "t": 1.9,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 2.53,
+   "gain": 0.22
+  },
+  {
+   "name": "step",
+   "t": 2.92,
+   "gain": 0.22
+  },
+  {
+   "name": "step",
+   "t": 3.31,
+   "gain": 0.22
+  },
+  {
+   "name": "step",
+   "t": 3.7,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 9.53,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 14.75,
+   "gain": 0.3
+  },
+  {
+   "name": "step",
+   "t": 22.2,
+   "gain": 0.22
+  },
+  {
+   "name": "step",
+   "t": 22.7,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 24.43,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 31.98,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 40.72,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 44.42,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 53.83,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 59.07,
+   "gain": 0.3
+  },
+  {
+   "name": "chime",
+   "t": 68.51,
+   "gain": 0.2
+  },
+  {
+   "name": "step",
+   "t": 70.34,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 70.61,
+   "gain": 0.36
+  },
+  {
+   "name": "step",
+   "t": 70.96,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 71.08,
+   "gain": 0.36
+  },
+  {
+   "name": "step",
+   "t": 71.58,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 71.66,
+   "gain": 0.36
+  },
+  {
+   "name": "click",
+   "t": 72.01,
+   "gain": 0.36
+  },
+  {
+   "name": "step",
+   "t": 72.2,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 76.8,
+   "gain": 0.3
+  },
+  {
+   "name": "sparkle",
+   "t": 77.64,
+   "gain": 0.3
+  },
+  {
+   "name": "pop",
+   "t": 80.92,
+   "gain": 0.3
+  },
+  {
+   "name": "chime",
+   "t": 82.87,
+   "gain": 0.18
+  }
+ ]
+}

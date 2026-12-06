@@ -1,0 +1,5 @@
+const { chromium } = require('playwright'); const fs=require('fs');
+const T = { gh_taste:'https://github.com/Leonxlnx/taste-skill', gh_imp:'https://github.com/pbakaus/impeccable', imp_site:'https://impeccable.style/', vercel_gl:'https://vercel.com/design/guidelines', gh_vercel:'https://github.com/vercel-labs/agent-skills', s21:'https://21st.dev/', s21_shader:'https://21st.dev/@designali-in/components/shader-animation', gh_pw:'https://github.com/microsoft/playwright-mcp' };
+(async()=>{ const b=await chromium.launch(); const c=await b.newContext({viewport:{width:1600,height:900}}); const out={};
+ for(const [k,u] of Object.entries(T)){ const p=await c.newPage(); try{ const r=await p.goto(u,{timeout:30000,waitUntil:'domcontentloaded'}); await p.waitForTimeout(2500); await p.screenshot({path:`captures/web_${k}.png`}); out[k]={status:r&&r.status(),title:await p.title()}; }catch(e){ out[k]={error:String(e).slice(0,100)}; } await p.close(); }
+ fs.writeFileSync('captures/web_captures.json',JSON.stringify({date:new Date().toISOString(),...out},null,1)); console.log(JSON.stringify(out,null,1)); await b.close(); })();

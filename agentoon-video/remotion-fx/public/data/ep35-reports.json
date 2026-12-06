@@ -1,0 +1,110 @@
+{
+ "before-fix": {
+  "passed": 10,
+  "total": 12,
+  "checks": [
+   {
+    "name": "no horizontal overflow @390px",
+    "pass": true
+   },
+   {
+    "name": "tap targets >= 40px high @390",
+    "pass": false
+   },
+   {
+    "name": "no horizontal overflow @768px",
+    "pass": true
+   },
+   {
+    "name": "no horizontal overflow @1280px",
+    "pass": true
+   },
+   {
+    "name": "no console errors",
+    "pass": true
+   },
+   {
+    "name": "text contrast WCAG AA incl. shader worst case",
+    "pass": false
+   },
+   {
+    "name": "first Tab stop is the skip link",
+    "pass": true
+   },
+   {
+    "name": "every focused control has a visible focus ring",
+    "pass": true
+   },
+   {
+    "name": "all links/buttons have accessible names",
+    "pass": true
+   },
+   {
+    "name": "billing toggle updates prices (monthly 12 -> yearly 10)",
+    "pass": true
+   },
+   {
+    "name": "rAF rate with shader >= 30 fps (software GL in sandbox)",
+    "pass": true
+   },
+   {
+    "name": "prefers-reduced-motion: shader frozen",
+    "pass": true
+   }
+  ]
+ },
+ "after-fix": {
+  "passed": 12,
+  "total": 12,
+  "checks": [
+   {
+    "name": "no horizontal overflow @390px",
+    "pass": true
+   },
+   {
+    "name": "tap targets >= 40px high @390",
+    "pass": true
+   },
+   {
+    "name": "no horizontal overflow @768px",
+    "pass": true
+   },
+   {
+    "name": "no horizontal overflow @1280px",
+    "pass": true
+   },
+   {
+    "name": "no console errors",
+    "pass": true
+   },
+   {
+    "name": "text contrast WCAG AA incl. shader worst case",
+    "pass": true
+   },
+   {
+    "name": "first Tab stop is the skip link",
+    "pass": true
+   },
+   {
+    "name": "every focused control has a visible focus ring",
+    "pass": true
+   },
+   {
+    "name": "all links/buttons have accessible names",
+    "pass": true
+   },
+   {
+    "name": "billing toggle updates prices (monthly 12 -> yearly 10)",
+    "pass": true
+   },
+   {
+    "name": "rAF rate with shader >= 30 fps (software GL in sandbox)",
+    "pass": true
+   },
+   {
+    "name": "prefers-reduced-motion: shader frozen",
+    "pass": true
+   }
+  ]
+ }
+}
