@@ -1,0 +1,41 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.18
+  },
+  "C": {
+   "name": "Claude",
+   "voice": "am_michael",
+   "speed": 1.11
+  }
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Claude, why do all my AI-generated websites look the same?",
+   "show": "Claude, why do all my AI-generated websites look the same?",
+   "pad": 0.15
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "speak": "Because the model guesses. Give it real design references, and it stops guessing.",
+   "show": "Because the model guesses. Give it real design references, and it stops guessing.",
+   "pad": 0.15
+  },
+  {
+   "id": "l02b",
+   "who": "C",
+   "scene": "hook",
+   "speak": "Same prompt, same model. Here is the workflow.",
+   "show": "Same prompt, same model. Here is the workflow.",
+   "pad": 0.15
+  }
+ ]
+}

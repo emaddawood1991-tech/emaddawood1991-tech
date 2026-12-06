@@ -1,0 +1,248 @@
+{
+ "total": 12.228,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "show": "Claude, why do all my AI-generated websites look the same?",
+   "start": 0.15,
+   "end": 3.325
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "show": "Because the model guesses. Give it real design references, and it stops guessing.",
+   "start": 3.695,
+   "end": 8.355
+  },
+  {
+   "id": "l02b",
+   "who": "C",
+   "scene": "hook",
+   "show": "Same prompt, same model. Here is the workflow.",
+   "start": 8.725,
+   "end": 11.358
+  }
+ ],
+ "words": [
+  {
+   "w": "Claude,",
+   "who": "A",
+   "line": "l01",
+   "s": 0.15,
+   "e": 0.564
+  },
+  {
+   "w": "why",
+   "who": "A",
+   "line": "l01",
+   "s": 0.564,
+   "e": 0.794
+  },
+  {
+   "w": "do",
+   "who": "A",
+   "line": "l01",
+   "s": 0.794,
+   "e": 0.978
+  },
+  {
+   "w": "all",
+   "who": "A",
+   "line": "l01",
+   "s": 0.978,
+   "e": 1.208
+  },
+  {
+   "w": "my",
+   "who": "A",
+   "line": "l01",
+   "s": 1.208,
+   "e": 1.392
+  },
+  {
+   "w": "AI-generated",
+   "who": "A",
+   "line": "l01",
+   "s": 1.392,
+   "e": 2.037
+  },
+  {
+   "w": "websites",
+   "who": "A",
+   "line": "l01",
+   "s": 2.037,
+   "e": 2.497
+  },
+  {
+   "w": "look",
+   "who": "A",
+   "line": "l01",
+   "s": 2.497,
+   "e": 2.773
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l01",
+   "s": 2.773,
+   "e": 3.003
+  },
+  {
+   "w": "same?",
+   "who": "A",
+   "line": "l01",
+   "s": 3.003,
+   "e": 3.325
+  },
+  {
+   "w": "Because",
+   "who": "C",
+   "line": "l02",
+   "s": 3.695,
+   "e": 4.136
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l02",
+   "s": 4.136,
+   "e": 4.382
+  },
+  {
+   "w": "model",
+   "who": "C",
+   "line": "l02",
+   "s": 4.382,
+   "e": 4.725
+  },
+  {
+   "w": "guesses.",
+   "who": "C",
+   "line": "l02",
+   "s": 4.725,
+   "e": 5.216
+  },
+  {
+   "w": "Give",
+   "who": "C",
+   "line": "l02",
+   "s": 5.216,
+   "e": 5.51
+  },
+  {
+   "w": "it",
+   "who": "C",
+   "line": "l02",
+   "s": 5.51,
+   "e": 5.706
+  },
+  {
+   "w": "real",
+   "who": "C",
+   "line": "l02",
+   "s": 5.706,
+   "e": 6.0
+  },
+  {
+   "w": "design",
+   "who": "C",
+   "line": "l02",
+   "s": 6.0,
+   "e": 6.393
+  },
+  {
+   "w": "references,",
+   "who": "C",
+   "line": "l02",
+   "s": 6.393,
+   "e": 7.031
+  },
+  {
+   "w": "and",
+   "who": "C",
+   "line": "l02",
+   "s": 7.031,
+   "e": 7.276
+  },
+  {
+   "w": "it",
+   "who": "C",
+   "line": "l02",
+   "s": 7.276,
+   "e": 7.472
+  },
+  {
+   "w": "stops",
+   "who": "C",
+   "line": "l02",
+   "s": 7.472,
+   "e": 7.815
+  },
+  {
+   "w": "guessing.",
+   "who": "C",
+   "line": "l02",
+   "s": 7.815,
+   "e": 8.355
+  },
+  {
+   "w": "Same",
+   "who": "C",
+   "line": "l02b",
+   "s": 8.725,
+   "e": 9.012
+  },
+  {
+   "w": "prompt,",
+   "who": "C",
+   "line": "l02b",
+   "s": 9.012,
+   "e": 9.443
+  },
+  {
+   "w": "same",
+   "who": "C",
+   "line": "l02b",
+   "s": 9.443,
+   "e": 9.73
+  },
+  {
+   "w": "model.",
+   "who": "C",
+   "line": "l02b",
+   "s": 9.73,
+   "e": 10.113
+  },
+  {
+   "w": "Here",
+   "who": "C",
+   "line": "l02b",
+   "s": 10.113,
+   "e": 10.401
+  },
+  {
+   "w": "is",
+   "who": "C",
+   "line": "l02b",
+   "s": 10.401,
+   "e": 10.592
+  },
+  {
+   "w": "the",
+   "who": "C",
+   "line": "l02b",
+   "s": 10.592,
+   "e": 10.831
+  },
+  {
+   "w": "workflow.",
+   "who": "C",
+   "line": "l02b",
+   "s": 10.831,
+   "e": 11.358
+  }
+ ]
+}

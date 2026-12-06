@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.18
+  },
+  "C": {
+   "name": "Claude",
+   "voice": "am_michael",
+   "speed": 1.11
+  }
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Claude, why do all my AI-generated websites look the same?",
+   "show": "Claude, why do all my AI-generated websites look the same?",
+   "pad": 0.15
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "speak": "Because the model guesses. Give it real design references, and it stops guessing.",
+   "show": "Because the model guesses. Give it real design references, and it stops guessing.",
+   "pad": 0.15
+  },
+  {
+   "id": "l02b",
+   "who": "C",
+   "scene": "hook",
+   "speak": "Same prompt, same model. The difference is design context. Here is the workflow.",
+   "show": "Same prompt, same model. The difference is design context. Here is the workflow.",
+   "pad": 0.15
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "taste",
+   "speak": "Start with Taste Skill. It gives your agent art direction, reference images and a browser check, instead of the same purple gradient.",
+   "show": "Start with Taste Skill. It gives your agent art direction, reference images and a browser check, instead of the same purple gradient.",
+   "pad": 0.15
+  },
+  {
+   "id": "l04",
+   "who": "A",
+   "scene": "taste",
+   "speak": "So it studies first, then builds.",
+   "show": "So it studies first, then builds.",
+   "pad": 0.15
+  },
+  {
+   "id": "l05",
+   "who": "C",
+   "scene": "skills",
+   "speak": "Next, Impeccable. Twenty-four commands like critique, polish and typeset, plus a detector that flags AI slop.",
+   "show": "Next, Impeccable. 24 commands like critique, polish and typeset, plus a detector that flags AI slop.",
+   "pad": 0.15
+  },
+  {
+   "id": "l06",
+   "who": "C",
+   "scene": "skills",
+   "speak": "Add Vercel's web design guidelines, and it audits accessibility, focus states and reduced motion.",
+   "show": "Add Vercel's web design guidelines, and it audits accessibility, focus states and reduced motion.",
+   "pad": 0.15
+  },
+  {
+   "id": "l07",
+   "who": "A",
+   "scene": "skills",
+   "speak": "It catches things I would never notice.",
+   "show": "It catches things I would never notice.",
+   "pad": 0.15
+  },
+  {
+   "id": "l07b",
+   "who": "C",
+   "scene": "skills",
+   "speak": "Spacing, type scale, contrast. Fixed before you ship.",
+   "show": "Spacing, type scale, contrast. Fixed before you ship.",
+   "pad": 0.15
+  },
+  {
+   "id": "l08",
+   "who": "C",
+   "scene": "21st",
+   "speak": "For components, open twenty-first dot dev. Browse community components, copy the prompt, and your agent ships polished UI.",
+   "show": "For components, open 21st.dev. Browse community components, copy the prompt, and your agent ships polished UI.",
+   "pad": 0.15
+  },
+  {
+   "id": "l09",
+   "who": "A",
+   "scene": "shader",
+   "speak": "Can it move too?",
+   "show": "Can it move too?",
+   "pad": 0.15
+  },
+  {
+   "id": "l10",
+   "who": "C",
+   "scene": "shader",
+   "speak": "Try the Shader Animation component. Motion with purpose, not decoration.",
+   "show": "Try the Shader Animation component. Motion with purpose, not decoration.",
+   "pad": 0.15
+  },
+  {
+   "id": "l11",
+   "who": "C",
+   "scene": "pw",
+   "speak": "Finally, Playwright MCP lets Claude open a real browser, look at the page, and fix what is broken.",
+   "show": "Finally, Playwright MCP lets Claude open a real browser, look at the page, and fix what is broken.",
+   "pad": 0.15
+  },
+  {
+   "id": "l11b",
+   "who": "C",
+   "scene": "pw",
+   "speak": "It checks the layout on mobile, tests keyboard focus, and fixes what breaks.",
+   "show": "It checks the layout on mobile, tests keyboard focus, and fixes what breaks.",
+   "pad": 0.15
+  },
+  {
+   "id": "l12",
+   "who": "C",
+   "scene": "pw",
+   "speak": "Build. Inspect. Fix. Test.",
+   "show": "Build. Inspect. Fix. Test.",
+   "pad": 0.15
+  },
+  {
+   "id": "l12b",
+   "who": "A",
+   "scene": "final",
+   "speak": "References, skills, components, then a browser check. Got it.",
+   "show": "References, skills, components, then a browser check. Got it.",
+   "pad": 0.15
+  },
+  {
+   "id": "l13",
+   "who": "A",
+   "scene": "final",
+   "speak": "Now that looks designed.",
+   "show": "Now that looks designed.",
+   "pad": 0.15
+  },
+  {
+   "id": "l13b",
+   "who": "C",
+   "scene": "final",
+   "speak": "From generic to designed, in one workflow.",
+   "show": "From generic to designed, in one workflow.",
+   "pad": 0.15
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Save this workflow for your next website, and follow Agentoon dot A I for more.",
+   "show": "Save this workflow for your next website, and follow Agentoon.ai for more.",
+   "pad": 0.15
+  }
+ ]
+}
