@@ -1,0 +1,28 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_fenrir",
+   "speed": 1.13
+  }
+ },
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "s1",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Give Claude Code browser access, model routing, smarter context, better writing and marketing skills, with these five powerful tools.",
+   "show": "Give Claude Code browser access, model routing, smarter context, better writing and marketing skills, with these five powerful tools.",
+   "pad": 0.1
+  },
+  {
+   "id": "s2",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Let's switch them on.",
+   "show": "Let's switch them on.",
+   "pad": 0.1
+  }
+ ]
+}
