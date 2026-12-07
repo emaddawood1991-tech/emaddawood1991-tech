@@ -86,7 +86,7 @@ const Rack: React.FC = () => {
     {sw >= 0 && sw < 20 ? <div style={{ position: "absolute", left: 40 + 1000 * E(sw / 20) - 60, top: RACK_Y + 272, width: 120, height: 26, borderRadius: 13, background: `linear-gradient(90deg, transparent, ${TCOL[cur.tool]}, transparent)`, filter: "blur(2px)", opacity: 0.95 }} /> : null}
     <div style={{ position: "absolute", left: 40, top: RACK_Y + 296, width: 1000, display: "flex", alignItems: "baseline", gap: 14, fontFamily: sans, fontWeight: 900 }}>
       <div style={{ fontSize: 44, color: TCOL[cur.tool], textShadow: `0 0 22px ${TCOL[cur.tool]}77` }}>{allOn ? "05/05" : `${String(Math.min(5, cur.tool)).padStart(2, "0")}/05`}</div>
-      <div style={{ fontFamily: mono, fontWeight: 800, fontSize: 21, color: K.mut, letterSpacing: 3 }}>{cur.tool === 0 ? "UPGRADE BAY · ALL OFFLINE" : allOn ? "UPGRADE BAY · ALL ONLINE" : `UPGRADE BAY · ${TOOLS[cur.tool - 1].name} ONLINE`}</div>
+      <div style={{ fontFamily: mono, fontWeight: 800, fontSize: 21, color: K.mut, letterSpacing: 3 }}>{cur.tool === 0 ? "UPGRADE BAY · ALL OFFLINE" : allOn ? "UPGRADE BAY · ALL ONLINE" : `UPGRADE BAY · ${TOOLS[Math.min(4, cur.tool - 1)].name} ONLINE`}</div>
     </div>
   </div>);
 };
