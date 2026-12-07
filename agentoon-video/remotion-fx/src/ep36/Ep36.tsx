@@ -165,7 +165,7 @@ const EndCard: React.FC = () => {
       <span style={{ fontSize: 78, color: "#fff" }}>agentoon</span><span style={{ fontSize: 78, color: "#60CDFF" }}>.ai</span></div>
     <div style={{ position: "absolute", left: 0, right: 0, top: 1196, textAlign: "center", fontFamily: mono, fontWeight: 800, fontSize: 28, color: K.mut, letterSpacing: 3, opacity: pr(t, 74, 88) }}>REAL AI TOOLS • SKILLS • AUTOMATION</div>
     <div style={{ position: "absolute", left: 360, top: 1330 }}><Robot2 pose={pose} width={360} shadow rim /></div>
-    <Img src={staticFile(`ep34/claude/WAVE_none/${String(Math.floor(t * 0.9) % 48).padStart(3, "0")}.png`)} style={{ position: "absolute", left: 40, top: 1400, width: 330 }} />
+    <Img src={staticFile(`ep34/claude/WAVE_none/${String(Math.max(0, Math.floor(t * 0.9)) % 48).padStart(3, "0")}.png`)} style={{ position: "absolute", left: 40, top: 1400, width: 330 }} />
     <div style={{ position: "absolute", left: 30, right: 30, bottom: 40, textAlign: "center", fontFamily: sans, fontWeight: 700, fontSize: 18, color: "rgba(242,247,245,.55)" }}>Agentoon.ai animated interpretation of the Claude Code mascot · not an official Anthropic production</div>
   </AbsoluteFill>);
 };
