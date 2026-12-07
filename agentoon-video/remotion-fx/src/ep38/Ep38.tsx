@@ -17,10 +17,10 @@ const LINES = TL.lines as { id: string; scene: string; sf: number; ef: number }[
 const LN = (id: string) => LINES.find((l) => l.id === id)!;
 const pr = (t: number, a: number, b: number) => E((t - a) / (b - a));
 
-/* ================= camera =================  (t seconds, scale, centre x, centre y) – the centre maps to screen (540,1100) */
+/* ================= camera =================  (t seconds, scale, centre x, centre y) – the centre maps to screen (540,1330) */
 type Key = [number, number, number, number];
-const CAMB: Key[] = [[0, 1.55, 360, 1235], [1.7, 1.45, 380, 1230], [2.8, 1.3, 450, 1210], [4.3, 1.3, 450, 1210], [5.0, 3.0, 420, 1195], [6.6, 3.0, 440, 1185], [7.3, 1.5, 360, 1250], [9.6, 1.4, 400, 1245], [11.6, 1.9, 300, 1235], [12.5, 1.9, 300, 1235], [13.4, 1.3, 450, 1210],
-  [14.0, 1.45, 450, 1250], [20.0, 1.7, 450, 1235], [20.6, 1.45, 540, 1230], [21.0, 1.45, 560, 1215], [31.7, 1.8, 620, 1125], [33.7, 1.8, 620, 1120], [38.2, 1.2, 450, 1200], [44.5, 1.2, 450, 1200], [45.2, 1.9, 450, 1005], [49.4, 1.9, 450, 1005]];
+const CAMB: Key[] = [[0, 1.55, 360, 1235], [1.7, 1.45, 380, 1230], [2.8, 1.3, 450, 1210], [4.3, 1.3, 450, 1210], [5.0, 2.6, 420, 1195], [6.6, 2.6, 440, 1185], [7.3, 1.5, 360, 1250], [9.6, 1.4, 400, 1245], [11.6, 1.9, 300, 1235], [12.5, 1.9, 300, 1235], [13.4, 1.3, 450, 1210],
+  [14.0, 1.45, 450, 1250], [20.0, 1.7, 450, 1235], [20.6, 1.45, 540, 1230], [21.0, 1.45, 560, 1215], [31.7, 1.8, 620, 1125], [33.7, 1.8, 620, 1120], [38.2, 1.2, 450, 1200], [44.5, 1.2, 450, 1200], [45.2, 1.6, 450, 1040], [49.4, 1.6, 450, 1040]];
 const camAt = (t: number, keys: Key[]) => { let i = 0; while (i < keys.length - 1 && t >= keys[i + 1][0]) i++; const a = keys[i], b = keys[Math.min(i + 1, keys.length - 1)]; const k = b[0] === a[0] ? 1 : E((t - a[0]) / (b[0] - a[0])); return { s: lerp(a[1], b[1], k), cx: lerp(a[2], b[2], k), cy: lerp(a[3], b[3], k) }; };
 type PlateK = "B" | "T" | "A";
 const PLATES: { a: number; b: number; p: PlateK }[] = [{ a: 1.7, b: 2.8, p: "T" }, { a: 34.1, b: 38.2, p: "T" }, { a: 49.8, b: 99, p: "A" }];
@@ -68,7 +68,7 @@ const StoryCards: React.FC<{ a: number; b: number }> = ({ a, b }) => { const f =
 const FrameworkLabels: React.FC<{ plate: "T" | "A"; a: number[] }> = ({ plate, a }) => { const f = useCurrentFrame(); const E_ = (EX as any)[plate]; const tows: ("L" | "M" | "R")[] = ["L", "M", "R"]; const names = ["VISIBILITY", "VALUE", "TRUST"];
   return (<>{tows.map((t, i) => { const p = E_[t].top; const s = spring({ frame: f - a[i], fps: FPS, config: { damping: 11, stiffness: 170, mass: 0.7 } }); if (f < a[i]) return null; return (
     <div key={t} style={{ position: "absolute", left: p[0] - 200, width: 400, top: p[1] - 150 - 30 * (1 - s), textAlign: "center", zIndex: 75, opacity: clamp(s * 2), transform: `scale(${0.7 + 0.3 * s})` }}>
-      <div style={{ display: "inline-block", fontFamily: sans, fontWeight: 900, fontSize: 44, color: INK, background: Y, padding: "6px 22px", borderRadius: 16, border: `4px solid ${INK}`, boxShadow: "0 8px 0 rgba(0,0,0,.4)" }}>{names[i]}</div>
+      <div style={{ display: "inline-block", fontFamily: sans, fontWeight: 900, fontSize: plate === "T" ? 28 : 44, color: INK, background: Y, padding: "6px 18px", borderRadius: 16, border: `4px solid ${INK}`, boxShadow: "0 8px 0 rgba(0,0,0,.4)" }}>{names[i]}</div>
       <div style={{ width: 6, height: 40, background: W, margin: "6px auto 0", borderRadius: 3, boxShadow: "0 0 10px rgba(0,0,0,.6)" }} /></div>); })}</>); };
 
 /* ================= world ================= */
@@ -78,9 +78,9 @@ const World: React.FC = () => {
   const { arms } = applyTasks({ ...pose2(f, { lip: TL.lipA, speaking: SPEAK, gestures: IDLE, seed: 9 }), legL: 0, legR: 0 }, t);
   const gl = (["L", "M", "R"] as const).map((k) => { const top = k === "L" ? "views" : k === "M" ? "followers" : "buyers"; const d = (DONE as any)[k]; return { slug: top, k: t >= d && t < d + 1.1 ? Math.sin(((t - d) / 1.1) * Math.PI) : 0 }; }).find((g) => g.k > 0) ?? null;
   const T = pl === "T"; const A = pl === "A"; const dolly = T ? 1 + 0.06 * ((t - PLATES[t < 20 ? 0 : 1].a) / 4) : 1;
-  if (T) return (<div style={{ position: "absolute", inset: 0, transform: `scale(${dolly})`, transformOrigin: "50% 58%", filter: blur ? `blur(${blur}px)` : undefined }}><Img src={staticFile("ep38/T_towers.png")} style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }} /></div>);
+  if (T) return (<div style={{ position: "absolute", inset: 0, transform: `scale(${1.5 * dolly})`, transformOrigin: "50% 52%", filter: blur ? `blur(${blur}px)` : undefined }}><Img src={staticFile("ep38/T_towers.png")} style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }} />{t > 30 ? <FrameworkLabels plate="T" a={[sec(34.7), sec(36.9), sec(38.0)]} /> : null}</div>);
   if (A) { const k = 1 + 0.05 * ((t - 49.8) / 3.2); return (<div style={{ position: "absolute", inset: 0, transform: `scale(${k})`, transformOrigin: "50% 60%", filter: blur ? `blur(${blur}px)` : undefined }}><Img src={staticFile("ep38/A_towers.png")} style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }} /><RainWindow plate={RAINA} /><RobotSeat f={f} mode="A" /><Img src={staticFile("ep38/A_towers_fg.png")} style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }} /></div>); }
-  return (<div style={{ position: "absolute", inset: 0, opacity: fade, filter: blur ? `blur(${blur}px)` : undefined, transform: `translate(${540 - cam.cx * cam.s}px, ${1100 - cam.cy * cam.s}px) scale(${cam.s})`, transformOrigin: "0 0" }}>
+  return (<div style={{ position: "absolute", inset: 0, opacity: fade, filter: blur ? `blur(${blur}px)` : undefined, transform: `translate(${540 - cam.cx * cam.s}px, ${1330 - cam.cy * cam.s}px) scale(${cam.s})`, transformOrigin: "0 0" }}>
     <Img src={staticFile("ep38/B_clear.png")} style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920 }} />
     <RainWindow plate={RAINB} />
     <RobotSeat f={f} mode="B" />
@@ -103,12 +103,11 @@ export const Ep38: React.FC = () => {
       <Pop a={sec(17.9)} b={sec(21.4)} x={820} y={700}><Bulb s={110} /></Pop><Pop a={sec(20.2)} b={sec(21.4)} x={850} y={940}><Person s={130} /></Pop>
       <Badge n="03" text="BUILD TRUST" a={sec(24.9)} b={sec(34.0)} /><StoryCards a={sec(25.4)} b={sec(32.0)} />
       <Pop a={sec(32.1)} b={sec(34.0)} x={50} y={780}><Heart s={120} /></Pop><Pop a={sec(32.4)} b={sec(34.0)} x={850} y={860}><Person s={130} /></Pop>
-      {pl === "T" && t > 30 ? <FrameworkLabels plate="T" a={[sec(34.7), sec(36.9), sec(38.0)]} /> : null}
       {pl === "B" && t > 38.3 && t < 49.8 ? null : null}
       <Kin text="VISIBILITY • VALUE • TRUST" a={sec(41.6)} b={sec(44.4)} y={470} size={60} c={Y} />
       {t > 45.2 ? <div style={{ position: "absolute", left: 40, right: 40, top: 430, zIndex: 85, textAlign: "center", opacity: pr(f, sec(45.4), sec(46.0)) * (1 - pr(f, sec(49.4), sec(49.8))) }}>
         <div style={{ display: "inline-block", fontFamily: sans, fontWeight: 900, fontSize: 56, color: INK, background: Y, padding: "6px 26px", borderRadius: 16, border: `4px solid ${INK}` }}>CREATOR GROWTH ACADEMY</div></div> : null}
-      {t > 49.8 ? <div style={{ position: "absolute", left: 40, right: 40, top: 300, zIndex: 85, textAlign: "center", opacity: pr(f, sec(49.9), sec(50.5)) }}>
+      {t > 49.8 ? <div style={{ position: "absolute", left: 40, right: 40, top: 430, zIndex: 85, textAlign: "center", opacity: pr(f, sec(49.9), sec(50.5)) }}>
         <div style={{ display: "inline-block", fontFamily: sans, fontWeight: 900, fontSize: 60, color: INK, background: Y, padding: "6px 26px", borderRadius: 16, border: `4px solid ${INK}` }}>CREATOR GROWTH ACADEMY</div>
         <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 56, color: W, marginTop: 16, textShadow: "0 5px 0 rgba(0,0,0,.6)" }}>EPISODE 01</div>
         <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 64, color: GL, marginTop: 10, textShadow: "0 5px 0 rgba(0,0,0,.6)" }}>FOLLOW @AGENTOON.AI</div></div> : null}

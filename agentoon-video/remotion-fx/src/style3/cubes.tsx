@@ -59,7 +59,7 @@ export const handTasks = (t: number): { L: HandT | null; R: HandT | null; wGrip:
     const w = a.t0 === a.tg && a.origin === "carry" ? (t < a.tp ? 1 : t < a.t1 ? 1 - E((t - a.tp) / (a.t1 - a.tp)) : 0) : ramp(t, a.t0 - 0.05, a.tg, a.tp, a.t1);
     if (w <= 0.001 || w < wGrip) continue; const c = cubeState(a.slug, Math.max(t, a.tg));
     const o = c ?? { x: BIN.x, y: BIN.y }; const cw = SL[a.slug].w; wGrip = w; cx = o.x;
-    L = { x: o.x - cw / 2 - 8, y: o.y + 6, w, grip: true }; R = { x: o.x + cw / 2 + 8, y: o.y + 6, w, grip: true };
+    L = { x: o.x - cw / 2 - 30, y: o.y - 2, w, grip: true }; R = { x: o.x + cw / 2 + 30, y: o.y - 2, w, grip: true };
   }
   for (const p of POINTS) {
     const w = ramp(t, p.a - 0.2, p.a + 0.2, p.b - 0.2, p.b + 0.25); if (w <= 0.001) continue;
@@ -71,7 +71,7 @@ export const handTasks = (t: number): { L: HandT | null; R: HandT | null; wGrip:
 export const shoulder = (side: "L" | "R", slide: number) => ({ x: ROBOT.cx + slide - ROBOT.w / 2 + (side === "L" ? 61 : 139) * K_, y: ROBOT.top + 162 * K_ });
 export const ik = (side: "L" | "R", slide: number, tx: number, ty: number) => {
   const s = shoulder(side, slide); const vx = tx - s.x, vy = ty - s.y; const d = Math.hypot(vx, vy);
-  const ext = clamp(d / (52 * K_), 0.72, 1.7); const ang = (Math.atan2(-vx, vy) * 180) / Math.PI; return { ang, ext, s, tip: { x: s.x - Math.sin((ang * Math.PI) / 180) * 52 * ext * K_, y: s.y + Math.cos((ang * Math.PI) / 180) * 52 * ext * K_ } };
+  const ext = clamp(d / (52 * K_), 0.35, 1.7); const ang = (Math.atan2(-vx, vy) * 180) / Math.PI; return { ang, ext, s, tip: { x: s.x - Math.sin((ang * Math.PI) / 180) * 52 * ext * K_, y: s.y + Math.cos((ang * Math.PI) / 180) * 52 * ext * K_ } };
 };
 /** apply the grip/point tasks on top of a gesture pose: returns pose + robot slide + overlay arm geometry */
 export const applyTasks = (p: Pose2, t: number) => {
@@ -89,13 +89,15 @@ export const applyTasks = (p: Pose2, t: number) => {
 };
 
 const C = { line: "#0B0F1A", teal: "#19B5A5", hand: "#E9EDF2" };
-/** arm + hand redrawn above the desk surface while a hand is on the table (same geometry as Robot2) */
-export const ArmOverlay: React.FC<{ arms: { side: "L" | "R"; ang: number; ext: number; s: P; w: number }[] }> = ({ arms }) => (
-  <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, clipPath: `inset(1285px 0 ${1920 - CLIP_BOTTOM}px 0)`, overflow: "visible" }}>
+/** arm pills redrawn above the desk surface (cube drawn over them) and hands drawn on top of the cube, so the cube is clearly gripped between two hands */
+type ArmG = { side: "L" | "R"; ang: number; ext: number; s: P; w: number };
+const OV: React.CSSProperties = { position: "absolute", left: 0, top: 0, overflow: "visible" };
+export const ArmOverlay: React.FC<{ arms: ArmG[]; part: "arm" | "hand" }> = ({ arms, part }) => (
+  <svg width={1080} height={1920} style={{ ...OV, clipPath: `inset(1230px 0 ${1920 - CLIP_BOTTOM}px 0)` }}>
     {arms.map((a) => (
       <g key={a.side} transform={`translate(${a.s.x},${a.s.y}) rotate(${a.ang})`} opacity={clamp(a.w * 3)}>
-        <rect x={-9 * K_} y={-6 * K_} width={18 * K_} height={52 * a.ext * K_} rx={9 * K_} fill={C.teal} stroke={C.line} strokeWidth={4 * K_} strokeLinejoin="round" />
-        <circle cx={0} cy={52 * a.ext * K_} r={(11 + (a.ext > 1.1 ? 1.5 : 0)) * K_} fill={C.hand} stroke={C.line} strokeWidth={4 * K_} />
+        {part === "arm" ? <rect x={-9 * K_} y={-6 * K_} width={18 * K_} height={52 * a.ext * K_} rx={9 * K_} fill={C.teal} stroke={C.line} strokeWidth={4 * K_} strokeLinejoin="round" />
+          : <circle cx={0} cy={52 * a.ext * K_} r={(11 + (a.ext > 1.1 ? 1.5 : 0)) * K_} fill={C.hand} stroke={C.line} strokeWidth={4 * K_} />}
       </g>))}
   </svg>
 );
@@ -114,13 +116,14 @@ export const CubeShadow: React.FC<{ slug: string; st: NonNullable<ReturnType<typ
   if (!base) return null;
   return <div style={{ position: "absolute", left: c.x - s.w * 0.62, top: c.y + s.h * 0.5 - 12, width: s.w * 1.24, height: 24, borderRadius: "50%", background: "radial-gradient(ellipse at center, rgba(0,0,0,.62) 0%, rgba(0,0,0,.28) 55%, rgba(0,0,0,0) 75%)", opacity: 0.35 + 0.65 * k, transform: `scale(${0.8 + 0.2 * k})`, filter: "blur(1.5px)" }} />;
 };
-export const CubeLayer: React.FC<{ t: number; arms: Parameters<typeof ArmOverlay>[0]["arms"]; glow?: { slug: string; k: number } | null }> = ({ t, arms, glow }) => {
+export const CubeLayer: React.FC<{ t: number; arms: ArmG[]; glow?: { slug: string; k: number } | null }> = ({ t, arms, glow }) => {
   const slugs = Object.keys(SL);
   return (
     <div style={{ position: "absolute", inset: 0, clipPath: `inset(0 0 ${1920 - CLIP_BOTTOM}px 0)` }}>
       {slugs.map((s) => { const st = cubeState(s, t); return st ? <CubeShadow key={"sh" + s} slug={s} st={st} /> : null; })}
       {glow && glow.k > 0 ? (() => { const c = slotC(glow.slug); return <div style={{ position: "absolute", left: c.x - 150, top: c.y - 150, width: 300, height: 300, borderRadius: "50%", background: "radial-gradient(circle, rgba(60,255,140,.55) 0%, rgba(60,255,140,0) 68%)", opacity: glow.k }} />; })() : null}
+      <ArmOverlay arms={arms} part="arm" />
       {slugs.map((s) => { const st = cubeState(s, t); return st ? <CubeSprite key={s} slug={s} st={st} /> : null; })}
-      <ArmOverlay arms={arms} />
+      <ArmOverlay arms={arms} part="hand" />
     </div>);
 };

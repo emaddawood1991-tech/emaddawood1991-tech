@@ -1,0 +1,187 @@
+{
+ "total": 53.23,
+ "music": [
+  {
+   "t0": 0,
+   "t1": 4.3,
+   "mood": "hook"
+  },
+  {
+   "t0": 4.3,
+   "t1": 34.1,
+   "mood": "disc"
+  },
+  {
+   "t0": 34.1,
+   "t1": 53.233333333333334,
+   "mood": "result"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "cube_place",
+   "t": 0.85,
+   "gain": 0.62
+  },
+  {
+   "name": "paper",
+   "t": 1.68,
+   "gain": 0.1
+  },
+  {
+   "name": "cube_pick",
+   "t": 4.77,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 7.0,
+   "gain": 0.62
+  },
+  {
+   "name": "cube_pick",
+   "t": 9.62,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 11.7,
+   "gain": 0.62
+  },
+  {
+   "name": "stack",
+   "t": 11.735,
+   "gain": 0.45
+  },
+  {
+   "name": "confirm",
+   "t": 11.82,
+   "gain": 0.34
+  },
+  {
+   "name": "cube_pick",
+   "t": 14.37,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 15.75,
+   "gain": 0.62
+  },
+  {
+   "name": "cube_pick",
+   "t": 16.52,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 17.9,
+   "gain": 0.62
+  },
+  {
+   "name": "stack",
+   "t": 17.935,
+   "gain": 0.45
+  },
+  {
+   "name": "cube_pick",
+   "t": 18.62,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 20.1,
+   "gain": 0.62
+  },
+  {
+   "name": "stack",
+   "t": 20.135,
+   "gain": 0.45
+  },
+  {
+   "name": "confirm",
+   "t": 20.22,
+   "gain": 0.34
+  },
+  {
+   "name": "cube_pick",
+   "t": 20.82,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 22.0,
+   "gain": 0.62
+  },
+  {
+   "name": "cube_pick",
+   "t": 22.62,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 23.7,
+   "gain": 0.62
+  },
+  {
+   "name": "stack",
+   "t": 23.735,
+   "gain": 0.45
+  },
+  {
+   "name": "cube_pick",
+   "t": 24.37,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 25.7,
+   "gain": 0.62
+  },
+  {
+   "name": "stack",
+   "t": 25.735,
+   "gain": 0.45
+  },
+  {
+   "name": "cube_pick",
+   "t": 29.62,
+   "gain": 0.4
+  },
+  {
+   "name": "cube_place",
+   "t": 31.9,
+   "gain": 0.62
+  },
+  {
+   "name": "stack",
+   "t": 31.935,
+   "gain": 0.45
+  },
+  {
+   "name": "confirm",
+   "t": 32.02,
+   "gain": 0.34
+  },
+  {
+   "name": "sparkle",
+   "t": 32.2,
+   "gain": 0.1
+  },
+  {
+   "name": "paper",
+   "t": 34.05,
+   "gain": 0.1
+  },
+  {
+   "name": "paper",
+   "t": 38.15,
+   "gain": 0.08
+  },
+  {
+   "name": "paper",
+   "t": 49.75,
+   "gain": 0.1
+  }
+ ]
+}
