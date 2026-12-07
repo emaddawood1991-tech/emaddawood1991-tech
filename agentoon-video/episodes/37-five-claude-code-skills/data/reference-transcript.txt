@@ -1,0 +1,13 @@
+[  0.0-  4.9] Everyone tells you to install Claude skills, but if you are a complete beginner, you won't know which ones to install.
+[  4.9-  8.0] So here are five Claude skills that every beginner needs to install.
+[  8.0- 11.8] Number one is founder skill. It turns Claude into your own board of directors,
+[ 11.8- 14.6] trained on Alex Formozi, Peter Teal, and Steve Jobs.
+[ 14.6- 17.4] Pitch them your idea, and they'll tell you exactly what would kill it.
+[ 17.4- 22.8] Number two is napkin. It gives Claude a notebook of its own mistakes, so it stops making the same one twice.
+[ 22.8- 28.2] Number three is ponytail. It makes Claude think like a senior developer who only writes the code that's actually needed.
+[ 28.2- 34.2] Without the skill, Claude would write 335 lines of code for a simple date picker, but with the skill, just 10.
+[ 34.2- 40.5] Number four is Claude Mem. With every new chat, Claude forgets what it built yesterday, so this skill will take notes while you work.
+[ 40.5- 42.9] So tomorrow Claude picks up right where you left off.
+[ 42.9- 49.2] Number five is awesome design MD. It has the design rules of 84 famous websites, like Notion, Linear, and Vercel.
+[ 49.2- 54.0] Drop one in and Claude builds your site using the exact principles behind these million-dollar websites.
+[ 54.0- 56.1] Just comment skills and I'll send you all five.

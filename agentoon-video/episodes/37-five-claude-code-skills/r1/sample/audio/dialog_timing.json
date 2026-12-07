@@ -1,0 +1,268 @@
+{
+ "total": 13.512,
+ "lines": [
+  {
+   "id": "s1",
+   "who": "A",
+   "scene": "hook",
+   "show": "Stop installing every Claude Code skill you see. Start with these five, each solving a different problem.",
+   "start": 0.15,
+   "end": 6.516
+  },
+  {
+   "id": "s2",
+   "who": "A",
+   "scene": "founder",
+   "show": "Number one: Founder Skill. A board of advisors that tries to kill your idea, before you build it.",
+   "start": 6.816,
+   "end": 12.712
+  }
+ ],
+ "words": [
+  {
+   "w": "Stop",
+   "who": "A",
+   "line": "s1",
+   "s": 0.15,
+   "e": 0.461
+  },
+  {
+   "w": "installing",
+   "who": "A",
+   "line": "s1",
+   "s": 0.461,
+   "e": 1.082
+  },
+  {
+   "w": "every",
+   "who": "A",
+   "line": "s1",
+   "s": 1.082,
+   "e": 1.444
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "s1",
+   "s": 1.444,
+   "e": 1.858
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "s1",
+   "s": 1.858,
+   "e": 2.168
+  },
+  {
+   "w": "skill",
+   "who": "A",
+   "line": "s1",
+   "s": 2.168,
+   "e": 2.531
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "s1",
+   "s": 2.531,
+   "e": 2.79
+  },
+  {
+   "w": "see.",
+   "who": "A",
+   "line": "s1",
+   "s": 2.79,
+   "e": 3.1
+  },
+  {
+   "w": "Start",
+   "who": "A",
+   "line": "s1",
+   "s": 3.1,
+   "e": 3.462
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "s1",
+   "s": 3.462,
+   "e": 3.773
+  },
+  {
+   "w": "these",
+   "who": "A",
+   "line": "s1",
+   "s": 3.773,
+   "e": 4.135
+  },
+  {
+   "w": "five,",
+   "who": "A",
+   "line": "s1",
+   "s": 4.135,
+   "e": 4.498
+  },
+  {
+   "w": "each",
+   "who": "A",
+   "line": "s1",
+   "s": 4.498,
+   "e": 4.808
+  },
+  {
+   "w": "solving",
+   "who": "A",
+   "line": "s1",
+   "s": 4.808,
+   "e": 5.274
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "s1",
+   "s": 5.274,
+   "e": 5.429
+  },
+  {
+   "w": "different",
+   "who": "A",
+   "line": "s1",
+   "s": 5.429,
+   "e": 5.998
+  },
+  {
+   "w": "problem.",
+   "who": "A",
+   "line": "s1",
+   "s": 5.998,
+   "e": 6.516
+  },
+  {
+   "w": "Number",
+   "who": "A",
+   "line": "s2",
+   "s": 6.816,
+   "e": 7.223
+  },
+  {
+   "w": "one:",
+   "who": "A",
+   "line": "s2",
+   "s": 7.223,
+   "e": 7.528
+  },
+  {
+   "w": "Founder",
+   "who": "A",
+   "line": "s2",
+   "s": 7.528,
+   "e": 7.985
+  },
+  {
+   "w": "Skill.",
+   "who": "A",
+   "line": "s2",
+   "s": 7.985,
+   "e": 8.392
+  },
+  {
+   "w": "A",
+   "who": "A",
+   "line": "s2",
+   "s": 8.392,
+   "e": 8.544
+  },
+  {
+   "w": "board",
+   "who": "A",
+   "line": "s2",
+   "s": 8.544,
+   "e": 8.9
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "s2",
+   "s": 8.9,
+   "e": 9.103
+  },
+  {
+   "w": "advisors",
+   "who": "A",
+   "line": "s2",
+   "s": 9.103,
+   "e": 9.612
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "s2",
+   "s": 9.612,
+   "e": 9.916
+  },
+  {
+   "w": "tries",
+   "who": "A",
+   "line": "s2",
+   "s": 9.916,
+   "e": 10.272
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "s2",
+   "s": 10.272,
+   "e": 10.476
+  },
+  {
+   "w": "kill",
+   "who": "A",
+   "line": "s2",
+   "s": 10.476,
+   "e": 10.781
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s2",
+   "s": 10.781,
+   "e": 11.086
+  },
+  {
+   "w": "idea,",
+   "who": "A",
+   "line": "s2",
+   "s": 11.086,
+   "e": 11.441
+  },
+  {
+   "w": "before",
+   "who": "A",
+   "line": "s2",
+   "s": 11.441,
+   "e": 11.848
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "s2",
+   "s": 11.848,
+   "e": 12.102
+  },
+  {
+   "w": "build",
+   "who": "A",
+   "line": "s2",
+   "s": 12.102,
+   "e": 12.458
+  },
+  {
+   "w": "it.",
+   "who": "A",
+   "line": "s2",
+   "s": 12.458,
+   "e": 12.712
+  }
+ ]
+}

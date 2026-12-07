@@ -1,0 +1,4 @@
+{"voices":{"A":{"name":"Agentoon","voice":"am_adam","speed":0.88}},"gap":0.2,
+"lines":[
+{"id":"s1","who":"A","scene":"hook","speak":"Stop installing every Claude Code skill you see. Start with these five, each solving a different problem.","show":"Stop installing every Claude Code skill you see. Start with these five, each solving a different problem.","pad":0.1},
+{"id":"s2","who":"A","scene":"founder","speak":"Number one: Founder Skill. A board of advisors that tries to kill your idea, before you build it.","show":"Number one: Founder Skill. A board of advisors that tries to kill your idea, before you build it.","pad":0.1}]}
