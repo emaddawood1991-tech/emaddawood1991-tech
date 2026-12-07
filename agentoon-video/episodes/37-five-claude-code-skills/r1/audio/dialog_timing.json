@@ -1,0 +1,1622 @@
+{
+ "total": 85.693,
+ "lines": [
+  {
+   "id": "h1",
+   "who": "A",
+   "scene": "hook",
+   "show": "Stop installing every Claude Code skill you see. Start with these five, each solving a different problem.",
+   "start": 0.15,
+   "end": 6.325
+  },
+  {
+   "id": "f1",
+   "who": "A",
+   "scene": "founder",
+   "show": "One: Founder Skill. It runs three simulated advisors that challenge your offer, competition and product.",
+   "start": 6.645,
+   "end": 12.895
+  },
+  {
+   "id": "f2",
+   "who": "A",
+   "scene": "founder",
+   "show": "On our plumber quoting idea, two said fund if, one said pass. Average, three point seven out of ten. Their advice: narrow to one job. The limit: AI opinions, not real advisors.",
+   "start": 13.215,
+   "end": 24.845
+  },
+  {
+   "id": "n1",
+   "who": "A",
+   "scene": "napkin",
+   "show": "Two: Napkin. Claude can repeat mistakes you already corrected. Napkin keeps a lessons file in your repo.",
+   "start": 25.165,
+   "end": 31.524
+  },
+  {
+   "id": "n2",
+   "who": "A",
+   "scene": "napkin",
+   "show": "We corrected a float bug, and it logged the rule. But the next task still used floats. Helpful, not a guarantee.",
+   "start": 31.844,
+   "end": 38.371
+  },
+  {
+   "id": "p1",
+   "who": "A",
+   "scene": "ponytail",
+   "show": "Three: Ponytail. It pushes Claude toward the smallest code that works.",
+   "start": 38.691,
+   "end": 42.795
+  },
+  {
+   "id": "p2",
+   "who": "A",
+   "scene": "ponytail",
+   "show": "Same date picker, same eight checks, both passed. Fifty nine lines became forty nine. Our run, not the author's numbers.",
+   "start": 43.115,
+   "end": 50.393
+  },
+  {
+   "id": "m1",
+   "who": "A",
+   "scene": "mem",
+   "show": "Four: Claude-Mem. Every new session starts blank. This plugin records what Claude did, and brings back relevant context.",
+   "start": 50.713,
+   "end": 58.224
+  },
+  {
+   "id": "m2",
+   "who": "A",
+   "scene": "mem",
+   "show": "Not tested here. Keep secrets out, and check its privacy and sign-in choices first.",
+   "start": 58.544,
+   "end": 63.487
+  },
+  {
+   "id": "d1",
+   "who": "A",
+   "scene": "design",
+   "show": "Five: Awesome Design MD. A hundred thirty four design files from real sites, in a repo, not a plugin.",
+   "start": 63.807,
+   "end": 70.742
+  },
+  {
+   "id": "d2",
+   "who": "A",
+   "scene": "design",
+   "show": "Same prompt. Left, generic. Right, with a design file. Typography, colors and spacing follow its rules.",
+   "start": 71.062,
+   "end": 77.601
+  },
+  {
+   "id": "c1",
+   "who": "A",
+   "scene": "end",
+   "show": "Start with the problem you actually have. Save this, and follow Agentoon.ai for more Claude Code experiments.",
+   "start": 77.921,
+   "end": 84.873
+  }
+ ],
+ "words": [
+  {
+   "w": "Stop",
+   "who": "A",
+   "line": "h1",
+   "s": 0.15,
+   "e": 0.451
+  },
+  {
+   "w": "installing",
+   "who": "A",
+   "line": "h1",
+   "s": 0.451,
+   "e": 1.054
+  },
+  {
+   "w": "every",
+   "who": "A",
+   "line": "h1",
+   "s": 1.054,
+   "e": 1.405
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "h1",
+   "s": 1.405,
+   "e": 1.807
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "h1",
+   "s": 1.807,
+   "e": 2.108
+  },
+  {
+   "w": "skill",
+   "who": "A",
+   "line": "h1",
+   "s": 2.108,
+   "e": 2.459
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "h1",
+   "s": 2.459,
+   "e": 2.71
+  },
+  {
+   "w": "see.",
+   "who": "A",
+   "line": "h1",
+   "s": 2.71,
+   "e": 3.012
+  },
+  {
+   "w": "Start",
+   "who": "A",
+   "line": "h1",
+   "s": 3.012,
+   "e": 3.363
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "h1",
+   "s": 3.363,
+   "e": 3.664
+  },
+  {
+   "w": "these",
+   "who": "A",
+   "line": "h1",
+   "s": 3.664,
+   "e": 4.016
+  },
+  {
+   "w": "five,",
+   "who": "A",
+   "line": "h1",
+   "s": 4.016,
+   "e": 4.367
+  },
+  {
+   "w": "each",
+   "who": "A",
+   "line": "h1",
+   "s": 4.367,
+   "e": 4.668
+  },
+  {
+   "w": "solving",
+   "who": "A",
+   "line": "h1",
+   "s": 4.668,
+   "e": 5.12
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "h1",
+   "s": 5.12,
+   "e": 5.271
+  },
+  {
+   "w": "different",
+   "who": "A",
+   "line": "h1",
+   "s": 5.271,
+   "e": 5.823
+  },
+  {
+   "w": "problem.",
+   "who": "A",
+   "line": "h1",
+   "s": 5.823,
+   "e": 6.325
+  },
+  {
+   "w": "One:",
+   "who": "A",
+   "line": "f1",
+   "s": 6.645,
+   "e": 6.957
+  },
+  {
+   "w": "Founder",
+   "who": "A",
+   "line": "f1",
+   "s": 6.957,
+   "e": 7.426
+  },
+  {
+   "w": "Skill.",
+   "who": "A",
+   "line": "f1",
+   "s": 7.426,
+   "e": 7.843
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "f1",
+   "s": 7.843,
+   "e": 8.051
+  },
+  {
+   "w": "runs",
+   "who": "A",
+   "line": "f1",
+   "s": 8.051,
+   "e": 8.364
+  },
+  {
+   "w": "three",
+   "who": "A",
+   "line": "f1",
+   "s": 8.364,
+   "e": 8.728
+  },
+  {
+   "w": "simulated",
+   "who": "A",
+   "line": "f1",
+   "s": 8.728,
+   "e": 9.301
+  },
+  {
+   "w": "advisors",
+   "who": "A",
+   "line": "f1",
+   "s": 9.301,
+   "e": 9.822
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "f1",
+   "s": 9.822,
+   "e": 10.135
+  },
+  {
+   "w": "challenge",
+   "who": "A",
+   "line": "f1",
+   "s": 10.135,
+   "e": 10.707
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "f1",
+   "s": 10.707,
+   "e": 11.02
+  },
+  {
+   "w": "offer,",
+   "who": "A",
+   "line": "f1",
+   "s": 11.02,
+   "e": 11.437
+  },
+  {
+   "w": "competition",
+   "who": "A",
+   "line": "f1",
+   "s": 11.437,
+   "e": 12.114
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "f1",
+   "s": 12.114,
+   "e": 12.374
+  },
+  {
+   "w": "product.",
+   "who": "A",
+   "line": "f1",
+   "s": 12.374,
+   "e": 12.895
+  },
+  {
+   "w": "On",
+   "who": "A",
+   "line": "f2",
+   "s": 13.215,
+   "e": 13.438
+  },
+  {
+   "w": "our",
+   "who": "A",
+   "line": "f2",
+   "s": 13.438,
+   "e": 13.716
+  },
+  {
+   "w": "plumber",
+   "who": "A",
+   "line": "f2",
+   "s": 13.716,
+   "e": 14.217
+  },
+  {
+   "w": "quoting",
+   "who": "A",
+   "line": "f2",
+   "s": 14.217,
+   "e": 14.717
+  },
+  {
+   "w": "idea,",
+   "who": "A",
+   "line": "f2",
+   "s": 14.717,
+   "e": 15.107
+  },
+  {
+   "w": "two",
+   "who": "A",
+   "line": "f2",
+   "s": 15.107,
+   "e": 15.385
+  },
+  {
+   "w": "said",
+   "who": "A",
+   "line": "f2",
+   "s": 15.385,
+   "e": 15.719
+  },
+  {
+   "w": "fund",
+   "who": "A",
+   "line": "f2",
+   "s": 15.719,
+   "e": 16.053
+  },
+  {
+   "w": "if,",
+   "who": "A",
+   "line": "f2",
+   "s": 16.053,
+   "e": 16.331
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "f2",
+   "s": 16.331,
+   "e": 16.609
+  },
+  {
+   "w": "said",
+   "who": "A",
+   "line": "f2",
+   "s": 16.609,
+   "e": 16.943
+  },
+  {
+   "w": "pass.",
+   "who": "A",
+   "line": "f2",
+   "s": 16.943,
+   "e": 17.333
+  },
+  {
+   "w": "Average,",
+   "who": "A",
+   "line": "f2",
+   "s": 17.333,
+   "e": 17.889
+  },
+  {
+   "w": "three",
+   "who": "A",
+   "line": "f2",
+   "s": 17.889,
+   "e": 18.279
+  },
+  {
+   "w": "point",
+   "who": "A",
+   "line": "f2",
+   "s": 18.279,
+   "e": 18.668
+  },
+  {
+   "w": "seven",
+   "who": "A",
+   "line": "f2",
+   "s": 18.668,
+   "e": 19.058
+  },
+  {
+   "w": "out",
+   "who": "A",
+   "line": "f2",
+   "s": 19.058,
+   "e": 19.336
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "f2",
+   "s": 19.336,
+   "e": 19.559
+  },
+  {
+   "w": "ten.",
+   "who": "A",
+   "line": "f2",
+   "s": 19.559,
+   "e": 19.893
+  },
+  {
+   "w": "Their",
+   "who": "A",
+   "line": "f2",
+   "s": 19.893,
+   "e": 20.282
+  },
+  {
+   "w": "advice:",
+   "who": "A",
+   "line": "f2",
+   "s": 20.282,
+   "e": 20.783
+  },
+  {
+   "w": "narrow",
+   "who": "A",
+   "line": "f2",
+   "s": 20.783,
+   "e": 21.228
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "f2",
+   "s": 21.228,
+   "e": 21.451
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "f2",
+   "s": 21.451,
+   "e": 21.729
+  },
+  {
+   "w": "job.",
+   "who": "A",
+   "line": "f2",
+   "s": 21.729,
+   "e": 22.063
+  },
+  {
+   "w": "The",
+   "who": "A",
+   "line": "f2",
+   "s": 22.063,
+   "e": 22.341
+  },
+  {
+   "w": "limit:",
+   "who": "A",
+   "line": "f2",
+   "s": 22.341,
+   "e": 22.786
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "f2",
+   "s": 22.786,
+   "e": 23.009
+  },
+  {
+   "w": "opinions,",
+   "who": "A",
+   "line": "f2",
+   "s": 23.009,
+   "e": 23.621
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "f2",
+   "s": 23.621,
+   "e": 23.899
+  },
+  {
+   "w": "real",
+   "who": "A",
+   "line": "f2",
+   "s": 23.899,
+   "e": 24.233
+  },
+  {
+   "w": "advisors.",
+   "who": "A",
+   "line": "f2",
+   "s": 24.233,
+   "e": 24.845
+  },
+  {
+   "w": "Two:",
+   "who": "A",
+   "line": "n1",
+   "s": 25.165,
+   "e": 25.478
+  },
+  {
+   "w": "Napkin.",
+   "who": "A",
+   "line": "n1",
+   "s": 25.478,
+   "e": 25.947
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "n1",
+   "s": 25.947,
+   "e": 26.364
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "n1",
+   "s": 26.364,
+   "e": 26.624
+  },
+  {
+   "w": "repeat",
+   "who": "A",
+   "line": "n1",
+   "s": 26.624,
+   "e": 27.041
+  },
+  {
+   "w": "mistakes",
+   "who": "A",
+   "line": "n1",
+   "s": 27.041,
+   "e": 27.563
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "n1",
+   "s": 27.563,
+   "e": 27.823
+  },
+  {
+   "w": "already",
+   "who": "A",
+   "line": "n1",
+   "s": 27.823,
+   "e": 28.292
+  },
+  {
+   "w": "corrected.",
+   "who": "A",
+   "line": "n1",
+   "s": 28.292,
+   "e": 28.918
+  },
+  {
+   "w": "Napkin",
+   "who": "A",
+   "line": "n1",
+   "s": 28.918,
+   "e": 29.335
+  },
+  {
+   "w": "keeps",
+   "who": "A",
+   "line": "n1",
+   "s": 29.335,
+   "e": 29.7
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "n1",
+   "s": 29.7,
+   "e": 29.856
+  },
+  {
+   "w": "lessons",
+   "who": "A",
+   "line": "n1",
+   "s": 29.856,
+   "e": 30.325
+  },
+  {
+   "w": "file",
+   "who": "A",
+   "line": "n1",
+   "s": 30.325,
+   "e": 30.638
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "n1",
+   "s": 30.638,
+   "e": 30.846
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "n1",
+   "s": 30.846,
+   "e": 31.159
+  },
+  {
+   "w": "repo.",
+   "who": "A",
+   "line": "n1",
+   "s": 31.159,
+   "e": 31.524
+  },
+  {
+   "w": "We",
+   "who": "A",
+   "line": "n2",
+   "s": 31.844,
+   "e": 32.039
+  },
+  {
+   "w": "corrected",
+   "who": "A",
+   "line": "n2",
+   "s": 32.039,
+   "e": 32.575
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "n2",
+   "s": 32.575,
+   "e": 32.721
+  },
+  {
+   "w": "float",
+   "who": "A",
+   "line": "n2",
+   "s": 32.721,
+   "e": 33.062
+  },
+  {
+   "w": "bug,",
+   "who": "A",
+   "line": "n2",
+   "s": 33.062,
+   "e": 33.354
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "n2",
+   "s": 33.354,
+   "e": 33.598
+  },
+  {
+   "w": "it",
+   "who": "A",
+   "line": "n2",
+   "s": 33.598,
+   "e": 33.792
+  },
+  {
+   "w": "logged",
+   "who": "A",
+   "line": "n2",
+   "s": 33.792,
+   "e": 34.182
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "n2",
+   "s": 34.182,
+   "e": 34.426
+  },
+  {
+   "w": "rule.",
+   "who": "A",
+   "line": "n2",
+   "s": 34.426,
+   "e": 34.767
+  },
+  {
+   "w": "But",
+   "who": "A",
+   "line": "n2",
+   "s": 34.767,
+   "e": 35.01
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "n2",
+   "s": 35.01,
+   "e": 35.254
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "n2",
+   "s": 35.254,
+   "e": 35.546
+  },
+  {
+   "w": "task",
+   "who": "A",
+   "line": "n2",
+   "s": 35.546,
+   "e": 35.838
+  },
+  {
+   "w": "still",
+   "who": "A",
+   "line": "n2",
+   "s": 35.838,
+   "e": 36.179
+  },
+  {
+   "w": "used",
+   "who": "A",
+   "line": "n2",
+   "s": 36.179,
+   "e": 36.471
+  },
+  {
+   "w": "floats.",
+   "who": "A",
+   "line": "n2",
+   "s": 36.471,
+   "e": 36.91
+  },
+  {
+   "w": "Helpful,",
+   "who": "A",
+   "line": "n2",
+   "s": 36.91,
+   "e": 37.397
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "n2",
+   "s": 37.397,
+   "e": 37.64
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "n2",
+   "s": 37.64,
+   "e": 37.786
+  },
+  {
+   "w": "guarantee.",
+   "who": "A",
+   "line": "n2",
+   "s": 37.786,
+   "e": 38.371
+  },
+  {
+   "w": "Three:",
+   "who": "A",
+   "line": "p1",
+   "s": 38.691,
+   "e": 39.091
+  },
+  {
+   "w": "Ponytail.",
+   "who": "A",
+   "line": "p1",
+   "s": 39.091,
+   "e": 39.642
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "p1",
+   "s": 39.642,
+   "e": 39.842
+  },
+  {
+   "w": "pushes",
+   "who": "A",
+   "line": "p1",
+   "s": 39.842,
+   "e": 40.243
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "p1",
+   "s": 40.243,
+   "e": 40.643
+  },
+  {
+   "w": "toward",
+   "who": "A",
+   "line": "p1",
+   "s": 40.643,
+   "e": 41.043
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "p1",
+   "s": 41.043,
+   "e": 41.294
+  },
+  {
+   "w": "smallest",
+   "who": "A",
+   "line": "p1",
+   "s": 41.294,
+   "e": 41.794
+  },
+  {
+   "w": "code",
+   "who": "A",
+   "line": "p1",
+   "s": 41.794,
+   "e": 42.094
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "p1",
+   "s": 42.094,
+   "e": 42.395
+  },
+  {
+   "w": "works.",
+   "who": "A",
+   "line": "p1",
+   "s": 42.395,
+   "e": 42.795
+  },
+  {
+   "w": "Same",
+   "who": "A",
+   "line": "p2",
+   "s": 43.115,
+   "e": 43.425
+  },
+  {
+   "w": "date",
+   "who": "A",
+   "line": "p2",
+   "s": 43.425,
+   "e": 43.734
+  },
+  {
+   "w": "picker,",
+   "who": "A",
+   "line": "p2",
+   "s": 43.734,
+   "e": 44.199
+  },
+  {
+   "w": "same",
+   "who": "A",
+   "line": "p2",
+   "s": 44.199,
+   "e": 44.509
+  },
+  {
+   "w": "eight",
+   "who": "A",
+   "line": "p2",
+   "s": 44.509,
+   "e": 44.87
+  },
+  {
+   "w": "checks,",
+   "who": "A",
+   "line": "p2",
+   "s": 44.87,
+   "e": 45.335
+  },
+  {
+   "w": "both",
+   "who": "A",
+   "line": "p2",
+   "s": 45.335,
+   "e": 45.644
+  },
+  {
+   "w": "passed.",
+   "who": "A",
+   "line": "p2",
+   "s": 45.644,
+   "e": 46.109
+  },
+  {
+   "w": "Fifty",
+   "who": "A",
+   "line": "p2",
+   "s": 46.109,
+   "e": 46.47
+  },
+  {
+   "w": "nine",
+   "who": "A",
+   "line": "p2",
+   "s": 46.47,
+   "e": 46.78
+  },
+  {
+   "w": "lines",
+   "who": "A",
+   "line": "p2",
+   "s": 46.78,
+   "e": 47.141
+  },
+  {
+   "w": "became",
+   "who": "A",
+   "line": "p2",
+   "s": 47.141,
+   "e": 47.554
+  },
+  {
+   "w": "forty",
+   "who": "A",
+   "line": "p2",
+   "s": 47.554,
+   "e": 47.915
+  },
+  {
+   "w": "nine.",
+   "who": "A",
+   "line": "p2",
+   "s": 47.915,
+   "e": 48.277
+  },
+  {
+   "w": "Our",
+   "who": "A",
+   "line": "p2",
+   "s": 48.277,
+   "e": 48.535
+  },
+  {
+   "w": "run,",
+   "who": "A",
+   "line": "p2",
+   "s": 48.535,
+   "e": 48.844
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "p2",
+   "s": 48.844,
+   "e": 49.103
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "p2",
+   "s": 49.103,
+   "e": 49.361
+  },
+  {
+   "w": "author's",
+   "who": "A",
+   "line": "p2",
+   "s": 49.361,
+   "e": 49.877
+  },
+  {
+   "w": "numbers.",
+   "who": "A",
+   "line": "p2",
+   "s": 49.877,
+   "e": 50.393
+  },
+  {
+   "w": "Four:",
+   "who": "A",
+   "line": "m1",
+   "s": 50.713,
+   "e": 51.091
+  },
+  {
+   "w": "Claude-Mem.",
+   "who": "A",
+   "line": "m1",
+   "s": 51.091,
+   "e": 51.794
+  },
+  {
+   "w": "Every",
+   "who": "A",
+   "line": "m1",
+   "s": 51.794,
+   "e": 52.172
+  },
+  {
+   "w": "new",
+   "who": "A",
+   "line": "m1",
+   "s": 52.172,
+   "e": 52.442
+  },
+  {
+   "w": "session",
+   "who": "A",
+   "line": "m1",
+   "s": 52.442,
+   "e": 52.928
+  },
+  {
+   "w": "starts",
+   "who": "A",
+   "line": "m1",
+   "s": 52.928,
+   "e": 53.361
+  },
+  {
+   "w": "blank.",
+   "who": "A",
+   "line": "m1",
+   "s": 53.361,
+   "e": 53.793
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "m1",
+   "s": 53.793,
+   "e": 54.117
+  },
+  {
+   "w": "plugin",
+   "who": "A",
+   "line": "m1",
+   "s": 54.117,
+   "e": 54.55
+  },
+  {
+   "w": "records",
+   "who": "A",
+   "line": "m1",
+   "s": 54.55,
+   "e": 55.036
+  },
+  {
+   "w": "what",
+   "who": "A",
+   "line": "m1",
+   "s": 55.036,
+   "e": 55.36
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "m1",
+   "s": 55.36,
+   "e": 55.792
+  },
+  {
+   "w": "did,",
+   "who": "A",
+   "line": "m1",
+   "s": 55.792,
+   "e": 56.117
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "m1",
+   "s": 56.117,
+   "e": 56.387
+  },
+  {
+   "w": "brings",
+   "who": "A",
+   "line": "m1",
+   "s": 56.387,
+   "e": 56.819
+  },
+  {
+   "w": "back",
+   "who": "A",
+   "line": "m1",
+   "s": 56.819,
+   "e": 57.143
+  },
+  {
+   "w": "relevant",
+   "who": "A",
+   "line": "m1",
+   "s": 57.143,
+   "e": 57.684
+  },
+  {
+   "w": "context.",
+   "who": "A",
+   "line": "m1",
+   "s": 57.684,
+   "e": 58.224
+  },
+  {
+   "w": "Not",
+   "who": "A",
+   "line": "m2",
+   "s": 58.544,
+   "e": 58.796
+  },
+  {
+   "w": "tested",
+   "who": "A",
+   "line": "m2",
+   "s": 58.796,
+   "e": 59.2
+  },
+  {
+   "w": "here.",
+   "who": "A",
+   "line": "m2",
+   "s": 59.2,
+   "e": 59.553
+  },
+  {
+   "w": "Keep",
+   "who": "A",
+   "line": "m2",
+   "s": 59.553,
+   "e": 59.855
+  },
+  {
+   "w": "secrets",
+   "who": "A",
+   "line": "m2",
+   "s": 59.855,
+   "e": 60.309
+  },
+  {
+   "w": "out,",
+   "who": "A",
+   "line": "m2",
+   "s": 60.309,
+   "e": 60.612
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "m2",
+   "s": 60.612,
+   "e": 60.864
+  },
+  {
+   "w": "check",
+   "who": "A",
+   "line": "m2",
+   "s": 60.864,
+   "e": 61.217
+  },
+  {
+   "w": "its",
+   "who": "A",
+   "line": "m2",
+   "s": 61.217,
+   "e": 61.469
+  },
+  {
+   "w": "privacy",
+   "who": "A",
+   "line": "m2",
+   "s": 61.469,
+   "e": 61.923
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "m2",
+   "s": 61.923,
+   "e": 62.176
+  },
+  {
+   "w": "sign-in",
+   "who": "A",
+   "line": "m2",
+   "s": 62.176,
+   "e": 62.63
+  },
+  {
+   "w": "choices",
+   "who": "A",
+   "line": "m2",
+   "s": 62.63,
+   "e": 63.083
+  },
+  {
+   "w": "first.",
+   "who": "A",
+   "line": "m2",
+   "s": 63.083,
+   "e": 63.487
+  },
+  {
+   "w": "Five:",
+   "who": "A",
+   "line": "d1",
+   "s": 63.807,
+   "e": 64.208
+  },
+  {
+   "w": "Awesome",
+   "who": "A",
+   "line": "d1",
+   "s": 64.208,
+   "e": 64.724
+  },
+  {
+   "w": "Design",
+   "who": "A",
+   "line": "d1",
+   "s": 64.724,
+   "e": 65.183
+  },
+  {
+   "w": "MD.",
+   "who": "A",
+   "line": "d1",
+   "s": 65.183,
+   "e": 65.469
+  },
+  {
+   "w": "A",
+   "who": "A",
+   "line": "d1",
+   "s": 65.469,
+   "e": 65.641
+  },
+  {
+   "w": "hundred",
+   "who": "A",
+   "line": "d1",
+   "s": 65.641,
+   "e": 66.157
+  },
+  {
+   "w": "thirty",
+   "who": "A",
+   "line": "d1",
+   "s": 66.157,
+   "e": 66.615
+  },
+  {
+   "w": "four",
+   "who": "A",
+   "line": "d1",
+   "s": 66.615,
+   "e": 66.959
+  },
+  {
+   "w": "design",
+   "who": "A",
+   "line": "d1",
+   "s": 66.959,
+   "e": 67.418
+  },
+  {
+   "w": "files",
+   "who": "A",
+   "line": "d1",
+   "s": 67.418,
+   "e": 67.819
+  },
+  {
+   "w": "from",
+   "who": "A",
+   "line": "d1",
+   "s": 67.819,
+   "e": 68.163
+  },
+  {
+   "w": "real",
+   "who": "A",
+   "line": "d1",
+   "s": 68.163,
+   "e": 68.507
+  },
+  {
+   "w": "sites,",
+   "who": "A",
+   "line": "d1",
+   "s": 68.507,
+   "e": 68.965
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "d1",
+   "s": 68.965,
+   "e": 69.195
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "d1",
+   "s": 69.195,
+   "e": 69.366
+  },
+  {
+   "w": "repo,",
+   "who": "A",
+   "line": "d1",
+   "s": 69.366,
+   "e": 69.768
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "d1",
+   "s": 69.768,
+   "e": 70.054
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "d1",
+   "s": 70.054,
+   "e": 70.226
+  },
+  {
+   "w": "plugin.",
+   "who": "A",
+   "line": "d1",
+   "s": 70.226,
+   "e": 70.742
+  },
+  {
+   "w": "Same",
+   "who": "A",
+   "line": "d2",
+   "s": 71.062,
+   "e": 71.389
+  },
+  {
+   "w": "prompt.",
+   "who": "A",
+   "line": "d2",
+   "s": 71.389,
+   "e": 71.879
+  },
+  {
+   "w": "Left,",
+   "who": "A",
+   "line": "d2",
+   "s": 71.879,
+   "e": 72.261
+  },
+  {
+   "w": "generic.",
+   "who": "A",
+   "line": "d2",
+   "s": 72.261,
+   "e": 72.806
+  },
+  {
+   "w": "Right,",
+   "who": "A",
+   "line": "d2",
+   "s": 72.806,
+   "e": 73.242
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "d2",
+   "s": 73.242,
+   "e": 73.569
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "d2",
+   "s": 73.569,
+   "e": 73.732
+  },
+  {
+   "w": "design",
+   "who": "A",
+   "line": "d2",
+   "s": 73.732,
+   "e": 74.168
+  },
+  {
+   "w": "file.",
+   "who": "A",
+   "line": "d2",
+   "s": 74.168,
+   "e": 74.549
+  },
+  {
+   "w": "Typography,",
+   "who": "A",
+   "line": "d2",
+   "s": 74.549,
+   "e": 75.258
+  },
+  {
+   "w": "colors",
+   "who": "A",
+   "line": "d2",
+   "s": 75.258,
+   "e": 75.694
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "d2",
+   "s": 75.694,
+   "e": 75.966
+  },
+  {
+   "w": "spacing",
+   "who": "A",
+   "line": "d2",
+   "s": 75.966,
+   "e": 76.457
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "d2",
+   "s": 76.457,
+   "e": 76.893
+  },
+  {
+   "w": "its",
+   "who": "A",
+   "line": "d2",
+   "s": 76.893,
+   "e": 77.165
+  },
+  {
+   "w": "rules.",
+   "who": "A",
+   "line": "d2",
+   "s": 77.165,
+   "e": 77.601
+  },
+  {
+   "w": "Start",
+   "who": "A",
+   "line": "c1",
+   "s": 77.921,
+   "e": 78.304
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "c1",
+   "s": 78.304,
+   "e": 78.633
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "c1",
+   "s": 78.633,
+   "e": 78.906
+  },
+  {
+   "w": "problem",
+   "who": "A",
+   "line": "c1",
+   "s": 78.906,
+   "e": 79.399
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "c1",
+   "s": 79.399,
+   "e": 79.673
+  },
+  {
+   "w": "actually",
+   "who": "A",
+   "line": "c1",
+   "s": 79.673,
+   "e": 80.22
+  },
+  {
+   "w": "have.",
+   "who": "A",
+   "line": "c1",
+   "s": 80.22,
+   "e": 80.603
+  },
+  {
+   "w": "Save",
+   "who": "A",
+   "line": "c1",
+   "s": 80.603,
+   "e": 80.932
+  },
+  {
+   "w": "this,",
+   "who": "A",
+   "line": "c1",
+   "s": 80.932,
+   "e": 81.315
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "c1",
+   "s": 81.315,
+   "e": 81.589
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "c1",
+   "s": 81.589,
+   "e": 82.027
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "c1",
+   "s": 82.027,
+   "e": 82.738
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "c1",
+   "s": 82.738,
+   "e": 83.012
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "c1",
+   "s": 83.012,
+   "e": 83.34
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "c1",
+   "s": 83.34,
+   "e": 83.778
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "c1",
+   "s": 83.778,
+   "e": 84.107
+  },
+  {
+   "w": "experiments.",
+   "who": "A",
+   "line": "c1",
+   "s": 84.107,
+   "e": 84.873
+  }
+ ]
+}

@@ -18,6 +18,7 @@ import { Ep35, Ep35Cover, Ep35QC, EP35_FRAMES } from "./ep35/Ep35";
 import { Ep36Cover } from "./ep36/Ep36Cover";
 import { Ep36, EP36_FRAMES } from "./ep36/Ep36";
 import { Ep36R, EP36R_FRAMES } from "./ep36/Ep36r";
+import { Ep37, EP37_FRAMES } from "./ep37/Ep37";
 import { WinRun6, WIN6_FRAMES } from "./nine/WinRun6";
 import { Gta6Parents, GTA_FRAMES, Gta6RobotTest, ROBOT_TEST_FRAMES } from "./nine/Gta6Parents";
 import { FounderSkill, FSK_FRAMES } from "./nine/FounderSkill";
@@ -55,6 +56,7 @@ export const Root: React.FC = () => (
     <Composition id="Ep36Cover" component={Ep36Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Ep36" component={Ep36} durationInFrames={EP36_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep36R" component={Ep36R} durationInFrames={EP36R_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep37" component={Ep37} durationInFrames={EP37_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep35Cover" component={Ep35Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Ep35" component={Ep35} durationInFrames={EP35_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep35QC" component={Ep35QC} durationInFrames={EP35_FRAMES} fps={FPS} width={W} height={H} defaultProps={{ pk: "A" as const, s: 1.7, ox: 450, oy: 1250 }} />

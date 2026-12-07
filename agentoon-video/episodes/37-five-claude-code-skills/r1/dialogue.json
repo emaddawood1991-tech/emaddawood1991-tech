@@ -1,0 +1,108 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 0.93
+  }
+ },
+ "gap": 0.2,
+ "lines": [
+  {
+   "id": "h1",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Stop installing every Claude Code skill you see. Start with these five, each solving a different problem.",
+   "show": "Stop installing every Claude Code skill you see. Start with these five, each solving a different problem.",
+   "pad": 0.12
+  },
+  {
+   "id": "f1",
+   "who": "A",
+   "scene": "founder",
+   "speak": "One: Founder Skill. It runs three simulated advisors that challenge your offer, competition and product.",
+   "show": "One: Founder Skill. It runs three simulated advisors that challenge your offer, competition and product.",
+   "pad": 0.12
+  },
+  {
+   "id": "f2",
+   "who": "A",
+   "scene": "founder",
+   "speak": "On our plumber quoting idea, two said fund if, one said pass. Average, three point seven out of ten. Their advice: narrow to one job. The limit: AI opinions, not real advisors.",
+   "show": "On our plumber quoting idea, two said fund if, one said pass. Average, three point seven out of ten. Their advice: narrow to one job. The limit: AI opinions, not real advisors.",
+   "pad": 0.12
+  },
+  {
+   "id": "n1",
+   "who": "A",
+   "scene": "napkin",
+   "speak": "Two: Napkin. Claude can repeat mistakes you already corrected. Napkin keeps a lessons file in your repo.",
+   "show": "Two: Napkin. Claude can repeat mistakes you already corrected. Napkin keeps a lessons file in your repo.",
+   "pad": 0.12
+  },
+  {
+   "id": "n2",
+   "who": "A",
+   "scene": "napkin",
+   "speak": "We corrected a float bug, and it logged the rule. But the next task still used floats. Helpful, not a guarantee.",
+   "show": "We corrected a float bug, and it logged the rule. But the next task still used floats. Helpful, not a guarantee.",
+   "pad": 0.12
+  },
+  {
+   "id": "p1",
+   "who": "A",
+   "scene": "ponytail",
+   "speak": "Three: Ponytail. It pushes Claude toward the smallest code that works.",
+   "show": "Three: Ponytail. It pushes Claude toward the smallest code that works.",
+   "pad": 0.12
+  },
+  {
+   "id": "p2",
+   "who": "A",
+   "scene": "ponytail",
+   "speak": "Same date picker, same eight checks, both passed. Fifty nine lines became forty nine. Our run, not the author's numbers.",
+   "show": "Same date picker, same eight checks, both passed. Fifty nine lines became forty nine. Our run, not the author's numbers.",
+   "pad": 0.12
+  },
+  {
+   "id": "m1",
+   "who": "A",
+   "scene": "mem",
+   "speak": "Four: Claude Mem. Every new session starts blank. This plugin records what Claude did, and brings back relevant context.",
+   "show": "Four: Claude-Mem. Every new session starts blank. This plugin records what Claude did, and brings back relevant context.",
+   "pad": 0.12
+  },
+  {
+   "id": "m2",
+   "who": "A",
+   "scene": "mem",
+   "speak": "Not tested here. Keep secrets out, and check its privacy and sign-in choices first.",
+   "show": "Not tested here. Keep secrets out, and check its privacy and sign-in choices first.",
+   "pad": 0.12
+  },
+  {
+   "id": "d1",
+   "who": "A",
+   "scene": "design",
+   "speak": "Five: Awesome Design M D. A hundred thirty four design files from real sites, in a repo, not a plugin.",
+   "show": "Five: Awesome Design MD. A hundred thirty four design files from real sites, in a repo, not a plugin.",
+   "pad": 0.12
+  },
+  {
+   "id": "d2",
+   "who": "A",
+   "scene": "design",
+   "speak": "Same prompt. Left, generic. Right, with a design file. Typography, colors and spacing follow its rules.",
+   "show": "Same prompt. Left, generic. Right, with a design file. Typography, colors and spacing follow its rules.",
+   "pad": 0.12
+  },
+  {
+   "id": "c1",
+   "who": "A",
+   "scene": "end",
+   "speak": "Start with the problem you actually have. Save this, and follow Agentoon dot A I for more Claude Code experiments.",
+   "show": "Start with the problem you actually have. Save this, and follow Agentoon.ai for more Claude Code experiments.",
+   "pad": 0.12
+  }
+ ]
+}

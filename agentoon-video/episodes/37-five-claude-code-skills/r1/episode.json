@@ -1,0 +1,558 @@
+{
+ "total": 86.9,
+ "music": [
+  {
+   "t0": 0,
+   "t1": 6.5,
+   "mood": "hook"
+  },
+  {
+   "t0": 6.5,
+   "t1": 38,
+   "mood": "disc"
+  },
+  {
+   "t0": 38,
+   "t1": 77.9,
+   "mood": "demo"
+  },
+  {
+   "t0": 77.9,
+   "t1": 86.9,
+   "mood": "result"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "pop",
+   "t": 0.3,
+   "gain": 0.12
+  },
+  {
+   "name": "pop",
+   "t": 0.55,
+   "gain": 0.12
+  },
+  {
+   "name": "pop",
+   "t": 0.8,
+   "gain": 0.12
+  },
+  {
+   "name": "pop",
+   "t": 1.05,
+   "gain": 0.12
+  },
+  {
+   "name": "pop",
+   "t": 1.3,
+   "gain": 0.12
+  },
+  {
+   "name": "whoosh",
+   "t": 2.0,
+   "gain": 0.1
+  },
+  {
+   "name": "power",
+   "t": 3.33,
+   "gain": 0.3
+  },
+  {
+   "name": "sparkle",
+   "t": 3.47,
+   "gain": 0.12
+  },
+  {
+   "name": "chime",
+   "t": 5.0,
+   "gain": 0.2
+  },
+  {
+   "name": "power",
+   "t": 6.58,
+   "gain": 0.28
+  },
+  {
+   "name": "sparkle",
+   "t": 6.83,
+   "gain": 0.1
+  },
+  {
+   "name": "type",
+   "t": 6.9,
+   "gain": 0.12,
+   "dur": 2.3,
+   "cps": 12
+  },
+  {
+   "name": "ding",
+   "t": 7.03,
+   "gain": 0.14
+  },
+  {
+   "name": "click",
+   "t": 9.67,
+   "gain": 0.25
+  },
+  {
+   "name": "pop",
+   "t": 10.67,
+   "gain": 0.2
+  },
+  {
+   "name": "type",
+   "t": 13.3,
+   "gain": 0.12,
+   "dur": 2.0,
+   "cps": 14
+  },
+  {
+   "name": "pop",
+   "t": 15.3,
+   "gain": 0.25
+  },
+  {
+   "name": "pop",
+   "t": 15.6,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 16.93,
+   "gain": 0.25
+  },
+  {
+   "name": "tick",
+   "t": 17.33,
+   "gain": 0.14
+  },
+  {
+   "name": "tick",
+   "t": 17.58,
+   "gain": 0.14
+  },
+  {
+   "name": "tick",
+   "t": 17.83,
+   "gain": 0.14
+  },
+  {
+   "name": "ding",
+   "t": 18.23,
+   "gain": 0.18
+  },
+  {
+   "name": "chime",
+   "t": 20.27,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 22.33,
+   "gain": 0.25
+  },
+  {
+   "name": "power",
+   "t": 25.18,
+   "gain": 0.28
+  },
+  {
+   "name": "type",
+   "t": 25.4,
+   "gain": 0.1,
+   "dur": 1.6,
+   "cps": 10
+  },
+  {
+   "name": "sparkle",
+   "t": 25.43,
+   "gain": 0.1
+  },
+  {
+   "name": "ding",
+   "t": 25.63,
+   "gain": 0.14
+  },
+  {
+   "name": "click",
+   "t": 25.93,
+   "gain": 0.25
+  },
+  {
+   "name": "click",
+   "t": 26.93,
+   "gain": 0.25
+  },
+  {
+   "name": "paper",
+   "t": 28.27,
+   "gain": 0.2
+  },
+  {
+   "name": "type",
+   "t": 29.2,
+   "gain": 0.1,
+   "dur": 2.2,
+   "cps": 18
+  },
+  {
+   "name": "click",
+   "t": 32.03,
+   "gain": 0.25
+  },
+  {
+   "name": "paper",
+   "t": 33.8,
+   "gain": 0.2
+  },
+  {
+   "name": "type",
+   "t": 33.85,
+   "gain": 0.1,
+   "dur": 1.6,
+   "cps": 20
+  },
+  {
+   "name": "pop",
+   "t": 35.83,
+   "gain": 0.3
+  },
+  {
+   "name": "tick",
+   "t": 37.8,
+   "gain": 0.15
+  },
+  {
+   "name": "power",
+   "t": 38.78,
+   "gain": 0.28
+  },
+  {
+   "name": "type",
+   "t": 39.0,
+   "gain": 0.12,
+   "dur": 2.0,
+   "cps": 12
+  },
+  {
+   "name": "sparkle",
+   "t": 39.03,
+   "gain": 0.1
+  },
+  {
+   "name": "ding",
+   "t": 39.23,
+   "gain": 0.14
+  },
+  {
+   "name": "pop",
+   "t": 39.67,
+   "gain": 0.15
+  },
+  {
+   "name": "click",
+   "t": 41.2,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 43.1,
+   "gain": 0.25
+  },
+  {
+   "name": "pop",
+   "t": 44.9,
+   "gain": 0.2
+  },
+  {
+   "name": "chime",
+   "t": 45.3,
+   "gain": 0.2
+  },
+  {
+   "name": "tick",
+   "t": 46.1,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 46.25,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 46.4,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 46.55,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 46.7,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 46.85,
+   "gain": 0.12
+  },
+  {
+   "name": "ding",
+   "t": 47.3,
+   "gain": 0.18
+  },
+  {
+   "name": "click",
+   "t": 48.27,
+   "gain": 0.2
+  },
+  {
+   "name": "power",
+   "t": 50.78,
+   "gain": 0.28
+  },
+  {
+   "name": "pop",
+   "t": 51.0,
+   "gain": 0.15
+  },
+  {
+   "name": "sparkle",
+   "t": 51.03,
+   "gain": 0.1
+  },
+  {
+   "name": "ding",
+   "t": 51.23,
+   "gain": 0.14
+  },
+  {
+   "name": "pop",
+   "t": 51.27,
+   "gain": 0.15
+  },
+  {
+   "name": "pop",
+   "t": 51.53,
+   "gain": 0.15
+  },
+  {
+   "name": "whoosh",
+   "t": 51.8,
+   "gain": 0.06
+  },
+  {
+   "name": "tick",
+   "t": 51.9,
+   "gain": 0.15
+  },
+  {
+   "name": "type",
+   "t": 54.23,
+   "gain": 0.1,
+   "dur": 1.0,
+   "cps": 18
+  },
+  {
+   "name": "whoosh",
+   "t": 54.53,
+   "gain": 0.06
+  },
+  {
+   "name": "tick",
+   "t": 54.63,
+   "gain": 0.15
+  },
+  {
+   "name": "whoosh",
+   "t": 56.4,
+   "gain": 0.06
+  },
+  {
+   "name": "tick",
+   "t": 56.5,
+   "gain": 0.15
+  },
+  {
+   "name": "click",
+   "t": 58.53,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 59.57,
+   "gain": 0.22
+  },
+  {
+   "name": "click",
+   "t": 60.87,
+   "gain": 0.22
+  },
+  {
+   "name": "power",
+   "t": 63.85,
+   "gain": 0.28
+  },
+  {
+   "name": "tick",
+   "t": 64.07,
+   "gain": 0.08
+  },
+  {
+   "name": "sparkle",
+   "t": 64.1,
+   "gain": 0.1
+  },
+  {
+   "name": "tick",
+   "t": 64.2,
+   "gain": 0.08
+  },
+  {
+   "name": "ding",
+   "t": 64.3,
+   "gain": 0.14
+  },
+  {
+   "name": "tick",
+   "t": 64.33,
+   "gain": 0.08
+  },
+  {
+   "name": "tick",
+   "t": 64.47,
+   "gain": 0.08
+  },
+  {
+   "name": "tick",
+   "t": 64.6,
+   "gain": 0.08
+  },
+  {
+   "name": "tick",
+   "t": 64.73,
+   "gain": 0.08
+  },
+  {
+   "name": "tick",
+   "t": 64.87,
+   "gain": 0.08
+  },
+  {
+   "name": "tick",
+   "t": 65.0,
+   "gain": 0.08
+  },
+  {
+   "name": "tick",
+   "t": 65.63,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 65.75,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 65.87,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 65.99,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 66.11,
+   "gain": 0.12
+  },
+  {
+   "name": "tick",
+   "t": 66.23,
+   "gain": 0.12
+  },
+  {
+   "name": "ding",
+   "t": 66.53,
+   "gain": 0.18
+  },
+  {
+   "name": "click",
+   "t": 69.37,
+   "gain": 0.2
+  },
+  {
+   "name": "type",
+   "t": 71.87,
+   "gain": 0.1,
+   "dur": 2.0,
+   "cps": 22
+  },
+  {
+   "name": "whoosh",
+   "t": 72.8,
+   "gain": 0.06
+  },
+  {
+   "name": "chime",
+   "t": 74.53,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 78.13,
+   "gain": 0.16
+  },
+  {
+   "name": "pop",
+   "t": 78.4,
+   "gain": 0.16
+  },
+  {
+   "name": "pop",
+   "t": 78.67,
+   "gain": 0.16
+  },
+  {
+   "name": "pop",
+   "t": 78.93,
+   "gain": 0.16
+  },
+  {
+   "name": "pop",
+   "t": 79.2,
+   "gain": 0.16
+  },
+  {
+   "name": "power",
+   "t": 79.67,
+   "gain": 0.2
+  },
+  {
+   "name": "sparkle",
+   "t": 79.87,
+   "gain": 0.12
+  },
+  {
+   "name": "chime",
+   "t": 81.87,
+   "gain": 0.2
+  },
+  {
+   "name": "power",
+   "t": 85.07,
+   "gain": 0.25
+  },
+  {
+   "name": "sparkle",
+   "t": 85.27,
+   "gain": 0.14
+  }
+ ]
+}
