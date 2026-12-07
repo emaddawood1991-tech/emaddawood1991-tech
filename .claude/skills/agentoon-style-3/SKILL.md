@@ -16,7 +16,9 @@ Style 1 (Blender office + robot + orange Claude) and Style 2 (tech-tutorial univ
 | Office plates (approved office, desk cleared: laptop/cup/books removed, nothing else changed; camera B, wide A, 3/4 overhead T) + cube sprites + slot pixel table | `assets/style3/blender/build_style3_assets.py` (executes the approved `assets/office/blender/build_office_screens_lampfix.py`, lamp already corrected), `make_labels.py` (cube label textures), outputs in `assets/style3/plates/` |
 | Cube library: sprites, deterministic carry paths (bin → arc → exact slot), contact shadows, glow | `remotion-fx/src/style3/cubes.tsx` (`cubeState`, `CubeLayer`, `CubeSprite`, `CubeShadow`) |
 | Robot object interaction: two-hand grip IK (`applyTasks`, `ik`), pointing tasks, body slide, arm/hand overlay above the desk (`ArmOverlay`), eyes/head follow the cube | same file |
-| Episode composition (camera keys, plates, rain, captions, badges, icons, labels) | `remotion-fx/src/ep38/Ep38.tsx` (Episode 01) |
+| Episode composition (camera keys, plates, rain, captions, badges, icons, labels) | `remotion-fx/src/ep38/Ep38.tsx` (Episode 01 v1, approved, frozen) · `src/ep38r/Ep38R.tsx` (rev 2: articulated hands + new voice) |
+| **Articulated arms/hands (rev 2, mandatory)** | `remotion-fx/src/style3/arms.tsx` (shoulder, two-bone IK elbow, wrist rotation, 3-finger mechanical hand, pinch grip) |
+| **Teacher planner (rev 2, mandatory)**: cube sequence, word-anchored gestures, re-timing `RM()` | `remotion-fx/src/style3/teacher.tsx`; data `scripts/make_ep38r_data.py`; audio `scripts/make_ep38r_audio.py` |
 | Schedule shared by animation and SFX | `remotion-fx/scripts/make_ep38_data.py` (timeline, lip envelope, cube actions, sprite crop) → `public/data/ep38-timeline.json`; `make_ep38_audio.py` → `episode.json` |
 | SFX + ambience (cube pickup, matte contact, stack click, confirmation, office room tone) | `kit/py/style3_audio.py` (wraps `kit/py/build_audio.py`) |
 
@@ -35,8 +37,10 @@ front medium (s 1.2-1.45) · hands close-up (s 1.9, on the active tower) · macr
 
 ## Physical rules (QC blocks FINAL on any miss)
 Cubes are solid: gripped between two hands (never floating), placed exactly on the slot, stacked on the cube below, contact shadow, no cube below the desk edge except in the bin (clipped at y 1445), hands never pass through cubes (hands overlay is drawn on top), tower positions never change between shots.
-## Honest limits of the approved rig
-Robot2 is a 2D character: mitten hands (no finger articulation or wrist rotation), arms are single pills that stretch up to ext 1.7, only the upper body is visible when seated behind the desk. Do not claim fingers, wrists or full-body shots from the seat; use a standing shot (plate C) if legs are required.
+## Honest limits (rev 2 rig)
+Robot2's body is a 2D character (only the upper body is visible when seated). Arms/hands are the articulated overlay rig (arms.tsx): real shoulder/elbow/wrist/finger joints, reach clamped to bone length. It is a 2D equivalent of a Blender IK rig (no Blender robot asset exists); fingers curl in-plane, so a grip is shown as palm plate + finger pads on the cube edge. Single-hand placement is used for the outer towers (the far arm cannot reach); both hands pinch the centre tower.
+## Voice (mandatory once approved)
+ElevenLabs premade Adam (`pNInz6obpgDQGcFmaJgB`): 10 s sample first, approval, then the full narration as ONE generation (word timestamps come with the result), `make_ep38r_data.py --words words.json --audio narration.wav`, `make_ep38r_audio.py`. Requires `elevenlabsusercontent.com` reachable or an uploaded mp3.
 
 ## Episode procedure
 1. `/agentoon-director` plan (audience, hooks, cube labels, towers). 2. Edit `CUBES` in `make_labels.py` and `SLOTS` in `build_style3_assets.py`, run both with `/tmp/bpyenv/bin/python` (full run ≈ 15 min CPU; `--quick` for a check; `--extra` renders the wide towers plate + overhead/wide label anchors). 3. Narration via `kit/py/build_dialog.py` (am_adam, 155-170 wpm, 10 s sample first). 4. `make_ep*_data.py`, then compose. 5. `make_ep*_audio.py` + `style3_audio.py`. 6. Render, validate (`validate-render.sh`, `motion-profile.sh`), watch, `/agentoon-qc`.

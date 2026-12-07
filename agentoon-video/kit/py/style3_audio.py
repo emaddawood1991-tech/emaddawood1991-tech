@@ -15,6 +15,9 @@ def sfx(name, sr, seed=1):
         n = int(0.22 * sr); t = np.arange(n) / sr; th = 0.75 * np.sin(2 * np.pi * (150 - 70 * t / 0.22) * t) * np.exp(-t * 26)
         kn = 0.45 * np.sin(2 * np.pi * 980 * t) * np.exp(-t * 85) + 0.25 * np.sin(2 * np.pi * 1730 * t) * np.exp(-t * 130)
         nz = rs.randn(n).astype(np.float32) * np.exp(-t * 260) * 0.25; return th + kn + nz
+    if name == "servo":          # very quiet mechanical hand actuator: short band-limited whirr with a tiny detent tick (rev 2)
+        n = int(0.14 * sr); t = np.arange(n) / sr; f = 760 + 520 * t / 0.14; ph = 2 * np.pi * np.cumsum(f) / sr
+        return 0.22 * np.sin(ph) * np.sin(np.pi * t / 0.14) ** 2 + 0.10 * np.sin(2 * ph) * np.sin(np.pi * t / 0.14) ** 2 + 0.12 * np.sin(2 * np.pi * 2400 * t) * np.exp(-t * 120)
     if name == "stack":          # second, lighter click as the cube settles on the one below
         n = int(0.09 * sr); t = np.arange(n) / sr; return 0.35 * np.sin(2 * np.pi * 2100 * t) * np.exp(-t * 150) + 0.2 * np.sin(2 * np.pi * 1300 * t) * np.exp(-t * 110)
     if name == "confirm":        # light two-note confirmation

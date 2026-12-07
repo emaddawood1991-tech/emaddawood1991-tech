@@ -71,3 +71,6 @@ ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Applied automatically 
 
 ## Style 3 · Creator Growth Academy (added 2026-12-07)
 `/agentoon-style-3` (`.claude/skills/agentoon-style-3/`). Real code: `assets/style3/blender/{make_labels,build_style3_assets}.py` (Blender 5.3 Cycles: approved office with desk cleared, 9 label-textured cubes, camera-B slots, 3/4 overhead shot), `remotion-fx/src/style3/cubes.tsx` (cube paths, shadows, two-hand grip IK for Robot2), `remotion-fx/src/ep38/Ep38.tsx` (Episode 01), `kit/py/style3_audio.py` (cube SFX + room/rain bed). Registered limits: 2D rig (no fingers/wrists), seated upper body only, only one of the five named reference videos was supplied.
+
+## Style 3 rev 2 (2026-12-07): articulated hands + Adam voice (in progress, preview)
+- `remotion-fx/src/style3/arms.tsx` (articulated arm/hand rig), `src/style3/teacher.tsx` (cube sequence, word-anchored gestures, `RM()` re-timing), `src/ep38r/Ep38R.tsx` (composition `Ep38R`), `scripts/make_ep38r_data.py`, `scripts/make_ep38r_audio.py`. Approved v1 (`Ep38`, `episodes/38-style3-views-to-buyers`) untouched. Voice: ElevenLabs Adam `pNInz6obpgDQGcFmaJgB` (sample pending approval).
