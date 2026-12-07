@@ -58,3 +58,14 @@ Style 1 = the cinematic Blender office with the robot + approved orange Claude m
 - Reuse the approved office (`agentoon-video/assets/office`), robot (2D RigRig2), Claude mascot proportions (four short legs, no humanoid limbs), voices (am_adam robot, am_michael Claude), camera presets; keep episode numbering (Ep05 = repo episode 31).
 - **Screens must be ON.** Use the screens-upgrade plates (`assets/office/plates_screens`, built by `assets/office/blender/build_office_screens.py`; monitor + laptop turned toward the camera with real screen planes, exact quads in `screen_quads.json`). Put animated content on them with the reusable `ScreenSurface` homography + content components in `remotion-fx/src/ep31/screens.tsx`; sync content to the dialogue; the monitor expands into a full-screen insert and returns to the office.
 - Natural hand gestures, legs visible in at least one wide shot (plate C), Claude accessories matched to the beat, professionally synced quiet SFX (kit SFX: click, paper, power, chime, type, tick, step, pop), financial/educational content labelled historical / current / hypothetical, with source dates for every figure.
+
+## Audience growth, storytelling & retention system (permanent; added 2026-12-07; applies to Style 1 and Style 2)
+ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Extends, never replaces, the rules above.
+- **Before production** write in `data/PLAN.md`: who needs this, their problem, why they stop scrolling, what they learn, why they follow Agentoon.ai.
+- **Hook:** real problem, surprising discovery or genuine result in 0-3 s; no generic intro or logo animation first. Write 3 candidate hooks in the plan, pick the strongest, say why. No misleading clickbait: the hook must be paid off.
+- **Story, not a feature list:** real problem → experiment/challenge → discovery → practical solution → verified result. Share real wins AND losses/limits. Never invent personal experiences, failures, achievements or analytics.
+- **Visual teaching:** every animation explains something (building blocks, before/after, metaphors, diagrams, progressive transformation, animated numbers, character reactions, real software). Only effects that exist as code, were rendered and inspected count.
+- **Retention:** a meaningful visual or information change every 3-5 s; natural narration, no dead air; shortest duration that fully teaches the subject.
+- **Authority:** what the tool does, how it works, what result to expect, genuine sources/commands/measurements, limitations. Conversational, not generic AI narration; a specific reason to follow ("we test it so you don't have to").
+- **Analytics:** only when the user provides them: opening retention, average watch time, completion, drop-off, replays, saves, shares, comments, new followers; feed findings into the next hook, pacing, story and visuals.
+- Preserve both styles' brand identity, characters, voices, authentic demos and synchronized SFX.
