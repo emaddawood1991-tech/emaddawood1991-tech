@@ -69,3 +69,10 @@ ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Extends, never replace
 - **Authority:** what the tool does, how it works, what result to expect, genuine sources/commands/measurements, limitations. Conversational, not generic AI narration; a specific reason to follow ("we test it so you don't have to").
 - **Analytics:** only when the user provides them: opening retention, average watch time, completion, drop-off, replays, saves, shares, comments, new followers; feed findings into the next hook, pacing, story and visuals.
 - Preserve both styles' brand identity, characters, voices, authentic demos and synchronized SFX.
+
+## STYLE 3 · CREATOR GROWTH ACADEMY (permanent; added 2026-12-07)
+Third official production style. Style 1 (Blender office + robot + orange Claude) and Style 2 (tech-tutorial universe) stay unchanged; never mix them unless asked. Skill: **`/agentoon-style-3`** (`.claude/skills/agentoon-style-3/`, real components listed there). Subject: social media growth, content, retention, personal branding, storytelling, authority, turning followers into potential customers, business/marketing education.
+- Set: the approved Style 1 office (not rebuilt; desk cleared of laptop/cup/books only) with its rain and the original lamp. Teacher: the original Agentoon.ai robot ONLY (no Claude, no second character, no human). Physical cubes (Blender sprites + 3D overhead shot), gripped with both hands, stacked in towers, contact sound on every placement.
+- Colour language: YELLOW actions/habits, GREEN positive outcomes, RED mistakes/problems, BLUE analytics, PURPLE strategy.
+- Honest rules: strategy frameworks only; no fabricated statistics, no guaranteed growth/sales claims, wins AND losses; Robot2 is a 2D rig (no finger articulation) and seated shots show the upper body only.
+- Series: "BUILD YOUR CONTENT. BUILD YOUR AUTHORITY. BUILD YOUR AUDIENCE. ONE BLOCK AT A TIME." Episode 01 = repo episode 38. Plan for episodes 02-05: `.claude/skills/agentoon-style-3/references/episode-plan.md`.
