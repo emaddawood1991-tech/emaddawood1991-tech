@@ -8,3 +8,4 @@ The authoritative long-form ledger is `.claude/skills/agentoon-video-producer/re
 | 12 | 15 ChatGPT image tricks (preview) | before/after wipe + prompt card | whip / push / iris per group of five | "Darkroom Proof Sheet" amber |
 | 13 | CleanYourTV smart TV | D-pad focus ring (SVG attribute tween) hopping across real files | whip / push / iris | "Remote Control" mint on charcoal |
 | 14 | Claude + Bland MCP | patch cable plugging Claude into Bland, paper/navy alternation | whip / push / iris | "Switchboard" cyan on navy/paper |
+| 36 (Style 2) | 5 Claude Code tools | module activation (Blender red→green capsules) + persistent 01/05 rail | green rail pulse; rail-pulse push / module zoom-through | "Upgrade Bay" black + neon green + Claude terracotta |

@@ -1,0 +1,14 @@
+# PLAN — EP36 Style 2 (repo folder 36-five-claude-code-tools)
+Topic: five Claude Code add-ons of five different types. Takeaway: each unlocks a different capability, install only what fits. Audience: Claude Code users. Hook (0-3 s): the real results montage + five modules.
+Visual concept/ledger: Upgrade Bay · hero technique module activation · carrier green rail pulse · transitions rail-pulse push + module zoom-through · palette black/neon-green/terracotta · display type heavy grotesk + mono.
+Skills (real implementations used or built, never merely listed): /agentoon-director (this plan), /agentoon-robot (Robot2 rig: walk, point, both arms), /agentoon-audio (Kokoro am_michael, ducking, SFX), /agentoon-typography + /agentoon-kinetic-type (captions top, 3D title), /agentoon-number-motion + /agentoon-data-motion (counters, odometer, % bars), /agentoon-data-flow + /agentoon-infographics (OmniRoute network, context compression), /agentoon-ui + /ui-depth-reel (browser depth), /agentoon-3d-motion (module reveal, Blender renders), /agentoon-logo-motion (real logo reveals), /agentoon-camera + /agentoon-cinematic-fx + /agentoon-transitions, /agentoon-qc. Inspected, only used if a scene needs them: /neon-outline, /explainer-panel-reel, /scrapbook-collage (Marketing Skills cards). A skill counts only if rendered frames show its effect.
+Engines: Remotion (compositor), Blender 5.3 via bpy (modules; robot 2D rig; Claude PNG-sequence clips), Playwright (real captures), Kokoro + ffmpeg. Not used: HyperFrames, OneTake, Lemo Opuscar, Figma (unless a dashboard layout needs it).
+Phase gating: (1) research + real demos + modules + cover + 10 s voice sample, then WAIT for approval; (2) full narration, composition, render, QC.
+
+## MUST RECORD / known limits (not claimed as real)
+1. No real Claude Code chat session was recorded (would spend Claude API credits). The Playwright MCP session is REAL (server over stdio, real tool calls and results) but driven by our script.
+2. `claude mcp add`, `omniroute configure claude`, `headroom wrap claude`, `/plugin install ...` and `npx skills add ...` were NOT run against a real Claude config; commands are shown from READMEs, labelled README COMMAND. The skills installer was blocked by the sandbox safety classifier.
+3. OmniRoute fallback is a CONTROLLED TEST with two local mock providers, not real vendor accounts or limits.
+4. Humanizer and Marketing Skills outputs are Claude writing guided by the real SKILL.md files from the cloned repos; skills were not installed/invoked as slash commands.
+5. Humanizer and Marketing Skills have no logo files; author GitHub avatars/wordmarks are used and labelled as such.
+6. Headroom numbers are Headroom 0.45.0's own token counter on our inputs (one input is a generated log with a planted FATAL line, labelled).

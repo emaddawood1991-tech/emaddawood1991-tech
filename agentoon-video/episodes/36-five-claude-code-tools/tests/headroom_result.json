@@ -1,0 +1,51 @@
+{
+ "headroom_ai": "0.45.0",
+ "offline": true,
+ "results": [
+  {
+   "case": "server log (planted FATAL)",
+   "tokens_before": 22189,
+   "tokens_after": 252,
+   "saved": 21937,
+   "ratio": 0.9886,
+   "transforms": [
+    "router:protected:user_message",
+    "router:tool_result:log"
+   ],
+   "must_keep": {
+    "FATAL": true,
+    "AUTH_SECRET": true
+   },
+   "chars_in": 77522
+  },
+  {
+   "case": "npm ls --all (real)",
+   "tokens_before": 17183,
+   "tokens_after": 17183,
+   "saved": 0,
+   "ratio": 0.0,
+   "transforms": [
+    "router:protected:user_message"
+   ],
+   "must_keep": {
+    "omniroute@": true
+   },
+   "chars_in": 60000
+  },
+  {
+   "case": "repo file list JSON (real)",
+   "tokens_before": 34348,
+   "tokens_after": 19803,
+   "saved": 14545,
+   "ratio": 0.4235,
+   "transforms": [
+    "router:protected:user_message",
+    "router:tool_result:smart_crusher"
+   ],
+   "must_keep": {
+    "skills/seo-audit/SKILL.md": true
+   },
+   "chars_in": 120079
+  }
+ ]
+}

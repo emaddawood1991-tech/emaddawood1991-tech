@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pocket Notes — LOCAL TEST SITE</title>
+<style>
+:root{--bg:#0b0f14;--fg:#e8eef5;--ac:#32ff8a;--mut:#8aa0b5}
+*{box-sizing:border-box}body{margin:0;font:18px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;border-bottom:1px solid #1d2733}
+.logo{font-weight:800;letter-spacing:.5px}nav{display:flex;gap:10px}
+nav button{background:#121a24;color:var(--fg);border:1px solid #243244;border-radius:10px;padding:12px 18px;font:inherit;cursor:pointer;min-height:44px}
+nav button[aria-pressed=true]{border-color:var(--ac);color:var(--ac)}
+main{max-width:760px;margin:0 auto;padding:36px 28px}h1{font-size:44px;line-height:1.1;margin:0 0 12px}p{color:var(--mut)}
+.panel{display:none;margin-top:28px;padding:24px;border:1px solid #243244;border-radius:16px;background:#101821}.panel.on{display:block}
+.price{font-size:52px;font-weight:800;color:var(--ac)}.tag{display:inline-block;margin-top:6px;padding:4px 10px;border-radius:99px;background:#16301f;color:var(--ac);font-size:14px}
+</style></head><body>
+<header><div class="logo">Pocket Notes</div>
+<nav aria-label="Main"><button id="nav-features" aria-pressed="true" onclick="showPanel('features')">Features</button>
+<button id="nav-pricing" aria-pressed="false" onclick="showPanel('pricing')">Pricing</button>
+<button id="nav-contact" aria-pressed="false" onclick="showPanel('contact')">Contact</button></nav></header>
+<main><h1>Notes that stay out of your way.</h1><p>A tiny notes app. Local test site for the Agentoon.ai demo.</p>
+<section id="panel-features" class="panel on"><h2>Features</h2><p>Offline-first, instant search, one-tap export.</p></section>
+<section id="panel-pricing-plan" class="panel"><h2>Pricing</h2><div class="price">$4<span style="font-size:20px"> / month</span></div><span class="tag">14-day free trial</span><p>One plan. Everything included.</p></section>
+<section id="panel-contact" class="panel"><h2>Contact</h2><p>hello@pocketnotes.example</p></section></main>
+<script>
+function showPanel(name){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed','false'));
+  document.getElementById('panel-'+name).classList.add('on');
+  document.getElementById('nav-'+name).setAttribute('aria-pressed','true');
+}
+</script></body></html>

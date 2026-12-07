@@ -1,0 +1,79 @@
+{
+ "page": "after",
+ "passed": 13,
+ "total": 13,
+ "checks": [
+  {
+   "check": "title present",
+   "pass": true,
+   "value": "Pocket Notes: capture a note in one tap"
+  },
+  {
+   "check": "title 30-60 chars",
+   "pass": true,
+   "value": 39
+  },
+  {
+   "check": "meta description present",
+   "pass": true,
+   "value": "Pocket Notes is a tiny offline-first notes app. Capture a thought in one tap, find it agai"
+  },
+  {
+   "check": "meta description 70-160 chars",
+   "pass": true,
+   "value": 159
+  },
+  {
+   "check": "exactly one h1",
+   "pass": true,
+   "value": [
+    "Capture a thought in one tap. Find it again by typing a word."
+   ]
+  },
+  {
+   "check": "h1 states a benefit (>=5 words)",
+   "pass": true,
+   "value": [
+    "Capture a thought in one tap. Find it again by typing a word."
+   ]
+  },
+  {
+   "check": "html lang",
+   "pass": true,
+   "value": "en"
+  },
+  {
+   "check": "viewport meta",
+   "pass": true,
+   "value": "width=device-width,initial-scale=1"
+  },
+  {
+   "check": "canonical link",
+   "pass": true,
+   "value": "https://pocketnotes.example/"
+  },
+  {
+   "check": "Open Graph title+description",
+   "pass": true,
+   "value": [
+    "og:title",
+    "og:description"
+   ]
+  },
+  {
+   "check": "structured data (JSON-LD)",
+   "pass": true,
+   "value": true
+  },
+  {
+   "check": "primary CTA link/button in main",
+   "pass": true,
+   "value": null
+  },
+  {
+   "check": "imgs have alt",
+   "pass": true,
+   "value": 0
+  }
+ ]
+}

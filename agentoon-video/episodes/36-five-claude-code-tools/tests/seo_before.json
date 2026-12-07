@@ -1,0 +1,76 @@
+{
+ "page": "before",
+ "passed": 7,
+ "total": 13,
+ "checks": [
+  {
+   "check": "title present",
+   "pass": true,
+   "value": "Pocket Notes \u2014 LOCAL TEST SITE"
+  },
+  {
+   "check": "title 30-60 chars",
+   "pass": true,
+   "value": 30
+  },
+  {
+   "check": "meta description present",
+   "pass": false,
+   "value": ""
+  },
+  {
+   "check": "meta description 70-160 chars",
+   "pass": false,
+   "value": 0
+  },
+  {
+   "check": "exactly one h1",
+   "pass": true,
+   "value": [
+    "Notes that stay out of your way."
+   ]
+  },
+  {
+   "check": "h1 states a benefit (>=5 words)",
+   "pass": true,
+   "value": [
+    "Notes that stay out of your way."
+   ]
+  },
+  {
+   "check": "html lang",
+   "pass": true,
+   "value": "en"
+  },
+  {
+   "check": "viewport meta",
+   "pass": true,
+   "value": "width=device-width,initial-scale=1"
+  },
+  {
+   "check": "canonical link",
+   "pass": false,
+   "value": null
+  },
+  {
+   "check": "Open Graph title+description",
+   "pass": false,
+   "value": []
+  },
+  {
+   "check": "structured data (JSON-LD)",
+   "pass": false,
+   "value": false
+  },
+  {
+   "check": "primary CTA link/button in main",
+   "pass": false,
+   "value": null
+  },
+  {
+   "check": "imgs have alt",
+   "pass": true,
+   "value": 0
+  }
+ ]
+}

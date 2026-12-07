@@ -1,0 +1,28 @@
+{
+ "captured": "2026-12-07T05:13:46.226Z",
+ "playwright": {
+  "stars": "40.6k",
+  "forks": "3.5k",
+  "license": "Apache-2.0 license"
+ },
+ "omniroute": {
+  "stars": "92.7k",
+  "forks": "14.6k",
+  "license": "MIT license"
+ },
+ "headroom": {
+  "stars": "81.7k",
+  "forks": "6.4k",
+  "license": "Apache-2.0 license"
+ },
+ "humanizer": {
+  "stars": "77.8k",
+  "forks": "6.1k",
+  "license": "MIT license"
+ },
+ "skills": {
+  "stars": "64.8k",
+  "forks": "9.6k",
+  "license": "MIT license"
+ }
+}

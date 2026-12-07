@@ -1,0 +1,184 @@
+{
+ "total": 9.845,
+ "lines": [
+  {
+   "id": "s1",
+   "who": "A",
+   "scene": "hook",
+   "show": "Give Claude Code browser access, model routing, smarter context, better writing and marketing skills, with these five powerful tools.",
+   "start": 0.15,
+   "end": 7.666
+  },
+  {
+   "id": "s2",
+   "who": "A",
+   "scene": "hook",
+   "show": "Let's switch them on.",
+   "start": 8.066,
+   "end": 8.945
+  }
+ ],
+ "words": [
+  {
+   "w": "Give",
+   "who": "A",
+   "line": "s1",
+   "s": 0.15,
+   "e": 0.445
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "s1",
+   "s": 0.445,
+   "e": 0.838
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "s1",
+   "s": 0.838,
+   "e": 1.132
+  },
+  {
+   "w": "browser",
+   "who": "A",
+   "line": "s1",
+   "s": 1.132,
+   "e": 1.575
+  },
+  {
+   "w": "access,",
+   "who": "A",
+   "line": "s1",
+   "s": 1.575,
+   "e": 2.017
+  },
+  {
+   "w": "model",
+   "who": "A",
+   "line": "s1",
+   "s": 2.017,
+   "e": 2.361
+  },
+  {
+   "w": "routing,",
+   "who": "A",
+   "line": "s1",
+   "s": 2.361,
+   "e": 2.852
+  },
+  {
+   "w": "smarter",
+   "who": "A",
+   "line": "s1",
+   "s": 2.852,
+   "e": 3.294
+  },
+  {
+   "w": "context,",
+   "who": "A",
+   "line": "s1",
+   "s": 3.294,
+   "e": 3.785
+  },
+  {
+   "w": "better",
+   "who": "A",
+   "line": "s1",
+   "s": 3.785,
+   "e": 4.178
+  },
+  {
+   "w": "writing",
+   "who": "A",
+   "line": "s1",
+   "s": 4.178,
+   "e": 4.62
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s1",
+   "s": 4.62,
+   "e": 4.866
+  },
+  {
+   "w": "marketing",
+   "who": "A",
+   "line": "s1",
+   "s": 4.866,
+   "e": 5.406
+  },
+  {
+   "w": "skills,",
+   "who": "A",
+   "line": "s1",
+   "s": 5.406,
+   "e": 5.848
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "s1",
+   "s": 5.848,
+   "e": 6.143
+  },
+  {
+   "w": "these",
+   "who": "A",
+   "line": "s1",
+   "s": 6.143,
+   "e": 6.487
+  },
+  {
+   "w": "five",
+   "who": "A",
+   "line": "s1",
+   "s": 6.487,
+   "e": 6.782
+  },
+  {
+   "w": "powerful",
+   "who": "A",
+   "line": "s1",
+   "s": 6.782,
+   "e": 7.273
+  },
+  {
+   "w": "tools.",
+   "who": "A",
+   "line": "s1",
+   "s": 7.273,
+   "e": 7.666
+  },
+  {
+   "w": "Let's",
+   "who": "A",
+   "line": "s2",
+   "s": 8.066,
+   "e": 8.303
+  },
+  {
+   "w": "switch",
+   "who": "A",
+   "line": "s2",
+   "s": 8.303,
+   "e": 8.573
+  },
+  {
+   "w": "them",
+   "who": "A",
+   "line": "s2",
+   "s": 8.573,
+   "e": 8.776
+  },
+  {
+   "w": "on.",
+   "who": "A",
+   "line": "s2",
+   "s": 8.776,
+   "e": 8.945
+  }
+ ]
+}

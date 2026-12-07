@@ -1,0 +1,116 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_michael",
+   "speed": 1.31
+  }
+ },
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "v1",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Give Claude Code browser access, model routing, smarter context, better writing and marketing skills, with these five powerful tools.",
+   "show": "Give Claude Code browser access, model routing, smarter context, better writing and marketing skills, with these five powerful tools.",
+   "pad": 0.2
+  },
+  {
+   "id": "v1b",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Let's switch them on.",
+   "show": "Let's switch them on.",
+   "pad": 0.2
+  },
+  {
+   "id": "v2",
+   "who": "A",
+   "scene": "playwright",
+   "speak": "First, Playwright MCP. It gives Claude Code browser access to navigate pages, test interactions and inspect problems.",
+   "show": "First, Playwright MCP. It gives Claude Code browser access to navigate pages, test interactions and inspect problems.",
+   "pad": 0.1
+  },
+  {
+   "id": "v3",
+   "who": "A",
+   "scene": "playwright",
+   "speak": "In our test it caught a real console error, one wrong ID. After the fix, the retest passed.",
+   "show": "In our test it caught a real console error, one wrong ID. After the fix, the retest passed.",
+   "pad": 0.2
+  },
+  {
+   "id": "v4",
+   "who": "A",
+   "scene": "omniroute",
+   "speak": "Next, OmniRoute, an AI gateway. One local endpoint, many providers. Set a combo with fallbacks, and when one provider hits its limit, the next one answers.",
+   "show": "Next, OmniRoute, an AI gateway. One local endpoint, many providers. Set a combo with fallbacks, and when one provider hits its limit, the next one answers.",
+   "pad": 0.1
+  },
+  {
+   "id": "v5",
+   "who": "A",
+   "scene": "omniroute",
+   "speak": "In a controlled test, provider A hit a limit and provider B took over. Provider costs still apply.",
+   "show": "In a controlled test, provider A hit a limit and provider B took over. Provider costs still apply.",
+   "pad": 0.2
+  },
+  {
+   "id": "v6",
+   "who": "A",
+   "scene": "headroom",
+   "speak": "Third, Headroom. It compresses logs and tool output before the model reads them.",
+   "show": "Third, Headroom. It compresses logs and tool output before the model reads them.",
+   "pad": 0.1
+  },
+  {
+   "id": "v7",
+   "who": "A",
+   "scene": "headroom",
+   "speak": "We measured it: a twenty-two thousand token log shrank to about two hundred fifty, fatal error kept. A file list saved forty-two percent. An npm tree, nothing.",
+   "show": "We measured it: a twenty-two thousand token log shrank to about two hundred fifty, fatal error kept. A file list saved forty-two percent. An npm tree, nothing.",
+   "pad": 0.2
+  },
+  {
+   "id": "v8",
+   "who": "A",
+   "scene": "humanizer",
+   "speak": "Fourth, Humanizer. An agent skill built on Wikipedia's signs of AI writing, with twenty-six patterns for clearer rewrites.",
+   "show": "Fourth, Humanizer. An agent skill built on Wikipedia's signs of AI writing, with twenty-six patterns for clearer rewrites.",
+   "pad": 0.1
+  },
+  {
+   "id": "v9",
+   "who": "A",
+   "scene": "humanizer",
+   "speak": "Run it with slash humanizer. It won't make text undetectable. It just reads better.",
+   "show": "Run it with /humanizer. It won't make text undetectable. It just reads better.",
+   "pad": 0.2
+  },
+  {
+   "id": "v10",
+   "who": "A",
+   "scene": "marketing",
+   "speak": "Finally, Marketing Skills. Fifty-three skills for SEO, copywriting, conversion, content strategy and email.",
+   "show": "Finally, Marketing Skills. Fifty-three skills for SEO, copywriting, conversion, content strategy and email.",
+   "pad": 0.1
+  },
+  {
+   "id": "v11",
+   "who": "A",
+   "scene": "marketing",
+   "speak": "On our landing page, the SEO check went from seven of thirteen to all thirteen, with a sharper headline and a welcome email.",
+   "show": "On our landing page, the SEO check went from seven of thirteen to all thirteen, with a sharper headline and a welcome email.",
+   "pad": 0.2
+  },
+  {
+   "id": "v12",
+   "who": "A",
+   "scene": "final",
+   "speak": "Five tools, five capabilities. Save this video for your next Claude Code setup, and follow Agentoon dot A I.",
+   "show": "Five tools, five capabilities. Save this video for your next Claude Code setup, and follow Agentoon.ai.",
+   "pad": 0.2
+  }
+ ]
+}

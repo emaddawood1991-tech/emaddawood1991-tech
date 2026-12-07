@@ -1,0 +1,47 @@
+[
+ {
+  "id": "mods",
+  "skill": "agentoon-3d-motion",
+  "comp": "Ep36",
+  "start": 0,
+  "end": 88,
+  "clip": "remotion-fx/public/ep36/modules/*.png",
+  "note": "five Blender modules red->green per tool"
+ },
+ {
+  "id": "counters",
+  "skill": "agentoon-number-motion",
+  "comp": "Ep36",
+  "start": 37,
+  "end": 51,
+  "clip": "",
+  "note": "Headroom measured token counters"
+ },
+ {
+  "id": "net",
+  "skill": "agentoon-data-flow",
+  "comp": "Ep36",
+  "start": 22,
+  "end": 37,
+  "clip": "",
+  "note": "OmniRoute provider network, packets A to B"
+ },
+ {
+  "id": "ui",
+  "skill": "ui-depth-reel",
+  "comp": "Ep36",
+  "start": 8,
+  "end": 22,
+  "clip": "",
+  "note": "browser depth for Playwright demo"
+ },
+ {
+  "id": "logo",
+  "skill": "agentoon-logo-motion",
+  "comp": "Ep36",
+  "start": 8,
+  "end": 79,
+  "clip": "",
+  "note": "real logo reveal per tool"
+ }
+]
