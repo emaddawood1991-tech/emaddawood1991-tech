@@ -64,3 +64,7 @@ Blender's SVG import ignores stroke-only shapes and complex SVGs (AppFlowy) impo
 
 ## Final test results (2026-11-16)
 `python3 scripts/verify-showcase.py` on the rendered `proof/showcase/agentoon-motion-showcase.mp4` (1080x1920, 30 fps, 39.3 s, 13 scenes, 12 transitions): ALL PASS (14 scene checks + 12 transition checks). The first run FAILED 4 checks and exposed a real bug (scenes after the diagonal wipe rendered black because the clip-path polygon degenerated at progress 1); fixed in `cinematic.tsx`, re-rendered, re-verified. `npm test`: 6/6. Per-category clips: `proof/clips/`. Frames: `proof/showcase/contact-13-scenes.png`, `transitions-mid.png`.
+
+## Audience growth, storytelling & retention system (permanent, added 2026-12-07; Style 1 and Style 2)
+Extends every production rule and skill above; replaces nothing. Full text: `.claude/skills/agentoon-video-producer/references/audience-growth-system.md` and the matching section in the root `CLAUDE.md`.
+ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Applied automatically by `/agentoon-director` (PLAN.md must hold: audience, problem, why they stop scrolling, what they learn, why they follow, three candidate hooks with the pick), `/agentoon-video-producer` (story = real problem → experiment → discovery → solution → verified result, wins AND limits) and `/agentoon-qc` (hook paid off, a meaningful change every 3-5 s, limitations stated, no invented experiences or analytics, closing claims such as "we test these tools" only when every tool was actually tested).

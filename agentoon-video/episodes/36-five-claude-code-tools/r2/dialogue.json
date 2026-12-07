@@ -1,0 +1,116 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.05
+  }
+ },
+ "gap": 0.2,
+ "lines": [
+  {
+   "id": "h1",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Claude Code found a bug I missed.",
+   "show": "Claude Code found a bug I missed.",
+   "pad": 0.15
+  },
+  {
+   "id": "h2",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Here are five tools that make Claude Code even more powerful.",
+   "show": "Here are five tools that make Claude Code even more powerful.",
+   "pad": 0.15
+  },
+  {
+   "id": "p1",
+   "who": "A",
+   "scene": "playwright",
+   "speak": "One: Playwright MCP. By default, Claude Code can't drive a real browser. This server lets it open pages, click, and read the console.",
+   "show": "One: Playwright MCP. By default, Claude Code can't drive a real browser. This server lets it open pages, click, and read the console.",
+   "pad": 0.15
+  },
+  {
+   "id": "p2",
+   "who": "A",
+   "scene": "playwright",
+   "speak": "It caught that error: one wrong ID. One line fixed it, and the retest passed.",
+   "show": "It caught that error: one wrong ID. One line fixed it, and the retest passed.",
+   "pad": 0.15
+  },
+  {
+   "id": "o1",
+   "who": "A",
+   "scene": "omniroute",
+   "speak": "Two: OmniRoute. When one provider hits its limit, your agent stops. OmniRoute is a local gateway with fallbacks.",
+   "show": "Two: OmniRoute. When one provider hits its limit, your agent stops. OmniRoute is a local gateway with fallbacks.",
+   "pad": 0.15
+  },
+  {
+   "id": "o2",
+   "who": "A",
+   "scene": "omniroute",
+   "speak": "In a controlled test, provider A hit a limit, and provider B answered. Provider costs still apply.",
+   "show": "In a controlled test, provider A hit a limit, and provider B answered. Provider costs still apply.",
+   "pad": 0.15
+  },
+  {
+   "id": "r1",
+   "who": "A",
+   "scene": "headroom",
+   "speak": "Three: Headroom. Long logs eat your context window. It compresses tool output before the model reads it.",
+   "show": "Three: Headroom. Long logs eat your context window. It compresses tool output before the model reads it.",
+   "pad": 0.15
+  },
+  {
+   "id": "r2",
+   "who": "A",
+   "scene": "headroom",
+   "speak": "We measured a twenty-two thousand token log shrink to about two hundred fifty, fatal error kept. A file list saved forty-two percent. An npm tree, nothing.",
+   "show": "We measured a twenty-two thousand token log shrink to about two hundred fifty, fatal error kept. A file list saved forty-two percent. An npm tree, nothing.",
+   "pad": 0.15
+  },
+  {
+   "id": "u1",
+   "who": "A",
+   "scene": "humanizer",
+   "speak": "Four: Humanizer. AI writing has tells: staged contrasts, forced triplets, stock words. This skill checks twenty-six patterns.",
+   "show": "Four: Humanizer. AI writing has tells: staged contrasts, forced triplets, stock words. This skill checks twenty-six patterns.",
+   "pad": 0.15
+  },
+  {
+   "id": "u2",
+   "who": "A",
+   "scene": "humanizer",
+   "speak": "Run slash humanizer, and the rewrite reads better. It won't make text undetectable.",
+   "show": "Run /humanizer, and the rewrite reads better. It won't make text undetectable.",
+   "pad": 0.15
+  },
+  {
+   "id": "m1",
+   "who": "A",
+   "scene": "marketing",
+   "speak": "Five: Marketing Skills. Fifty-three skills for SEO, copywriting, conversion and email.",
+   "show": "Five: Marketing Skills. Fifty-three skills for SEO, copywriting, conversion and email.",
+   "pad": 0.15
+  },
+  {
+   "id": "m2",
+   "who": "A",
+   "scene": "marketing",
+   "speak": "On our test landing page, the SEO check went from seven of thirteen to all thirteen, with a sharper headline and a welcome email.",
+   "show": "On our test landing page, the SEO check went from seven of thirteen to all thirteen, with a sharper headline and a welcome email.",
+   "pad": 0.15
+  },
+  {
+   "id": "c1",
+   "who": "A",
+   "scene": "outro",
+   "speak": "Five tools, five upgrades. Save this for your next Claude Code setup, and follow Agentoon dot A I for the next five.",
+   "show": "Five tools, five upgrades. Save this for your next Claude Code setup, and follow Agentoon.ai for the next five.",
+   "pad": 0.15
+  }
+ ]
+}

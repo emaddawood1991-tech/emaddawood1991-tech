@@ -1,0 +1,1630 @@
+{
+ "total": 81.793,
+ "lines": [
+  {
+   "id": "h1",
+   "who": "A",
+   "scene": "hook",
+   "show": "Claude Code found a bug I missed.",
+   "start": 0.15,
+   "end": 1.965
+  },
+  {
+   "id": "h2",
+   "who": "A",
+   "scene": "hook",
+   "show": "Here are five tools that make Claude Code even more powerful.",
+   "start": 2.315,
+   "end": 5.46
+  },
+  {
+   "id": "p1",
+   "who": "A",
+   "scene": "playwright",
+   "show": "One: Playwright MCP. By default, Claude Code can't drive a real browser. This server lets it open pages, click, and read the console.",
+   "start": 5.81,
+   "end": 14.231
+  },
+  {
+   "id": "p2",
+   "who": "A",
+   "scene": "playwright",
+   "show": "It caught that error: one wrong ID. One line fixed it, and the retest passed.",
+   "start": 14.581,
+   "end": 18.839
+  },
+  {
+   "id": "o1",
+   "who": "A",
+   "scene": "omniroute",
+   "show": "Two: OmniRoute. When one provider hits its limit, your agent stops. OmniRoute is a local gateway with fallbacks.",
+   "start": 19.189,
+   "end": 25.637
+  },
+  {
+   "id": "o2",
+   "who": "A",
+   "scene": "omniroute",
+   "show": "In a controlled test, provider A hit a limit, and provider B answered. Provider costs still apply.",
+   "start": 25.987,
+   "end": 31.28
+  },
+  {
+   "id": "r1",
+   "who": "A",
+   "scene": "headroom",
+   "show": "Three: Headroom. Long logs eat your context window. It compresses tool output before the model reads it.",
+   "start": 31.63,
+   "end": 37.72
+  },
+  {
+   "id": "r2",
+   "who": "A",
+   "scene": "headroom",
+   "show": "We measured a twenty-two thousand token log shrink to about two hundred fifty, fatal error kept. A file list saved forty-two percent. An npm tree, nothing.",
+   "start": 38.07,
+   "end": 47.221
+  },
+  {
+   "id": "u1",
+   "who": "A",
+   "scene": "humanizer",
+   "show": "Four: Humanizer. AI writing has tells: staged contrasts, forced triplets, stock words. This skill checks twenty-six patterns.",
+   "start": 47.571,
+   "end": 55.217
+  },
+  {
+   "id": "u2",
+   "who": "A",
+   "scene": "humanizer",
+   "show": "Run /humanizer, and the rewrite reads better. It won't make text undetectable.",
+   "start": 55.567,
+   "end": 60.349
+  },
+  {
+   "id": "m1",
+   "who": "A",
+   "scene": "marketing",
+   "show": "Five: Marketing Skills. Fifty-three skills for SEO, copywriting, conversion and email.",
+   "start": 60.699,
+   "end": 66.051
+  },
+  {
+   "id": "m2",
+   "who": "A",
+   "scene": "marketing",
+   "show": "On our test landing page, the SEO check went from seven of thirteen to all thirteen, with a sharper headline and a welcome email.",
+   "start": 66.401,
+   "end": 73.675
+  },
+  {
+   "id": "c1",
+   "who": "A",
+   "scene": "outro",
+   "show": "Five tools, five upgrades. Save this for your next Claude Code setup, and follow Agentoon.ai for the next five.",
+   "start": 74.025,
+   "end": 80.943
+  }
+ ],
+ "words": [
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "h1",
+   "s": 0.15,
+   "e": 0.504
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "h1",
+   "s": 0.504,
+   "e": 0.77
+  },
+  {
+   "w": "found",
+   "who": "A",
+   "line": "h1",
+   "s": 0.77,
+   "e": 1.08
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "h1",
+   "s": 1.08,
+   "e": 1.212
+  },
+  {
+   "w": "bug",
+   "who": "A",
+   "line": "h1",
+   "s": 1.212,
+   "e": 1.434
+  },
+  {
+   "w": "I",
+   "who": "A",
+   "line": "h1",
+   "s": 1.434,
+   "e": 1.567
+  },
+  {
+   "w": "missed.",
+   "who": "A",
+   "line": "h1",
+   "s": 1.567,
+   "e": 1.965
+  },
+  {
+   "w": "Here",
+   "who": "A",
+   "line": "h2",
+   "s": 2.315,
+   "e": 2.573
+  },
+  {
+   "w": "are",
+   "who": "A",
+   "line": "h2",
+   "s": 2.573,
+   "e": 2.789
+  },
+  {
+   "w": "five",
+   "who": "A",
+   "line": "h2",
+   "s": 2.789,
+   "e": 3.047
+  },
+  {
+   "w": "tools",
+   "who": "A",
+   "line": "h2",
+   "s": 3.047,
+   "e": 3.349
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "h2",
+   "s": 3.349,
+   "e": 3.607
+  },
+  {
+   "w": "make",
+   "who": "A",
+   "line": "h2",
+   "s": 3.607,
+   "e": 3.866
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "h2",
+   "s": 3.866,
+   "e": 4.211
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "h2",
+   "s": 4.211,
+   "e": 4.469
+  },
+  {
+   "w": "even",
+   "who": "A",
+   "line": "h2",
+   "s": 4.469,
+   "e": 4.728
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "h2",
+   "s": 4.728,
+   "e": 4.986
+  },
+  {
+   "w": "powerful.",
+   "who": "A",
+   "line": "h2",
+   "s": 4.986,
+   "e": 5.46
+  },
+  {
+   "w": "One:",
+   "who": "A",
+   "line": "p1",
+   "s": 5.81,
+   "e": 6.132
+  },
+  {
+   "w": "Playwright",
+   "who": "A",
+   "line": "p1",
+   "s": 6.132,
+   "e": 6.775
+  },
+  {
+   "w": "MCP.",
+   "who": "A",
+   "line": "p1",
+   "s": 6.775,
+   "e": 7.097
+  },
+  {
+   "w": "By",
+   "who": "A",
+   "line": "p1",
+   "s": 7.097,
+   "e": 7.312
+  },
+  {
+   "w": "default,",
+   "who": "A",
+   "line": "p1",
+   "s": 7.312,
+   "e": 7.848
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "p1",
+   "s": 7.848,
+   "e": 8.277
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "p1",
+   "s": 8.277,
+   "e": 8.599
+  },
+  {
+   "w": "can't",
+   "who": "A",
+   "line": "p1",
+   "s": 8.599,
+   "e": 8.975
+  },
+  {
+   "w": "drive",
+   "who": "A",
+   "line": "p1",
+   "s": 8.975,
+   "e": 9.35
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "p1",
+   "s": 9.35,
+   "e": 9.511
+  },
+  {
+   "w": "real",
+   "who": "A",
+   "line": "p1",
+   "s": 9.511,
+   "e": 9.833
+  },
+  {
+   "w": "browser.",
+   "who": "A",
+   "line": "p1",
+   "s": 9.833,
+   "e": 10.369
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "p1",
+   "s": 10.369,
+   "e": 10.691
+  },
+  {
+   "w": "server",
+   "who": "A",
+   "line": "p1",
+   "s": 10.691,
+   "e": 11.12
+  },
+  {
+   "w": "lets",
+   "who": "A",
+   "line": "p1",
+   "s": 11.12,
+   "e": 11.442
+  },
+  {
+   "w": "it",
+   "who": "A",
+   "line": "p1",
+   "s": 11.442,
+   "e": 11.656
+  },
+  {
+   "w": "open",
+   "who": "A",
+   "line": "p1",
+   "s": 11.656,
+   "e": 11.978
+  },
+  {
+   "w": "pages,",
+   "who": "A",
+   "line": "p1",
+   "s": 11.978,
+   "e": 12.407
+  },
+  {
+   "w": "click,",
+   "who": "A",
+   "line": "p1",
+   "s": 12.407,
+   "e": 12.836
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "p1",
+   "s": 12.836,
+   "e": 13.105
+  },
+  {
+   "w": "read",
+   "who": "A",
+   "line": "p1",
+   "s": 13.105,
+   "e": 13.426
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "p1",
+   "s": 13.426,
+   "e": 13.695
+  },
+  {
+   "w": "console.",
+   "who": "A",
+   "line": "p1",
+   "s": 13.695,
+   "e": 14.231
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "p2",
+   "s": 14.581,
+   "e": 14.764
+  },
+  {
+   "w": "caught",
+   "who": "A",
+   "line": "p2",
+   "s": 14.764,
+   "e": 15.13
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "p2",
+   "s": 15.13,
+   "e": 15.405
+  },
+  {
+   "w": "error:",
+   "who": "A",
+   "line": "p2",
+   "s": 15.405,
+   "e": 15.771
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "p2",
+   "s": 15.771,
+   "e": 16.0
+  },
+  {
+   "w": "wrong",
+   "who": "A",
+   "line": "p2",
+   "s": 16.0,
+   "e": 16.321
+  },
+  {
+   "w": "ID.",
+   "who": "A",
+   "line": "p2",
+   "s": 16.321,
+   "e": 16.55
+  },
+  {
+   "w": "One",
+   "who": "A",
+   "line": "p2",
+   "s": 16.55,
+   "e": 16.779
+  },
+  {
+   "w": "line",
+   "who": "A",
+   "line": "p2",
+   "s": 16.779,
+   "e": 17.053
+  },
+  {
+   "w": "fixed",
+   "who": "A",
+   "line": "p2",
+   "s": 17.053,
+   "e": 17.374
+  },
+  {
+   "w": "it,",
+   "who": "A",
+   "line": "p2",
+   "s": 17.374,
+   "e": 17.603
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "p2",
+   "s": 17.603,
+   "e": 17.832
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "p2",
+   "s": 17.832,
+   "e": 18.061
+  },
+  {
+   "w": "retest",
+   "who": "A",
+   "line": "p2",
+   "s": 18.061,
+   "e": 18.427
+  },
+  {
+   "w": "passed.",
+   "who": "A",
+   "line": "p2",
+   "s": 18.427,
+   "e": 18.839
+  },
+  {
+   "w": "Two:",
+   "who": "A",
+   "line": "o1",
+   "s": 19.189,
+   "e": 19.484
+  },
+  {
+   "w": "OmniRoute.",
+   "who": "A",
+   "line": "o1",
+   "s": 19.484,
+   "e": 20.075
+  },
+  {
+   "w": "When",
+   "who": "A",
+   "line": "o1",
+   "s": 20.075,
+   "e": 20.37
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "o1",
+   "s": 20.37,
+   "e": 20.616
+  },
+  {
+   "w": "provider",
+   "who": "A",
+   "line": "o1",
+   "s": 20.616,
+   "e": 21.109
+  },
+  {
+   "w": "hits",
+   "who": "A",
+   "line": "o1",
+   "s": 21.109,
+   "e": 21.404
+  },
+  {
+   "w": "its",
+   "who": "A",
+   "line": "o1",
+   "s": 21.404,
+   "e": 21.65
+  },
+  {
+   "w": "limit,",
+   "who": "A",
+   "line": "o1",
+   "s": 21.65,
+   "e": 22.044
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "o1",
+   "s": 22.044,
+   "e": 22.339
+  },
+  {
+   "w": "agent",
+   "who": "A",
+   "line": "o1",
+   "s": 22.339,
+   "e": 22.684
+  },
+  {
+   "w": "stops.",
+   "who": "A",
+   "line": "o1",
+   "s": 22.684,
+   "e": 23.077
+  },
+  {
+   "w": "OmniRoute",
+   "who": "A",
+   "line": "o1",
+   "s": 23.077,
+   "e": 23.619
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "o1",
+   "s": 23.619,
+   "e": 23.816
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "o1",
+   "s": 23.816,
+   "e": 23.963
+  },
+  {
+   "w": "local",
+   "who": "A",
+   "line": "o1",
+   "s": 23.963,
+   "e": 24.308
+  },
+  {
+   "w": "gateway",
+   "who": "A",
+   "line": "o1",
+   "s": 24.308,
+   "e": 24.751
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "o1",
+   "s": 24.751,
+   "e": 25.046
+  },
+  {
+   "w": "fallbacks.",
+   "who": "A",
+   "line": "o1",
+   "s": 25.046,
+   "e": 25.637
+  },
+  {
+   "w": "In",
+   "who": "A",
+   "line": "o2",
+   "s": 25.987,
+   "e": 26.17
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "o2",
+   "s": 26.17,
+   "e": 26.306
+  },
+  {
+   "w": "controlled",
+   "who": "A",
+   "line": "o2",
+   "s": 26.306,
+   "e": 26.854
+  },
+  {
+   "w": "test,",
+   "who": "A",
+   "line": "o2",
+   "s": 26.854,
+   "e": 27.173
+  },
+  {
+   "w": "provider",
+   "who": "A",
+   "line": "o2",
+   "s": 27.173,
+   "e": 27.63
+  },
+  {
+   "w": "A",
+   "who": "A",
+   "line": "o2",
+   "s": 27.63,
+   "e": 27.767
+  },
+  {
+   "w": "hit",
+   "who": "A",
+   "line": "o2",
+   "s": 27.767,
+   "e": 27.995
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "o2",
+   "s": 27.995,
+   "e": 28.132
+  },
+  {
+   "w": "limit,",
+   "who": "A",
+   "line": "o2",
+   "s": 28.132,
+   "e": 28.497
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "o2",
+   "s": 28.497,
+   "e": 28.725
+  },
+  {
+   "w": "provider",
+   "who": "A",
+   "line": "o2",
+   "s": 28.725,
+   "e": 29.181
+  },
+  {
+   "w": "B",
+   "who": "A",
+   "line": "o2",
+   "s": 29.181,
+   "e": 29.318
+  },
+  {
+   "w": "answered.",
+   "who": "A",
+   "line": "o2",
+   "s": 29.318,
+   "e": 29.82
+  },
+  {
+   "w": "Provider",
+   "who": "A",
+   "line": "o2",
+   "s": 29.82,
+   "e": 30.276
+  },
+  {
+   "w": "costs",
+   "who": "A",
+   "line": "o2",
+   "s": 30.276,
+   "e": 30.596
+  },
+  {
+   "w": "still",
+   "who": "A",
+   "line": "o2",
+   "s": 30.596,
+   "e": 30.915
+  },
+  {
+   "w": "apply.",
+   "who": "A",
+   "line": "o2",
+   "s": 30.915,
+   "e": 31.28
+  },
+  {
+   "w": "Three:",
+   "who": "A",
+   "line": "r1",
+   "s": 31.63,
+   "e": 32.029
+  },
+  {
+   "w": "Headroom.",
+   "who": "A",
+   "line": "r1",
+   "s": 32.029,
+   "e": 32.578
+  },
+  {
+   "w": "Long",
+   "who": "A",
+   "line": "r1",
+   "s": 32.578,
+   "e": 32.878
+  },
+  {
+   "w": "logs",
+   "who": "A",
+   "line": "r1",
+   "s": 32.878,
+   "e": 33.177
+  },
+  {
+   "w": "eat",
+   "who": "A",
+   "line": "r1",
+   "s": 33.177,
+   "e": 33.427
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "r1",
+   "s": 33.427,
+   "e": 33.727
+  },
+  {
+   "w": "context",
+   "who": "A",
+   "line": "r1",
+   "s": 33.727,
+   "e": 34.176
+  },
+  {
+   "w": "window.",
+   "who": "A",
+   "line": "r1",
+   "s": 34.176,
+   "e": 34.625
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "r1",
+   "s": 34.625,
+   "e": 34.825
+  },
+  {
+   "w": "compresses",
+   "who": "A",
+   "line": "r1",
+   "s": 34.825,
+   "e": 35.424
+  },
+  {
+   "w": "tool",
+   "who": "A",
+   "line": "r1",
+   "s": 35.424,
+   "e": 35.723
+  },
+  {
+   "w": "output",
+   "who": "A",
+   "line": "r1",
+   "s": 35.723,
+   "e": 36.123
+  },
+  {
+   "w": "before",
+   "who": "A",
+   "line": "r1",
+   "s": 36.123,
+   "e": 36.522
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "r1",
+   "s": 36.522,
+   "e": 36.772
+  },
+  {
+   "w": "model",
+   "who": "A",
+   "line": "r1",
+   "s": 36.772,
+   "e": 37.121
+  },
+  {
+   "w": "reads",
+   "who": "A",
+   "line": "r1",
+   "s": 37.121,
+   "e": 37.47
+  },
+  {
+   "w": "it.",
+   "who": "A",
+   "line": "r1",
+   "s": 37.47,
+   "e": 37.72
+  },
+  {
+   "w": "We",
+   "who": "A",
+   "line": "r2",
+   "s": 38.07,
+   "e": 38.271
+  },
+  {
+   "w": "measured",
+   "who": "A",
+   "line": "r2",
+   "s": 38.271,
+   "e": 38.774
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "r2",
+   "s": 38.774,
+   "e": 38.925
+  },
+  {
+   "w": "twenty-two",
+   "who": "A",
+   "line": "r2",
+   "s": 38.925,
+   "e": 39.528
+  },
+  {
+   "w": "thousand",
+   "who": "A",
+   "line": "r2",
+   "s": 39.528,
+   "e": 40.031
+  },
+  {
+   "w": "token",
+   "who": "A",
+   "line": "r2",
+   "s": 40.031,
+   "e": 40.383
+  },
+  {
+   "w": "log",
+   "who": "A",
+   "line": "r2",
+   "s": 40.383,
+   "e": 40.634
+  },
+  {
+   "w": "shrink",
+   "who": "A",
+   "line": "r2",
+   "s": 40.634,
+   "e": 41.037
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "r2",
+   "s": 41.037,
+   "e": 41.238
+  },
+  {
+   "w": "about",
+   "who": "A",
+   "line": "r2",
+   "s": 41.238,
+   "e": 41.59
+  },
+  {
+   "w": "two",
+   "who": "A",
+   "line": "r2",
+   "s": 41.59,
+   "e": 41.841
+  },
+  {
+   "w": "hundred",
+   "who": "A",
+   "line": "r2",
+   "s": 41.841,
+   "e": 42.294
+  },
+  {
+   "w": "fifty,",
+   "who": "A",
+   "line": "r2",
+   "s": 42.294,
+   "e": 42.696
+  },
+  {
+   "w": "fatal",
+   "who": "A",
+   "line": "r2",
+   "s": 42.696,
+   "e": 43.048
+  },
+  {
+   "w": "error",
+   "who": "A",
+   "line": "r2",
+   "s": 43.048,
+   "e": 43.4
+  },
+  {
+   "w": "kept.",
+   "who": "A",
+   "line": "r2",
+   "s": 43.4,
+   "e": 43.752
+  },
+  {
+   "w": "A",
+   "who": "A",
+   "line": "r2",
+   "s": 43.752,
+   "e": 43.903
+  },
+  {
+   "w": "file",
+   "who": "A",
+   "line": "r2",
+   "s": 43.903,
+   "e": 44.204
+  },
+  {
+   "w": "list",
+   "who": "A",
+   "line": "r2",
+   "s": 44.204,
+   "e": 44.506
+  },
+  {
+   "w": "saved",
+   "who": "A",
+   "line": "r2",
+   "s": 44.506,
+   "e": 44.858
+  },
+  {
+   "w": "forty-two",
+   "who": "A",
+   "line": "r2",
+   "s": 44.858,
+   "e": 45.411
+  },
+  {
+   "w": "percent.",
+   "who": "A",
+   "line": "r2",
+   "s": 45.411,
+   "e": 45.914
+  },
+  {
+   "w": "An",
+   "who": "A",
+   "line": "r2",
+   "s": 45.914,
+   "e": 46.115
+  },
+  {
+   "w": "npm",
+   "who": "A",
+   "line": "r2",
+   "s": 46.115,
+   "e": 46.366
+  },
+  {
+   "w": "tree,",
+   "who": "A",
+   "line": "r2",
+   "s": 46.366,
+   "e": 46.718
+  },
+  {
+   "w": "nothing.",
+   "who": "A",
+   "line": "r2",
+   "s": 46.718,
+   "e": 47.221
+  },
+  {
+   "w": "Four:",
+   "who": "A",
+   "line": "u1",
+   "s": 47.571,
+   "e": 47.945
+  },
+  {
+   "w": "Humanizer.",
+   "who": "A",
+   "line": "u1",
+   "s": 47.945,
+   "e": 48.587
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "u1",
+   "s": 48.587,
+   "e": 48.801
+  },
+  {
+   "w": "writing",
+   "who": "A",
+   "line": "u1",
+   "s": 48.801,
+   "e": 49.282
+  },
+  {
+   "w": "has",
+   "who": "A",
+   "line": "u1",
+   "s": 49.282,
+   "e": 49.549
+  },
+  {
+   "w": "tells:",
+   "who": "A",
+   "line": "u1",
+   "s": 49.549,
+   "e": 49.977
+  },
+  {
+   "w": "staged",
+   "who": "A",
+   "line": "u1",
+   "s": 49.977,
+   "e": 50.405
+  },
+  {
+   "w": "contrasts,",
+   "who": "A",
+   "line": "u1",
+   "s": 50.405,
+   "e": 51.046
+  },
+  {
+   "w": "forced",
+   "who": "A",
+   "line": "u1",
+   "s": 51.046,
+   "e": 51.474
+  },
+  {
+   "w": "triplets,",
+   "who": "A",
+   "line": "u1",
+   "s": 51.474,
+   "e": 52.062
+  },
+  {
+   "w": "stock",
+   "who": "A",
+   "line": "u1",
+   "s": 52.062,
+   "e": 52.437
+  },
+  {
+   "w": "words.",
+   "who": "A",
+   "line": "u1",
+   "s": 52.437,
+   "e": 52.864
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "u1",
+   "s": 52.864,
+   "e": 53.185
+  },
+  {
+   "w": "skill",
+   "who": "A",
+   "line": "u1",
+   "s": 53.185,
+   "e": 53.559
+  },
+  {
+   "w": "checks",
+   "who": "A",
+   "line": "u1",
+   "s": 53.559,
+   "e": 53.987
+  },
+  {
+   "w": "twenty-six",
+   "who": "A",
+   "line": "u1",
+   "s": 53.987,
+   "e": 54.629
+  },
+  {
+   "w": "patterns.",
+   "who": "A",
+   "line": "u1",
+   "s": 54.629,
+   "e": 55.217
+  },
+  {
+   "w": "Run",
+   "who": "A",
+   "line": "u2",
+   "s": 55.567,
+   "e": 55.83
+  },
+  {
+   "w": "/humanizer,",
+   "who": "A",
+   "line": "u2",
+   "s": 55.83,
+   "e": 56.513
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "u2",
+   "s": 56.513,
+   "e": 56.776
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "u2",
+   "s": 56.776,
+   "e": 57.038
+  },
+  {
+   "w": "rewrite",
+   "who": "A",
+   "line": "u2",
+   "s": 57.038,
+   "e": 57.511
+  },
+  {
+   "w": "reads",
+   "who": "A",
+   "line": "u2",
+   "s": 57.511,
+   "e": 57.879
+  },
+  {
+   "w": "better.",
+   "who": "A",
+   "line": "u2",
+   "s": 57.879,
+   "e": 58.352
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "u2",
+   "s": 58.352,
+   "e": 58.562
+  },
+  {
+   "w": "won't",
+   "who": "A",
+   "line": "u2",
+   "s": 58.562,
+   "e": 58.93
+  },
+  {
+   "w": "make",
+   "who": "A",
+   "line": "u2",
+   "s": 58.93,
+   "e": 59.245
+  },
+  {
+   "w": "text",
+   "who": "A",
+   "line": "u2",
+   "s": 59.245,
+   "e": 59.561
+  },
+  {
+   "w": "undetectable.",
+   "who": "A",
+   "line": "u2",
+   "s": 59.561,
+   "e": 60.349
+  },
+  {
+   "w": "Five:",
+   "who": "A",
+   "line": "m1",
+   "s": 60.699,
+   "e": 61.081
+  },
+  {
+   "w": "Marketing",
+   "who": "A",
+   "line": "m1",
+   "s": 61.081,
+   "e": 61.682
+  },
+  {
+   "w": "Skills.",
+   "who": "A",
+   "line": "m1",
+   "s": 61.682,
+   "e": 62.174
+  },
+  {
+   "w": "Fifty-three",
+   "who": "A",
+   "line": "m1",
+   "s": 62.174,
+   "e": 62.883
+  },
+  {
+   "w": "skills",
+   "who": "A",
+   "line": "m1",
+   "s": 62.883,
+   "e": 63.32
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "m1",
+   "s": 63.32,
+   "e": 63.593
+  },
+  {
+   "w": "SEO,",
+   "who": "A",
+   "line": "m1",
+   "s": 63.593,
+   "e": 63.921
+  },
+  {
+   "w": "copywriting,",
+   "who": "A",
+   "line": "m1",
+   "s": 63.921,
+   "e": 64.686
+  },
+  {
+   "w": "conversion",
+   "who": "A",
+   "line": "m1",
+   "s": 64.686,
+   "e": 65.341
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "m1",
+   "s": 65.341,
+   "e": 65.614
+  },
+  {
+   "w": "email.",
+   "who": "A",
+   "line": "m1",
+   "s": 65.614,
+   "e": 66.051
+  },
+  {
+   "w": "On",
+   "who": "A",
+   "line": "m2",
+   "s": 66.401,
+   "e": 66.59
+  },
+  {
+   "w": "our",
+   "who": "A",
+   "line": "m2",
+   "s": 66.59,
+   "e": 66.826
+  },
+  {
+   "w": "test",
+   "who": "A",
+   "line": "m2",
+   "s": 66.826,
+   "e": 67.11
+  },
+  {
+   "w": "landing",
+   "who": "A",
+   "line": "m2",
+   "s": 67.11,
+   "e": 67.535
+  },
+  {
+   "w": "page,",
+   "who": "A",
+   "line": "m2",
+   "s": 67.535,
+   "e": 67.865
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "m2",
+   "s": 67.865,
+   "e": 68.101
+  },
+  {
+   "w": "SEO",
+   "who": "A",
+   "line": "m2",
+   "s": 68.101,
+   "e": 68.338
+  },
+  {
+   "w": "check",
+   "who": "A",
+   "line": "m2",
+   "s": 68.338,
+   "e": 68.668
+  },
+  {
+   "w": "went",
+   "who": "A",
+   "line": "m2",
+   "s": 68.668,
+   "e": 68.952
+  },
+  {
+   "w": "from",
+   "who": "A",
+   "line": "m2",
+   "s": 68.952,
+   "e": 69.235
+  },
+  {
+   "w": "seven",
+   "who": "A",
+   "line": "m2",
+   "s": 69.235,
+   "e": 69.566
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "m2",
+   "s": 69.566,
+   "e": 69.755
+  },
+  {
+   "w": "thirteen",
+   "who": "A",
+   "line": "m2",
+   "s": 69.755,
+   "e": 70.227
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "m2",
+   "s": 70.227,
+   "e": 70.416
+  },
+  {
+   "w": "all",
+   "who": "A",
+   "line": "m2",
+   "s": 70.416,
+   "e": 70.652
+  },
+  {
+   "w": "thirteen,",
+   "who": "A",
+   "line": "m2",
+   "s": 70.652,
+   "e": 71.172
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "m2",
+   "s": 71.172,
+   "e": 71.455
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "m2",
+   "s": 71.455,
+   "e": 71.597
+  },
+  {
+   "w": "sharper",
+   "who": "A",
+   "line": "m2",
+   "s": 71.597,
+   "e": 72.022
+  },
+  {
+   "w": "headline",
+   "who": "A",
+   "line": "m2",
+   "s": 72.022,
+   "e": 72.494
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "m2",
+   "s": 72.494,
+   "e": 72.73
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "m2",
+   "s": 72.73,
+   "e": 72.872
+  },
+  {
+   "w": "welcome",
+   "who": "A",
+   "line": "m2",
+   "s": 72.872,
+   "e": 73.297
+  },
+  {
+   "w": "email.",
+   "who": "A",
+   "line": "m2",
+   "s": 73.297,
+   "e": 73.675
+  },
+  {
+   "w": "Five",
+   "who": "A",
+   "line": "c1",
+   "s": 74.025,
+   "e": 74.342
+  },
+  {
+   "w": "tools,",
+   "who": "A",
+   "line": "c1",
+   "s": 74.342,
+   "e": 74.764
+  },
+  {
+   "w": "five",
+   "who": "A",
+   "line": "c1",
+   "s": 74.764,
+   "e": 75.081
+  },
+  {
+   "w": "upgrades.",
+   "who": "A",
+   "line": "c1",
+   "s": 75.081,
+   "e": 75.662
+  },
+  {
+   "w": "Save",
+   "who": "A",
+   "line": "c1",
+   "s": 75.662,
+   "e": 75.979
+  },
+  {
+   "w": "this",
+   "who": "A",
+   "line": "c1",
+   "s": 75.979,
+   "e": 76.296
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "c1",
+   "s": 76.296,
+   "e": 76.56
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "c1",
+   "s": 76.56,
+   "e": 76.877
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "c1",
+   "s": 76.877,
+   "e": 77.194
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "c1",
+   "s": 77.194,
+   "e": 77.616
+  },
+  {
+   "w": "Code",
+   "who": "A",
+   "line": "c1",
+   "s": 77.616,
+   "e": 77.933
+  },
+  {
+   "w": "setup,",
+   "who": "A",
+   "line": "c1",
+   "s": 77.933,
+   "e": 78.355
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "c1",
+   "s": 78.355,
+   "e": 78.619
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "c1",
+   "s": 78.619,
+   "e": 79.042
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "c1",
+   "s": 79.042,
+   "e": 79.728
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "c1",
+   "s": 79.728,
+   "e": 79.992
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "c1",
+   "s": 79.992,
+   "e": 80.256
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "c1",
+   "s": 80.256,
+   "e": 80.573
+  },
+  {
+   "w": "five.",
+   "who": "A",
+   "line": "c1",
+   "s": 80.573,
+   "e": 80.943
+  }
+ ]
+}

@@ -80,6 +80,7 @@ When the user provides Instagram/TikTok numbers, analyse retention drop points m
 
 ## References
 
+- `references/audience-growth-system.md` — permanent audience growth, storytelling and retention system (apply to every video, Style 1 and Style 2)
 - `references/brand-guide.md` — original robot, logo, signature ending, visual identity
 - `references/quality-checklist.md` — the complete production checklist
 - `references/creative-direction.md` — choosing a new visual style per episode
