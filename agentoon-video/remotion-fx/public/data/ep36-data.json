@@ -1,0 +1,359 @@
+{
+ "headroom": {
+  "headroom_ai": "0.45.0",
+  "offline": true,
+  "results": [
+   {
+    "case": "server log (planted FATAL)",
+    "tokens_before": 22189,
+    "tokens_after": 252,
+    "saved": 21937,
+    "ratio": 0.9886,
+    "transforms": [
+     "router:protected:user_message",
+     "router:tool_result:log"
+    ],
+    "must_keep": {
+     "FATAL": true,
+     "AUTH_SECRET": true
+    },
+    "chars_in": 77522
+   },
+   {
+    "case": "npm ls --all (real)",
+    "tokens_before": 17183,
+    "tokens_after": 17183,
+    "saved": 0,
+    "ratio": 0.0,
+    "transforms": [
+     "router:protected:user_message"
+    ],
+    "must_keep": {
+     "omniroute@": true
+    },
+    "chars_in": 60000
+   },
+   {
+    "case": "repo file list JSON (real)",
+    "tokens_before": 34348,
+    "tokens_after": 19803,
+    "saved": 14545,
+    "ratio": 0.4235,
+    "transforms": [
+     "router:protected:user_message",
+     "router:tool_result:smart_crusher"
+    ],
+    "must_keep": {
+     "skills/seo-audit/SKILL.md": true
+    },
+    "chars_in": 120079
+   }
+  ]
+ },
+ "seo": {
+  "before": {
+   "passed": 7,
+   "total": 13,
+   "checks": [
+    {
+     "c": "title present",
+     "p": true
+    },
+    {
+     "c": "title 30-60 chars",
+     "p": true
+    },
+    {
+     "c": "meta description present",
+     "p": false
+    },
+    {
+     "c": "meta description 70-160 chars",
+     "p": false
+    },
+    {
+     "c": "exactly one h1",
+     "p": true
+    },
+    {
+     "c": "h1 states a benefit (>=5 words)",
+     "p": true
+    },
+    {
+     "c": "html lang",
+     "p": true
+    },
+    {
+     "c": "viewport meta",
+     "p": true
+    },
+    {
+     "c": "canonical link",
+     "p": false
+    },
+    {
+     "c": "Open Graph title+description",
+     "p": false
+    },
+    {
+     "c": "structured data (JSON-LD)",
+     "p": false
+    },
+    {
+     "c": "primary CTA link/button in main",
+     "p": false
+    },
+    {
+     "c": "imgs have alt",
+     "p": true
+    }
+   ]
+  },
+  "after": {
+   "passed": 13,
+   "total": 13,
+   "checks": [
+    {
+     "c": "title present",
+     "p": true
+    },
+    {
+     "c": "title 30-60 chars",
+     "p": true
+    },
+    {
+     "c": "meta description present",
+     "p": true
+    },
+    {
+     "c": "meta description 70-160 chars",
+     "p": true
+    },
+    {
+     "c": "exactly one h1",
+     "p": true
+    },
+    {
+     "c": "h1 states a benefit (>=5 words)",
+     "p": true
+    },
+    {
+     "c": "html lang",
+     "p": true
+    },
+    {
+     "c": "viewport meta",
+     "p": true
+    },
+    {
+     "c": "canonical link",
+     "p": true
+    },
+    {
+     "c": "Open Graph title+description",
+     "p": true
+    },
+    {
+     "c": "structured data (JSON-LD)",
+     "p": true
+    },
+    {
+     "c": "primary CTA link/button in main",
+     "p": true
+    },
+    {
+     "c": "imgs have alt",
+     "p": true
+    }
+   ]
+  }
+ },
+ "pw": {
+  "server": "@playwright/mcp 0.0.86",
+  "calls": [
+   {
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://localhost:4173"
+    },
+    "step": "browser_navigate"
+   },
+   {
+    "tool": "browser_snapshot",
+    "args": {},
+    "step": "browser_snapshot"
+   },
+   {
+    "tool": "browser_take_screenshot",
+    "args": {
+     "filename": "pw_01_start.png"
+    },
+    "step": "browser_take_screenshot"
+   },
+   {
+    "tool": "browser_click",
+    "args": {
+     "element": "Pricing nav button",
+     "target": "e6"
+    },
+    "step": "click_pricing_BUGGED"
+   },
+   {
+    "tool": "browser_console_messages",
+    "args": {
+     "level": "error"
+    },
+    "step": "console_BUGGED"
+   },
+   {
+    "tool": "browser_snapshot",
+    "args": {},
+    "step": "browser_snapshot"
+   },
+   {
+    "tool": "browser_take_screenshot",
+    "args": {
+     "filename": "pw_02_bug.png"
+    },
+    "step": "browser_take_screenshot"
+   },
+   {
+    "tool": "browser_navigate",
+    "args": {
+     "url": "http://localhost:4173"
+    },
+    "step": "reload_after_fix"
+   },
+   {
+    "tool": "browser_snapshot",
+    "args": {},
+    "step": "browser_snapshot"
+   },
+   {
+    "tool": "browser_click",
+    "args": {
+     "element": "Pricing nav button",
+     "target": "f1e6"
+    },
+    "step": "click_pricing_FIXED"
+   },
+   {
+    "tool": "browser_console_messages",
+    "args": {
+     "level": "error"
+    },
+    "step": "console_FIXED"
+   },
+   {
+    "tool": "browser_snapshot",
+    "args": {},
+    "step": "browser_snapshot"
+   },
+   {
+    "tool": "browser_take_screenshot",
+    "args": {
+     "filename": "pw_03_fixed.png"
+    },
+    "step": "browser_take_screenshot"
+   }
+  ],
+  "console": [
+   "TypeError: Cannot read properties of null (reading 'classList')",
+   "    at showPanel (http://localhost:4173/:25:41)",
+   "    at HTMLButtonElement.onclick (http://localhost:4173/:15:78)"
+  ]
+ },
+ "omni": {
+  "version": "3.8.55",
+  "decision": "strategy=priority; provider=openai-compatible-chat-beta",
+  "fallback_attempts": 1,
+  "status_a": 429,
+  "mock_hits": {
+   "A": 1,
+   "B": 3
+  }
+ },
+ "skills": [
+  "ab-testing",
+  "ad-creative",
+  "ads",
+  "ai-seo",
+  "analytics",
+  "aso",
+  "attribution",
+  "churn-prevention",
+  "co-marketing",
+  "cold-email",
+  "community-marketing",
+  "competitor-profiling",
+  "competitors",
+  "content-strategy",
+  "conversion-tracking",
+  "copy-editing",
+  "copywriting",
+  "cro",
+  "customer-research",
+  "directory-submissions",
+  "emails",
+  "events",
+  "free-tools",
+  "image",
+  "influencer-marketing",
+  "launch",
+  "lead-magnets",
+  "link-building",
+  "marketing-council",
+  "marketing-ideas",
+  "marketing-loops",
+  "marketing-plan",
+  "marketing-psychology",
+  "offers",
+  "onboarding",
+  "paywalls",
+  "popups",
+  "pricing",
+  "product-marketing",
+  "programmatic-seo",
+  "prospecting",
+  "public-relations",
+  "referrals",
+  "reverse-engineer-marketing",
+  "revops",
+  "sales-enablement",
+  "schema",
+  "seo-audit",
+  "signup",
+  "site-architecture",
+  "sms",
+  "social",
+  "video"
+ ],
+ "stars": {
+  "captured": "2026-12-07T05:13:46.226Z",
+  "playwright": {
+   "stars": "40.6k",
+   "forks": "3.5k",
+   "license": "Apache-2.0 license"
+  },
+  "omniroute": {
+   "stars": "92.7k",
+   "forks": "14.6k",
+   "license": "MIT license"
+  },
+  "headroom": {
+   "stars": "81.7k",
+   "forks": "6.4k",
+   "license": "Apache-2.0 license"
+  },
+  "humanizer": {
+   "stars": "77.8k",
+   "forks": "6.1k",
+   "license": "MIT license"
+  },
+  "skills": {
+   "stars": "64.8k",
+   "forks": "9.6k",
+   "license": "MIT license"
+  }
+ }
+}

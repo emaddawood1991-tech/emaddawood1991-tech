@@ -2,11 +2,11 @@
  "voices": {
   "A": {
    "name": "Agentoon",
-   "voice": "am_michael",
-   "speed": 1.31
+   "voice": "am_adam",
+   "speed": 1.11
   }
  },
- "gap": 0.3,
+ "gap": 0.25,
  "lines": [
   {
    "id": "v1",
@@ -36,16 +36,16 @@
    "id": "v3",
    "who": "A",
    "scene": "playwright",
-   "speak": "In our test it caught a real console error, one wrong ID. After the fix, the retest passed.",
-   "show": "In our test it caught a real console error, one wrong ID. After the fix, the retest passed.",
+   "speak": "It caught a real console error, one wrong ID. After the fix, the retest passed.",
+   "show": "It caught a real console error, one wrong ID. After the fix, the retest passed.",
    "pad": 0.2
   },
   {
    "id": "v4",
    "who": "A",
    "scene": "omniroute",
-   "speak": "Next, OmniRoute, an AI gateway. One local endpoint, many providers. Set a combo with fallbacks, and when one provider hits its limit, the next one answers.",
-   "show": "Next, OmniRoute, an AI gateway. One local endpoint, many providers. Set a combo with fallbacks, and when one provider hits its limit, the next one answers.",
+   "speak": "Next, OmniRoute, an AI gateway. One local endpoint, many providers, with fallbacks. When one hits its limit, the next answers.",
+   "show": "Next, OmniRoute, an AI gateway. One local endpoint, many providers, with fallbacks. When one hits its limit, the next answers.",
    "pad": 0.1
   },
   {
