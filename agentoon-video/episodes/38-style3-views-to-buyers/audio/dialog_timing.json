@@ -1,0 +1,965 @@
+{
+ "total": 53.041,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "A",
+   "scene": "hook",
+   "show": "Want more than views? Here's how to turn your content into customers.",
+   "start": 0.15,
+   "end": 3.928
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "views",
+   "show": "First, post consistently. Publishing every day, if you can keep the quality high, gives people more chances to discover you. That's how visibility starts.",
+   "start": 4.248,
+   "end": 13.625
+  },
+  {
+   "id": "l3",
+   "who": "A",
+   "scene": "followers",
+   "show": "But views aren't followers. Teach people something useful. When your content keeps solving problems, they have a reason to come back.",
+   "start": 13.945,
+   "end": 21.407
+  },
+  {
+   "id": "l4",
+   "who": "A",
+   "scene": "buyers",
+   "show": "Now add your story: your real projects, your mistakes, your wins and what you learned. People trust expertise when they understand your journey. That trust can turn followers into potential customers.",
+   "start": 21.727,
+   "end": 33.772
+  },
+  {
+   "id": "l5",
+   "who": "A",
+   "scene": "framework",
+   "show": "Consistency builds visibility. Education gives people a reason to follow. Your story builds trust. Put all three together, and you're building more than an audience.",
+   "start": 34.092,
+   "end": 44.344
+  },
+  {
+   "id": "l6",
+   "who": "A",
+   "scene": "cta",
+   "show": "Save this framework and follow Agentoon.ai. Next, how to turn your wins and losses into powerful content.",
+   "start": 44.664,
+   "end": 52.221
+  }
+ ],
+ "words": [
+  {
+   "w": "Want",
+   "who": "A",
+   "line": "l1",
+   "s": 0.15,
+   "e": 0.426
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "l1",
+   "s": 0.426,
+   "e": 0.703
+  },
+  {
+   "w": "than",
+   "who": "A",
+   "line": "l1",
+   "s": 0.703,
+   "e": 0.979
+  },
+  {
+   "w": "views?",
+   "who": "A",
+   "line": "l1",
+   "s": 0.979,
+   "e": 1.348
+  },
+  {
+   "w": "Here's",
+   "who": "A",
+   "line": "l1",
+   "s": 1.348,
+   "e": 1.716
+  },
+  {
+   "w": "how",
+   "who": "A",
+   "line": "l1",
+   "s": 1.716,
+   "e": 1.947
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l1",
+   "s": 1.947,
+   "e": 2.131
+  },
+  {
+   "w": "turn",
+   "who": "A",
+   "line": "l1",
+   "s": 2.131,
+   "e": 2.408
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l1",
+   "s": 2.408,
+   "e": 2.684
+  },
+  {
+   "w": "content",
+   "who": "A",
+   "line": "l1",
+   "s": 2.684,
+   "e": 3.099
+  },
+  {
+   "w": "into",
+   "who": "A",
+   "line": "l1",
+   "s": 3.099,
+   "e": 3.375
+  },
+  {
+   "w": "customers.",
+   "who": "A",
+   "line": "l1",
+   "s": 3.375,
+   "e": 3.928
+  },
+  {
+   "w": "First,",
+   "who": "A",
+   "line": "l2",
+   "s": 4.248,
+   "e": 4.667
+  },
+  {
+   "w": "post",
+   "who": "A",
+   "line": "l2",
+   "s": 4.667,
+   "e": 4.981
+  },
+  {
+   "w": "consistently.",
+   "who": "A",
+   "line": "l2",
+   "s": 4.981,
+   "e": 5.767
+  },
+  {
+   "w": "Publishing",
+   "who": "A",
+   "line": "l2",
+   "s": 5.767,
+   "e": 6.396
+  },
+  {
+   "w": "every",
+   "who": "A",
+   "line": "l2",
+   "s": 6.396,
+   "e": 6.763
+  },
+  {
+   "w": "day,",
+   "who": "A",
+   "line": "l2",
+   "s": 6.763,
+   "e": 7.077
+  },
+  {
+   "w": "if",
+   "who": "A",
+   "line": "l2",
+   "s": 7.077,
+   "e": 7.286
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "l2",
+   "s": 7.286,
+   "e": 7.548
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "l2",
+   "s": 7.548,
+   "e": 7.81
+  },
+  {
+   "w": "keep",
+   "who": "A",
+   "line": "l2",
+   "s": 7.81,
+   "e": 8.125
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l2",
+   "s": 8.125,
+   "e": 8.386
+  },
+  {
+   "w": "quality",
+   "who": "A",
+   "line": "l2",
+   "s": 8.386,
+   "e": 8.858
+  },
+  {
+   "w": "high,",
+   "who": "A",
+   "line": "l2",
+   "s": 8.858,
+   "e": 9.225
+  },
+  {
+   "w": "gives",
+   "who": "A",
+   "line": "l2",
+   "s": 9.225,
+   "e": 9.591
+  },
+  {
+   "w": "people",
+   "who": "A",
+   "line": "l2",
+   "s": 9.591,
+   "e": 10.01
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "l2",
+   "s": 10.01,
+   "e": 10.325
+  },
+  {
+   "w": "chances",
+   "who": "A",
+   "line": "l2",
+   "s": 10.325,
+   "e": 10.796
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l2",
+   "s": 10.796,
+   "e": 11.006
+  },
+  {
+   "w": "discover",
+   "who": "A",
+   "line": "l2",
+   "s": 11.006,
+   "e": 11.53
+  },
+  {
+   "w": "you.",
+   "who": "A",
+   "line": "l2",
+   "s": 11.53,
+   "e": 11.844
+  },
+  {
+   "w": "That's",
+   "who": "A",
+   "line": "l2",
+   "s": 11.844,
+   "e": 12.263
+  },
+  {
+   "w": "how",
+   "who": "A",
+   "line": "l2",
+   "s": 12.263,
+   "e": 12.525
+  },
+  {
+   "w": "visibility",
+   "who": "A",
+   "line": "l2",
+   "s": 12.525,
+   "e": 13.154
+  },
+  {
+   "w": "starts.",
+   "who": "A",
+   "line": "l2",
+   "s": 13.154,
+   "e": 13.625
+  },
+  {
+   "w": "But",
+   "who": "A",
+   "line": "l3",
+   "s": 13.945,
+   "e": 14.186
+  },
+  {
+   "w": "views",
+   "who": "A",
+   "line": "l3",
+   "s": 14.186,
+   "e": 14.523
+  },
+  {
+   "w": "aren't",
+   "who": "A",
+   "line": "l3",
+   "s": 14.523,
+   "e": 14.908
+  },
+  {
+   "w": "followers.",
+   "who": "A",
+   "line": "l3",
+   "s": 14.908,
+   "e": 15.486
+  },
+  {
+   "w": "Teach",
+   "who": "A",
+   "line": "l3",
+   "s": 15.486,
+   "e": 15.823
+  },
+  {
+   "w": "people",
+   "who": "A",
+   "line": "l3",
+   "s": 15.823,
+   "e": 16.208
+  },
+  {
+   "w": "something",
+   "who": "A",
+   "line": "l3",
+   "s": 16.208,
+   "e": 16.737
+  },
+  {
+   "w": "useful.",
+   "who": "A",
+   "line": "l3",
+   "s": 16.737,
+   "e": 17.171
+  },
+  {
+   "w": "When",
+   "who": "A",
+   "line": "l3",
+   "s": 17.171,
+   "e": 17.459
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l3",
+   "s": 17.459,
+   "e": 17.748
+  },
+  {
+   "w": "content",
+   "who": "A",
+   "line": "l3",
+   "s": 17.748,
+   "e": 18.181
+  },
+  {
+   "w": "keeps",
+   "who": "A",
+   "line": "l3",
+   "s": 18.181,
+   "e": 18.518
+  },
+  {
+   "w": "solving",
+   "who": "A",
+   "line": "l3",
+   "s": 18.518,
+   "e": 18.952
+  },
+  {
+   "w": "problems,",
+   "who": "A",
+   "line": "l3",
+   "s": 18.952,
+   "e": 19.481
+  },
+  {
+   "w": "they",
+   "who": "A",
+   "line": "l3",
+   "s": 19.481,
+   "e": 19.77
+  },
+  {
+   "w": "have",
+   "who": "A",
+   "line": "l3",
+   "s": 19.77,
+   "e": 20.059
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l3",
+   "s": 20.059,
+   "e": 20.203
+  },
+  {
+   "w": "reason",
+   "who": "A",
+   "line": "l3",
+   "s": 20.203,
+   "e": 20.589
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l3",
+   "s": 20.589,
+   "e": 20.781
+  },
+  {
+   "w": "come",
+   "who": "A",
+   "line": "l3",
+   "s": 20.781,
+   "e": 21.07
+  },
+  {
+   "w": "back.",
+   "who": "A",
+   "line": "l3",
+   "s": 21.07,
+   "e": 21.407
+  },
+  {
+   "w": "Now",
+   "who": "A",
+   "line": "l4",
+   "s": 21.727,
+   "e": 21.987
+  },
+  {
+   "w": "add",
+   "who": "A",
+   "line": "l4",
+   "s": 21.987,
+   "e": 22.246
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l4",
+   "s": 22.246,
+   "e": 22.558
+  },
+  {
+   "w": "story:",
+   "who": "A",
+   "line": "l4",
+   "s": 22.558,
+   "e": 22.973
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l4",
+   "s": 22.973,
+   "e": 23.285
+  },
+  {
+   "w": "real",
+   "who": "A",
+   "line": "l4",
+   "s": 23.285,
+   "e": 23.596
+  },
+  {
+   "w": "projects,",
+   "who": "A",
+   "line": "l4",
+   "s": 23.596,
+   "e": 24.167
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l4",
+   "s": 24.167,
+   "e": 24.479
+  },
+  {
+   "w": "mistakes,",
+   "who": "A",
+   "line": "l4",
+   "s": 24.479,
+   "e": 25.05
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l4",
+   "s": 25.05,
+   "e": 25.361
+  },
+  {
+   "w": "wins",
+   "who": "A",
+   "line": "l4",
+   "s": 25.361,
+   "e": 25.673
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l4",
+   "s": 25.673,
+   "e": 25.932
+  },
+  {
+   "w": "what",
+   "who": "A",
+   "line": "l4",
+   "s": 25.932,
+   "e": 26.244
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "l4",
+   "s": 26.244,
+   "e": 26.503
+  },
+  {
+   "w": "learned.",
+   "who": "A",
+   "line": "l4",
+   "s": 26.503,
+   "e": 27.023
+  },
+  {
+   "w": "People",
+   "who": "A",
+   "line": "l4",
+   "s": 27.023,
+   "e": 27.438
+  },
+  {
+   "w": "trust",
+   "who": "A",
+   "line": "l4",
+   "s": 27.438,
+   "e": 27.801
+  },
+  {
+   "w": "expertise",
+   "who": "A",
+   "line": "l4",
+   "s": 27.801,
+   "e": 28.373
+  },
+  {
+   "w": "when",
+   "who": "A",
+   "line": "l4",
+   "s": 28.373,
+   "e": 28.684
+  },
+  {
+   "w": "they",
+   "who": "A",
+   "line": "l4",
+   "s": 28.684,
+   "e": 28.996
+  },
+  {
+   "w": "understand",
+   "who": "A",
+   "line": "l4",
+   "s": 28.996,
+   "e": 29.619
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l4",
+   "s": 29.619,
+   "e": 29.93
+  },
+  {
+   "w": "journey.",
+   "who": "A",
+   "line": "l4",
+   "s": 29.93,
+   "e": 30.449
+  },
+  {
+   "w": "That",
+   "who": "A",
+   "line": "l4",
+   "s": 30.449,
+   "e": 30.761
+  },
+  {
+   "w": "trust",
+   "who": "A",
+   "line": "l4",
+   "s": 30.761,
+   "e": 31.124
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "l4",
+   "s": 31.124,
+   "e": 31.384
+  },
+  {
+   "w": "turn",
+   "who": "A",
+   "line": "l4",
+   "s": 31.384,
+   "e": 31.695
+  },
+  {
+   "w": "followers",
+   "who": "A",
+   "line": "l4",
+   "s": 31.695,
+   "e": 32.266
+  },
+  {
+   "w": "into",
+   "who": "A",
+   "line": "l4",
+   "s": 32.266,
+   "e": 32.578
+  },
+  {
+   "w": "potential",
+   "who": "A",
+   "line": "l4",
+   "s": 32.578,
+   "e": 33.149
+  },
+  {
+   "w": "customers.",
+   "who": "A",
+   "line": "l4",
+   "s": 33.149,
+   "e": 33.772
+  },
+  {
+   "w": "Consistency",
+   "who": "A",
+   "line": "l5",
+   "s": 34.092,
+   "e": 34.79
+  },
+  {
+   "w": "builds",
+   "who": "A",
+   "line": "l5",
+   "s": 34.79,
+   "e": 35.219
+  },
+  {
+   "w": "visibility.",
+   "who": "A",
+   "line": "l5",
+   "s": 35.219,
+   "e": 35.917
+  },
+  {
+   "w": "Education",
+   "who": "A",
+   "line": "l5",
+   "s": 35.917,
+   "e": 36.507
+  },
+  {
+   "w": "gives",
+   "who": "A",
+   "line": "l5",
+   "s": 36.507,
+   "e": 36.883
+  },
+  {
+   "w": "people",
+   "who": "A",
+   "line": "l5",
+   "s": 36.883,
+   "e": 37.313
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l5",
+   "s": 37.313,
+   "e": 37.474
+  },
+  {
+   "w": "reason",
+   "who": "A",
+   "line": "l5",
+   "s": 37.474,
+   "e": 37.903
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l5",
+   "s": 37.903,
+   "e": 38.118
+  },
+  {
+   "w": "follow.",
+   "who": "A",
+   "line": "l5",
+   "s": 38.118,
+   "e": 38.601
+  },
+  {
+   "w": "Your",
+   "who": "A",
+   "line": "l5",
+   "s": 38.601,
+   "e": 38.923
+  },
+  {
+   "w": "story",
+   "who": "A",
+   "line": "l5",
+   "s": 38.923,
+   "e": 39.299
+  },
+  {
+   "w": "builds",
+   "who": "A",
+   "line": "l5",
+   "s": 39.299,
+   "e": 39.728
+  },
+  {
+   "w": "trust.",
+   "who": "A",
+   "line": "l5",
+   "s": 39.728,
+   "e": 40.157
+  },
+  {
+   "w": "Put",
+   "who": "A",
+   "line": "l5",
+   "s": 40.157,
+   "e": 40.426
+  },
+  {
+   "w": "all",
+   "who": "A",
+   "line": "l5",
+   "s": 40.426,
+   "e": 40.694
+  },
+  {
+   "w": "three",
+   "who": "A",
+   "line": "l5",
+   "s": 40.694,
+   "e": 41.07
+  },
+  {
+   "w": "together,",
+   "who": "A",
+   "line": "l5",
+   "s": 41.07,
+   "e": 41.66
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l5",
+   "s": 41.66,
+   "e": 41.929
+  },
+  {
+   "w": "you're",
+   "who": "A",
+   "line": "l5",
+   "s": 41.929,
+   "e": 42.358
+  },
+  {
+   "w": "building",
+   "who": "A",
+   "line": "l5",
+   "s": 42.358,
+   "e": 42.895
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "l5",
+   "s": 42.895,
+   "e": 43.217
+  },
+  {
+   "w": "than",
+   "who": "A",
+   "line": "l5",
+   "s": 43.217,
+   "e": 43.539
+  },
+  {
+   "w": "an",
+   "who": "A",
+   "line": "l5",
+   "s": 43.539,
+   "e": 43.754
+  },
+  {
+   "w": "audience.",
+   "who": "A",
+   "line": "l5",
+   "s": 43.754,
+   "e": 44.344
+  },
+  {
+   "w": "Save",
+   "who": "A",
+   "line": "l6",
+   "s": 44.664,
+   "e": 45.033
+  },
+  {
+   "w": "this",
+   "who": "A",
+   "line": "l6",
+   "s": 45.033,
+   "e": 45.401
+  },
+  {
+   "w": "framework",
+   "who": "A",
+   "line": "l6",
+   "s": 45.401,
+   "e": 46.077
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l6",
+   "s": 46.077,
+   "e": 46.384
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "l6",
+   "s": 46.384,
+   "e": 46.876
+  },
+  {
+   "w": "Agentoon.ai.",
+   "who": "A",
+   "line": "l6",
+   "s": 46.876,
+   "e": 47.736
+  },
+  {
+   "w": "Next,",
+   "who": "A",
+   "line": "l6",
+   "s": 47.736,
+   "e": 48.166
+  },
+  {
+   "w": "how",
+   "who": "A",
+   "line": "l6",
+   "s": 48.166,
+   "e": 48.473
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l6",
+   "s": 48.473,
+   "e": 48.719
+  },
+  {
+   "w": "turn",
+   "who": "A",
+   "line": "l6",
+   "s": 48.719,
+   "e": 49.088
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l6",
+   "s": 49.088,
+   "e": 49.456
+  },
+  {
+   "w": "wins",
+   "who": "A",
+   "line": "l6",
+   "s": 49.456,
+   "e": 49.825
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l6",
+   "s": 49.825,
+   "e": 50.132
+  },
+  {
+   "w": "losses",
+   "who": "A",
+   "line": "l6",
+   "s": 50.132,
+   "e": 50.624
+  },
+  {
+   "w": "into",
+   "who": "A",
+   "line": "l6",
+   "s": 50.624,
+   "e": 50.992
+  },
+  {
+   "w": "powerful",
+   "who": "A",
+   "line": "l6",
+   "s": 50.992,
+   "e": 51.607
+  },
+  {
+   "w": "content.",
+   "who": "A",
+   "line": "l6",
+   "s": 51.607,
+   "e": 52.221
+  }
+ ]
+}
