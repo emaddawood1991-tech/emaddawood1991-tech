@@ -8,7 +8,7 @@ Everything second-valued in the composition (camera keys, plates, badges, SFX) i
 import json, sys, os, argparse
 import numpy as np, soundfile as sf
 FPS = 30; V1 = "../episodes/38-style3-views-to-buyers/"; REV = "../episodes/38b-style3-views-to-buyers-rev2/"
-ap = argparse.ArgumentParser(); ap.add_argument("--words"); ap.add_argument("--audio"); ap.add_argument("--selftest", action="store_true"); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--words"); ap.add_argument("--audio"); ap.add_argument("--selftest", action="store_true"); ap.add_argument("--showwords", action="store_true", help="words.json holds the SHOW tokens (local TTS timing)"); ap.add_argument("--out", default="public/data/ep38r-timeline.json"); a = ap.parse_args()
 norm = lambda s: "".join(c for c in s.lower() if c.isalnum() or c == "'")
 dlg = json.load(open(V1 + "dialogue.json"))["lines"]; old = json.load(open("public/data/ep38-timeline.json"))
 if a.selftest:
@@ -17,6 +17,8 @@ if a.selftest:
     for l in dlg: l["speak"] = l["show"]
 else:
     W = json.load(open(a.words)); audio = a.audio
+    if a.showwords:
+        for l in dlg: l["speak"] = l["show"]
 # ---- assign spoken tokens to lines, then show tokens to spans of spoken tokens
 i = 0; lines = []; words = []
 for l in dlg:
@@ -57,7 +59,7 @@ for A in old["actions"]:
     acts.append(B)
 done = {k: round(RM(v), 3) for k, v in old["towerDone"].items()}
 out = {**old, "frames": total, "lines": lines, "words": words, "lipA": lip, "actions": acts, "towerDone": done}
-json.dump(out, open("public/data/ep38r-timeline.json", "w")); os.makedirs(REV + "data", exist_ok=True)
+json.dump(out, open(a.out, "w")); os.makedirs(REV + "data", exist_ok=True)
 json.dump({"total": round(total / FPS, 3), "lines": [{"id": l["id"], "scene": l["scene"], "start": l["sf"] / FPS, "end": l["ef"] / FPS} for l in lines], "words": [{"w": w["w"], "line": w["line"], "s": w["s"] / FPS, "e": w["e"] / FPS} for w in words]}, open(REV + "data/dialog_timing_rev2.json", "w"), indent=1)
 wpm = len(words) / ((lines[-1]["ef"] - lines[0]["sf"]) / FPS) * 60
 print(f"frames {total} ({total / FPS:.2f}s) words {len(words)} pace {wpm:.0f} wpm (whole narration incl. pauses)")
