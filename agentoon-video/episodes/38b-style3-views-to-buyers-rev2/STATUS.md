@@ -12,3 +12,8 @@ Approved v1 is untouched (`../38-style3-views-to-buyers/out/EP38-STYLE3-VIEWS-TO
 1. Owner approval of the voice sample (and pace: 143 wpm vs target 155-170; the ElevenLabs tool has no speed control).
 2. The audio file cannot be downloaded in this container (host `elevenlabsusercontent.com` is not allowed; allowlist change was declined). Needed for the full narration: allow that host, or upload the generated mp3.
 3. Then: full narration (one generation) -> `make_ep38r_data.py --words words.json --audio narration.wav` -> `make_ep38r_audio.py` + `style3_audio.py` -> render `Ep38R` -> validate-render, motion-profile, lip-sync crops, `/agentoon-qc` -> `out/EP38R-...-PREVIEW.mp4`.
+
+## UPDATE 2026-12-08 — scope reduced by owner: "keep the hands as before, just change the voice to Adam"
+- Composition `Ep38V` (src/ep38v/Ep38V.tsx + src/style3/cubesV.tsx): the approved v1 (original hands, cubes, captions, graphics) retimed to the new narration with the same line-anchor map. v1 files untouched.
+- Full Adam narration generated (flow B4tuP3GbS2G2hKZxQ825, generation wvqlxhpmvUKuftYr7lD8, 56.64 s, eleven_v4, voice pNInz6obpgDQGcFmaJgB, 841 credits). Word timestamps saved in data/words_adam.json.
+- BLOCKED: the mp3 cannot be downloaded in this container (host elevenlabsusercontent.com refused by the proxy). Needed: owner uploads the mp3 -> audio/narration.mp3.
