@@ -28,6 +28,9 @@ This skill is a **coordinator**. It does not re-implement anything: the engine, 
 | Collage B-roll (optional; prevention/awareness only) | project components | `docs/skills/paper-collage-broll.md`, `src/components/Collage` |
 | Arabic script/QC/pronunciation | project code | `npm run arabic:check -- <slug>`, `config/pronunciation.json`, approvals via `npm run approve` |
 | Audio | project code | narration via TTS pipeline; bed `npm run audio:pads`; mix `scripts/mix-audio.ts`; QC `npm run audio:qc` |
+| On-screen Arabic motion graphics (titles, subtitles, info cards, chapter bar, movement arrows, comparisons) | skill `fmc-motion-graphics` | `src/components/fmc-motion`, helpers `src/lib/fmcMotion.ts`; stills of `FMCMotionKit` for checks |
+| Cinematic/medical effects (anatomy reveal, pain map, nerve pathway, power touch, clinical zoom, branded outro) | skill `fmc-cinematic-effects` | `src/components/fmc-effects`; style via `src/lib/fmcVisualStyle.ts` (realistic default; premium 3D only on explicit request) |
+| Audio presets, mixing, validation | skill `fmc-sound-design` | FMC CALM default; FMC PREMIUM SOFT FX only with the user's recorded approval; `src/components/fmc-audio`, `npm run audio:mix`, `audio:validate`, `audio:qc` |
 
 Do not invoke every skill. For lower back pain: this skill + directing doc + character/anatomy components + Arabic QC + audio QC (HyperFrames only if an overlay study is wanted).
 

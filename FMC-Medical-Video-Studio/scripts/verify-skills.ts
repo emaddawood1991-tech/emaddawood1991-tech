@@ -59,6 +59,27 @@ for (const f of refFiles.filter(existsSync)) {
 }
 add('refs', 'file paths referenced by CLAUDE.md / skill / registry / skill docs exist', bad.length ? 'FAIL' : 'PASS', bad.length ? bad.slice(0, 12).join('; ') : `${checked} path references resolved`);
 
+// 3b ─ V8 skills: frontmatter, name = directory, identical copies, required sections, referenced files
+{
+  const V8 = ['fmc-motion-graphics', 'fmc-sound-design', 'fmc-cinematic-effects'];
+  const SECTIONS = ['## When to use', '## Production instructions', '## Tools / libraries', '## Quality requirements', '## Error prevention', '## Validation'];
+  const probs: string[] = [];
+  for (const s of V8) {
+    const a = join(repo, '.claude/skills', s, 'SKILL.md'), b = p('.claude/skills', s, 'SKILL.md');
+    if (!existsSync(a) || !existsSync(b)) { probs.push(`${s}: missing copy`); continue; }
+    const ta = read(a), tb = read(b);
+    if (ta !== tb) probs.push(`${s}: copies differ`);
+    const m = ta.match(/^---\n([\s\S]*?)\n---/);
+    const field = (k: string) => (m?.[1].match(new RegExp(`^${k}:\\s*(.+)$`, 'm'))?.[1] ?? '').trim();
+    if (field('name') !== s) probs.push(`${s}: frontmatter name "${field('name')}"`);
+    if (field('description').length < 80 || field('description').length > 1024) probs.push(`${s}: description length ${field('description').length}`);
+    for (const h of SECTIONS) if (!ta.includes(h)) probs.push(`${s}: lacks "${h}"`);
+    if (/TODO|TBD|PLACEHOLDER|lorem/i.test(ta)) probs.push(`${s}: placeholder text`);
+    for (const f of ta.match(/(?:src|scripts|tests|assets|config)\/[\w./-]+\.(?:tsx?|py|json|md)/g) ?? []) if (!existsSync(p(f))) probs.push(`${s}: references missing ${f}`);
+  }
+  add('v8-skills', 'V8 skills (motion-graphics, sound-design, cinematic-effects): frontmatter, identical copies, required sections, referenced files exist', probs.length ? 'FAIL' : 'PASS', probs.join('; ') || `${V8.length} skills ok`);
+}
+
 // 4 ─ registry
 const regText = existsSync(p('FMC_SKILLS_REGISTRY.md')) ? read(p('FMC_SKILLS_REGISTRY.md')) : '';
 let registry: any[] = [];
@@ -73,7 +94,7 @@ for (const e of registry) {
   for (const f of e.files ?? []) if (![p(f), join(repo, f)].some(existsSync)) regProblems.push(`${e.id}: file ${f} missing`);
 }
 if (new Set(registry.map((e) => e.id)).size !== registry.length) regProblems.push('duplicate ids');
-for (const id of ['fmc-video-producer', 'hyperframes', 'lemo-opuscar', 'claude-animation-base', 'continuous-camera-transitions', 'collage-broll']) if (!registry.some((e) => e.id === id)) regProblems.push(`registry lacks ${id}`);
+for (const id of ['fmc-video-producer', 'hyperframes', 'lemo-opuscar', 'claude-animation-base', 'continuous-camera-transitions', 'collage-broll', 'fmc-motion-graphics', 'fmc-sound-design', 'fmc-cinematic-effects']) if (!registry.some((e) => e.id === id)) regProblems.push(`registry lacks ${id}`);
 add('registry', 'FMC_SKILLS_REGISTRY.md machine block valid (fields, statuses, evidence, files)', registry.length && !regProblems.length ? 'PASS' : 'FAIL', regProblems.join('; ') || `${registry.length} entries`);
 
 // 5 ─ installed plugins discoverable

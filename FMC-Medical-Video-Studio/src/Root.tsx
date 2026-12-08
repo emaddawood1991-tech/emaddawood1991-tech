@@ -17,6 +17,7 @@ import {KneeAlignmentEpisode, durationForKnee} from './compositions/KneeAlignmen
 import {SpineEarlyDetection, durationForSpineV2} from './compositions/SpineEarlyDetection';
 import {SpineRealisticEpisode, durationForSpine} from './templates/SpineRealisticEpisode';
 import {CarpalTunnelEpisode, durationForCarpal} from './templates/CarpalTunnelEpisode';
+import {FMCMotionKit} from './compositions/FMCMotionKit';
 import {DoctorPreview} from './compositions/DoctorPreview';
 import {DoctorExplainer, durationForDoctor} from './templates/DoctorExplainer';
 import {AnatomyPreview} from './compositions/AnatomyPreview';
@@ -53,6 +54,7 @@ export const Root: React.FC = () => (
       calculateMetadata={({props}) => ({durationInFrames: durationFor(props)})}
     />
     <Composition id="DoctorReel" component={DoctorExplainer} width={1080} height={1920} fps={FPS} durationInFrames={durationForDoctor(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForDoctor(props)})} />
+    <Composition id="FMCMotionKit" component={FMCMotionKit} width={1080} height={1920} fps={FPS} durationInFrames={200} defaultProps={{view: 'typography' as const}} />
     <Composition id="CharacterPreview" component={CharacterPreview} width={1080} height={1920} fps={FPS} durationInFrames={340} defaultProps={{visemes: null}} />
     <Composition id="CollageStudy" component={CollageStudy} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{}} />
     <Composition id="WristStudy" component={WristStudy} width={1080} height={1920} fps={FPS} durationInFrames={180} defaultProps={{}} />

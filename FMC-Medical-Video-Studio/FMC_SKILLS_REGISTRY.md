@@ -136,6 +136,99 @@ Environment note: plugins are installed at *user scope* in the container's `~/.c
     "files": []
   },
   {
+    "id": "fmc-motion-graphics",
+    "name": "FMC Motion Graphics skill",
+    "repository": "this repository",
+    "version": "V8",
+    "location": ".claude/skills/fmc-motion-graphics/SKILL.md (repo root) and FMC-Medical-Video-Studio/.claude/skills/fmc-motion-graphics/SKILL.md (identical copies)",
+    "license": "project-owned",
+    "installation": "INSTALLED",
+    "capability": "CONFIGURED",
+    "invocation": "Skill tool / /fmc-motion-graphics; loaded by fmc-video-producer for on-screen Arabic text, subtitles, info cards, chapter bar, movement arrows, comparisons",
+    "usedFor": [
+      "kinetic Arabic typography",
+      "chapter timeline",
+      "movement arrows",
+      "educational comparison"
+    ],
+    "evidence": "Fresh headless sessions in repo root and FMC folder list the skill. Skill file present in both locations (verify:skills checks frontmatter, identical copies, referenced files). Components it drives: tsc clean; tests/fmc-motion.test.ts and tests/fmc-components.test.ts pass; stills of FMCMotionKit inspected (RTL, arrows, no overlap). Not yet used in a produced video.",
+    "limitations": [
+      "Guidance only; no video has been rendered with it",
+      "Subtitle timing is estimated unless real word timings exist",
+      "Arabic wording needs a human reviewer"
+    ],
+    "files": [
+      ".claude/skills/fmc-motion-graphics/SKILL.md",
+      "FMC-Medical-Video-Studio/.claude/skills/fmc-motion-graphics/SKILL.md",
+      "src/components/fmc-motion/index.ts",
+      "src/lib/fmcMotion.ts"
+    ]
+  },
+  {
+    "id": "fmc-cinematic-effects",
+    "name": "FMC Cinematic Effects skill",
+    "repository": "this repository",
+    "version": "V8",
+    "location": ".claude/skills/fmc-cinematic-effects/SKILL.md (repo root) and FMC-Medical-Video-Studio/.claude/skills/fmc-cinematic-effects/SKILL.md (identical copies)",
+    "license": "project-owned",
+    "installation": "INSTALLED",
+    "capability": "CONFIGURED",
+    "invocation": "Skill tool / /fmc-cinematic-effects; loaded by fmc-video-producer for anatomy reveal, pain map, nerve pathways, power touch, clinical zoom, branded outro",
+    "usedFor": [
+      "anatomy reveal",
+      "pain map",
+      "nerve pathway",
+      "power touch",
+      "clinical zoom",
+      "branded outro"
+    ],
+    "evidence": "Fresh headless sessions in repo root and FMC folder list the skill. Skill file present in both locations. Components: tsc clean; unit tests of the underlying math and of nerve-route data pass; stills of FMCMotionKit effects/outro views inspected (logo undistorted, label overlap found and fixed). Not yet used in a produced video.",
+    "limitations": [
+      "Nerve routes and Arabic anatomy labels are schematic and NOT clinician-reviewed",
+      "Pain map is educational, not imaging",
+      "Anatomy reveal/zoom motion verified only by math tests and stills, never as playing video"
+    ],
+    "files": [
+      ".claude/skills/fmc-cinematic-effects/SKILL.md",
+      "FMC-Medical-Video-Studio/.claude/skills/fmc-cinematic-effects/SKILL.md",
+      "src/components/fmc-effects/index.ts",
+      "src/lib/fmcNervePaths.ts",
+      "src/lib/fmcVisualStyle.ts"
+    ]
+  },
+  {
+    "id": "fmc-sound-design",
+    "name": "FMC Sound Design skill + audio presets",
+    "repository": "this repository",
+    "version": "V8",
+    "location": ".claude/skills/fmc-sound-design/SKILL.md (repo root) and FMC-Medical-Video-Studio/.claude/skills/fmc-sound-design/SKILL.md (identical copies)",
+    "license": "project-owned",
+    "installation": "INSTALLED",
+    "capability": "CONFIGURED",
+    "invocation": "Skill tool / /fmc-sound-design; npm run audio:mix -- --preset calm|premium-soft-fx; npm run audio:validate",
+    "usedFor": [
+      "FMC CALM default",
+      "FMC PREMIUM SOFT FX (approval-gated)",
+      "mix plan + validation + source report"
+    ],
+    "evidence": "Fresh headless sessions in repo root and FMC folder list the skill. Skill file present in both locations. Code: tests/fmc-audio-presets.test.ts (9 tests) and audio-policy tests pass; audio-only mixes for calm and a fixture-approved premium run produced reports; audio:qc passes. Calm default enforced in code (requireAudioPreset). No complete video has been mixed or listened to.",
+    "limitations": [
+      "Gains/EQ/duck settings are starting references, never listened to",
+      "3 optional soft textures are synthesised and unreviewed by ear",
+      "Preset B has NO user approval recorded",
+      "Listening approval by a person is required"
+    ],
+    "files": [
+      ".claude/skills/fmc-sound-design/SKILL.md",
+      "FMC-Medical-Video-Studio/.claude/skills/fmc-sound-design/SKILL.md",
+      "src/components/fmc-audio/FMCAudioPresets.ts",
+      "src/components/fmc-audio/FMCAudioMixer.tsx",
+      "src/components/fmc-audio/FMCAudioValidation.ts",
+      "scripts/mix-audio.ts",
+      "scripts/audio-validate.ts"
+    ]
+  },
+  {
     "id": "fmc-audio-policy",
     "name": "FMC audio policy + QC (project components)",
     "repository": "this repository",

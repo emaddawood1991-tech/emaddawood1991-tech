@@ -16,7 +16,8 @@ import {existsSync, readdirSync, readFileSync, statSync, writeFileSync} from 'no
 import {join, relative} from 'node:path';
 import {arg, p, loadContent} from '../lib/common';
 import {loudness} from '../lib/audio-metrics';
-import {FMC_AUDIO, FMC_AUDIO_POLICY, FMC_AUDIO_TARGETS} from '../src/lib/audioPolicy';
+import {FMC_AUDIO, FMC_AUDIO_POLICY, FMC_AUDIO_TARGETS, FMC_DEFAULT_AUDIO_PRESET} from '../src/lib/audioPolicy';
+import {FMC_AUDIO_PRESETS} from '../src/components/fmc-audio/FMCAudioPresets';
 import {computeTimeline, FPS} from '../src/lib/timeline';
 import {ManifestSchema} from '../src/lib/schema';
 
@@ -68,6 +69,32 @@ const rv = readFileSync(p('scripts', 'render-video.ts'), 'utf8');
 if (!/enforceRenderProps/.test(rv)) add('ERROR', 'pipeline', 'scripts/render-video.ts does not call enforceRenderProps()');
 const mx = readFileSync(p('scripts', 'mix-audio.ts'), 'utf8');
 if (!/assertSfxAllowed/.test(mx)) add('ERROR', 'pipeline', 'scripts/mix-audio.ts does not gate effects with assertSfxAllowed()');
+if (!/buildMixPlan/.test(mx) || !/planErrors/.test(mx)) add('ERROR', 'pipeline', 'scripts/mix-audio.ts does not build/validate a preset-aware mix plan (buildMixPlan + planErrors)');
+{
+  const pre = readFileSync(p('src', 'components', 'fmc-audio', 'FMCAudioMixer.tsx'), 'utf8');
+  if (!/requireAudioPreset/.test(pre)) add('ERROR', 'pipeline', 'FMCAudioMixer no longer resolves the preset through requireAudioPreset()');
+  if (!(FMC_AUDIO_PRESETS.calm.softFx === false && FMC_DEFAULT_AUDIO_PRESET === 'calm')) add('ERROR', 'policy', 'default audio preset is not FMC CALM (softFx must be false)');
+  add('INFO', 'policy', `default preset: ${FMC_DEFAULT_AUDIO_PRESET}; premium-soft-fx requires a recorded approval + validated cues`);
+}
+// every registered composition: follow its relative imports and list the audio components reachable from it (nested compositions included)
+{
+  const importsOf = (f: string) => [...readFileSync(f, 'utf8').matchAll(/from\s+'(\.{1,2}\/[^']+)'/g)].map((m) => m[1]);
+  const resolveImp = (from: string, imp: string) => ['.tsx', '.ts', '/index.tsx', '/index.ts', ''].map((e) => join(from, '..', imp + e)).find((f) => existsSync(f) && statSync(f).isFile());
+  const closure = (entry: string) => { const seen = new Set<string>(), q = [entry]; while (q.length) { const f = q.pop()!; if (seen.has(f)) continue; seen.add(f); for (const i of importsOf(f)) { const r = resolveImp(f, i); if (r && /\.(tsx?|jsx?)$/.test(r)) q.push(r); } } return [...seen]; };
+  const rootTxt = readFileSync(p('src', 'Root.tsx'), 'utf8');
+  const impMap = new Map<string, string>();
+  for (const m of rootTxt.matchAll(/import\s+\{([^}]+)\}\s+from\s+'(\.\/[^']+)'/g)) { const f = resolveImp(p('src', 'Root.tsx'), m[2]); if (f) for (const n of m[1].split(',')) impMap.set(n.trim().split(/\s+as\s+/).pop()!, f); }
+  const lines: string[] = [];
+  for (const m of rootTxt.matchAll(/<Composition\s+id="([^"]+)"\s+component=\{(\w+)\}/g)) {
+    const entry = impMap.get(m[2]); if (!entry) continue;
+    const files = closure(entry); let sfx = 0, raw = 0, narr = 0;
+    for (const f of files) { const t = readFileSync(f, 'utf8'); if (/audioPolicy\.tsx$/.test(f)) continue; narr += (t.match(/<(NarrationAudio|FMCAudioMixer)/g) ?? []).length; sfx += (t.match(/<PolicySfx/g) ?? []).length; raw += (t.match(/<(Html5Audio|Audio)[\s>]/g) ?? []).length; }
+    if (raw) add('ERROR', 'composition', `${m[1]} reaches ${raw} raw <Audio> through its imports (nested component)`);
+    if (sfx) add('WARN', 'composition', `${m[1]} reaches ${sfx} <PolicySfx> (renders nothing unless approved)`);
+    lines.push(`${m[1]}: ${files.length} files, narration components ${narr}, raw audio ${raw}, sfx components ${sfx}`);
+  }
+  sources.push(...lines.map((l) => `composition audit — ${l}`));
+}
 if (/swell|whoosh/i.test(mx)) add('WARN', 'pipeline', 'scripts/mix-audio.ts mentions swell/whoosh — re-check it cannot add seam effects by default');
 
 const refs = new Map<string, number>();
@@ -202,7 +229,7 @@ if (video) {
 
 // ───────────────────────── report ─────────────────────────
 const errors = F.filter((f) => f.level === 'ERROR').length, warns = F.filter((f) => f.level === 'WARN').length;
-let md = `# FMC audio QC\n\n- Policy: ${JSON.stringify(FMC_AUDIO_POLICY)}\n- Result: **${errors ? 'FAIL' : 'PASS (automated checks only)'}** — ${errors} error(s), ${warns} warning(s)\n\n## Audio sources found in code\n${sources.map((s) => `- ${s}`).join('\n') || '- none'}\n\n## Findings\n${F.map((f) => `- **${f.level}** [${f.area}] ${f.msg}`).join('\n')}\n`;
+let md = `# FMC audio QC\n\n- Preset: ${arg('preset', 'calm')}\n- Policy: ${JSON.stringify(FMC_AUDIO_POLICY)}\n- Result: **${errors ? 'FAIL' : 'PASS (automated checks only)'}** — ${errors} error(s), ${warns} warning(s)\n\n## Audio sources found in code\n${sources.map((s) => `- ${s}`).join('\n') || '- none'}\n\n## Findings\n${F.map((f) => `- **${f.level}** [${f.area}] ${f.msg}`).join('\n')}\n`;
 if (fileReport) md += `\n## Rendered file\n- ${fileReport.file}\n- Seams (s): ${fileReport.seams.map((s: number) => s.toFixed(2)).join(', ')}\n- Non-speech transient candidates: ${fileReport.events.filter((e: any) => !e.speech).map((e: any) => `${e.t}s (+${e.riseDb} dB, ${e.speech ? 'in speech' : 'NOT speech'}${e.nearSeam != null ? `, ${e.nearSeam}s from seam` : ''})`).join('; ') || 'none'}\n${fileReport.gapReports.map((g: string) => `- ${g}`).join('\n')}\n`;
 md += `\n_Limits: automated analysis flags suspicious sounds; it does not identify their source and cannot judge listening comfort, pronunciation or taste._\n`;
 console.log(md);

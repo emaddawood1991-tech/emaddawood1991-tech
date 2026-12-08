@@ -38,6 +38,9 @@ export const FMC_AUDIO = Object.freeze({
   footageAudio: false,
 });
 
+/** The default sound identity of every FMC video: preset A "FMC CALM" (narration + ONE ultra-soft bed, no effects). Preset B needs a recorded user approval — see src/components/fmc-audio/FMCAudioPresets.ts. */
+export const FMC_DEFAULT_AUDIO_PRESET = 'calm' as const;
+
 /** Older flag names, derived from FMC_AUDIO so there is only one place to change (kept for existing imports/QC). */
 export const FMC_AUDIO_POLICY = Object.freeze({
   transitionSfxEnabled: FMC_AUDIO.transitionSFX,
