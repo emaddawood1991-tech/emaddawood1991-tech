@@ -1,0 +1,1660 @@
+{
+ "total": 85.267,
+ "lines": [
+  {
+   "id": "s1a",
+   "who": "A",
+   "scene": "hook",
+   "show": "Your business is on Google.",
+   "start": 0.15,
+   "end": 1.614
+  },
+  {
+   "id": "s1b",
+   "who": "A",
+   "scene": "hook",
+   "show": "But what happens when customers search somewhere else?",
+   "start": 1.734,
+   "end": 3.958
+  },
+  {
+   "id": "s1c",
+   "who": "A",
+   "scene": "hook",
+   "show": "Here are four platforms you shouldn't ignore.",
+   "start": 4.078,
+   "end": 6.125
+  },
+  {
+   "id": "s2a",
+   "who": "A",
+   "scene": "eco",
+   "show": "Customers discover businesses through maps, search engines, review platforms and AI assistants.",
+   "start": 6.395,
+   "end": 12.31
+  },
+  {
+   "id": "s2b",
+   "who": "A",
+   "scene": "eco",
+   "show": "Your business information needs to be accurate wherever they look.",
+   "start": 12.43,
+   "end": 15.761
+  },
+  {
+   "id": "s2c",
+   "who": "A",
+   "scene": "eco",
+   "show": "Google is one place. It is not the only place.",
+   "start": 15.881,
+   "end": 18.557
+  },
+  {
+   "id": "s3a",
+   "who": "A",
+   "scene": "apple",
+   "show": "First, Apple Business Connect, now part of Apple Business.",
+   "start": 18.827,
+   "end": 22.019
+  },
+  {
+   "id": "s3b",
+   "who": "A",
+   "scene": "apple",
+   "show": "Claim your business and manage how its information appears across supported Apple services, including Apple Maps.",
+   "start": 22.139,
+   "end": 28.643
+  },
+  {
+   "id": "s4a",
+   "who": "A",
+   "scene": "bing",
+   "show": "Second, Bing Places.",
+   "start": 28.913,
+   "end": 30.076
+  },
+  {
+   "id": "s4b",
+   "who": "A",
+   "scene": "bing",
+   "show": "Create or claim your business listing so customers using Microsoft's search services can discover accurate information about your company.",
+   "start": 30.197,
+   "end": 37.962
+  },
+  {
+   "id": "s5a",
+   "who": "A",
+   "scene": "yelp",
+   "show": "Third, Yelp.",
+   "start": 38.232,
+   "end": 38.977
+  },
+  {
+   "id": "s5b",
+   "who": "A",
+   "scene": "yelp",
+   "show": "Where it's supported, a complete business profile and genuine customer reviews can help people discover and evaluate your services.",
+   "start": 39.097,
+   "end": 46.731
+  },
+  {
+   "id": "s6a",
+   "who": "A",
+   "scene": "bbb",
+   "show": "Fourth, the Better Business Bureau.",
+   "start": 47.001,
+   "end": 48.582
+  },
+  {
+   "id": "s6b",
+   "who": "A",
+   "scene": "bbb",
+   "show": "For businesses in supported North American markets, BBB profiles provide information about business reputation and customer complaints.",
+   "start": 48.702,
+   "end": 56.865
+  },
+  {
+   "id": "s7a",
+   "who": "A",
+   "scene": "nap",
+   "show": "Here's the most important part.",
+   "start": 57.135,
+   "end": 58.671
+  },
+  {
+   "id": "s7b",
+   "who": "A",
+   "scene": "nap",
+   "show": "Keep your business name, address and phone number consistent across every platform.",
+   "start": 58.791,
+   "end": 63.169
+  },
+  {
+   "id": "s7x",
+   "who": "A",
+   "scene": "nap",
+   "show": "Mismatched details can make a business harder to trust.",
+   "start": 63.289,
+   "end": 65.894
+  },
+  {
+   "id": "s7c",
+   "who": "A",
+   "scene": "nap",
+   "show": "Update your hours, website and contact details whenever they change.",
+   "start": 66.014,
+   "end": 69.94
+  },
+  {
+   "id": "s8a",
+   "who": "A",
+   "scene": "cta",
+   "show": "Don't depend on just one platform.",
+   "start": 70.21,
+   "end": 71.98
+  },
+  {
+   "id": "s8b",
+   "who": "A",
+   "scene": "cta",
+   "show": "Build a consistent online presence wherever your customers search.",
+   "start": 72.1,
+   "end": 75.741
+  },
+  {
+   "id": "s8x",
+   "who": "A",
+   "scene": "cta",
+   "show": "Four platforms. One consistent business.",
+   "start": 75.861,
+   "end": 78.323
+  },
+  {
+   "id": "s8c",
+   "who": "A",
+   "scene": "cta",
+   "show": "Save this checklist and follow Agentoon.ai for practical AI and digital growth strategies.",
+   "start": 78.443,
+   "end": 84.647
+  }
+ ],
+ "words": [
+  {
+   "w": "Your",
+   "who": "A",
+   "line": "s1a",
+   "s": 0.15,
+   "e": 0.416
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s1a",
+   "s": 0.416,
+   "e": 0.86
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "s1a",
+   "s": 0.86,
+   "e": 1.037
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "s1a",
+   "s": 1.037,
+   "e": 1.215
+  },
+  {
+   "w": "Google.",
+   "who": "A",
+   "line": "s1a",
+   "s": 1.215,
+   "e": 1.614
+  },
+  {
+   "w": "But",
+   "who": "A",
+   "line": "s1b",
+   "s": 1.734,
+   "e": 1.911
+  },
+  {
+   "w": "what",
+   "who": "A",
+   "line": "s1b",
+   "s": 1.911,
+   "e": 2.122
+  },
+  {
+   "w": "happens",
+   "who": "A",
+   "line": "s1b",
+   "s": 2.122,
+   "e": 2.44
+  },
+  {
+   "w": "when",
+   "who": "A",
+   "line": "s1b",
+   "s": 2.44,
+   "e": 2.652
+  },
+  {
+   "w": "customers",
+   "who": "A",
+   "line": "s1b",
+   "s": 2.652,
+   "e": 3.04
+  },
+  {
+   "w": "search",
+   "who": "A",
+   "line": "s1b",
+   "s": 3.04,
+   "e": 3.323
+  },
+  {
+   "w": "somewhere",
+   "who": "A",
+   "line": "s1b",
+   "s": 3.323,
+   "e": 3.711
+  },
+  {
+   "w": "else?",
+   "who": "A",
+   "line": "s1b",
+   "s": 3.711,
+   "e": 3.958
+  },
+  {
+   "w": "Here",
+   "who": "A",
+   "line": "s1c",
+   "s": 4.078,
+   "e": 4.31
+  },
+  {
+   "w": "are",
+   "who": "A",
+   "line": "s1c",
+   "s": 4.31,
+   "e": 4.503
+  },
+  {
+   "w": "four",
+   "who": "A",
+   "line": "s1c",
+   "s": 4.503,
+   "e": 4.735
+  },
+  {
+   "w": "platforms",
+   "who": "A",
+   "line": "s1c",
+   "s": 4.735,
+   "e": 5.159
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "s1c",
+   "s": 5.159,
+   "e": 5.353
+  },
+  {
+   "w": "shouldn't",
+   "who": "A",
+   "line": "s1c",
+   "s": 5.353,
+   "e": 5.777
+  },
+  {
+   "w": "ignore.",
+   "who": "A",
+   "line": "s1c",
+   "s": 5.777,
+   "e": 6.125
+  },
+  {
+   "w": "Customers",
+   "who": "A",
+   "line": "s2a",
+   "s": 6.395,
+   "e": 6.997
+  },
+  {
+   "w": "discover",
+   "who": "A",
+   "line": "s2a",
+   "s": 6.997,
+   "e": 7.545
+  },
+  {
+   "w": "businesses",
+   "who": "A",
+   "line": "s2a",
+   "s": 7.545,
+   "e": 8.202
+  },
+  {
+   "w": "through",
+   "who": "A",
+   "line": "s2a",
+   "s": 8.202,
+   "e": 8.695
+  },
+  {
+   "w": "maps,",
+   "who": "A",
+   "line": "s2a",
+   "s": 8.695,
+   "e": 9.079
+  },
+  {
+   "w": "search",
+   "who": "A",
+   "line": "s2a",
+   "s": 9.079,
+   "e": 9.517
+  },
+  {
+   "w": "engines,",
+   "who": "A",
+   "line": "s2a",
+   "s": 9.517,
+   "e": 10.064
+  },
+  {
+   "w": "review",
+   "who": "A",
+   "line": "s2a",
+   "s": 10.064,
+   "e": 10.503
+  },
+  {
+   "w": "platforms",
+   "who": "A",
+   "line": "s2a",
+   "s": 10.503,
+   "e": 11.105
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s2a",
+   "s": 11.105,
+   "e": 11.379
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "s2a",
+   "s": 11.379,
+   "e": 11.598
+  },
+  {
+   "w": "assistants.",
+   "who": "A",
+   "line": "s2a",
+   "s": 11.598,
+   "e": 12.31
+  },
+  {
+   "w": "Your",
+   "who": "A",
+   "line": "s2b",
+   "s": 12.43,
+   "e": 12.69
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s2b",
+   "s": 12.69,
+   "e": 13.122
+  },
+  {
+   "w": "information",
+   "who": "A",
+   "line": "s2b",
+   "s": 13.122,
+   "e": 13.685
+  },
+  {
+   "w": "needs",
+   "who": "A",
+   "line": "s2b",
+   "s": 13.685,
+   "e": 13.987
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "s2b",
+   "s": 13.987,
+   "e": 14.16
+  },
+  {
+   "w": "be",
+   "who": "A",
+   "line": "s2b",
+   "s": 14.16,
+   "e": 14.333
+  },
+  {
+   "w": "accurate",
+   "who": "A",
+   "line": "s2b",
+   "s": 14.333,
+   "e": 14.766
+  },
+  {
+   "w": "wherever",
+   "who": "A",
+   "line": "s2b",
+   "s": 14.766,
+   "e": 15.199
+  },
+  {
+   "w": "they",
+   "who": "A",
+   "line": "s2b",
+   "s": 15.199,
+   "e": 15.458
+  },
+  {
+   "w": "look.",
+   "who": "A",
+   "line": "s2b",
+   "s": 15.458,
+   "e": 15.761
+  },
+  {
+   "w": "Google",
+   "who": "A",
+   "line": "s2c",
+   "s": 15.881,
+   "e": 16.257
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "s2c",
+   "s": 16.257,
+   "e": 16.444
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "s2c",
+   "s": 16.444,
+   "e": 16.679
+  },
+  {
+   "w": "place.",
+   "who": "A",
+   "line": "s2c",
+   "s": 16.679,
+   "e": 17.055
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "s2c",
+   "s": 17.055,
+   "e": 17.242
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "s2c",
+   "s": 17.242,
+   "e": 17.43
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "s2c",
+   "s": 17.43,
+   "e": 17.665
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "s2c",
+   "s": 17.665,
+   "e": 17.9
+  },
+  {
+   "w": "only",
+   "who": "A",
+   "line": "s2c",
+   "s": 17.9,
+   "e": 18.181
+  },
+  {
+   "w": "place.",
+   "who": "A",
+   "line": "s2c",
+   "s": 18.181,
+   "e": 18.557
+  },
+  {
+   "w": "First,",
+   "who": "A",
+   "line": "s3a",
+   "s": 18.827,
+   "e": 19.203
+  },
+  {
+   "w": "Apple",
+   "who": "A",
+   "line": "s3a",
+   "s": 19.203,
+   "e": 19.531
+  },
+  {
+   "w": "Business",
+   "who": "A",
+   "line": "s3a",
+   "s": 19.531,
+   "e": 20.001
+  },
+  {
+   "w": "Connect,",
+   "who": "A",
+   "line": "s3a",
+   "s": 20.001,
+   "e": 20.47
+  },
+  {
+   "w": "now",
+   "who": "A",
+   "line": "s3a",
+   "s": 20.47,
+   "e": 20.705
+  },
+  {
+   "w": "part",
+   "who": "A",
+   "line": "s3a",
+   "s": 20.705,
+   "e": 20.986
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "s3a",
+   "s": 20.986,
+   "e": 21.174
+  },
+  {
+   "w": "Apple",
+   "who": "A",
+   "line": "s3a",
+   "s": 21.174,
+   "e": 21.503
+  },
+  {
+   "w": "Business.",
+   "who": "A",
+   "line": "s3a",
+   "s": 21.503,
+   "e": 22.019
+  },
+  {
+   "w": "Claim",
+   "who": "A",
+   "line": "s3b",
+   "s": 22.139,
+   "e": 22.489
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s3b",
+   "s": 22.489,
+   "e": 22.789
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s3b",
+   "s": 22.789,
+   "e": 23.29
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s3b",
+   "s": 23.29,
+   "e": 23.54
+  },
+  {
+   "w": "manage",
+   "who": "A",
+   "line": "s3b",
+   "s": 23.54,
+   "e": 23.94
+  },
+  {
+   "w": "how",
+   "who": "A",
+   "line": "s3b",
+   "s": 23.94,
+   "e": 24.19
+  },
+  {
+   "w": "its",
+   "who": "A",
+   "line": "s3b",
+   "s": 24.19,
+   "e": 24.44
+  },
+  {
+   "w": "information",
+   "who": "A",
+   "line": "s3b",
+   "s": 24.44,
+   "e": 25.091
+  },
+  {
+   "w": "appears",
+   "who": "A",
+   "line": "s3b",
+   "s": 25.091,
+   "e": 25.541
+  },
+  {
+   "w": "across",
+   "who": "A",
+   "line": "s3b",
+   "s": 25.541,
+   "e": 25.941
+  },
+  {
+   "w": "supported",
+   "who": "A",
+   "line": "s3b",
+   "s": 25.941,
+   "e": 26.492
+  },
+  {
+   "w": "Apple",
+   "who": "A",
+   "line": "s3b",
+   "s": 26.492,
+   "e": 26.842
+  },
+  {
+   "w": "services,",
+   "who": "A",
+   "line": "s3b",
+   "s": 26.842,
+   "e": 27.392
+  },
+  {
+   "w": "including",
+   "who": "A",
+   "line": "s3b",
+   "s": 27.392,
+   "e": 27.943
+  },
+  {
+   "w": "Apple",
+   "who": "A",
+   "line": "s3b",
+   "s": 27.943,
+   "e": 28.293
+  },
+  {
+   "w": "Maps.",
+   "who": "A",
+   "line": "s3b",
+   "s": 28.293,
+   "e": 28.643
+  },
+  {
+   "w": "Second,",
+   "who": "A",
+   "line": "s4a",
+   "s": 28.913,
+   "e": 29.349
+  },
+  {
+   "w": "Bing",
+   "who": "A",
+   "line": "s4a",
+   "s": 29.349,
+   "e": 29.64
+  },
+  {
+   "w": "Places.",
+   "who": "A",
+   "line": "s4a",
+   "s": 29.64,
+   "e": 30.076
+  },
+  {
+   "w": "Create",
+   "who": "A",
+   "line": "s4b",
+   "s": 30.197,
+   "e": 30.59
+  },
+  {
+   "w": "or",
+   "who": "A",
+   "line": "s4b",
+   "s": 30.59,
+   "e": 30.787
+  },
+  {
+   "w": "claim",
+   "who": "A",
+   "line": "s4b",
+   "s": 30.787,
+   "e": 31.131
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s4b",
+   "s": 31.131,
+   "e": 31.426
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s4b",
+   "s": 31.426,
+   "e": 31.917
+  },
+  {
+   "w": "listing",
+   "who": "A",
+   "line": "s4b",
+   "s": 31.917,
+   "e": 32.359
+  },
+  {
+   "w": "so",
+   "who": "A",
+   "line": "s4b",
+   "s": 32.359,
+   "e": 32.556
+  },
+  {
+   "w": "customers",
+   "who": "A",
+   "line": "s4b",
+   "s": 32.556,
+   "e": 33.097
+  },
+  {
+   "w": "using",
+   "who": "A",
+   "line": "s4b",
+   "s": 33.097,
+   "e": 33.441
+  },
+  {
+   "w": "Microsoft's",
+   "who": "A",
+   "line": "s4b",
+   "s": 33.441,
+   "e": 34.079
+  },
+  {
+   "w": "search",
+   "who": "A",
+   "line": "s4b",
+   "s": 34.079,
+   "e": 34.473
+  },
+  {
+   "w": "services",
+   "who": "A",
+   "line": "s4b",
+   "s": 34.473,
+   "e": 34.964
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "s4b",
+   "s": 34.964,
+   "e": 35.21
+  },
+  {
+   "w": "discover",
+   "who": "A",
+   "line": "s4b",
+   "s": 35.21,
+   "e": 35.701
+  },
+  {
+   "w": "accurate",
+   "who": "A",
+   "line": "s4b",
+   "s": 35.701,
+   "e": 36.193
+  },
+  {
+   "w": "information",
+   "who": "A",
+   "line": "s4b",
+   "s": 36.193,
+   "e": 36.832
+  },
+  {
+   "w": "about",
+   "who": "A",
+   "line": "s4b",
+   "s": 36.832,
+   "e": 37.176
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s4b",
+   "s": 37.176,
+   "e": 37.471
+  },
+  {
+   "w": "company.",
+   "who": "A",
+   "line": "s4b",
+   "s": 37.471,
+   "e": 37.962
+  },
+  {
+   "w": "Third,",
+   "who": "A",
+   "line": "s5a",
+   "s": 38.232,
+   "e": 38.629
+  },
+  {
+   "w": "Yelp.",
+   "who": "A",
+   "line": "s5a",
+   "s": 38.629,
+   "e": 38.977
+  },
+  {
+   "w": "Where",
+   "who": "A",
+   "line": "s5b",
+   "s": 39.097,
+   "e": 39.451
+  },
+  {
+   "w": "it's",
+   "who": "A",
+   "line": "s5b",
+   "s": 39.451,
+   "e": 39.754
+  },
+  {
+   "w": "supported,",
+   "who": "A",
+   "line": "s5b",
+   "s": 39.754,
+   "e": 40.361
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "s5b",
+   "s": 40.361,
+   "e": 40.513
+  },
+  {
+   "w": "complete",
+   "who": "A",
+   "line": "s5b",
+   "s": 40.513,
+   "e": 41.018
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s5b",
+   "s": 41.018,
+   "e": 41.524
+  },
+  {
+   "w": "profile",
+   "who": "A",
+   "line": "s5b",
+   "s": 41.524,
+   "e": 41.979
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s5b",
+   "s": 41.979,
+   "e": 42.231
+  },
+  {
+   "w": "genuine",
+   "who": "A",
+   "line": "s5b",
+   "s": 42.231,
+   "e": 42.686
+  },
+  {
+   "w": "customer",
+   "who": "A",
+   "line": "s5b",
+   "s": 42.686,
+   "e": 43.192
+  },
+  {
+   "w": "reviews",
+   "who": "A",
+   "line": "s5b",
+   "s": 43.192,
+   "e": 43.647
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "s5b",
+   "s": 43.647,
+   "e": 43.9
+  },
+  {
+   "w": "help",
+   "who": "A",
+   "line": "s5b",
+   "s": 43.9,
+   "e": 44.203
+  },
+  {
+   "w": "people",
+   "who": "A",
+   "line": "s5b",
+   "s": 44.203,
+   "e": 44.608
+  },
+  {
+   "w": "discover",
+   "who": "A",
+   "line": "s5b",
+   "s": 44.608,
+   "e": 45.113
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s5b",
+   "s": 45.113,
+   "e": 45.366
+  },
+  {
+   "w": "evaluate",
+   "who": "A",
+   "line": "s5b",
+   "s": 45.366,
+   "e": 45.872
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s5b",
+   "s": 45.872,
+   "e": 46.175
+  },
+  {
+   "w": "services.",
+   "who": "A",
+   "line": "s5b",
+   "s": 46.175,
+   "e": 46.731
+  },
+  {
+   "w": "Fourth,",
+   "who": "A",
+   "line": "s6a",
+   "s": 47.001,
+   "e": 47.348
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "s6a",
+   "s": 47.348,
+   "e": 47.541
+  },
+  {
+   "w": "Better",
+   "who": "A",
+   "line": "s6a",
+   "s": 47.541,
+   "e": 47.849
+  },
+  {
+   "w": "Business",
+   "who": "A",
+   "line": "s6a",
+   "s": 47.849,
+   "e": 48.235
+  },
+  {
+   "w": "Bureau.",
+   "who": "A",
+   "line": "s6a",
+   "s": 48.235,
+   "e": 48.582
+  },
+  {
+   "w": "For",
+   "who": "A",
+   "line": "s6b",
+   "s": 48.702,
+   "e": 48.969
+  },
+  {
+   "w": "businesses",
+   "who": "A",
+   "line": "s6b",
+   "s": 48.969,
+   "e": 49.609
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "s6b",
+   "s": 49.609,
+   "e": 49.822
+  },
+  {
+   "w": "supported",
+   "who": "A",
+   "line": "s6b",
+   "s": 49.822,
+   "e": 50.409
+  },
+  {
+   "w": "North",
+   "who": "A",
+   "line": "s6b",
+   "s": 50.409,
+   "e": 50.783
+  },
+  {
+   "w": "American",
+   "who": "A",
+   "line": "s6b",
+   "s": 50.783,
+   "e": 51.316
+  },
+  {
+   "w": "markets,",
+   "who": "A",
+   "line": "s6b",
+   "s": 51.316,
+   "e": 51.85
+  },
+  {
+   "w": "BBB",
+   "who": "A",
+   "line": "s6b",
+   "s": 51.85,
+   "e": 52.117
+  },
+  {
+   "w": "profiles",
+   "who": "A",
+   "line": "s6b",
+   "s": 52.117,
+   "e": 52.65
+  },
+  {
+   "w": "provide",
+   "who": "A",
+   "line": "s6b",
+   "s": 52.65,
+   "e": 53.13
+  },
+  {
+   "w": "information",
+   "who": "A",
+   "line": "s6b",
+   "s": 53.13,
+   "e": 53.824
+  },
+  {
+   "w": "about",
+   "who": "A",
+   "line": "s6b",
+   "s": 53.824,
+   "e": 54.197
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s6b",
+   "s": 54.197,
+   "e": 54.731
+  },
+  {
+   "w": "reputation",
+   "who": "A",
+   "line": "s6b",
+   "s": 54.731,
+   "e": 55.371
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s6b",
+   "s": 55.371,
+   "e": 55.638
+  },
+  {
+   "w": "customer",
+   "who": "A",
+   "line": "s6b",
+   "s": 55.638,
+   "e": 56.171
+  },
+  {
+   "w": "complaints.",
+   "who": "A",
+   "line": "s6b",
+   "s": 56.171,
+   "e": 56.865
+  },
+  {
+   "w": "Here's",
+   "who": "A",
+   "line": "s7a",
+   "s": 57.135,
+   "e": 57.467
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "s7a",
+   "s": 57.467,
+   "e": 57.675
+  },
+  {
+   "w": "most",
+   "who": "A",
+   "line": "s7a",
+   "s": 57.675,
+   "e": 57.924
+  },
+  {
+   "w": "important",
+   "who": "A",
+   "line": "s7a",
+   "s": 57.924,
+   "e": 58.38
+  },
+  {
+   "w": "part.",
+   "who": "A",
+   "line": "s7a",
+   "s": 58.38,
+   "e": 58.671
+  },
+  {
+   "w": "Keep",
+   "who": "A",
+   "line": "s7b",
+   "s": 58.791,
+   "e": 59.065
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s7b",
+   "s": 59.065,
+   "e": 59.338
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s7b",
+   "s": 59.338,
+   "e": 59.794
+  },
+  {
+   "w": "name,",
+   "who": "A",
+   "line": "s7b",
+   "s": 59.794,
+   "e": 60.114
+  },
+  {
+   "w": "address",
+   "who": "A",
+   "line": "s7b",
+   "s": 60.114,
+   "e": 60.524
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s7b",
+   "s": 60.524,
+   "e": 60.752
+  },
+  {
+   "w": "phone",
+   "who": "A",
+   "line": "s7b",
+   "s": 60.752,
+   "e": 61.071
+  },
+  {
+   "w": "number",
+   "who": "A",
+   "line": "s7b",
+   "s": 61.071,
+   "e": 61.436
+  },
+  {
+   "w": "consistent",
+   "who": "A",
+   "line": "s7b",
+   "s": 61.436,
+   "e": 61.983
+  },
+  {
+   "w": "across",
+   "who": "A",
+   "line": "s7b",
+   "s": 61.983,
+   "e": 62.348
+  },
+  {
+   "w": "every",
+   "who": "A",
+   "line": "s7b",
+   "s": 62.348,
+   "e": 62.667
+  },
+  {
+   "w": "platform.",
+   "who": "A",
+   "line": "s7b",
+   "s": 62.667,
+   "e": 63.169
+  },
+  {
+   "w": "Mismatched",
+   "who": "A",
+   "line": "s7x",
+   "s": 63.289,
+   "e": 63.77
+  },
+  {
+   "w": "details",
+   "who": "A",
+   "line": "s7x",
+   "s": 63.77,
+   "e": 64.131
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "s7x",
+   "s": 64.131,
+   "e": 64.331
+  },
+  {
+   "w": "make",
+   "who": "A",
+   "line": "s7x",
+   "s": 64.331,
+   "e": 64.571
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "s7x",
+   "s": 64.571,
+   "e": 64.692
+  },
+  {
+   "w": "business",
+   "who": "A",
+   "line": "s7x",
+   "s": 64.692,
+   "e": 65.092
+  },
+  {
+   "w": "harder",
+   "who": "A",
+   "line": "s7x",
+   "s": 65.092,
+   "e": 65.413
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "s7x",
+   "s": 65.413,
+   "e": 65.573
+  },
+  {
+   "w": "trust.",
+   "who": "A",
+   "line": "s7x",
+   "s": 65.573,
+   "e": 65.894
+  },
+  {
+   "w": "Update",
+   "who": "A",
+   "line": "s7c",
+   "s": 66.014,
+   "e": 66.412
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s7c",
+   "s": 66.412,
+   "e": 66.71
+  },
+  {
+   "w": "hours,",
+   "who": "A",
+   "line": "s7c",
+   "s": 66.71,
+   "e": 67.107
+  },
+  {
+   "w": "website",
+   "who": "A",
+   "line": "s7c",
+   "s": 67.107,
+   "e": 67.555
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s7c",
+   "s": 67.555,
+   "e": 67.803
+  },
+  {
+   "w": "contact",
+   "who": "A",
+   "line": "s7c",
+   "s": 67.803,
+   "e": 68.25
+  },
+  {
+   "w": "details",
+   "who": "A",
+   "line": "s7c",
+   "s": 68.25,
+   "e": 68.698
+  },
+  {
+   "w": "whenever",
+   "who": "A",
+   "line": "s7c",
+   "s": 68.698,
+   "e": 69.195
+  },
+  {
+   "w": "they",
+   "who": "A",
+   "line": "s7c",
+   "s": 69.195,
+   "e": 69.493
+  },
+  {
+   "w": "change.",
+   "who": "A",
+   "line": "s7c",
+   "s": 69.493,
+   "e": 69.94
+  },
+  {
+   "w": "Don't",
+   "who": "A",
+   "line": "s8a",
+   "s": 70.21,
+   "e": 70.512
+  },
+  {
+   "w": "depend",
+   "who": "A",
+   "line": "s8a",
+   "s": 70.512,
+   "e": 70.858
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "s8a",
+   "s": 70.858,
+   "e": 71.03
+  },
+  {
+   "w": "just",
+   "who": "A",
+   "line": "s8a",
+   "s": 71.03,
+   "e": 71.289
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "s8a",
+   "s": 71.289,
+   "e": 71.505
+  },
+  {
+   "w": "platform.",
+   "who": "A",
+   "line": "s8a",
+   "s": 71.505,
+   "e": 71.98
+  },
+  {
+   "w": "Build",
+   "who": "A",
+   "line": "s8b",
+   "s": 72.1,
+   "e": 72.435
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "s8b",
+   "s": 72.435,
+   "e": 72.579
+  },
+  {
+   "w": "consistent",
+   "who": "A",
+   "line": "s8b",
+   "s": 72.579,
+   "e": 73.154
+  },
+  {
+   "w": "online",
+   "who": "A",
+   "line": "s8b",
+   "s": 73.154,
+   "e": 73.537
+  },
+  {
+   "w": "presence",
+   "who": "A",
+   "line": "s8b",
+   "s": 73.537,
+   "e": 74.016
+  },
+  {
+   "w": "wherever",
+   "who": "A",
+   "line": "s8b",
+   "s": 74.016,
+   "e": 74.495
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "s8b",
+   "s": 74.495,
+   "e": 74.783
+  },
+  {
+   "w": "customers",
+   "who": "A",
+   "line": "s8b",
+   "s": 74.783,
+   "e": 75.31
+  },
+  {
+   "w": "search.",
+   "who": "A",
+   "line": "s8b",
+   "s": 75.31,
+   "e": 75.741
+  },
+  {
+   "w": "Four",
+   "who": "A",
+   "line": "s8x",
+   "s": 75.861,
+   "e": 76.182
+  },
+  {
+   "w": "platforms.",
+   "who": "A",
+   "line": "s8x",
+   "s": 76.182,
+   "e": 76.824
+  },
+  {
+   "w": "One",
+   "who": "A",
+   "line": "s8x",
+   "s": 76.824,
+   "e": 77.092
+  },
+  {
+   "w": "consistent",
+   "who": "A",
+   "line": "s8x",
+   "s": 77.092,
+   "e": 77.734
+  },
+  {
+   "w": "business.",
+   "who": "A",
+   "line": "s8x",
+   "s": 77.734,
+   "e": 78.323
+  },
+  {
+   "w": "Save",
+   "who": "A",
+   "line": "s8c",
+   "s": 78.443,
+   "e": 78.801
+  },
+  {
+   "w": "this",
+   "who": "A",
+   "line": "s8c",
+   "s": 78.801,
+   "e": 79.159
+  },
+  {
+   "w": "checklist",
+   "who": "A",
+   "line": "s8c",
+   "s": 79.159,
+   "e": 79.815
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s8c",
+   "s": 79.815,
+   "e": 80.113
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "s8c",
+   "s": 80.113,
+   "e": 80.591
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "s8c",
+   "s": 80.591,
+   "e": 81.366
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "s8c",
+   "s": 81.366,
+   "e": 81.664
+  },
+  {
+   "w": "practical",
+   "who": "A",
+   "line": "s8c",
+   "s": 81.664,
+   "e": 82.321
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "s8c",
+   "s": 82.321,
+   "e": 82.559
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "s8c",
+   "s": 82.559,
+   "e": 82.857
+  },
+  {
+   "w": "digital",
+   "who": "A",
+   "line": "s8c",
+   "s": 82.857,
+   "e": 83.394
+  },
+  {
+   "w": "growth",
+   "who": "A",
+   "line": "s8c",
+   "s": 83.394,
+   "e": 83.872
+  },
+  {
+   "w": "strategies.",
+   "who": "A",
+   "line": "s8c",
+   "s": 83.872,
+   "e": 84.647
+  }
+ ]
+}

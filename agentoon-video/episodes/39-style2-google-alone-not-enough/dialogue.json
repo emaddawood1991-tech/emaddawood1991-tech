@@ -1,0 +1,188 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_michael",
+   "speed": 1.2
+  }
+ },
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "s1a",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Your business is on Google.",
+   "show": "Your business is on Google.",
+   "pad": 0
+  },
+  {
+   "id": "s1b",
+   "who": "A",
+   "scene": "hook",
+   "speak": "But what happens when customers search somewhere else?",
+   "show": "But what happens when customers search somewhere else?",
+   "pad": 0
+  },
+  {
+   "id": "s1c",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Here are four platforms you shouldn't ignore.",
+   "show": "Here are four platforms you shouldn't ignore.",
+   "pad": 0.15
+  },
+  {
+   "id": "s2a",
+   "who": "A",
+   "scene": "eco",
+   "speak": "Customers discover businesses through maps, search engines, review platforms and AI assistants.",
+   "show": "Customers discover businesses through maps, search engines, review platforms and AI assistants.",
+   "pad": 0
+  },
+  {
+   "id": "s2b",
+   "who": "A",
+   "scene": "eco",
+   "speak": "Your business information needs to be accurate wherever they look.",
+   "show": "Your business information needs to be accurate wherever they look.",
+   "pad": 0
+  },
+  {
+   "id": "s2c",
+   "who": "A",
+   "scene": "eco",
+   "speak": "Google is one place. It is not the only place.",
+   "show": "Google is one place. It is not the only place.",
+   "pad": 0.15
+  },
+  {
+   "id": "s3a",
+   "who": "A",
+   "scene": "apple",
+   "speak": "First, Apple Business Connect, now part of Apple Business.",
+   "show": "First, Apple Business Connect, now part of Apple Business.",
+   "pad": 0
+  },
+  {
+   "id": "s3b",
+   "who": "A",
+   "scene": "apple",
+   "speak": "Claim your business and manage how its information appears across supported Apple services, including Apple Maps.",
+   "show": "Claim your business and manage how its information appears across supported Apple services, including Apple Maps.",
+   "pad": 0.15
+  },
+  {
+   "id": "s4a",
+   "who": "A",
+   "scene": "bing",
+   "speak": "Second, Bing Places.",
+   "show": "Second, Bing Places.",
+   "pad": 0
+  },
+  {
+   "id": "s4b",
+   "who": "A",
+   "scene": "bing",
+   "speak": "Create or claim your business listing so customers using Microsoft's search services can discover accurate information about your company.",
+   "show": "Create or claim your business listing so customers using Microsoft's search services can discover accurate information about your company.",
+   "pad": 0.15
+  },
+  {
+   "id": "s5a",
+   "who": "A",
+   "scene": "yelp",
+   "speak": "Third, Yelp.",
+   "show": "Third, Yelp.",
+   "pad": 0
+  },
+  {
+   "id": "s5b",
+   "who": "A",
+   "scene": "yelp",
+   "speak": "Where it's supported, a complete business profile and genuine customer reviews can help people discover and evaluate your services.",
+   "show": "Where it's supported, a complete business profile and genuine customer reviews can help people discover and evaluate your services.",
+   "pad": 0.15
+  },
+  {
+   "id": "s6a",
+   "who": "A",
+   "scene": "bbb",
+   "speak": "Fourth, the Better Business Bureau.",
+   "show": "Fourth, the Better Business Bureau.",
+   "pad": 0
+  },
+  {
+   "id": "s6b",
+   "who": "A",
+   "scene": "bbb",
+   "speak": "For businesses in supported North American markets, BBB profiles provide information about business reputation and customer complaints.",
+   "show": "For businesses in supported North American markets, BBB profiles provide information about business reputation and customer complaints.",
+   "pad": 0.15
+  },
+  {
+   "id": "s7a",
+   "who": "A",
+   "scene": "nap",
+   "speak": "Here's the most important part.",
+   "show": "Here's the most important part.",
+   "pad": 0
+  },
+  {
+   "id": "s7b",
+   "who": "A",
+   "scene": "nap",
+   "speak": "Keep your business name, address and phone number consistent across every platform.",
+   "show": "Keep your business name, address and phone number consistent across every platform.",
+   "pad": 0
+  },
+  {
+   "id": "s7x",
+   "who": "A",
+   "scene": "nap",
+   "speak": "Mismatched details can make a business harder to trust.",
+   "show": "Mismatched details can make a business harder to trust.",
+   "pad": 0
+  },
+  {
+   "id": "s7c",
+   "who": "A",
+   "scene": "nap",
+   "speak": "Update your hours, website and contact details whenever they change.",
+   "show": "Update your hours, website and contact details whenever they change.",
+   "pad": 0.15
+  },
+  {
+   "id": "s8a",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Don't depend on just one platform.",
+   "show": "Don't depend on just one platform.",
+   "pad": 0
+  },
+  {
+   "id": "s8b",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Build a consistent online presence wherever your customers search.",
+   "show": "Build a consistent online presence wherever your customers search.",
+   "pad": 0
+  },
+  {
+   "id": "s8x",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Four platforms. One consistent business.",
+   "show": "Four platforms. One consistent business.",
+   "pad": 0
+  },
+  {
+   "id": "s8c",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Save this checklist and follow Agentoon dot A I for practical AI and digital growth strategies.",
+   "show": "Save this checklist and follow Agentoon.ai for practical AI and digital growth strategies.",
+   "pad": 0
+  }
+ ]
+}
