@@ -130,7 +130,7 @@ export const BbbCard: React.FC<{ f: number; a: number }> = ({ f, a }) => {
 };
 type Bad = { name: string; addr: string; phone: string };
 export const NapCards: React.FC<{ f: number; a: number; fix: number[]; plat: ("apple" | "bing" | "yelp" | "bbb")[] }> = ({ f, a, fix, plat }) => {
-  const bad: Bad[] = [{ name: "Your Business", addr: "12 Palm St, Unit 4", phone: "+971 4 555 0142" }, { name: "Your Biz LLC", addr: "12 Palm Street", phone: "04 555 0142" }, { name: "YourBusiness", addr: "Palm St 12", phone: "(971) 4-555-0142" }, { name: "Your Business Co.", addr: "12 Palm St.", phone: "0555-0142" }];
+  const bad: Bad[] = [{ name: "Your Business Ltd", addr: "Palm Street 12", phone: "+971 4 555 0142" }, { name: "Your Biz LLC", addr: "12 Palm Street", phone: "04 555 0142" }, { name: "YourBusiness", addr: "Palm St 12", phone: "(971) 4-555-0142" }, { name: "Your Business Co.", addr: "12 Palm St.", phone: "0555-0142" }];
   const good: Bad = { name: "Your Business", addr: "12 Palm St", phone: "+971 4 555 0142" };
   return (
     <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 26, width: 980 }}>
