@@ -20,7 +20,8 @@ scenes = []
 for i, k in enumerate(ids):
     a = starts[i]; b = starts[i + 1] if i + 1 < len(ids) else END
     scenes.append({"id": k, "start": round(a * FPS), "len": round(b * FPS) - round(a * FPS)})
-lines = [{"id": l["id"], "who": l["who"], "scene": l["scene"], "sf": round(l["start"] * FPS), "ef": round(l["end"] * FPS), "text": l["show"]} for l in d["lines"]]
+OV = {"l10": "One analysis of registered transactions shows a median apartment price near AED 4,300 per sq ft in 2021, and near AED 11,300 in 2025. A rising median is not an investor's profit, and past prices are not guaranteed returns."}
+lines = [{"id": l["id"], "who": l["who"], "scene": l["scene"], "sf": round(l["start"] * FPS), "ef": round(l["end"] * FPS), "text": OV.get(l["id"], l["show"])} for l in d["lines"]]
 frames = round(END * FPS)
 json.dump({"fps": FPS, "frames": frames, "scenes": scenes, "lines": lines, "lipE": env("speakerC"), "lipR": env("speakerA")}, open("public/data/ep41-timeline.json", "w"))
 shutil.copy(E + "audio/narration.wav", E + "audio/narration_src.wav")

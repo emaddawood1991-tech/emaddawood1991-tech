@@ -64,7 +64,7 @@ const S4: React.FC = () => {
 const S5: React.FC = () => {
   const f = useCurrentFrame(); const a = lineF("s5", "R").s; const t1 = a + 110, t2 = a + 205;
   const b1 = easeOutCubic((f - t1) / 40), b2 = easeOutCubic((f - t2) / 60); const ang = 0.5 + f * 0.0022;
-  return <AbsoluteFill><Scene3 fogFar={50}><Cam pos={[Math.sin(ang) * 15, 5.2, Math.cos(ang) * 15]} look={[0, 2.0, 0]} fov={44} /><Ground />
+  return <AbsoluteFill><Scene3 fogFar={50}><Cam pos={[Math.sin(ang) * 23, 7, Math.cos(ang) * 23]} look={[0, 2.4, 0]} fov={44} /><Ground />
     <Box p={[-2.4, (4.328 * 0.3 * b1) / 2, 0]} s={[1.5, Math.max(0.001, 4.328 * 0.3 * b1), 1.5]} c="#1a2a4e" e="#3f78ff" ei={0.45} />
     <Box p={[2.4, (11.344 * 0.3 * b2) / 2, 0]} s={[1.5, Math.max(0.001, 11.344 * 0.3 * b2), 1.5]} c="#241f12" e={LIME} ei={0.5} />
     <gridHelper args={[16, 16, "#1b2c52", "#101a30"]} /></Scene3>
@@ -106,7 +106,7 @@ const S8: React.FC = () => {
 const SCENES: Record<string, React.FC> = { s1: S1, s2: S2, s3: S3, s4: S4, s5: S5, s6: S6, s7: S7, s8: S8 };
 
 // ---------------- presenters
-const EM_H = 440; const MAN_PX = 1356; const ES = EM_H / MAN_PX; // display scale for Emad stills (rendered 1080x1920, man 1356 px tall)
+const EM_H = 440; const MAN_PX = 919; const ES = EM_H / MAN_PX; // display scale for Emad stills (rendered 1080x1920, man 1356 px tall)
 const EMW = CROP.w * ES, EMH = CROP.h * ES;
 const FEET = 1600;
 const Cast: React.FC = () => {
@@ -136,7 +136,9 @@ const Cast: React.FC = () => {
 const Subs: React.FC = () => {
   const f = useCurrentFrame(); const l = TL.lines.find((q) => f >= q.sf && f <= q.ef + 4); if (!l) return null;
   const col = l.who === "E" ? GOLD : LIME;
-  return <div style={{ position: "absolute", left: 50, right: 50, top: 1640, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 28, letterSpacing: ".08em" }}>{l.who === "E" ? "EMAD" : "AGENTOON"}</span><br />{l.text}</div>;
+  const parts = l.text.match(/[^.?!]+[.?!]*\s*/g) ?? [l.text]; const tot = parts.reduce((n, x) => n + x.length, 0); let acc = l.sf; let cur = parts[parts.length - 1];
+  for (const x of parts) { const d = ((l.ef - l.sf) * x.length) / tot; if (f < acc + d) { cur = x; break; } acc += d; }
+  return <div style={{ position: "absolute", left: 50, right: 50, top: 1640, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 26, letterSpacing: ".08em" }}>{l.who === "E" ? "EMAD" : "AGENTOON"}</span><br />{cur.trim()}</div>;
 };
 
 export const Ep41: React.FC = () => (
