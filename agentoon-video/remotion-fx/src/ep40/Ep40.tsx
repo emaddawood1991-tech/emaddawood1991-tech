@@ -99,7 +99,7 @@ const PatScene: React.FC<{ f: number; a: number }> = ({ f, a }) => {
     {/* animated comparisons */}
     <div style={{ position: "absolute", left: 60, top: 975, width: 960, zIndex: 12 }}>{cmp.map(([x, y], i) => { const st = cs + i * 30; const k = EO((f - st) / 12); const sw = pr(f, st + 14, st + 34); return <div key={x} style={{ opacity: k, transform: `translateY(${(1 - k) * 30}px)`, display: "flex", alignItems: "center", gap: 18, margin: "10px 0", fontFamily: sans, fontWeight: 900, fontSize: 44 }}>
       <div style={{ color: lerp(1, 0.45, sw) > 0.5 ? C.red : C.dim, opacity: 1 - 0.55 * sw, textDecoration: sw > 0.5 ? "line-through" : "none" }}>{x}</div><div style={{ color: C.lime }}>→</div><div style={{ color: C.lime, opacity: 0.3 + 0.7 * sw, transform: `scale(${0.9 + 0.1 * sw})` }}>{y}</div></div>; })}</div>
-    <Chip t="SIGNALS, NOT AN AI DETECTOR" bg={C.orange} c="#000" x={60} y={1228} k={EO((f - LN("p3").sf) / 10)} size={30} />
+    <Chip t="SIGNALS, NOT AN AI DETECTOR" bg={C.orange} c="#000" x={340} y={1228} k={EO((f - LN("p3").sf) / 10)} size={30} />
   </>);
 };
 const SKILL_LINES: [string, string][] = [["name: human-writing", C.lime], ["description: Edit a draft so it reads clearer…", C.white], ["# human-writing", CL], ["1. **Keep the meaning.** Same claims…", C.white], ["2. **Never invent** personal experiences…", C.white], ["3. **Preserve the author's voice.** If…", C.white]];
@@ -133,8 +133,8 @@ const BaScene: React.FC<{ f: number; a: number }> = ({ f, a }) => {
     <div style={{ position: "absolute", left: 60, top: 940, opacity: ka, transform: `translateY(${(1 - ka) * 50}px)` }}><div style={{ fontFamily: mono, fontWeight: 900, fontSize: 30, color: C.green, marginBottom: 8 }}>AFTER · /human-writing</div>
       <div style={{ width: 960, minHeight: 190, background: C.panel, border: `3px solid ${C.green}`, borderRadius: 20, padding: "20px 26px", fontFamily: sans, fontSize: 40, lineHeight: 1.36, color: C.white, fontWeight: 700, boxShadow: `0 0 36px ${C.green}33` }}>
         <Hl k={(f - ty - 40) / 70} c={C.green + "33"}>{typed(A_TXT, f, ty, 30)}</Hl></div></div>
-    <Chip t="REAL RUN · VERBATIM OUTPUT" bg={C.lime} x={60} y={1206} k={EO((f - LN("b3").sf) / 10)} size={28} />
-    <Note f={f} a={LN("b3").sf + 20} b={LN("b3").ef + 40} y={1262} t={"Meaning kept. Nothing invented. Not an AI-detector bypass."} c={C.white} />
+    <Chip t="REAL RUN · VERBATIM OUTPUT" bg={C.lime} x={340} y={1206} k={EO((f - LN("b3").sf) / 10)} size={28} />
+    <Note f={f} a={LN("b3").sf + 20} b={LN("b3").ef + 40} y={1262} x={340} t={"Meaning kept. Nothing invented. Not an AI-detector bypass."} c={C.white} />
   </>);
 };
 const USE = [{ t: "LinkedIn posts", i: "in" }, { t: "Professional emails", i: "✉" }, { t: "Instagram captions", i: "IG" }];
@@ -181,7 +181,7 @@ export const Ep40: React.FC = () => {
           <div style={{ position: "absolute", left: 60, top: 570 }}><PostCard f={f} /></div>
           <div style={{ position: "absolute", left: 330, top: 1130 }}><ClaudeInput f={f} a={WF("h1", "humanize") - 4} word="humanize" strike={pr(f, WF("h1", "humanize") + 12, WF("h1", "humanize") + 24)} /></div></Box></div>}
       {/* WIKI */}
-      {sc === "wiki" && <div style={out("wiki")}><Step f={f} a={R("wiki").a + 4} b={R("wiki").b - 2} n="01" t="FIND THE PATTERNS" /><Kin f={f} a={R("wiki").a + 8} b={R("wiki").b - 2} y={380} lines={[{ t: "Wikipedia →", s: 70, c: C.white }, { t: "Claude", s: 70, c: CL }]} />
+      {sc === "wiki" && <div style={out("wiki")}><Step f={f} a={R("wiki").a + 4} b={R("wiki").b - 2} n="01" t="FIND THE PATTERNS" /><Kin f={f} a={R("wiki").a + 8} b={R("wiki").b - 2} y={380} lines={[{ t: "Wikipedia → Claude", s: 58, c: C.white }]} />
         <Box f={f} a={R("wiki").a} b={R("wiki").b} zoom={0.04} fy={900}><WikiScene f={f} a={R("wiki").a + 10} /></Box>
         <Note f={f} a={R("wiki").a + 60} b={R("wiki").b} y={1262} x={360} t={"SOURCE: en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing (verified live)"} c={C.lime} /></div>}
       {/* PATTERNS */}
