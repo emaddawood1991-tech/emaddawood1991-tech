@@ -74,3 +74,6 @@ ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Applied automatically 
 
 ## Style 3 rev 2 (2026-12-07): articulated hands + Adam voice (in progress, preview)
 - `remotion-fx/src/style3/arms.tsx` (articulated arm/hand rig), `src/style3/teacher.tsx` (cube sequence, word-anchored gestures, `RM()` re-timing), `src/ep38r/Ep38R.tsx` (composition `Ep38R`), `scripts/make_ep38r_data.py`, `scripts/make_ep38r_audio.py`. Approved v1 (`Ep38`, `episodes/38-style3-views-to-buyers`) untouched. Voice: ElevenLabs Adam `pNInz6obpgDQGcFmaJgB` (sample pending approval).
+
+## Style 4 · HUMAN & AI — Investment Series (registered 2026-12-10)
+Skill `.claude/skills/agentoon-style-4/`; CLAUDE.md section "STYLE 4"; assets `agentoon-video/assets/style4/`; Episode 01 = `episodes/41-style4-human-ai-penthouse-or-ten-apartments/`. Status: research done, voice sample generated, character/studio/map pending owner decision (see FEASIBILITY.md).
