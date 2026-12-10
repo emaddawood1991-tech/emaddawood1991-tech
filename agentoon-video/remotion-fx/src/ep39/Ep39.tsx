@@ -13,7 +13,7 @@ export const EP39_FRAMES = FRAMES;
 type Cam = { s: number; x: number; y: number; o: number };
 const CAMK: { f: number; c: Cam }[] = (() => {
   const big: Cam = { s: 0.86, x: 76, y: 560, o: 1 }; const eco: Cam = { s: 0.55, x: 470, y: 1040, o: 1 }; const mini: Cam = { s: 0.48, x: 24, y: 1128, o: 1 }; const hid: Cam = { s: 0.48, x: 24, y: 1128, o: 0 };
-  return [{ f: 0, c: big }, { f: SC("eco").a - 6, c: big }, { f: SC("eco").a + 18, c: eco }, { f: SC("apple").a - 10, c: eco }, { f: SC("apple").a + 26, c: mini }, { f: SC("nap").a - 10, c: mini }, { f: SC("nap").a + 10, c: hid }, { f: SC("cta").a - 16, c: hid }, { f: SC("cta").a + 22, c: big }];
+  return [{ f: 0, c: big }, { f: SC("eco").a - 6, c: big }, { f: SC("eco").a + 18, c: eco }, { f: SC("apple").a - 10, c: eco }, { f: SC("apple").a + 26, c: mini }, { f: SC("nap").a - 10, c: mini }, { f: SC("nap").a + 10, c: hid }, { f: SC("cta").a - 16, c: hid }, { f: SC("cta").a + 22, c: { s: 0.84, x: 90, y: 524, o: 1 } }];
 })();
 const camAt = (f: number): Cam => { let i = 0; while (i < CAMK.length - 1 && f > CAMK[i + 1].f) i++; const a = CAMK[i], b = CAMK[Math.min(i + 1, CAMK.length - 1)]; const k = b.f === a.f ? 1 : E((f - a.f) / (b.f - a.f)); return { s: lerp(a.c.s, b.c.s, k), x: lerp(a.c.x, b.c.x, k), y: lerp(a.c.y, b.c.y, k), o: lerp(a.c.o, b.c.o, k) }; };
 const toScreen = (id: NodeId, f: number): Pt => { const c = camAt(f); return { x: c.x + NODE[id].x * c.s, y: c.y + NODE[id].y * c.s }; };
@@ -50,9 +50,9 @@ const Dive: React.FC<{ f: number; a: number; text: string[]; cx?: number; cy?: n
   </AbsoluteFill>);
 };
 const Stage: React.FC<{ children: React.ReactNode; h: number; top?: number; scene: SceneId; f: number }> = ({ children, h, top = 500, scene, f }) => {
-  const s = Math.min(1, 575 / h); const a = SC(scene).a, b = SC(scene).b; const k = 1 - pr(f, b - 4, b + 8); return (<div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", transform: `scale(${s})`, transformOrigin: "50% 0", opacity: k }}>{children}</div>);
+  const s = Math.min(1, 545 / h); const a = SC(scene).a, b = SC(scene).b; const k = 1 - pr(f, b - 4, b + 8); return (<div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", transform: `scale(${s})`, transformOrigin: "50% 0", opacity: k }}>{children}</div>);
 };
-const Note: React.FC<{ f: number; a: number; b: number; t: string; c?: string }> = ({ f, a, b, t, c }) => { const k = EO((f - a) / 12) * (1 - pr(f, b - 4, b + 6)); return <div style={{ position: "absolute", left: 40, right: 40, top: 1108, textAlign: "center", fontFamily: mono, fontSize: 22, letterSpacing: 1, color: c ?? C.ink, opacity: 0.85 * k }}>{t}</div>; };
+const Note: React.FC<{ f: number; a: number; b: number; t: string; c?: string }> = ({ f, a, b, t, c }) => { const k = EO((f - a) / 12) * (1 - pr(f, b - 4, b + 6)); return <div style={{ position: "absolute", left: 40, right: 40, top: 1100, textAlign: "center", fontFamily: mono, fontSize: 20, letterSpacing: 1, color: c ?? C.ink, opacity: 0.85 * k }}>{t}</div>; };
 
 /* ---------- robot choreography ---------- */
 const HW: Walk = { from: 0, to: 70, ramp: 14, amp: 24, stepsPerSec: 1.9 };
@@ -96,7 +96,7 @@ export const Ep39: React.FC = () => {
       <div style={{ position: "absolute", left: cam.x, top: cam.y, transform: `scale(${cam.s})`, transformOrigin: "0 0", opacity: cam.o, zIndex: 5 }}><World f={f} grow={grow} ghost={ghost} active={act} pulse={pulse} mini={mini} showLabels={!mini} glow={ctaGlow} /></div>
       {/* HOOK */}
       {sc === "hook" && <><Kin f={f} a={2} b={LN("s1c").ef + 6} y={364} lines={[{ t: "GOOGLE ALONE", s: 90 }, { t: "IS NOT ENOUGH.", s: 90, c: C.red }]} />
-        <div style={{ position: "absolute", left: 14, top: 640, zIndex: 8, transform: `scale(.5)`, transformOrigin: "0 0" }}><GoogleProfileCard f={f} a={6} /></div></>}
+        <div style={{ position: "absolute", left: 772, top: 590, zIndex: 8, transform: `scale(.7)`, transformOrigin: "0 0" }}><GoogleProfileCard f={f} a={6} /></div></>}
       {/* ECO */}
       {sc === "eco" && <>
         <Kin f={f} a={R("eco").a + 4} b={R("eco").b - 2} y={372} lines={[{ t: "They search", s: 84 }, { t: "everywhere.", s: 84, it: true, c: C.red }]} />
@@ -114,8 +114,8 @@ export const Ep39: React.FC = () => {
         <Stage f={f} scene="bbb" h={700} top={540}><BbbCard f={f} a={R("bbb").a + 10} /></Stage><Note f={f} a={R("bbb").a + 40} b={R("bbb").b} t="ILLUSTRATIVE PROFILE · BBB SERVES THE US AND CANADA (bbb.org)" /></>}
       {/* NAP */}
       {sc === "nap" && <><Kin f={f} a={R("nap").a + 2} b={R("nap").b - 2} y={366} lines={[{ t: "NAP CONSISTENCY", s: 84, c: C.red }, { t: "NAME — ADDRESS — PHONE", s: 40, c: C.ink }]} />
-        <div style={{ position: "absolute", left: 50, top: 520, zIndex: 8, transform: "scale(.9)", transformOrigin: "0 0" }}><NapCards f={f} a={R("nap").a + 14} fix={napFix().map((t) => t + 10)} plat={["apple", "bing", "yelp", "bbb"]} /></div>
-        <div style={{ position: "absolute", left: 40, right: 40, top: 1134, textAlign: "center", fontFamily: mono, fontSize: 20, color: C.ink, opacity: 0.8, zIndex: 8 }}>ILLUSTRATIVE CONSISTENCY CHECK · NOT AN AUTOMATED VERIFICATION BY THE PLATFORMS</div><FixSpark f={f} /></>}
+        <div style={{ position: "absolute", left: 70, top: 520, zIndex: 8, transform: "scale(.84)", transformOrigin: "0 0" }}><NapCards f={f} a={R("nap").a + 14} fix={napFix().map((t) => t + 10)} plat={["apple", "bing", "yelp", "bbb"]} /></div>
+        <div style={{ position: "absolute", left: 40, right: 40, top: 1122, textAlign: "center", fontFamily: mono, fontSize: 19, color: C.ink, opacity: 0.8, zIndex: 8 }}>ILLUSTRATIVE CONSISTENCY CHECK · NOT AN AUTOMATED VERIFICATION BY THE PLATFORMS</div><FixSpark f={f} /></>}
       {/* CTA */}
       {sc === "cta" && <><Kin f={f} a={R("cta").a + 4} b={R("cta").b + 40} y={372} lines={[{ t: "4 PLATFORMS.", s: 84 }, { t: "ONE CONSISTENT BUSINESS.", s: 58, c: C.red }]} />
         {f > LN("s8c").sf - 4 && <div style={{ position: "absolute", left: 340, right: 30, top: 1250, textAlign: "center", zIndex: 8, opacity: EO((f - LN("s8c").sf) / 14) }}><div style={{ display: "inline-block", background: C.ink, color: "#fff", fontFamily: sans, fontWeight: 900, fontSize: 40, padding: "8px 22px", borderRadius: 20, marginBottom: 14 }}>SAVE THIS CHECKLIST</div><div style={{ fontFamily: sans, fontWeight: 900, fontSize: 46, color: C.red }}>FOLLOW @agentoon.ai</div><div style={{ fontFamily: mono, fontSize: 20, marginTop: 8, color: C.ink, opacity: 0.8 }}>Real AI Tools • Skills • Automation</div></div>}</>}
