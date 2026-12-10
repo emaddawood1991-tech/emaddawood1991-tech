@@ -1,0 +1,156 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_michael",
+   "speed": 1.1
+  }
+ },
+ "gap": 0.12,
+ "lines": [
+  {
+   "id": "h1",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Stop asking Claude to humanize your writing.",
+   "show": "Stop asking Claude to humanize your writing.",
+   "pad": 0
+  },
+  {
+   "id": "h2",
+   "who": "A",
+   "scene": "hook",
+   "speak": "There's a better way.",
+   "show": "There's a better way.",
+   "pad": 0
+  },
+  {
+   "id": "w1",
+   "who": "A",
+   "scene": "wiki",
+   "speak": "Open Claude and ask it to analyze Wikipedia's guide to signs of AI writing.",
+   "show": "Open Claude and ask it to analyze Wikipedia's guide to signs of AI writing.",
+   "pad": 0
+  },
+  {
+   "id": "w2",
+   "who": "A",
+   "scene": "wiki",
+   "speak": "Turn those observations into a practical editing checklist.",
+   "show": "Turn those observations into a practical editing checklist.",
+   "pad": 0
+  },
+  {
+   "id": "p1",
+   "who": "A",
+   "scene": "pat",
+   "speak": "Look for repetitive vocabulary, exaggerated language, predictable sentence structures and unnecessary formatting.",
+   "show": "Look for repetitive vocabulary, exaggerated language, predictable sentence structures and unnecessary formatting.",
+   "pad": 0
+  },
+  {
+   "id": "p2",
+   "who": "A",
+   "scene": "pat",
+   "speak": "These patterns can make your writing feel generic.",
+   "show": "These patterns can make your writing feel generic.",
+   "pad": 0
+  },
+  {
+   "id": "p3",
+   "who": "A",
+   "scene": "pat",
+   "speak": "They're editing signals, not proof that an AI wrote something.",
+   "show": "They're editing signals, not proof that an AI wrote something.",
+   "pad": 0
+  },
+  {
+   "id": "s1",
+   "who": "A",
+   "scene": "skill",
+   "speak": "Now turn those findings into a reusable Claude skill.",
+   "show": "Now turn those findings into a reusable Claude skill.",
+   "pad": 0
+  },
+  {
+   "id": "s2",
+   "who": "A",
+   "scene": "skill",
+   "speak": "Give it rules for clear language, natural sentence variety, and preserving your personal voice.",
+   "show": "Give it rules for clear language, natural sentence variety, and preserving your personal voice.",
+   "pad": 0
+  },
+  {
+   "id": "s3",
+   "who": "A",
+   "scene": "skill",
+   "speak": "And never let it invent facts or experiences.",
+   "show": "And never let it invent facts or experiences.",
+   "pad": 0
+  },
+  {
+   "id": "b1",
+   "who": "A",
+   "scene": "ba",
+   "speak": "Test it on a real post.",
+   "show": "Test it on a real post.",
+   "pad": 0
+  },
+  {
+   "id": "b2",
+   "who": "A",
+   "scene": "ba",
+   "speak": "Instead of adding more complicated words, the skill should make your message clearer, more direct and easier to read.",
+   "show": "Instead of adding more complicated words, the skill should make your message clearer, more direct and easier to read.",
+   "pad": 0
+  },
+  {
+   "id": "b3",
+   "who": "A",
+   "scene": "ba",
+   "speak": "This is a real run, and the meaning stays the same.",
+   "show": "This is a real run, and the meaning stays the same.",
+   "pad": 0
+  },
+  {
+   "id": "u1",
+   "who": "A",
+   "scene": "use",
+   "speak": "Use it for emails, LinkedIn posts, captions or articles.",
+   "show": "Use it for emails, LinkedIn posts, captions or articles.",
+   "pad": 0
+  },
+  {
+   "id": "u2",
+   "who": "A",
+   "scene": "use",
+   "speak": "And give Claude examples of your own writing, so it understands how you actually communicate.",
+   "show": "And give Claude examples of your own writing, so it understands how you actually communicate.",
+   "pad": 0
+  },
+  {
+   "id": "c1",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Don't just humanize your content.",
+   "show": "Don't just humanize your content.",
+   "pad": 0
+  },
+  {
+   "id": "c2",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Build a system that understands your writing style.",
+   "show": "Build a system that understands your writing style.",
+   "pad": 0
+  },
+  {
+   "id": "c3",
+   "who": "A",
+   "scene": "cta",
+   "speak": "Save this tutorial, and follow Agentoon dot A I for more practical Claude skills.",
+   "show": "Save this tutorial, and follow Agentoon.ai for more practical Claude skills.",
+   "pad": 0
+  }
+ ]
+}
