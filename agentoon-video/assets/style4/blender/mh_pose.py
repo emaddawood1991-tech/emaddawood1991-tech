@@ -9,7 +9,7 @@ OUT = sys.argv[sys.argv.index("--") + 1]
 ARGS = dict(a.split("=") for a in sys.argv[sys.argv.index("--") + 2:] if "=" in a)
 bpy.ops.wm.open_mainfile(filepath=f"{OUT}/emad_v2_stage2.blend")
 sc = bpy.context.scene; arm = bpy.data.objects["EmadRig"]; body = bpy.data.objects["EmadBody"]; cam = bpy.data.objects["cam"]
-SAMPLES = int(ARGS.get("samples", 40)); sc.cycles.samples = SAMPLES
+SAMPLES = int(ARGS.get("samples", 40)); sc.cycles.samples = SAMPLES; RES = float(ARGS.get("res", 1)); sc.render.resolution_x, sc.render.resolution_y = int(540 * RES), int(960 * RES)
 
 
 def upd(): bpy.context.view_layer.update()
@@ -37,7 +37,6 @@ def stand(g=0.0):
     reset()
     for s, sg in (("L", 1), ("R", -1)):
         aim(f"upperarm01.{s}", (sg * 0.13, 0.02, -1.0)); aim(f"lowerarm01.{s}", (sg * 0.09, -0.16, -1.0))
-        aim(f"clavicle.{s}", (sg * 1.0, 0.0, 0.14), 0.35)
     # head slightly lifted, shoulders relaxed
     aim("neck01", (0, -0.03, 1.0), 0.5)
 
@@ -89,11 +88,13 @@ H = body.dimensions.z
 zt = 1.57
 STILL = ARGS.get("still")
 if STILL:
-    if STILL == "front_neutral": stand(); expr("neutral"); look_at((0, -3, zt)); cam_to((0, -1.25, zt), (0, 0, zt), 85)
-    if STILL == "front_smile": stand(); expr("smile"); look_at((0, -3, zt)); cam_to((0, -1.25, zt), (0, 0, zt), 85)
-    if STILL == "tq_smile": stand(); expr("smile", 0.9); look_at((0.2, -3, zt)); cam_to((-0.66, -1.1, zt + 0.01), (0, 0, zt), 85)
-    if STILL == "tq_neutral": stand(); expr("neutral"); look_at((0.2, -3, zt)); cam_to((-0.66, -1.1, zt + 0.01), (0, 0, zt), 85)
-    if STILL == "side": stand(); expr("neutral"); look_at((-3, 0, zt)); cam_to((-1.25, 0, zt), (0, 0, zt), 85)
+    if STILL == "front_neutral": stand(); expr("neutral"); cam_to((0, -1.25, zt), (0, 0, zt), 85)
+    if STILL == "front_smile": stand(); expr("smile"); cam_to((0, -1.25, zt), (0, 0, zt), 85)
+    if STILL == "tq_smile_r": stand(); expr("smile", 0.9); cam_to((0.66, -1.1, zt + 0.01), (0, 0, zt), 85)
+    if STILL == "tq_neutral_r": stand(); expr("neutral"); cam_to((0.66, -1.1, zt + 0.01), (0, 0, zt), 85)
+    if STILL == "tq_smile": stand(); expr("smile", 0.9); cam_to((-0.66, -1.1, zt + 0.01), (0, 0, zt), 85)
+    if STILL == "tq_neutral": stand(); expr("neutral"); cam_to((-0.66, -1.1, zt + 0.01), (0, 0, zt), 85)
+    if STILL == "side": stand(); expr("neutral"); cam_to((-1.25, 0, zt), (0, 0, zt), 85)
     if STILL in ("full_stand", "full_alpha"):
         stand(); expr("smile", 0.5); look_at((0, -3, zt)); cam_to((0, -5.2, 0.9), (0, 0, 0.9), 50)
     if STILL == "full_present": stand(); explain(0.25); expr("speak", 0.5); look_at((0, -3, zt)); cam_to((0, -5.2, 0.9), (0, 0, 0.9), 50)

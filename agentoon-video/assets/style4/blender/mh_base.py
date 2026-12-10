@@ -20,13 +20,14 @@ MUSCLE, WEIGHT, HEIGHT = 0.5, 0.45, 0.47
 DETAIL = {           # target name (without race/side prefix handling) -> weight  (+ = incr)
     "forehead/forehead-scale-vert-incr": 0.12, "forehead/forehead-temple-decr": 0.2,
     "head/head-oval": 0.35, "head/head-scale-horiz-incr": 0.35, "head/head-scale-vert-decr": 0.1, "cheek/l-cheek-volume-incr": 0.3, "cheek/r-cheek-volume-incr": 0.3,
-    "nose/nose-greek-incr": 0.35, "nose/nose-scale-vert-incr": 0.25, "nose/nose-point-width-incr": 0.2, "nose/nose-width1-decr": 0.15,
-    "nose/nose-nostrils-width-decr": 0.1, "nose/nose-base-up": 0.1,
-    "eyes/l-eye-eyefold-down": 0.0, "eyes/l-eye-bag-decr": 0.0,
+    "nose/nose-greek-incr": 0.35, "nose/nose-scale-vert-incr": 0.25, "nose/nose-point-width-incr": 0.25, "nose/nose-width1-incr": 0.25,
+    "nose/nose-nostrils-width-incr": 0.35, "chin/chin-height-incr": 0.5, "eyes/l-eye-height2-incr": 0.3, "eyes/r-eye-height2-incr": 0.3, "eyes/l-eye-height3-incr": 0.25, "eyes/r-eye-height3-incr": 0.25,
+    "eyes/l-eye-bag-decr": 0.3, "eyes/r-eye-bag-decr": 0.3, "eyes/l-eye-eyefold-up": 0.2, "eyes/r-eye-eyefold-up": 0.2, "nose/nose-base-up": 0.1,
+    
     "cheek/l-cheek-bones-incr": 0.3, "cheek/r-cheek-bones-incr": 0.3,
     "chin/chin-bones-incr": 0.3, "chin/chin-width-decr": 0.15, "chin/chin-prominent-incr": 0.15,
     "ears/l-ear-scale-decr": 0.15, "ears/r-ear-scale-decr": 0.15, "ears/l-ear-wing-decr": 0.2, "ears/r-ear-wing-decr": 0.2,
-    "mouth/mouth-upperlip-volume-decr": 0.15, "mouth/mouth-lowerlip-volume-incr": 0.1, "mouth/mouth-scale-horiz-decr": 0.1,
+    "mouth/mouth-upperlip-volume-decr": 0.15, "mouth/mouth-lowerlip-volume-decr": 0.1, "mouth/mouth-scale-horiz-decr": 0.1,
     "neck/neck-scale-horiz-decr": 0.15,
 }
 
