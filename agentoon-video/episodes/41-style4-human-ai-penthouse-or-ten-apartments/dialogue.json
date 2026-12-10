@@ -1,0 +1,145 @@
+{
+ "voices": {
+  "E": {
+   "name": "Emad",
+   "voice": "am_michael",
+   "speed": 1.04
+  },
+  "R": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.04
+  }
+ },
+ "gap": 0.16,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "E",
+   "scene": "s1",
+   "speak": "Same budget. One luxury penthouse, or ten apartments?",
+   "show": "Same budget. One luxury penthouse, or ten apartments?",
+   "pad": 0.08
+  },
+  {
+   "id": "l2",
+   "who": "R",
+   "scene": "s1",
+   "speak": "Two very different investment strategies.",
+   "show": "Two very different investment strategies.",
+   "pad": 0.08
+  },
+  {
+   "id": "l3",
+   "who": "E",
+   "scene": "s2",
+   "speak": "With ten apartments, I spread my investment across multiple properties.",
+   "show": "With ten apartments, I spread my investment across multiple properties.",
+   "pad": 0.08
+  },
+  {
+   "id": "l4",
+   "who": "R",
+   "scene": "s2",
+   "speak": "You can diversify rental income, depend less on one tenant, and sell a single unit when you need cash. That doesn't remove market risk.",
+   "show": "You can diversify rental income, depend less on one tenant, and sell a single unit when you need cash. That doesn't remove market risk.",
+   "pad": 0.08
+  },
+  {
+   "id": "l5",
+   "who": "E",
+   "scene": "s3",
+   "speak": "But what if thousands of similar apartments compete for the same buyers?",
+   "show": "But what if thousands of similar apartments compete for the same buyers?",
+   "pad": 0.08
+  },
+  {
+   "id": "l6",
+   "who": "R",
+   "scene": "s3",
+   "speak": "Then location, supply and differentiation matter.",
+   "show": "Then location, supply and differentiation matter.",
+   "pad": 0.08
+  },
+  {
+   "id": "l7",
+   "who": "E",
+   "scene": "s4",
+   "speak": "What if I own something that can't easily be replicated?",
+   "show": "What if I own something that can't easily be replicated?",
+   "pad": 0.08
+  },
+  {
+   "id": "l8",
+   "who": "R",
+   "scene": "s4",
+   "speak": "A waterfront location, unique views and limited supply can create a different opportunity.",
+   "show": "A waterfront location, unique views and limited supply can create a different opportunity.",
+   "pad": 0.08
+  },
+  {
+   "id": "l9",
+   "who": "E",
+   "scene": "s5",
+   "speak": "Take Bulgari Residences. How have prices changed?",
+   "show": "Take Bulgari Residences. How have prices changed?",
+   "pad": 0.08
+  },
+  {
+   "id": "l10",
+   "who": "R",
+   "scene": "s5",
+   "speak": "One analysis of registered transactions shows a median apartment price near four thousand three hundred dirhams per square foot in twenty twenty-one, and near eleven thousand three hundred in twenty twenty-five. A rising median is not an investor's profit, and past prices are not guaranteed returns.",
+   "show": "One analysis of registered transactions shows a median apartment price near four thousand three hundred dirhams per square foot in twenty twenty-one, and near eleven thousand three hundred in twenty twenty-five. A rising median is not an investor's profit, and past prices are not guaranteed returns.",
+   "pad": 0.08
+  },
+  {
+   "id": "l11",
+   "who": "E",
+   "scene": "s6",
+   "speak": "And those record penthouse sales?",
+   "show": "And those record penthouse sales?",
+   "pad": 0.08
+  },
+  {
+   "id": "l12",
+   "who": "R",
+   "scene": "s6",
+   "speak": "A record sale was reported at Aman Residences, but reports differ, so we won't quote it. One sale is not the whole market.",
+   "show": "A record sale was reported at Aman Residences, but reports differ, so we won't quote it. One sale is not the whole market.",
+   "pad": 0.08
+  },
+  {
+   "id": "l13",
+   "who": "E",
+   "scene": "s7",
+   "speak": "So one strategy is diversified income, the other is owning something exceptional?",
+   "show": "So one strategy is diversified income, the other is owning something exceptional?",
+   "pad": 0.08
+  },
+  {
+   "id": "l14",
+   "who": "R",
+   "scene": "s7",
+   "speak": "Exactly. It depends on your goals, costs, holding period and risk tolerance.",
+   "show": "Exactly. It depends on your goals, costs, holding period and risk tolerance.",
+   "pad": 0.08
+  },
+  {
+   "id": "l15",
+   "who": "E",
+   "scene": "s8",
+   "speak": "Same budget. Which would you choose?",
+   "show": "Same budget. Which would you choose?",
+   "pad": 0.08
+  },
+  {
+   "id": "l16",
+   "who": "R",
+   "scene": "s8",
+   "speak": "One penthouse, or ten apartments? Tell us below, and follow Agentoon dot A I.",
+   "show": "One penthouse, or ten apartments? Tell us below, and follow Agentoon.ai.",
+   "pad": 0.08
+  }
+ ]
+}

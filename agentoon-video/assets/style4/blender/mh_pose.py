@@ -98,8 +98,18 @@ if STILL:
     if STILL in ("full_stand", "full_alpha"):
         stand(); expr("smile", 0.5); look_at((0, -3, zt)); cam_to((0, -5.2, 0.9), (0, 0, 0.9), 50)
     if STILL == "full_present": stand(); explain(0.25); expr("speak", 0.5); look_at((0, -3, zt)); cam_to((0, -5.2, 0.9), (0, 0, 0.9), 50)
+    EC = ((0, -5.2, 0.9), (0, 0, 0.9), 50)
+    if STILL == "e_idle": stand(); expr("neutral"); look_at((0, -3, zt)); cam_to(*EC)
+    if STILL == "e_listen": stand(); expr("listen"); aim("head", (0.10, -0.06, 1.0), 0.6); look_at((1.2, -3, zt)); cam_to(*EC)
+    if STILL == "e_talk": stand(); explain(0.25); expr("speak", 1.0); look_at((0.8, -3, zt)); cam_to(*EC)
+    if STILL == "e_talk2": stand(); explain(0.75); expr("speak", 0.5); look_at((0.8, -3, zt)); cam_to(*EC)
+    if STILL == "e_point": stand(); point(); expr("speak", 0.8); look_at((1.5, -3, zt)); cam_to(*EC)
+    if STILL == "e_smile": stand(); expr("smile", 0.9); look_at((0, -3, zt)); cam_to(*EC)
     if STILL == "bg": cam_to((0, -5.2, 0.9), (0, 0, 0.9), 50)
-    if STILL in ("full_alpha",): sc.render.film_transparent = True
+    if STILL in ("full_alpha",) or STILL.startswith("e_"): sc.render.film_transparent = True
+    if STILL.startswith("e_"):
+        for o in bpy.data.objects:
+            if o.name in ("backdrop", "floor"): o.hide_render = True
     if STILL == "bg":
         for o in bpy.data.objects:
             if o.name.startswith("Emad"): o.hide_render = True
