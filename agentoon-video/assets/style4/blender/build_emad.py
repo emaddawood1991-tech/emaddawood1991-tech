@@ -14,7 +14,7 @@ def mat(n, col, r=0.5, sss=0.0, spec=0.5):
     b.inputs["Base Color"].default_value = (*srgb(col), 1); b.inputs["Roughness"].default_value = r
     if sss: b.inputs["Subsurface Weight"].default_value = sss; b.inputs["Subsurface Radius"].default_value = (1.0, 0.35, 0.2); b.inputs["Subsurface Scale"].default_value = 0.02
     return m
-SKIN = mat("skin", (0.58, 0.385, 0.285), 0.55, 0.2); SKIN_D = mat("skin_dark", (0.46, 0.3, 0.22), 0.6, 0.2)
+SKIN = mat("skin", (0.66, 0.46, 0.34), 0.62, 0.15); SKIN_D = mat("skin_dark", (0.5, 0.33, 0.25), 0.65, 0.15)
 HAIR = mat("hair", (0.035, 0.028, 0.026), 0.55); BROW = mat("brow", (0.03, 0.024, 0.022), 0.7)
 def beard_mat():
     m = bpy.data.materials.new("beard"); m.use_nodes = True; nt = m.node_tree; b = nt.nodes["Principled BSDF"]
@@ -28,7 +28,7 @@ def beard_mat():
 BEARD = beard_mat()
 BLAZER = mat("blazer", (0.06, 0.11, 0.27), 0.7); BLAZER_D = mat("blazer_dark", (0.04, 0.07, 0.18), 0.65); SHIRT = mat("shirt", (0.64, 0.78, 0.94), 0.8)
 PANTS = mat("trousers", (0.07, 0.075, 0.1), 0.75); SHOE = mat("shoe", (0.02, 0.02, 0.022), 0.3); WHITE = mat("eye_white", (0.92, 0.9, 0.88), 0.25)
-IRIS = mat("iris", (0.16, 0.085, 0.045), 0.2); PUPIL = mat("pupil", (0.0, 0.0, 0.0), 0.1); TEETH = mat("teeth", (0.9, 0.87, 0.82), 0.3); MOUTH = mat("mouth", (0.18, 0.04, 0.04), 0.5)
+IRIS = mat("iris", (0.2, 0.1, 0.045), 0.2); PUPIL = mat("pupil", (0.0, 0.0, 0.0), 0.1); TEETH = mat("teeth", (0.9, 0.87, 0.82), 0.3); MOUTH = mat("mouth", (0.18, 0.04, 0.04), 0.5)
 LIP = mat("lip", (0.55, 0.3, 0.26), 0.45, 0.15)
 # ---------------- armature ----------------
 B = {}   # name -> (head, tail, parent)
@@ -99,22 +99,24 @@ HC = (0, 0, 1.675)
 sph("head", HC, (0.108, 0.117, 0.13), SKIN, "head", 2); sph("jawline", (0, -0.012, 1.603), (0.088, 0.094, 0.07), SKIN, "head", 2)
 for s, sd in (("L", 1), ("R", -1)):
     sph(f"ear.{s}", (0.106 * sd, 0.004, 1.665), (0.012, 0.02, 0.03), SKIN_D, "head", 1)
-    sph(f"eyew.{s}", (0.041 * sd, -0.1, 1.693), (0.0175, 0.0175, 0.0175), WHITE, f"eye.{s}"); sph(f"iris.{s}", (0.041 * sd, -0.1163, 1.693), (0.0105, 0.004, 0.0105), IRIS, f"eye.{s}"); sph(f"pupil.{s}", (0.041 * sd, -0.1195, 1.693), (0.005, 0.0018, 0.005), PUPIL, f"eye.{s}")
+    sph(f"eyew.{s}", (0.041 * sd, -0.1, 1.693), (0.0175, 0.0165, 0.0135), WHITE, f"eye.{s}"); sph(f"iris.{s}", (0.041 * sd, -0.1163, 1.693), (0.0105, 0.004, 0.0098), IRIS, f"eye.{s}"); sph(f"pupil.{s}", (0.041 * sd, -0.1195, 1.693), (0.0048, 0.0018, 0.0046), PUPIL, f"eye.{s}")
     sph(f"socket.{s}", (0.041 * sd, -0.099, 1.709), (0.026, 0.012, 0.012), SKIN_D, "head", 1)
-    for j, (dx, dz, rz) in enumerate(((0.0, 0.0, 0.04 * sd), (0.024 * sd, -0.003, -0.30 * sd), (-0.022 * sd, -0.001, 0.22 * sd))):   # thick dark brow, 3 overlapping pieces
-        cube(f"brow{j}.{s}", (0.044 * sd + dx, -0.112, 1.733 + dz), (0.032, 0.014, 0.014), BROW, f"brow.{s}", 1, rot=(0, rz, 0), bevel=0.45)
-sph("nose", (0, -0.12, 1.66), (0.0165, 0.021, 0.034), SKIN, "head", 2); sph("nosetip", (0, -0.136, 1.643), (0.0185, 0.015, 0.0135), SKIN, "head", 2)
+    for j, (dx, dz, rz) in enumerate(((0.0, 0.0, 0.0), (0.026 * sd, 0.0, -0.10 * sd), (-0.024 * sd, -0.0015, 0.12 * sd))):   # thick dark brow, 3 overlapping pieces
+        cube(f"brow{j}.{s}", (0.044 * sd + dx, -0.112, 1.728 + dz), (0.034, 0.014, 0.0155), BROW, f"brow.{s}", 1, rot=(0, rz, 0), bevel=0.45)
+sph("nose", (0, -0.12, 1.665), (0.0155, 0.02, 0.036), SKIN, "head", 2); sph("nosetip", (0, -0.137, 1.641), (0.02, 0.015, 0.0135), SKIN, "head", 2)
 for s, sd in (("L", 1), ("R", -1)): sph(f"nostril.{s}", (0.0115 * sd, -0.1385, 1.634), (0.006, 0.006, 0.005), SKIN_D, "head")
 # beard: hugs the jaw (cheeks + chin), clean cheek line, moustache; chin part follows the jaw bone
-sph("beard_up", (0, -0.02, 1.603), (0.099, 0.101, 0.05), BEARD, "head", 2)
-for s, sd in (("L", 1), ("R", -1)): sph(f"beard_cheek.{s}", (0.088 * sd, -0.028, 1.612), (0.02, 0.058, 0.05), BEARD, "head", 1)
-sph("beard_chin", (0, -0.058, 1.557), (0.07, 0.066, 0.046), BEARD, "jaw", 2); sph("moustache", (0, -0.117, 1.623), (0.052, 0.02, 0.013), BEARD, "head", 1)
+sph("beard_up", (0, -0.016, 1.606), (0.0975, 0.1, 0.046), BEARD, "head", 3)
+for s_, sd in (("L", 1), ("R", -1)): sph(f"beard_cheek.{s_}", (0.083 * sd, -0.018, 1.612), (0.0145, 0.07, 0.05), BEARD, "head", 3)
+sph("beard_chin", (0, -0.05, 1.558), (0.066, 0.062, 0.042), BEARD, "jaw", 3); sph("moustache", (0, -0.117, 1.623), (0.052, 0.02, 0.013), BEARD, "head", 1)
 sph("mouth_in", (0, -0.113, 1.601), (0.033, 0.009, 0.0075), MOUTH, "head", 1); sph("teeth", (0, -0.1165, 1.604), (0.029, 0.005, 0.0042), TEETH, "head", 1)
 sph("lip_low", (0, -0.118, 1.594), (0.024, 0.008, 0.0045), LIP, "jaw", 1)
 # hair: dark, higher hairline, short sides, swept-back volume on top
-sph("hair_top", (0, 0.012, 1.775), (0.112, 0.126, 0.04), HAIR, "head", 2); sph("hair_back", (0, 0.036, 1.715), (0.11, 0.1, 0.082), HAIR, "head", 2)
-sph("hair_sweep", (-0.01, -0.03, 1.805), (0.075, 0.08, 0.016), HAIR, "head", 2, rot=(0.15, 0, 0.25))
-for s, sd in (("L", 1), ("R", -1)): sph(f"sideburn.{s}", (0.103 * sd, -0.014, 1.678), (0.008, 0.026, 0.034), HAIR, "head", 1)
+sph("hair_top", (0, 0.04, 1.755), (0.112, 0.112, 0.06), HAIR, "head", 3); sph("hair_back", (0, 0.04, 1.69), (0.108, 0.098, 0.08), HAIR, "head", 3)
+sph("hair_wave", (0.0, 0.0, 1.795), (0.07, 0.075, 0.016), HAIR, "head", 3, rot=(-0.12, 0, 0.0))
+for s_, sd in (("L", 1), ("R", -1)):
+    sph(f"temple.{s_}", (0.099 * sd, 0.012, 1.725), (0.008, 0.04, 0.036), HAIR, "head", 2)
+    sph(f"sideburn.{s_}", (0.1 * sd, -0.012, 1.672), (0.008, 0.024, 0.034), HAIR, "head", 1)
 # ---------------- controls (custom shapes via simple pose presets) ----------------
 bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="POSE")
 for pb in arm.pose.bones: pb.rotation_mode = "XYZ"
