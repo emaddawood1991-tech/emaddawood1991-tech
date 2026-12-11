@@ -37,9 +37,9 @@ export const DawoudStudioTest: React.FC = () => {
       <div style={{ position: "absolute", inset: 0, transform: `translateY(${drift}px) scale(1.02)` }}><Studio f={f} chartA={Math.min(1, f / 150)} chartB={Math.min(1, f / 120)} /></div>
       <div style={{ position: "absolute", left: 20, top: FEET - EH, width: EW, height: EH }}><Dawoud p={p} view={[0, 20, 400, 900]} style={{ width: "100%", height: "100%" }} /></div>
       <div style={{ position: "absolute", left: 610, top: FEET - 262 * (270 / 200) }}><Robot2 pose={rp} width={270} shadow /></div>
-      <div style={{ position: "absolute", left: 40, top: 46, fontFamily: "Inter, Arial, sans-serif", color: "#8ea0c4", fontSize: 26, letterSpacing: ".06em" }}>DAWOUD & AGENTOON · STUDIO + VOICE TEST</div>
+      
       {cur && <div style={{ position: "absolute", left: 50, right: 50, top: 1730, textAlign: "center", fontFamily: "Inter, Arial, sans-serif", fontWeight: 700, fontSize: 38, color: "#fff", lineHeight: 1.2, textShadow: "0 3px 14px #000d" }}><span style={{ color: cur.who === "D" ? "#C9A24B" : "#C8F031", fontSize: 26 }}>{cur.who === "D" ? "DAWOUD" : "AGENTOON"}</span><br />{cur.text}</div>}
-      <div style={{ position: "absolute", left: 40, bottom: 30, fontFamily: "Inter, Arial, sans-serif", fontSize: 21, color: "#6f7fa0" }}>Voices: local Kokoro stand-ins (not ElevenLabs Adam) · illustrative studio</div>
+      <div style={{ position: "absolute", left: 40, bottom: 30, fontFamily: "Inter, Arial, sans-serif", fontSize: 21, color: "#6f7fa0" }}>DAWOUD & AGENTOON · studio + voice test · voices: local Kokoro stand-ins (not ElevenLabs Adam) · illustrative studio</div>
       <Audio src={staticFile("audio/dawoud-convo.wav")} />
     </AbsoluteFill>);
 };
