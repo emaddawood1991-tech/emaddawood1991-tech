@@ -1,0 +1,1646 @@
+{
+ "total": 83.607,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "show": "Imagine running your morning team meeting with four AI agents.",
+   "start": 0.15,
+   "end": 3.449
+  },
+  {
+   "id": "l02",
+   "who": "A",
+   "scene": "real",
+   "show": "Anthropic introduced Claude Meetings on November 12. Claude joins your Google Meet call as a visible participant, and builds docs and whiteboards while your team talks. It's in beta for Team and Enterprise plans.",
+   "start": 3.769,
+   "end": 16.011
+  },
+  {
+   "id": "l03",
+   "who": "A",
+   "scene": "team",
+   "show": "But this four-agent meeting is not that feature. It's our illustrative workflow: four specialized agents, each with one job.",
+   "start": 16.331,
+   "end": 23.394
+  },
+  {
+   "id": "l04",
+   "who": "A",
+   "scene": "email",
+   "show": "Email Agent, what's waiting in my inbox?",
+   "start": 23.714,
+   "end": 25.913
+  },
+  {
+   "id": "l05",
+   "who": "E",
+   "scene": "email",
+   "show": "I've organized the new messages and prepared the important replies for your review.",
+   "start": 26.233,
+   "end": 32.745
+  },
+  {
+   "id": "l06",
+   "who": "A",
+   "scene": "research",
+   "show": "Researcher, find the most interesting AI topics for our audience.",
+   "start": 33.065,
+   "end": 36.548
+  },
+  {
+   "id": "l07",
+   "who": "R",
+   "scene": "research",
+   "show": "I've collected relevant topics and organized the sources.",
+   "start": 36.868,
+   "end": 40.338
+  },
+  {
+   "id": "l08",
+   "who": "A",
+   "scene": "strategy",
+   "show": "Turn that research into our next content plan.",
+   "start": 40.658,
+   "end": 43.044
+  },
+  {
+   "id": "l09",
+   "who": "S",
+   "scene": "strategy",
+   "show": "I'll prioritize the strongest topics and prepare the publishing schedule.",
+   "start": 43.364,
+   "end": 47.505
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "editor",
+   "show": "Editor, prepare the next video.",
+   "start": 47.825,
+   "end": 49.349
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "editor",
+   "show": "I'll develop the script, opening hook and editing plan.",
+   "start": 49.669,
+   "end": 52.213
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "tech",
+   "show": "So what is real? Claude Meetings is a product. Specialized agents are something you build, with tools, permissions and human supervision.",
+   "start": 52.533,
+   "end": 59.96
+  },
+  {
+   "id": "l13",
+   "who": "A",
+   "scene": "tech2",
+   "show": "Anthropic showed what agent teams can do with sixteen parallel Claudes writing a C compiler. It worked, with real limits, and a human designing the tests.",
+   "start": 60.28,
+   "end": 68.888
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "tech3",
+   "show": "Research, strategy, script, review. That's the loop. And a person checks the result.",
+   "start": 69.208,
+   "end": 73.639
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "close",
+   "show": "The future isn't just chatting with AI. It's building workflows where specialized agents work together. Follow Agentoon.ai to learn how to build your own.",
+   "start": 73.959,
+   "end": 82.787
+  }
+ ],
+ "words": [
+  {
+   "w": "Imagine",
+   "who": "A",
+   "line": "l01",
+   "s": 0.15,
+   "e": 0.557
+  },
+  {
+   "w": "running",
+   "who": "A",
+   "line": "l01",
+   "s": 0.557,
+   "e": 0.963
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l01",
+   "s": 0.963,
+   "e": 1.235
+  },
+  {
+   "w": "morning",
+   "who": "A",
+   "line": "l01",
+   "s": 1.235,
+   "e": 1.641
+  },
+  {
+   "w": "team",
+   "who": "A",
+   "line": "l01",
+   "s": 1.641,
+   "e": 1.912
+  },
+  {
+   "w": "meeting",
+   "who": "A",
+   "line": "l01",
+   "s": 1.912,
+   "e": 2.319
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "l01",
+   "s": 2.319,
+   "e": 2.59
+  },
+  {
+   "w": "four",
+   "who": "A",
+   "line": "l01",
+   "s": 2.59,
+   "e": 2.862
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "l01",
+   "s": 2.862,
+   "e": 3.042
+  },
+  {
+   "w": "agents.",
+   "who": "A",
+   "line": "l01",
+   "s": 3.042,
+   "e": 3.449
+  },
+  {
+   "w": "Anthropic",
+   "who": "A",
+   "line": "l02",
+   "s": 3.769,
+   "e": 4.314
+  },
+  {
+   "w": "introduced",
+   "who": "A",
+   "line": "l02",
+   "s": 4.314,
+   "e": 4.909
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "l02",
+   "s": 4.909,
+   "e": 5.305
+  },
+  {
+   "w": "Meetings",
+   "who": "A",
+   "line": "l02",
+   "s": 5.305,
+   "e": 5.801
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "l02",
+   "s": 5.801,
+   "e": 5.999
+  },
+  {
+   "w": "November",
+   "who": "A",
+   "line": "l02",
+   "s": 5.999,
+   "e": 6.495
+  },
+  {
+   "w": "12.",
+   "who": "A",
+   "line": "l02",
+   "s": 6.495,
+   "e": 6.743
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "l02",
+   "s": 6.743,
+   "e": 7.139
+  },
+  {
+   "w": "joins",
+   "who": "A",
+   "line": "l02",
+   "s": 7.139,
+   "e": 7.486
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l02",
+   "s": 7.486,
+   "e": 7.784
+  },
+  {
+   "w": "Google",
+   "who": "A",
+   "line": "l02",
+   "s": 7.784,
+   "e": 8.18
+  },
+  {
+   "w": "Meet",
+   "who": "A",
+   "line": "l02",
+   "s": 8.18,
+   "e": 8.477
+  },
+  {
+   "w": "call",
+   "who": "A",
+   "line": "l02",
+   "s": 8.477,
+   "e": 8.775
+  },
+  {
+   "w": "as",
+   "who": "A",
+   "line": "l02",
+   "s": 8.775,
+   "e": 8.973
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l02",
+   "s": 8.973,
+   "e": 9.122
+  },
+  {
+   "w": "visible",
+   "who": "A",
+   "line": "l02",
+   "s": 9.122,
+   "e": 9.568
+  },
+  {
+   "w": "participant,",
+   "who": "A",
+   "line": "l02",
+   "s": 9.568,
+   "e": 10.262
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l02",
+   "s": 10.262,
+   "e": 10.51
+  },
+  {
+   "w": "builds",
+   "who": "A",
+   "line": "l02",
+   "s": 10.51,
+   "e": 10.906
+  },
+  {
+   "w": "docs",
+   "who": "A",
+   "line": "l02",
+   "s": 10.906,
+   "e": 11.203
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l02",
+   "s": 11.203,
+   "e": 11.451
+  },
+  {
+   "w": "whiteboards",
+   "who": "A",
+   "line": "l02",
+   "s": 11.451,
+   "e": 12.096
+  },
+  {
+   "w": "while",
+   "who": "A",
+   "line": "l02",
+   "s": 12.096,
+   "e": 12.442
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l02",
+   "s": 12.442,
+   "e": 12.74
+  },
+  {
+   "w": "team",
+   "who": "A",
+   "line": "l02",
+   "s": 12.74,
+   "e": 13.037
+  },
+  {
+   "w": "talks.",
+   "who": "A",
+   "line": "l02",
+   "s": 13.037,
+   "e": 13.434
+  },
+  {
+   "w": "It's",
+   "who": "A",
+   "line": "l02",
+   "s": 13.434,
+   "e": 13.731
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "l02",
+   "s": 13.731,
+   "e": 13.929
+  },
+  {
+   "w": "beta",
+   "who": "A",
+   "line": "l02",
+   "s": 13.929,
+   "e": 14.227
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "l02",
+   "s": 14.227,
+   "e": 14.475
+  },
+  {
+   "w": "Team",
+   "who": "A",
+   "line": "l02",
+   "s": 14.475,
+   "e": 14.772
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l02",
+   "s": 14.772,
+   "e": 15.02
+  },
+  {
+   "w": "Enterprise",
+   "who": "A",
+   "line": "l02",
+   "s": 15.02,
+   "e": 15.614
+  },
+  {
+   "w": "plans.",
+   "who": "A",
+   "line": "l02",
+   "s": 15.614,
+   "e": 16.011
+  },
+  {
+   "w": "But",
+   "who": "A",
+   "line": "l03",
+   "s": 16.331,
+   "e": 16.576
+  },
+  {
+   "w": "this",
+   "who": "A",
+   "line": "l03",
+   "s": 16.576,
+   "e": 16.871
+  },
+  {
+   "w": "four-agent",
+   "who": "A",
+   "line": "l03",
+   "s": 16.871,
+   "e": 17.459
+  },
+  {
+   "w": "meeting",
+   "who": "A",
+   "line": "l03",
+   "s": 17.459,
+   "e": 17.901
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l03",
+   "s": 17.901,
+   "e": 18.097
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "l03",
+   "s": 18.097,
+   "e": 18.342
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "l03",
+   "s": 18.342,
+   "e": 18.636
+  },
+  {
+   "w": "feature.",
+   "who": "A",
+   "line": "l03",
+   "s": 18.636,
+   "e": 19.127
+  },
+  {
+   "w": "It's",
+   "who": "A",
+   "line": "l03",
+   "s": 19.127,
+   "e": 19.421
+  },
+  {
+   "w": "our",
+   "who": "A",
+   "line": "l03",
+   "s": 19.421,
+   "e": 19.666
+  },
+  {
+   "w": "illustrative",
+   "who": "A",
+   "line": "l03",
+   "s": 19.666,
+   "e": 20.353
+  },
+  {
+   "w": "workflow:",
+   "who": "A",
+   "line": "l03",
+   "s": 20.353,
+   "e": 20.893
+  },
+  {
+   "w": "four",
+   "who": "A",
+   "line": "l03",
+   "s": 20.893,
+   "e": 21.187
+  },
+  {
+   "w": "specialized",
+   "who": "A",
+   "line": "l03",
+   "s": 21.187,
+   "e": 21.824
+  },
+  {
+   "w": "agents,",
+   "who": "A",
+   "line": "l03",
+   "s": 21.824,
+   "e": 22.266
+  },
+  {
+   "w": "each",
+   "who": "A",
+   "line": "l03",
+   "s": 22.266,
+   "e": 22.56
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "l03",
+   "s": 22.56,
+   "e": 22.854
+  },
+  {
+   "w": "one",
+   "who": "A",
+   "line": "l03",
+   "s": 22.854,
+   "e": 23.1
+  },
+  {
+   "w": "job.",
+   "who": "A",
+   "line": "l03",
+   "s": 23.1,
+   "e": 23.394
+  },
+  {
+   "w": "Email",
+   "who": "A",
+   "line": "l04",
+   "s": 23.714,
+   "e": 24.035
+  },
+  {
+   "w": "Agent,",
+   "who": "A",
+   "line": "l04",
+   "s": 24.035,
+   "e": 24.401
+  },
+  {
+   "w": "what's",
+   "who": "A",
+   "line": "l04",
+   "s": 24.401,
+   "e": 24.768
+  },
+  {
+   "w": "waiting",
+   "who": "A",
+   "line": "l04",
+   "s": 24.768,
+   "e": 25.18
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "l04",
+   "s": 25.18,
+   "e": 25.363
+  },
+  {
+   "w": "my",
+   "who": "A",
+   "line": "l04",
+   "s": 25.363,
+   "e": 25.547
+  },
+  {
+   "w": "inbox?",
+   "who": "A",
+   "line": "l04",
+   "s": 25.547,
+   "e": 25.913
+  },
+  {
+   "w": "I've",
+   "who": "E",
+   "line": "l05",
+   "s": 26.233,
+   "e": 26.636
+  },
+  {
+   "w": "organized",
+   "who": "E",
+   "line": "l05",
+   "s": 26.636,
+   "e": 27.374
+  },
+  {
+   "w": "the",
+   "who": "E",
+   "line": "l05",
+   "s": 27.374,
+   "e": 27.71
+  },
+  {
+   "w": "new",
+   "who": "E",
+   "line": "l05",
+   "s": 27.71,
+   "e": 28.046
+  },
+  {
+   "w": "messages",
+   "who": "E",
+   "line": "l05",
+   "s": 28.046,
+   "e": 28.717
+  },
+  {
+   "w": "and",
+   "who": "E",
+   "line": "l05",
+   "s": 28.717,
+   "e": 29.053
+  },
+  {
+   "w": "prepared",
+   "who": "E",
+   "line": "l05",
+   "s": 29.053,
+   "e": 29.724
+  },
+  {
+   "w": "the",
+   "who": "E",
+   "line": "l05",
+   "s": 29.724,
+   "e": 30.06
+  },
+  {
+   "w": "important",
+   "who": "E",
+   "line": "l05",
+   "s": 30.06,
+   "e": 30.798
+  },
+  {
+   "w": "replies",
+   "who": "E",
+   "line": "l05",
+   "s": 30.798,
+   "e": 31.402
+  },
+  {
+   "w": "for",
+   "who": "E",
+   "line": "l05",
+   "s": 31.402,
+   "e": 31.738
+  },
+  {
+   "w": "your",
+   "who": "E",
+   "line": "l05",
+   "s": 31.738,
+   "e": 32.141
+  },
+  {
+   "w": "review.",
+   "who": "E",
+   "line": "l05",
+   "s": 32.141,
+   "e": 32.745
+  },
+  {
+   "w": "Researcher,",
+   "who": "A",
+   "line": "l06",
+   "s": 33.065,
+   "e": 33.661
+  },
+  {
+   "w": "find",
+   "who": "A",
+   "line": "l06",
+   "s": 33.661,
+   "e": 33.936
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l06",
+   "s": 33.936,
+   "e": 34.165
+  },
+  {
+   "w": "most",
+   "who": "A",
+   "line": "l06",
+   "s": 34.165,
+   "e": 34.44
+  },
+  {
+   "w": "interesting",
+   "who": "A",
+   "line": "l06",
+   "s": 34.44,
+   "e": 35.036
+  },
+  {
+   "w": "AI",
+   "who": "A",
+   "line": "l06",
+   "s": 35.036,
+   "e": 35.219
+  },
+  {
+   "w": "topics",
+   "who": "A",
+   "line": "l06",
+   "s": 35.219,
+   "e": 35.586
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "l06",
+   "s": 35.586,
+   "e": 35.815
+  },
+  {
+   "w": "our",
+   "who": "A",
+   "line": "l06",
+   "s": 35.815,
+   "e": 36.044
+  },
+  {
+   "w": "audience.",
+   "who": "A",
+   "line": "l06",
+   "s": 36.044,
+   "e": 36.548
+  },
+  {
+   "w": "I've",
+   "who": "R",
+   "line": "l07",
+   "s": 36.868,
+   "e": 37.183
+  },
+  {
+   "w": "collected",
+   "who": "R",
+   "line": "l07",
+   "s": 37.183,
+   "e": 37.762
+  },
+  {
+   "w": "relevant",
+   "who": "R",
+   "line": "l07",
+   "s": 37.762,
+   "e": 38.288
+  },
+  {
+   "w": "topics",
+   "who": "R",
+   "line": "l07",
+   "s": 38.288,
+   "e": 38.708
+  },
+  {
+   "w": "and",
+   "who": "R",
+   "line": "l07",
+   "s": 38.708,
+   "e": 38.971
+  },
+  {
+   "w": "organized",
+   "who": "R",
+   "line": "l07",
+   "s": 38.971,
+   "e": 39.549
+  },
+  {
+   "w": "the",
+   "who": "R",
+   "line": "l07",
+   "s": 39.549,
+   "e": 39.812
+  },
+  {
+   "w": "sources.",
+   "who": "R",
+   "line": "l07",
+   "s": 39.812,
+   "e": 40.338
+  },
+  {
+   "w": "Turn",
+   "who": "A",
+   "line": "l08",
+   "s": 40.658,
+   "e": 40.918
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "l08",
+   "s": 40.918,
+   "e": 41.179
+  },
+  {
+   "w": "research",
+   "who": "A",
+   "line": "l08",
+   "s": 41.179,
+   "e": 41.612
+  },
+  {
+   "w": "into",
+   "who": "A",
+   "line": "l08",
+   "s": 41.612,
+   "e": 41.873
+  },
+  {
+   "w": "our",
+   "who": "A",
+   "line": "l08",
+   "s": 41.873,
+   "e": 42.09
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "l08",
+   "s": 42.09,
+   "e": 42.35
+  },
+  {
+   "w": "content",
+   "who": "A",
+   "line": "l08",
+   "s": 42.35,
+   "e": 42.74
+  },
+  {
+   "w": "plan.",
+   "who": "A",
+   "line": "l08",
+   "s": 42.74,
+   "e": 43.044
+  },
+  {
+   "w": "I'll",
+   "who": "S",
+   "line": "l09",
+   "s": 43.364,
+   "e": 43.66
+  },
+  {
+   "w": "prioritize",
+   "who": "S",
+   "line": "l09",
+   "s": 43.66,
+   "e": 44.251
+  },
+  {
+   "w": "the",
+   "who": "S",
+   "line": "l09",
+   "s": 44.251,
+   "e": 44.498
+  },
+  {
+   "w": "strongest",
+   "who": "S",
+   "line": "l09",
+   "s": 44.498,
+   "e": 45.04
+  },
+  {
+   "w": "topics",
+   "who": "S",
+   "line": "l09",
+   "s": 45.04,
+   "e": 45.434
+  },
+  {
+   "w": "and",
+   "who": "S",
+   "line": "l09",
+   "s": 45.434,
+   "e": 45.681
+  },
+  {
+   "w": "prepare",
+   "who": "S",
+   "line": "l09",
+   "s": 45.681,
+   "e": 46.125
+  },
+  {
+   "w": "the",
+   "who": "S",
+   "line": "l09",
+   "s": 46.125,
+   "e": 46.371
+  },
+  {
+   "w": "publishing",
+   "who": "S",
+   "line": "l09",
+   "s": 46.371,
+   "e": 46.963
+  },
+  {
+   "w": "schedule.",
+   "who": "S",
+   "line": "l09",
+   "s": 46.963,
+   "e": 47.505
+  },
+  {
+   "w": "Editor,",
+   "who": "A",
+   "line": "l10",
+   "s": 47.825,
+   "e": 48.196
+  },
+  {
+   "w": "prepare",
+   "who": "A",
+   "line": "l10",
+   "s": 48.196,
+   "e": 48.566
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l10",
+   "s": 48.566,
+   "e": 48.772
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "l10",
+   "s": 48.772,
+   "e": 49.019
+  },
+  {
+   "w": "video.",
+   "who": "A",
+   "line": "l10",
+   "s": 49.019,
+   "e": 49.349
+  },
+  {
+   "w": "I'll",
+   "who": "D",
+   "line": "l11",
+   "s": 49.669,
+   "e": 49.904
+  },
+  {
+   "w": "develop",
+   "who": "D",
+   "line": "l11",
+   "s": 49.904,
+   "e": 50.256
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l11",
+   "s": 50.256,
+   "e": 50.452
+  },
+  {
+   "w": "script,",
+   "who": "D",
+   "line": "l11",
+   "s": 50.452,
+   "e": 50.804
+  },
+  {
+   "w": "opening",
+   "who": "D",
+   "line": "l11",
+   "s": 50.804,
+   "e": 51.156
+  },
+  {
+   "w": "hook",
+   "who": "D",
+   "line": "l11",
+   "s": 51.156,
+   "e": 51.391
+  },
+  {
+   "w": "and",
+   "who": "D",
+   "line": "l11",
+   "s": 51.391,
+   "e": 51.587
+  },
+  {
+   "w": "editing",
+   "who": "D",
+   "line": "l11",
+   "s": 51.587,
+   "e": 51.939
+  },
+  {
+   "w": "plan.",
+   "who": "D",
+   "line": "l11",
+   "s": 51.939,
+   "e": 52.213
+  },
+  {
+   "w": "So",
+   "who": "A",
+   "line": "l12",
+   "s": 52.533,
+   "e": 52.72
+  },
+  {
+   "w": "what",
+   "who": "A",
+   "line": "l12",
+   "s": 52.72,
+   "e": 53.0
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l12",
+   "s": 53.0,
+   "e": 53.187
+  },
+  {
+   "w": "real?",
+   "who": "A",
+   "line": "l12",
+   "s": 53.187,
+   "e": 53.514
+  },
+  {
+   "w": "Claude",
+   "who": "A",
+   "line": "l12",
+   "s": 53.514,
+   "e": 53.888
+  },
+  {
+   "w": "Meetings",
+   "who": "A",
+   "line": "l12",
+   "s": 53.888,
+   "e": 54.355
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l12",
+   "s": 54.355,
+   "e": 54.542
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l12",
+   "s": 54.542,
+   "e": 54.682
+  },
+  {
+   "w": "product.",
+   "who": "A",
+   "line": "l12",
+   "s": 54.682,
+   "e": 55.149
+  },
+  {
+   "w": "Specialized",
+   "who": "A",
+   "line": "l12",
+   "s": 55.149,
+   "e": 55.756
+  },
+  {
+   "w": "agents",
+   "who": "A",
+   "line": "l12",
+   "s": 55.756,
+   "e": 56.13
+  },
+  {
+   "w": "are",
+   "who": "A",
+   "line": "l12",
+   "s": 56.13,
+   "e": 56.363
+  },
+  {
+   "w": "something",
+   "who": "A",
+   "line": "l12",
+   "s": 56.363,
+   "e": 56.877
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "l12",
+   "s": 56.877,
+   "e": 57.111
+  },
+  {
+   "w": "build,",
+   "who": "A",
+   "line": "l12",
+   "s": 57.111,
+   "e": 57.484
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "l12",
+   "s": 57.484,
+   "e": 57.765
+  },
+  {
+   "w": "tools,",
+   "who": "A",
+   "line": "l12",
+   "s": 57.765,
+   "e": 58.138
+  },
+  {
+   "w": "permissions",
+   "who": "A",
+   "line": "l12",
+   "s": 58.138,
+   "e": 58.746
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l12",
+   "s": 58.746,
+   "e": 58.979
+  },
+  {
+   "w": "human",
+   "who": "A",
+   "line": "l12",
+   "s": 58.979,
+   "e": 59.306
+  },
+  {
+   "w": "supervision.",
+   "who": "A",
+   "line": "l12",
+   "s": 59.306,
+   "e": 59.96
+  },
+  {
+   "w": "Anthropic",
+   "who": "A",
+   "line": "l13",
+   "s": 60.28,
+   "e": 60.803
+  },
+  {
+   "w": "showed",
+   "who": "A",
+   "line": "l13",
+   "s": 60.803,
+   "e": 61.184
+  },
+  {
+   "w": "what",
+   "who": "A",
+   "line": "l13",
+   "s": 61.184,
+   "e": 61.469
+  },
+  {
+   "w": "agent",
+   "who": "A",
+   "line": "l13",
+   "s": 61.469,
+   "e": 61.802
+  },
+  {
+   "w": "teams",
+   "who": "A",
+   "line": "l13",
+   "s": 61.802,
+   "e": 62.135
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "l13",
+   "s": 62.135,
+   "e": 62.373
+  },
+  {
+   "w": "do",
+   "who": "A",
+   "line": "l13",
+   "s": 62.373,
+   "e": 62.563
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "l13",
+   "s": 62.563,
+   "e": 62.848
+  },
+  {
+   "w": "sixteen",
+   "who": "A",
+   "line": "l13",
+   "s": 62.848,
+   "e": 63.276
+  },
+  {
+   "w": "parallel",
+   "who": "A",
+   "line": "l13",
+   "s": 63.276,
+   "e": 63.752
+  },
+  {
+   "w": "Claudes",
+   "who": "A",
+   "line": "l13",
+   "s": 63.752,
+   "e": 64.18
+  },
+  {
+   "w": "writing",
+   "who": "A",
+   "line": "l13",
+   "s": 64.18,
+   "e": 64.608
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l13",
+   "s": 64.608,
+   "e": 64.75
+  },
+  {
+   "w": "C",
+   "who": "A",
+   "line": "l13",
+   "s": 64.75,
+   "e": 64.893
+  },
+  {
+   "w": "compiler.",
+   "who": "A",
+   "line": "l13",
+   "s": 64.893,
+   "e": 65.416
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "l13",
+   "s": 65.416,
+   "e": 65.606
+  },
+  {
+   "w": "worked,",
+   "who": "A",
+   "line": "l13",
+   "s": 65.606,
+   "e": 66.035
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "l13",
+   "s": 66.035,
+   "e": 66.32
+  },
+  {
+   "w": "real",
+   "who": "A",
+   "line": "l13",
+   "s": 66.32,
+   "e": 66.605
+  },
+  {
+   "w": "limits,",
+   "who": "A",
+   "line": "l13",
+   "s": 66.605,
+   "e": 67.033
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l13",
+   "s": 67.033,
+   "e": 67.271
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l13",
+   "s": 67.271,
+   "e": 67.414
+  },
+  {
+   "w": "human",
+   "who": "A",
+   "line": "l13",
+   "s": 67.414,
+   "e": 67.747
+  },
+  {
+   "w": "designing",
+   "who": "A",
+   "line": "l13",
+   "s": 67.747,
+   "e": 68.27
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l13",
+   "s": 68.27,
+   "e": 68.508
+  },
+  {
+   "w": "tests.",
+   "who": "A",
+   "line": "l13",
+   "s": 68.508,
+   "e": 68.888
+  },
+  {
+   "w": "Research,",
+   "who": "A",
+   "line": "l14",
+   "s": 69.208,
+   "e": 69.705
+  },
+  {
+   "w": "strategy,",
+   "who": "A",
+   "line": "l14",
+   "s": 69.705,
+   "e": 70.203
+  },
+  {
+   "w": "script,",
+   "who": "A",
+   "line": "l14",
+   "s": 70.203,
+   "e": 70.61
+  },
+  {
+   "w": "review.",
+   "who": "A",
+   "line": "l14",
+   "s": 70.61,
+   "e": 71.017
+  },
+  {
+   "w": "That's",
+   "who": "A",
+   "line": "l14",
+   "s": 71.017,
+   "e": 71.378
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l14",
+   "s": 71.378,
+   "e": 71.604
+  },
+  {
+   "w": "loop.",
+   "who": "A",
+   "line": "l14",
+   "s": 71.604,
+   "e": 71.921
+  },
+  {
+   "w": "And",
+   "who": "A",
+   "line": "l14",
+   "s": 71.921,
+   "e": 72.147
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l14",
+   "s": 72.147,
+   "e": 72.283
+  },
+  {
+   "w": "person",
+   "who": "A",
+   "line": "l14",
+   "s": 72.283,
+   "e": 72.644
+  },
+  {
+   "w": "checks",
+   "who": "A",
+   "line": "l14",
+   "s": 72.644,
+   "e": 73.006
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l14",
+   "s": 73.006,
+   "e": 73.232
+  },
+  {
+   "w": "result.",
+   "who": "A",
+   "line": "l14",
+   "s": 73.232,
+   "e": 73.639
+  },
+  {
+   "w": "The",
+   "who": "A",
+   "line": "l15",
+   "s": 73.959,
+   "e": 74.206
+  },
+  {
+   "w": "future",
+   "who": "A",
+   "line": "l15",
+   "s": 74.206,
+   "e": 74.6
+  },
+  {
+   "w": "isn't",
+   "who": "A",
+   "line": "l15",
+   "s": 74.6,
+   "e": 74.945
+  },
+  {
+   "w": "just",
+   "who": "A",
+   "line": "l15",
+   "s": 74.945,
+   "e": 75.241
+  },
+  {
+   "w": "chatting",
+   "who": "A",
+   "line": "l15",
+   "s": 75.241,
+   "e": 75.734
+  },
+  {
+   "w": "with",
+   "who": "A",
+   "line": "l15",
+   "s": 75.734,
+   "e": 76.03
+  },
+  {
+   "w": "AI.",
+   "who": "A",
+   "line": "l15",
+   "s": 76.03,
+   "e": 76.277
+  },
+  {
+   "w": "It's",
+   "who": "A",
+   "line": "l15",
+   "s": 76.277,
+   "e": 76.573
+  },
+  {
+   "w": "building",
+   "who": "A",
+   "line": "l15",
+   "s": 76.573,
+   "e": 77.066
+  },
+  {
+   "w": "workflows",
+   "who": "A",
+   "line": "l15",
+   "s": 77.066,
+   "e": 77.609
+  },
+  {
+   "w": "where",
+   "who": "A",
+   "line": "l15",
+   "s": 77.609,
+   "e": 77.954
+  },
+  {
+   "w": "specialized",
+   "who": "A",
+   "line": "l15",
+   "s": 77.954,
+   "e": 78.595
+  },
+  {
+   "w": "agents",
+   "who": "A",
+   "line": "l15",
+   "s": 78.595,
+   "e": 78.989
+  },
+  {
+   "w": "work",
+   "who": "A",
+   "line": "l15",
+   "s": 78.989,
+   "e": 79.285
+  },
+  {
+   "w": "together.",
+   "who": "A",
+   "line": "l15",
+   "s": 79.285,
+   "e": 79.828
+  },
+  {
+   "w": "Follow",
+   "who": "A",
+   "line": "l15",
+   "s": 79.828,
+   "e": 80.222
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "l15",
+   "s": 80.222,
+   "e": 80.864
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l15",
+   "s": 80.864,
+   "e": 81.061
+  },
+  {
+   "w": "learn",
+   "who": "A",
+   "line": "l15",
+   "s": 81.061,
+   "e": 81.406
+  },
+  {
+   "w": "how",
+   "who": "A",
+   "line": "l15",
+   "s": 81.406,
+   "e": 81.653
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l15",
+   "s": 81.653,
+   "e": 81.85
+  },
+  {
+   "w": "build",
+   "who": "A",
+   "line": "l15",
+   "s": 81.85,
+   "e": 82.195
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "l15",
+   "s": 82.195,
+   "e": 82.491
+  },
+  {
+   "w": "own.",
+   "who": "A",
+   "line": "l15",
+   "s": 82.491,
+   "e": 82.787
+  }
+ ]
+}

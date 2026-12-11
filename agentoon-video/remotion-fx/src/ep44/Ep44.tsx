@@ -107,10 +107,10 @@ const MAILS: { from: string; subj: string; pri: "HIGH" | "MED" | "LOW" | "SPAM";
 const PRI: Record<string, string> = { HIGH: AM.red, MED: AM.amber, LOW: AM.cyan, SPAM: "#6b7078" };
 const EmailPanel: React.FC<{ f: number }> = ({ f }) => {
   const a = LN("l04").sf - 4, b = LN("l06").sf - 2; const sortAt = cue("l05", "organized"), draftAt = cue("l05", "prepared");
-  const order = [1, 3, 4, 2, 0]; const sort = prg(f, sortAt, sortAt + 24); const ys = (i: number) => 20 + i * 118;
+  const order = [1, 3, 4, 2, 0]; const sort = prg(f, sortAt, sortAt + 24); const ys = (i: number) => 14 + i * 120;
   return (<Panel f={f} a={a} b={b} title="INBOX · Email Agent" tag={{ t: "TEST DATA", c: AM.amber }}>
     {MAILS.map((m, i) => { const pos = order.indexOf(i); const y = ys(i) + (ys(pos) - ys(i)) * sort; const hi = m.pri === "HIGH"; const dr = m.reply ? prg(f, draftAt + (m.pri === "HIGH" && i === 1 ? 0 : 14), draftAt + 24 + (i === 1 ? 0 : 14)) : 0; const ent = prg(f, a + 8 + i * 6, a + 20 + i * 6);
-      return (<div key={i} style={{ position: "absolute", left: 24, right: 24, top: y, height: hi && dr > 0.05 ? 118 + 54 * dr : 104, opacity: ent * (m.pri === "SPAM" ? 1 - 0.55 * sort : 1), transform: `translateX(${(1 - ent) * 140}px)`, borderRadius: 18, border: `3px solid ${sort > 0.5 ? PRI[m.pri] : AM.line}`, background: "rgba(255,255,255,.05)", padding: "10px 20px" }}>
+      return (<div key={i} style={{ position: "absolute", left: 24, right: 24, top: y, height: 114, opacity: ent * (m.pri === "SPAM" ? 1 - 0.55 * sort : 1), transform: `translateX(${(1 - ent) * 140}px)`, borderRadius: 18, border: `3px solid ${sort > 0.5 ? PRI[m.pri] : AM.line}`, background: "rgba(255,255,255,.05)", padding: "10px 20px" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 14 }}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 28, color: AM.white }}>{m.from}</div><div style={{ flex: 1 }} />
           <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 20, color: "#101113", background: PRI[m.pri], borderRadius: 9, padding: "2px 12px", opacity: sort }}>{m.pri}</div></div>
         <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 26, color: AM.dim }}>{m.subj}</div>
@@ -199,7 +199,7 @@ const TechPanel: React.FC<{ f: number }> = ({ f }) => {
 
 /* ---------- hand-off chip (task transfer between tiles) ---------- */
 const HANDOFFS: { from: string; to: string; at: number; label: string }[] = [{ from: "E", to: "A", at: LN("l05").ef - 24, label: "REPLIES" }, { from: "R", to: "S", at: LN("l07").ef - 20, label: "TOPICS" }, { from: "S", to: "D", at: LN("l09").ef - 20, label: "PLAN" }];
-const Handoff: React.FC<{ f: number }> = ({ f }) => (<>{HANDOFFS.map((h, i) => { const t = prg(f, h.at, h.at + 30); if (t <= 0.01 || t >= 0.995) return null; const a = rectsAt(f, h.from), b = rectsAt(f, h.to); const x0 = a.x + a.w / 2, y0 = a.y + a.h / 2, x1 = b.x + b.w / 2, y1 = b.y + b.h / 2; const x = x0 + (x1 - x0) * t, y = y0 + (y1 - y0) * t - Math.sin(t * Math.PI) * 60;
+const Handoff: React.FC<{ f: number }> = ({ f }) => (<>{HANDOFFS.map((h, i) => { const t = prg(f, h.at, h.at + 30); if (t <= 0.01 || t >= 0.995) return null; const a = rectsAt(f, h.from === "A" ? "robot" : h.from), b = rectsAt(f, h.to === "A" ? "robot" : h.to); const x0 = a.x + a.w / 2, y0 = a.y + a.h / 2, x1 = b.x + b.w / 2, y1 = b.y + b.h / 2; const x = x0 + (x1 - x0) * t, y = y0 + (y1 - y0) * t - Math.sin(t * Math.PI) * 60;
   return (<div key={i} style={{ position: "absolute", left: x - 70, top: y - 22, zIndex: 40 }}>
     {[0.06, 0.12, 0.18].map((d, k) => <div key={k} style={{ position: "absolute", left: 70 - (x1 - x0) * d * 0.4, top: 22 - 0, width: 14 - k * 3, height: 14 - k * 3, borderRadius: 8, background: AM.claude, opacity: 0.7 - k * 0.2 }} />)}
     <div style={{ position: "absolute", left: 0, top: 0, background: AM.claude, color: "#101113", fontFamily: SANS, fontWeight: 900, fontSize: 22, borderRadius: 12, padding: "5px 16px", boxShadow: `0 0 22px ${AM.claude}` }}>{h.label} ➜</div></div>); })}</>);
