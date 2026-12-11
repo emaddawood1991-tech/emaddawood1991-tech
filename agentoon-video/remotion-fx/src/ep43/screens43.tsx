@@ -178,7 +178,7 @@ export const LapCmd: React.FC<{ t: number; cmd: string; sub: string; c: string }
   const n = Math.max(0, Math.min(cmd.length, Math.floor((t - 4) / 2.2)));
   return (<div style={{ position: "absolute", inset: 0, background: "#0a0f1e", fontFamily: mono }}>
     <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 80, background: "#151d38", display: "flex", alignItems: "center", paddingLeft: 36, fontSize: 38, fontWeight: 800, color: K.dim, fontFamily: sans }}>Claude Code · slash command</div>
-    <div style={{ position: "absolute", left: 50, top: 200, fontSize: 96, fontWeight: 800, color: K.white }}><span style={{ color: K.dim }}>&gt; </span><span style={{ color: c }}>{cmd.slice(0, n)}</span><span style={{ opacity: Math.floor(t / 8) % 2 ? 0 : 1 }}>▍</span></div>
-    <div style={{ position: "absolute", left: 50, top: 400, right: 50, fontFamily: sans, fontSize: 56, fontWeight: 800, color: K.white, lineHeight: 1.2, opacity: pr(t, 50, 66) }}>{sub}</div>
+    <div style={{ position: "absolute", left: 50, top: 190, right: 50, fontSize: cmd.length > 40 ? 44 : cmd.length > 24 ? 50 : cmd.length > 14 ? 72 : 96, fontWeight: 800, color: K.white, wordBreak: "break-all", lineHeight: 1.15 }}><span style={{ color: K.dim }}>&gt; </span><span style={{ color: c }}>{cmd.slice(0, n)}</span><span style={{ opacity: Math.floor(t / 8) % 2 ? 0 : 1 }}>▍</span></div>
+    <div style={{ position: "absolute", left: 50, top: 520, right: 50, fontFamily: sans, fontSize: 56, fontWeight: 800, color: K.white, lineHeight: 1.2, opacity: pr(t, 50, 66) }}>{sub}</div>
     <div style={{ position: "absolute", left: 50, bottom: 70, fontFamily: sans, fontSize: 34, fontWeight: 900, color: "#06101c", background: ORG, padding: "4px 18px", borderRadius: 10, opacity: pr(t, 8, 20) }}>CONCEPT · COMMAND NAME FROM THE README</div></div>);
 };
