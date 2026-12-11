@@ -116,7 +116,7 @@ const S3: React.FC = () => {
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="A" idx={4 + 18 * easeInOutCubic(f / len)} filter="brightness(.5) saturate(.8)" zoom={1.1} />
     <Shade top={0.7} bottom={0.8} />
-    <Tag t="PROJECT TIMELINE · DATES PER DCT / BESIX / HSSG (2006 ANNOUNCEMENT: REPORTED)" />
+    <Tag t="TIMELINE · DCT / BESIX / HSSG · 2006 ANNOUNCEMENT: REPORTED" />
     <div style={{ position: "absolute", left: 110, top: 856, width: 860 * ax, height: 6, background: "linear-gradient(90deg,#c9a24b,#f4f6fa)", borderRadius: 3 }} />
     <Node x={XY(2006)} at={wf("l5", "announced")} label="2006" sub="ANNOUNCED" up />
     <Node x={XY(2010.6)} at={wf("l5", "foundation")} label="2010–11" sub="FOUNDATION WORKS" up={false} w={290} />
@@ -132,7 +132,7 @@ const S3: React.FC = () => {
 // ---------------- S4 foundations + underground cutaway
 const PILES = (() => { const r = rng(11); return Array.from({ length: 30 }, (_, i) => ({ x: 120 + i * 29.5, m: 13 + r() * 22 })); })();
 const S4: React.FC = () => {
-  const f = useCurrentFrame(); const len = SC.s4.len; const a = rel("l7"); const t0 = a + 40; const PXM = 10.5; const top = 1000;
+  const f = useCurrentFrame(); const len = SC.s4.len; const a = rel("l7"); const t0 = a + 40; const PXM = 10.5; const top = 950;
   const deepest = PILES.reduce((b, p, i) => (p.m > PILES[b].m ? i : b), 0);
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="A" idx={14 + 20 * easeInOutCubic(f / len)} zoom={1.05} filter="brightness(.8)" />
@@ -143,17 +143,17 @@ const S4: React.FC = () => {
     </div>
     <div style={{ position: "absolute", left: 60, top: 330, fontFamily: FONT, fontWeight: 900, fontSize: 40, color: WHITE, textShadow: "0 3px 14px #000" }}>FOUNDATION PILES</div>
     <div style={{ position: "absolute", right: 46, top: 190, textAlign: "right", fontFamily: FONT, fontWeight: 900, fontSize: 84, color: GOLD, textShadow: "0 3px 14px #000", opacity: easeOutCubic((f - t0 - 20) / 14) }}>13–35 m<div style={{ fontSize: 32, color: WHITE }}>PILE LENGTHS</div></div>
-    <div style={{ position: "absolute", left: 36, top: 690, width: 1008, height: 700, background: "#050b17d9", border: "2px solid #3a5aa0", borderRadius: 22 }} />
+    <div style={{ position: "absolute", left: 36, top: 640, width: 1008, height: 650, background: "#050b17d9", border: "2px solid #3a5aa0", borderRadius: 22 }} />
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <rect x={60} y={top - 80} width={960} height={80} fill="#134a7a" opacity={0.9} /><text x={72} y={top - 30} fontSize={26} fontWeight={800} fill="#bfe4ff" fontFamily="Inter, Arial">SEABED LEVEL · SEA ABOVE</text>
-      <rect x={60} y={top} width={960} height={380} fill="#3a2d22" opacity={0.55} />
+      <rect x={60} y={top} width={960} height={375} fill="#3a2d22" opacity={0.55} />
       {[0, 10, 20, 30, 35].map((m) => <g key={m}><line x1={60} x2={1020} y1={top + m * PXM} y2={top + m * PXM} stroke="#ffffff30" strokeWidth={1.5} strokeDasharray="8 8" /><text x={66} y={top + m * PXM - 6} fontSize={24} fontWeight={800} fill="#d6e0f5" fontFamily="JetBrains Mono, monospace">{m} m</text></g>)}
       {PILES.map((p, i) => { const k = easeOutCubic((f - t0 - i * 2) / 28); if (f < t0 - 6 + i * 2) return null; const h = p.m * PXM * k; const hi = i === deepest; return <g key={i}>
         <rect x={p.x} y={top} width={14} height={h} fill={hi ? GOLD : "#cfd6e4"} rx={3} /><rect x={p.x - 5} y={top - 8} width={24} height={10} fill={hi ? GOLD : "#8fa0c0"} rx={2} /></g>; })}
       <g transform={`translate(985, ${top - 20})`} opacity={clamp((f - t0 - 30) / 10)}><circle cx={0} cy={-12} r={5} fill={WHITE} /><rect x={-4} y={-6} width={8} height={18} rx={3} fill={WHITE} /></g>
     </svg>
-    <div style={{ position: "absolute", left: 660, top: 1008 + 10.5 * 6, fontFamily: FONT, fontWeight: 700, fontSize: 24, color: "#d6e0f5", opacity: clamp((f - t0 - 36) / 10) }}>1.8 m PERSON FOR SCALE ↑</div>
-    <Chip x={60} y={1410} t="SOURCE: HSSG PROJECT DETAILS · 2010–2011 CONTRACT" c={WHITE} at={t0 + 10} size={25} w={960} />
+    <div style={{ position: "absolute", left: 700, top: 866, fontFamily: FONT, fontWeight: 700, fontSize: 24, color: "#d6e0f5", opacity: clamp((f - t0 - 36) / 10) }}>1.8 m PERSON FOR SCALE ↑</div>
+    <Chip x={190} y={1304} t="SOURCE: HSSG PROJECT DETAILS · 2010–2011 CONTRACT" c={WHITE} at={t0 + 10} size={25} w={700} />
   </AbsoluteFill>;
 };
 
@@ -163,7 +163,7 @@ const S5: React.FC = () => {
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="A" idx={36 + 23 * easeInOutCubic(f / len)} zoom={1.08} />
     <Shade top={0.6} bottom={0.6} />
-    <Tag t="ILLUSTRATIVE CONSTRUCTION RECONSTRUCTION · MAIN CONSTRUCTION 2021–2026" />
+    <Tag t="ILLUSTRATIVE RECONSTRUCTION · MAIN CONSTRUCTION 2021–2026" />
     <Chip x={60} y={190} t="MAIN CONTRACTORS" c={GOLD} at={8} size={30} />
     <Chip x={60} y={262} t="BESIX – SIX CONSTRUCT" c={WHITE} at={wf("l9", "BESIX")} size={52} w={960} align="center" />
     <Chip x={60} y={372} t="TROJAN GENERAL CONTRACTING" c={WHITE} at={wf("l9", "Trojan")} size={52} w={960} align="center" />
@@ -183,7 +183,7 @@ const S6: React.FC = () => {
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="B" idx={59 * p} />
     <Shade top={0.55} bottom={0.65} />
-    <Tag t="ILLUSTRATIVE CONSTRUCTION RECONSTRUCTION · ARCHITECTURAL MODEL (ESTIMATED FROM PUBLIC PHOTOS)" />
+    <Tag t="ILLUSTRATIVE RECONSTRUCTION · MODEL ESTIMATED FROM PUBLIC PHOTOS" />
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: clamp((f - (a + 70)) / 20) }}>
       {FLOW.map((d, i) => <path key={i} d={d} fill="none" stroke="#ffffffaa" strokeWidth={4} strokeLinecap="round" strokeDasharray="34 30" strokeDashoffset={-(f * (4 + i)) % 64} />)}
     </svg>
@@ -207,7 +207,7 @@ const S7: React.FC = () => {
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="C" idx={idx} zoom={1.05} />
     <Shade top={0.55} bottom={0.65} />
-    <Tag t="ARCHITECTURAL MODEL · MATERIALS PER DCT / BESIX · RECONSTRUCTION, NOT SITE PHOTOS" />
+    <Tag t="RECONSTRUCTION · MATERIALS PER DCT / BESIX · NOT SITE PHOTOS" />
     <Cap text={onyx ? "1 × ONYX + GLASS" : "9 × STAINLESS STEEL MESH"} at={onyx ? sw : 8} y={190} size={68} color={onyx ? GOLD : WHITE} />
     <Chip x={60} y={onyx ? 340 : 330} t={onyx ? "THE TENTH CONE" : "THE NINE STEEL CONES"} c={onyx ? GOLD : LIME} at={onyx ? sw + 8 : 24} size={34} />
   </AbsoluteFill>;
@@ -220,7 +220,7 @@ const S8: React.FC = () => {
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="D" idx={8 + 28 * easeInOutCubic(f / len)} zoom={1.04} />
     <Shade top={0.7} bottom={0.78} />
-    <Tag t="FIGURES: DEPT. OF CULTURE & TOURISM · JULY 2026 · OTHER SOURCES DIFFER (82,500–84,000 m²)" />
+    <Tag t="FIGURES: DCT, JULY 2026 · OTHER SOURCES: 82,500–84,000 m²" />
     {STATS.map(([v, l, c], i) => { const at = a + i * 30; if (f < at - 6) return null; const k = easeOutCubic((f - at + 6) / 12);
       return <div key={l} style={{ position: "absolute", left: 40, top: 190 + i * 230, opacity: k, transform: `translateX(${(1 - k) * -40}px)` }}>
         <div style={{ display: "flex", alignItems: "baseline", gap: 14, textShadow: "0 4px 18px #000" }}><AnimatedCounter from={0} to={v} start={at} dur={40} size={120} color={c} /><span style={{ fontFamily: FONT, fontWeight: 900, fontSize: 60, color: c }}>m²</span></div>
@@ -310,7 +310,7 @@ const Subs: React.FC = () => {
   const col = l.who === "D" ? GOLD : LIME;
   const parts = l.text.match(/[^.?!]+[.?!]*\s*/g) ?? [l.text]; const tot = parts.reduce((n, x) => n + x.length, 0); let acc = l.sf; let cur = parts[parts.length - 1];
   for (const x of parts) { const d = ((l.ef - l.sf) * x.length) / tot; if (f < acc + d) { cur = x; break; } acc += d; }
-  return <div style={{ position: "absolute", left: 50, right: 50, top: 1700, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 26, letterSpacing: ".08em" }}>{l.who === "D" ? "DAWOUD" : "AGENTOON"}</span><br />{cur}</div>;
+  return <div style={{ position: "absolute", left: 50, right: 50, top: 1690, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 32, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 26, letterSpacing: ".08em" }}>{l.who === "D" ? "DAWOUD" : "AGENTOON"}</span><br />{cur}</div>;
 };
 
 export const Ep46: React.FC = () => (
