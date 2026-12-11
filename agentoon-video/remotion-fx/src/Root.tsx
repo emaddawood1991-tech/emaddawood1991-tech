@@ -37,6 +37,7 @@ import { StudioPreview } from "./style4/studio/Studio";
 import { DawoudStudioTest, STUDIO_TEST_FRAMES } from "./style4/dawoud/DawoudStudioTest";
 import { DawoudHeads, DawoudSheet1, DawoudSheet2, DawoudSheet3, DawoudConvo, DAWOUD_CONVO_FRAMES } from "./style4/dawoud/DawoudSheets";
 import { WinRun6, WIN6_FRAMES } from "./nine/WinRun6";
+import { WinRun7, WIN7_FRAMES } from "./nine/WinRun7";
 import { Gta6Parents, GTA_FRAMES, Gta6RobotTest, ROBOT_TEST_FRAMES } from "./nine/Gta6Parents";
 import { FounderSkill, FSK_FRAMES } from "./nine/FounderSkill";
 import { FindSkills, FS_FRAMES } from "./nine/FindSkills";
@@ -67,6 +68,7 @@ export const Root: React.FC = () => (
     <Composition id="Ep29" component={Ep29} durationInFrames={EP29_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep30Cover" component={Ep30Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="WinRun6" component={WinRun6} durationInFrames={WIN6_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="WinRun7" component={WinRun7} durationInFrames={WIN7_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep34Cover" component={Ep34Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="SkyArt" component={SkyArt} durationInFrames={1} fps={FPS} width={2400} height={1400} defaultProps={{ layer: "sky" as const }} calculateMetadata={({ props }: any) => ({ width: props.layer === "sky" ? 2400 : String(props.layer).startsWith("clouds") ? 3000 : 3040, height: 1400 })} />
     <Composition id="Ep44Cover" component={Ep44Cover} durationInFrames={1} fps={FPS} width={W} height={H} />

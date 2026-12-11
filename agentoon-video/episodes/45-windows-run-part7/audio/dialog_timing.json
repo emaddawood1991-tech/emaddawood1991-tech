@@ -1,0 +1,1288 @@
+{
+ "total": 77.467,
+ "lines": [
+  {
+   "id": "hook",
+   "who": "A",
+   "scene": "hook",
+   "show": "Windows users, these five commands could save you hours of troubleshooting.",
+   "start": 0.15,
+   "end": 3.745
+  },
+  {
+   "id": "c51",
+   "who": "A",
+   "scene": "c51",
+   "show": "Number 51. Having serious Windows problems? Press Windows plus R, then type ms-settings:recovery. This command opens recovery settings, giving you access to advanced startup and system recovery options. Just look around, don't reset anything.",
+   "start": 4.545,
+   "end": 18.576
+  },
+  {
+   "id": "c52",
+   "who": "A",
+   "scene": "c52",
+   "show": "Number 52. Websites refusing to load? Type cmd /k ipconfig /flushdns. This command clears your DNS cache and may resolve certain connection problems. If Windows asks for elevation, open Command Prompt as administrator.",
+   "start": 20.176,
+   "end": 34.335
+  },
+  {
+   "id": "c53",
+   "who": "A",
+   "scene": "c53",
+   "show": "Number 53. Can't remember where you opened a document? Type shell:recent. This command reveals shortcuts to recently accessed files. It is not a full history, and it can't recover deleted files.",
+   "start": 35.935,
+   "end": 46.722
+  },
+  {
+   "id": "c54",
+   "who": "A",
+   "scene": "c54",
+   "show": "Number 54. Want to check your computer's protection? Type ms-settings:windowsdefender. This command takes you directly to Windows Security settings. Look around, but never switch protection off.",
+   "start": 48.322,
+   "end": 59.329
+  },
+  {
+   "id": "c55",
+   "who": "A",
+   "scene": "c55",
+   "show": "Number 55. Need a symbol that isn't on your keyboard? Type charmap. Character Map lets you find and copy special characters directly into your documents.",
+   "start": 60.929,
+   "end": 69.279
+  },
+  {
+   "id": "close",
+   "who": "A",
+   "scene": "close",
+   "show": "That's 55 Windows commands unlocked. Save this video and follow Agentoon.ai for the next five.",
+   "start": 70.879,
+   "end": 76.567
+  }
+ ],
+ "words": [
+  {
+   "w": "Windows",
+   "who": "A",
+   "line": "hook",
+   "s": 0.15,
+   "e": 0.522
+  },
+  {
+   "w": "users,",
+   "who": "A",
+   "line": "hook",
+   "s": 0.522,
+   "e": 0.852
+  },
+  {
+   "w": "these",
+   "who": "A",
+   "line": "hook",
+   "s": 0.852,
+   "e": 1.142
+  },
+  {
+   "w": "five",
+   "who": "A",
+   "line": "hook",
+   "s": 1.142,
+   "e": 1.39
+  },
+  {
+   "w": "commands",
+   "who": "A",
+   "line": "hook",
+   "s": 1.39,
+   "e": 1.803
+  },
+  {
+   "w": "could",
+   "who": "A",
+   "line": "hook",
+   "s": 1.803,
+   "e": 2.092
+  },
+  {
+   "w": "save",
+   "who": "A",
+   "line": "hook",
+   "s": 2.092,
+   "e": 2.34
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "hook",
+   "s": 2.34,
+   "e": 2.547
+  },
+  {
+   "w": "hours",
+   "who": "A",
+   "line": "hook",
+   "s": 2.547,
+   "e": 2.836
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "hook",
+   "s": 2.836,
+   "e": 3.001
+  },
+  {
+   "w": "troubleshooting.",
+   "who": "A",
+   "line": "hook",
+   "s": 3.001,
+   "e": 3.745
+  },
+  {
+   "w": "Number",
+   "who": "A",
+   "line": "c51",
+   "s": 4.545,
+   "e": 4.95
+  },
+  {
+   "w": "51.",
+   "who": "A",
+   "line": "c51",
+   "s": 4.95,
+   "e": 5.203
+  },
+  {
+   "w": "Having",
+   "who": "A",
+   "line": "c51",
+   "s": 5.203,
+   "e": 5.609
+  },
+  {
+   "w": "serious",
+   "who": "A",
+   "line": "c51",
+   "s": 5.609,
+   "e": 6.065
+  },
+  {
+   "w": "Windows",
+   "who": "A",
+   "line": "c51",
+   "s": 6.065,
+   "e": 6.52
+  },
+  {
+   "w": "problems?",
+   "who": "A",
+   "line": "c51",
+   "s": 6.52,
+   "e": 7.078
+  },
+  {
+   "w": "Press",
+   "who": "A",
+   "line": "c51",
+   "s": 7.078,
+   "e": 7.432
+  },
+  {
+   "w": "Windows",
+   "who": "A",
+   "line": "c51",
+   "s": 7.432,
+   "e": 7.888
+  },
+  {
+   "w": "plus",
+   "who": "A",
+   "line": "c51",
+   "s": 7.888,
+   "e": 8.192
+  },
+  {
+   "w": "R,",
+   "who": "A",
+   "line": "c51",
+   "s": 8.192,
+   "e": 8.395
+  },
+  {
+   "w": "then",
+   "who": "A",
+   "line": "c51",
+   "s": 8.395,
+   "e": 8.699
+  },
+  {
+   "w": "type",
+   "who": "A",
+   "line": "c51",
+   "s": 8.699,
+   "e": 9.003
+  },
+  {
+   "w": "ms-settings:recovery.",
+   "who": "A",
+   "line": "c51",
+   "s": 9.003,
+   "e": 10.168
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "c51",
+   "s": 10.168,
+   "e": 10.471
+  },
+  {
+   "w": "command",
+   "who": "A",
+   "line": "c51",
+   "s": 10.471,
+   "e": 10.927
+  },
+  {
+   "w": "opens",
+   "who": "A",
+   "line": "c51",
+   "s": 10.927,
+   "e": 11.282
+  },
+  {
+   "w": "recovery",
+   "who": "A",
+   "line": "c51",
+   "s": 11.282,
+   "e": 11.788
+  },
+  {
+   "w": "settings,",
+   "who": "A",
+   "line": "c51",
+   "s": 11.788,
+   "e": 12.346
+  },
+  {
+   "w": "giving",
+   "who": "A",
+   "line": "c51",
+   "s": 12.346,
+   "e": 12.751
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "c51",
+   "s": 12.751,
+   "e": 13.004
+  },
+  {
+   "w": "access",
+   "who": "A",
+   "line": "c51",
+   "s": 13.004,
+   "e": 13.409
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "c51",
+   "s": 13.409,
+   "e": 13.612
+  },
+  {
+   "w": "advanced",
+   "who": "A",
+   "line": "c51",
+   "s": 13.612,
+   "e": 14.118
+  },
+  {
+   "w": "startup",
+   "who": "A",
+   "line": "c51",
+   "s": 14.118,
+   "e": 14.574
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "c51",
+   "s": 14.574,
+   "e": 14.828
+  },
+  {
+   "w": "system",
+   "who": "A",
+   "line": "c51",
+   "s": 14.828,
+   "e": 15.233
+  },
+  {
+   "w": "recovery",
+   "who": "A",
+   "line": "c51",
+   "s": 15.233,
+   "e": 15.739
+  },
+  {
+   "w": "options.",
+   "who": "A",
+   "line": "c51",
+   "s": 15.739,
+   "e": 16.246
+  },
+  {
+   "w": "Just",
+   "who": "A",
+   "line": "c51",
+   "s": 16.246,
+   "e": 16.55
+  },
+  {
+   "w": "look",
+   "who": "A",
+   "line": "c51",
+   "s": 16.55,
+   "e": 16.854
+  },
+  {
+   "w": "around,",
+   "who": "A",
+   "line": "c51",
+   "s": 16.854,
+   "e": 17.31
+  },
+  {
+   "w": "don't",
+   "who": "A",
+   "line": "c51",
+   "s": 17.31,
+   "e": 17.664
+  },
+  {
+   "w": "reset",
+   "who": "A",
+   "line": "c51",
+   "s": 17.664,
+   "e": 18.019
+  },
+  {
+   "w": "anything.",
+   "who": "A",
+   "line": "c51",
+   "s": 18.019,
+   "e": 18.576
+  },
+  {
+   "w": "Number",
+   "who": "A",
+   "line": "c52",
+   "s": 20.176,
+   "e": 20.625
+  },
+  {
+   "w": "52.",
+   "who": "A",
+   "line": "c52",
+   "s": 20.625,
+   "e": 20.906
+  },
+  {
+   "w": "Websites",
+   "who": "A",
+   "line": "c52",
+   "s": 20.906,
+   "e": 21.468
+  },
+  {
+   "w": "refusing",
+   "who": "A",
+   "line": "c52",
+   "s": 21.468,
+   "e": 22.03
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "c52",
+   "s": 22.03,
+   "e": 22.255
+  },
+  {
+   "w": "load?",
+   "who": "A",
+   "line": "c52",
+   "s": 22.255,
+   "e": 22.648
+  },
+  {
+   "w": "Type",
+   "who": "A",
+   "line": "c52",
+   "s": 22.648,
+   "e": 22.985
+  },
+  {
+   "w": "cmd",
+   "who": "A",
+   "line": "c52",
+   "s": 22.985,
+   "e": 23.266
+  },
+  {
+   "w": "/k",
+   "who": "A",
+   "line": "c52",
+   "s": 23.266,
+   "e": 23.491
+  },
+  {
+   "w": "ipconfig",
+   "who": "A",
+   "line": "c52",
+   "s": 23.491,
+   "e": 24.053
+  },
+  {
+   "w": "/flushdns.",
+   "who": "A",
+   "line": "c52",
+   "s": 24.053,
+   "e": 24.727
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "c52",
+   "s": 24.727,
+   "e": 25.064
+  },
+  {
+   "w": "command",
+   "who": "A",
+   "line": "c52",
+   "s": 25.064,
+   "e": 25.57
+  },
+  {
+   "w": "clears",
+   "who": "A",
+   "line": "c52",
+   "s": 25.57,
+   "e": 26.019
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "c52",
+   "s": 26.019,
+   "e": 26.357
+  },
+  {
+   "w": "DNS",
+   "who": "A",
+   "line": "c52",
+   "s": 26.357,
+   "e": 26.637
+  },
+  {
+   "w": "cache",
+   "who": "A",
+   "line": "c52",
+   "s": 26.637,
+   "e": 27.031
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "c52",
+   "s": 27.031,
+   "e": 27.312
+  },
+  {
+   "w": "may",
+   "who": "A",
+   "line": "c52",
+   "s": 27.312,
+   "e": 27.593
+  },
+  {
+   "w": "resolve",
+   "who": "A",
+   "line": "c52",
+   "s": 27.593,
+   "e": 28.098
+  },
+  {
+   "w": "certain",
+   "who": "A",
+   "line": "c52",
+   "s": 28.098,
+   "e": 28.604
+  },
+  {
+   "w": "connection",
+   "who": "A",
+   "line": "c52",
+   "s": 28.604,
+   "e": 29.278
+  },
+  {
+   "w": "problems.",
+   "who": "A",
+   "line": "c52",
+   "s": 29.278,
+   "e": 29.896
+  },
+  {
+   "w": "If",
+   "who": "A",
+   "line": "c52",
+   "s": 29.896,
+   "e": 30.121
+  },
+  {
+   "w": "Windows",
+   "who": "A",
+   "line": "c52",
+   "s": 30.121,
+   "e": 30.627
+  },
+  {
+   "w": "asks",
+   "who": "A",
+   "line": "c52",
+   "s": 30.627,
+   "e": 30.964
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "c52",
+   "s": 30.964,
+   "e": 31.245
+  },
+  {
+   "w": "elevation,",
+   "who": "A",
+   "line": "c52",
+   "s": 31.245,
+   "e": 31.919
+  },
+  {
+   "w": "open",
+   "who": "A",
+   "line": "c52",
+   "s": 31.919,
+   "e": 32.256
+  },
+  {
+   "w": "Command",
+   "who": "A",
+   "line": "c52",
+   "s": 32.256,
+   "e": 32.762
+  },
+  {
+   "w": "Prompt",
+   "who": "A",
+   "line": "c52",
+   "s": 32.762,
+   "e": 33.211
+  },
+  {
+   "w": "as",
+   "who": "A",
+   "line": "c52",
+   "s": 33.211,
+   "e": 33.436
+  },
+  {
+   "w": "administrator.",
+   "who": "A",
+   "line": "c52",
+   "s": 33.436,
+   "e": 34.335
+  },
+  {
+   "w": "Number",
+   "who": "A",
+   "line": "c53",
+   "s": 35.935,
+   "e": 36.317
+  },
+  {
+   "w": "53.",
+   "who": "A",
+   "line": "c53",
+   "s": 36.317,
+   "e": 36.555
+  },
+  {
+   "w": "Can't",
+   "who": "A",
+   "line": "c53",
+   "s": 36.555,
+   "e": 36.89
+  },
+  {
+   "w": "remember",
+   "who": "A",
+   "line": "c53",
+   "s": 36.89,
+   "e": 37.367
+  },
+  {
+   "w": "where",
+   "who": "A",
+   "line": "c53",
+   "s": 37.367,
+   "e": 37.701
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "c53",
+   "s": 37.701,
+   "e": 37.94
+  },
+  {
+   "w": "opened",
+   "who": "A",
+   "line": "c53",
+   "s": 37.94,
+   "e": 38.322
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "c53",
+   "s": 38.322,
+   "e": 38.465
+  },
+  {
+   "w": "document?",
+   "who": "A",
+   "line": "c53",
+   "s": 38.465,
+   "e": 38.99
+  },
+  {
+   "w": "Type",
+   "who": "A",
+   "line": "c53",
+   "s": 38.99,
+   "e": 39.276
+  },
+  {
+   "w": "shell:recent.",
+   "who": "A",
+   "line": "c53",
+   "s": 39.276,
+   "e": 39.992
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "c53",
+   "s": 39.992,
+   "e": 40.278
+  },
+  {
+   "w": "command",
+   "who": "A",
+   "line": "c53",
+   "s": 40.278,
+   "e": 40.708
+  },
+  {
+   "w": "reveals",
+   "who": "A",
+   "line": "c53",
+   "s": 40.708,
+   "e": 41.138
+  },
+  {
+   "w": "shortcuts",
+   "who": "A",
+   "line": "c53",
+   "s": 41.138,
+   "e": 41.663
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "c53",
+   "s": 41.663,
+   "e": 41.854
+  },
+  {
+   "w": "recently",
+   "who": "A",
+   "line": "c53",
+   "s": 41.854,
+   "e": 42.331
+  },
+  {
+   "w": "accessed",
+   "who": "A",
+   "line": "c53",
+   "s": 42.331,
+   "e": 42.808
+  },
+  {
+   "w": "files.",
+   "who": "A",
+   "line": "c53",
+   "s": 42.808,
+   "e": 43.19
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "c53",
+   "s": 43.19,
+   "e": 43.381
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "c53",
+   "s": 43.381,
+   "e": 43.572
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "c53",
+   "s": 43.572,
+   "e": 43.81
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "c53",
+   "s": 43.81,
+   "e": 43.954
+  },
+  {
+   "w": "full",
+   "who": "A",
+   "line": "c53",
+   "s": 43.954,
+   "e": 44.24
+  },
+  {
+   "w": "history,",
+   "who": "A",
+   "line": "c53",
+   "s": 44.24,
+   "e": 44.717
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "c53",
+   "s": 44.717,
+   "e": 44.956
+  },
+  {
+   "w": "it",
+   "who": "A",
+   "line": "c53",
+   "s": 44.956,
+   "e": 45.147
+  },
+  {
+   "w": "can't",
+   "who": "A",
+   "line": "c53",
+   "s": 45.147,
+   "e": 45.481
+  },
+  {
+   "w": "recover",
+   "who": "A",
+   "line": "c53",
+   "s": 45.481,
+   "e": 45.911
+  },
+  {
+   "w": "deleted",
+   "who": "A",
+   "line": "c53",
+   "s": 45.911,
+   "e": 46.34
+  },
+  {
+   "w": "files.",
+   "who": "A",
+   "line": "c53",
+   "s": 46.34,
+   "e": 46.722
+  },
+  {
+   "w": "Number",
+   "who": "A",
+   "line": "c54",
+   "s": 48.322,
+   "e": 48.72
+  },
+  {
+   "w": "54.",
+   "who": "A",
+   "line": "c54",
+   "s": 48.72,
+   "e": 48.969
+  },
+  {
+   "w": "Want",
+   "who": "A",
+   "line": "c54",
+   "s": 48.969,
+   "e": 49.268
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "c54",
+   "s": 49.268,
+   "e": 49.468
+  },
+  {
+   "w": "check",
+   "who": "A",
+   "line": "c54",
+   "s": 49.468,
+   "e": 49.816
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "c54",
+   "s": 49.816,
+   "e": 50.115
+  },
+  {
+   "w": "computer's",
+   "who": "A",
+   "line": "c54",
+   "s": 50.115,
+   "e": 50.713
+  },
+  {
+   "w": "protection?",
+   "who": "A",
+   "line": "c54",
+   "s": 50.713,
+   "e": 51.36
+  },
+  {
+   "w": "Type",
+   "who": "A",
+   "line": "c54",
+   "s": 51.36,
+   "e": 51.659
+  },
+  {
+   "w": "ms-settings:windowsdefender.",
+   "who": "A",
+   "line": "c54",
+   "s": 51.659,
+   "e": 53.153
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "c54",
+   "s": 53.153,
+   "e": 53.452
+  },
+  {
+   "w": "command",
+   "who": "A",
+   "line": "c54",
+   "s": 53.452,
+   "e": 53.9
+  },
+  {
+   "w": "takes",
+   "who": "A",
+   "line": "c54",
+   "s": 53.9,
+   "e": 54.249
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "c54",
+   "s": 54.249,
+   "e": 54.498
+  },
+  {
+   "w": "directly",
+   "who": "A",
+   "line": "c54",
+   "s": 54.498,
+   "e": 54.996
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "c54",
+   "s": 54.996,
+   "e": 55.195
+  },
+  {
+   "w": "Windows",
+   "who": "A",
+   "line": "c54",
+   "s": 55.195,
+   "e": 55.643
+  },
+  {
+   "w": "Security",
+   "who": "A",
+   "line": "c54",
+   "s": 55.643,
+   "e": 56.141
+  },
+  {
+   "w": "settings.",
+   "who": "A",
+   "line": "c54",
+   "s": 56.141,
+   "e": 56.689
+  },
+  {
+   "w": "Look",
+   "who": "A",
+   "line": "c54",
+   "s": 56.689,
+   "e": 56.988
+  },
+  {
+   "w": "around,",
+   "who": "A",
+   "line": "c54",
+   "s": 56.988,
+   "e": 57.436
+  },
+  {
+   "w": "but",
+   "who": "A",
+   "line": "c54",
+   "s": 57.436,
+   "e": 57.685
+  },
+  {
+   "w": "never",
+   "who": "A",
+   "line": "c54",
+   "s": 57.685,
+   "e": 58.034
+  },
+  {
+   "w": "switch",
+   "who": "A",
+   "line": "c54",
+   "s": 58.034,
+   "e": 58.433
+  },
+  {
+   "w": "protection",
+   "who": "A",
+   "line": "c54",
+   "s": 58.433,
+   "e": 59.03
+  },
+  {
+   "w": "off.",
+   "who": "A",
+   "line": "c54",
+   "s": 59.03,
+   "e": 59.329
+  },
+  {
+   "w": "Number",
+   "who": "A",
+   "line": "c55",
+   "s": 60.929,
+   "e": 61.302
+  },
+  {
+   "w": "55.",
+   "who": "A",
+   "line": "c55",
+   "s": 61.302,
+   "e": 61.535
+  },
+  {
+   "w": "Need",
+   "who": "A",
+   "line": "c55",
+   "s": 61.535,
+   "e": 61.815
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "c55",
+   "s": 61.815,
+   "e": 61.955
+  },
+  {
+   "w": "symbol",
+   "who": "A",
+   "line": "c55",
+   "s": 61.955,
+   "e": 62.328
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "c55",
+   "s": 62.328,
+   "e": 62.608
+  },
+  {
+   "w": "isn't",
+   "who": "A",
+   "line": "c55",
+   "s": 62.608,
+   "e": 62.935
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "c55",
+   "s": 62.935,
+   "e": 63.121
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "c55",
+   "s": 63.121,
+   "e": 63.401
+  },
+  {
+   "w": "keyboard?",
+   "who": "A",
+   "line": "c55",
+   "s": 63.401,
+   "e": 63.914
+  },
+  {
+   "w": "Type",
+   "who": "A",
+   "line": "c55",
+   "s": 63.914,
+   "e": 64.194
+  },
+  {
+   "w": "charmap.",
+   "who": "A",
+   "line": "c55",
+   "s": 64.194,
+   "e": 64.661
+  },
+  {
+   "w": "Character",
+   "who": "A",
+   "line": "c55",
+   "s": 64.661,
+   "e": 65.174
+  },
+  {
+   "w": "Map",
+   "who": "A",
+   "line": "c55",
+   "s": 65.174,
+   "e": 65.407
+  },
+  {
+   "w": "lets",
+   "who": "A",
+   "line": "c55",
+   "s": 65.407,
+   "e": 65.687
+  },
+  {
+   "w": "you",
+   "who": "A",
+   "line": "c55",
+   "s": 65.687,
+   "e": 65.92
+  },
+  {
+   "w": "find",
+   "who": "A",
+   "line": "c55",
+   "s": 65.92,
+   "e": 66.2
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "c55",
+   "s": 66.2,
+   "e": 66.433
+  },
+  {
+   "w": "copy",
+   "who": "A",
+   "line": "c55",
+   "s": 66.433,
+   "e": 66.713
+  },
+  {
+   "w": "special",
+   "who": "A",
+   "line": "c55",
+   "s": 66.713,
+   "e": 67.133
+  },
+  {
+   "w": "characters",
+   "who": "A",
+   "line": "c55",
+   "s": 67.133,
+   "e": 67.693
+  },
+  {
+   "w": "directly",
+   "who": "A",
+   "line": "c55",
+   "s": 67.693,
+   "e": 68.159
+  },
+  {
+   "w": "into",
+   "who": "A",
+   "line": "c55",
+   "s": 68.159,
+   "e": 68.439
+  },
+  {
+   "w": "your",
+   "who": "A",
+   "line": "c55",
+   "s": 68.439,
+   "e": 68.719
+  },
+  {
+   "w": "documents.",
+   "who": "A",
+   "line": "c55",
+   "s": 68.719,
+   "e": 69.279
+  },
+  {
+   "w": "That's",
+   "who": "A",
+   "line": "close",
+   "s": 70.879,
+   "e": 71.293
+  },
+  {
+   "w": "55",
+   "who": "A",
+   "line": "close",
+   "s": 71.293,
+   "e": 71.5
+  },
+  {
+   "w": "Windows",
+   "who": "A",
+   "line": "close",
+   "s": 71.5,
+   "e": 71.965
+  },
+  {
+   "w": "commands",
+   "who": "A",
+   "line": "close",
+   "s": 71.965,
+   "e": 72.482
+  },
+  {
+   "w": "unlocked.",
+   "who": "A",
+   "line": "close",
+   "s": 72.482,
+   "e": 73.051
+  },
+  {
+   "w": "Save",
+   "who": "A",
+   "line": "close",
+   "s": 73.051,
+   "e": 73.361
+  },
+  {
+   "w": "this",
+   "who": "A",
+   "line": "close",
+   "s": 73.361,
+   "e": 73.671
+  },
+  {
+   "w": "video",
+   "who": "A",
+   "line": "close",
+   "s": 73.671,
+   "e": 74.033
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "close",
+   "s": 74.033,
+   "e": 74.292
+  },
+  {
+   "w": "follow",
+   "who": "A",
+   "line": "close",
+   "s": 74.292,
+   "e": 74.705
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "close",
+   "s": 74.705,
+   "e": 75.378
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "close",
+   "s": 75.378,
+   "e": 75.636
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "close",
+   "s": 75.636,
+   "e": 75.895
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "close",
+   "s": 75.895,
+   "e": 76.205
+  },
+  {
+   "w": "five.",
+   "who": "A",
+   "line": "close",
+   "s": 76.205,
+   "e": 76.567
+  }
+ ]
+}

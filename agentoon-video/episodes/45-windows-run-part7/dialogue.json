@@ -1,0 +1,68 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.2
+  }
+ },
+ "gap": 0.0,
+ "lines": [
+  {
+   "id": "hook",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Windows users, these five commands could save you hours of troubleshooting.",
+   "show": "Windows users, these five commands could save you hours of troubleshooting.",
+   "pad": 0.8
+  },
+  {
+   "id": "c51",
+   "who": "A",
+   "scene": "c51",
+   "speak": "Number fifty-one. Having serious Windows problems? Press Windows plus R, then type M S dash settings colon recovery. This command opens recovery settings, giving you access to advanced startup and system recovery options. Just look around, don't reset anything.",
+   "show": "Number 51. Having serious Windows problems? Press Windows plus R, then type ms-settings:recovery. This command opens recovery settings, giving you access to advanced startup and system recovery options. Just look around, don't reset anything.",
+   "pad": 1.6
+  },
+  {
+   "id": "c52",
+   "who": "A",
+   "scene": "c52",
+   "speak": "Number fifty-two. Websites refusing to load? Type C M D slash K, I P config slash flush D N S. This command clears your DNS cache and may resolve certain connection problems. If Windows asks for elevation, open Command Prompt as administrator.",
+   "show": "Number 52. Websites refusing to load? Type cmd /k ipconfig /flushdns. This command clears your DNS cache and may resolve certain connection problems. If Windows asks for elevation, open Command Prompt as administrator.",
+   "pad": 1.6
+  },
+  {
+   "id": "c53",
+   "who": "A",
+   "scene": "c53",
+   "speak": "Number fifty-three. Can't remember where you opened a document? Type shell colon recent. This command reveals shortcuts to recently accessed files. It is not a full history, and it can't recover deleted files.",
+   "show": "Number 53. Can't remember where you opened a document? Type shell:recent. This command reveals shortcuts to recently accessed files. It is not a full history, and it can't recover deleted files.",
+   "pad": 1.6
+  },
+  {
+   "id": "c54",
+   "who": "A",
+   "scene": "c54",
+   "speak": "Number fifty-four. Want to check your computer's protection? Type M S dash settings colon windows defender. This command takes you directly to Windows Security settings. Look around, but never switch protection off.",
+   "show": "Number 54. Want to check your computer's protection? Type ms-settings:windowsdefender. This command takes you directly to Windows Security settings. Look around, but never switch protection off.",
+   "pad": 1.6
+  },
+  {
+   "id": "c55",
+   "who": "A",
+   "scene": "c55",
+   "speak": "Number fifty-five. Need a symbol that isn't on your keyboard? Type char map. Character Map lets you find and copy special characters directly into your documents.",
+   "show": "Number 55. Need a symbol that isn't on your keyboard? Type charmap. Character Map lets you find and copy special characters directly into your documents.",
+   "pad": 1.6
+  },
+  {
+   "id": "close",
+   "who": "A",
+   "scene": "close",
+   "speak": "That's fifty-five Windows commands unlocked. Save this video and follow Agentoon dot A I for the next five.",
+   "show": "That's 55 Windows commands unlocked. Save this video and follow Agentoon.ai for the next five.",
+   "pad": 0.4
+  }
+ ]
+}

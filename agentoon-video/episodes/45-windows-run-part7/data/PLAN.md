@@ -1,0 +1,5 @@
+# PLAN - Windows + R Part 7 (Style: dedicated Windows+R tutorial series; engine: Remotion only)
+Audience: everyday Windows users. Hook (0-3 s): real keyboard press of Win + R with the headline "5 WINDOWS COMMANDS YOU NEED" over a rapid montage of the recovery, DNS and security windows.
+Reused from Part 6 (ep33): WinRun6 pipeline (robot RobotRig2 walking/pointing/lip-sync, CSS-3D keyboard, Run-dialog illustration, kinetic captions, transitions). New: 5 command windows, 5 identity cards (shield, DNS network, floating documents, security scan once, floating symbols), new narration + SFX schedule tied to Win key, R key, typing, Enter, window open, highlights.
+Skills used (verified present): agentoon-director (this plan), -motion/-kinetic-type/-camera (zoom + captions in code), -ui (window illustrations), -transitions (slide + blur Stage), -robot (RobotRig2), -audio (build_audio mix, SFX from the schedule), -qc (report). -3d-motion: CSS perspective 3D numbers/keyboard only (no three.js/Blender in this episode).
+Blockers: no Windows PC, ElevenLabs Adam audio not downloadable (Kokoro am_adam stand-in), no 3D laptop model in repo.
