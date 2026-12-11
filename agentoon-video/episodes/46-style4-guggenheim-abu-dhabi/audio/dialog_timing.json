@@ -1,0 +1,1810 @@
+{
+ "total": 103.639,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "s1",
+   "show": "Twenty years in the making. Abu Dhabi's extraordinary new museum is finally open.",
+   "start": 0.15,
+   "end": 5.368
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "s1",
+   "show": "Dawoud, let's see how it was built.",
+   "start": 5.668,
+   "end": 7.223
+  },
+  {
+   "id": "l3",
+   "who": "D",
+   "scene": "s2",
+   "show": "Where exactly is it?",
+   "start": 7.523,
+   "end": 8.629
+  },
+  {
+   "id": "l4",
+   "who": "A",
+   "scene": "s2",
+   "show": "This is Guggenheim Abu Dhabi, a new landmark on Saadiyat Island, designed by legendary architect Frank Gehry.",
+   "start": 8.929,
+   "end": 15.654
+  },
+  {
+   "id": "l5",
+   "who": "D",
+   "scene": "s3",
+   "show": "The project was announced in 2006. After early foundation works and years of delays, the main construction contract was awarded in 2021.",
+   "start": 15.954,
+   "end": 26.232
+  },
+  {
+   "id": "l6",
+   "who": "A",
+   "scene": "s3",
+   "show": "So twenty years is the journey. The main construction took about five.",
+   "start": 26.532,
+   "end": 30.235
+  },
+  {
+   "id": "l7",
+   "who": "A",
+   "scene": "s4",
+   "show": "Before the museum could rise, engineers installed 1,511 foundation piles, some extending as deep as 35 metres.",
+   "start": 30.535,
+   "end": 38.956
+  },
+  {
+   "id": "l8",
+   "who": "D",
+   "scene": "s4",
+   "show": "Thirty-five metres underground, before a single wall.",
+   "start": 39.256,
+   "end": 42.378
+  },
+  {
+   "id": "l9",
+   "who": "D",
+   "scene": "s5",
+   "show": "The main construction was delivered by BESIX\u2013Six Construct and Trojan General Contracting, transforming Gehry's ambitious design into a real building.",
+   "start": 42.678,
+   "end": 52.291
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "s5",
+   "show": "Concrete first, then the steel.",
+   "start": 52.591,
+   "end": 54.065
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "s6",
+   "show": "How do you build something like that?",
+   "start": 54.365,
+   "end": 55.971
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "s6",
+   "show": "The museum's signature feature is its ten sculptural cones. The tallest reaches 88 metres, and the design helps provide shade and natural ventilation.",
+   "start": 56.271,
+   "end": 65.389
+  },
+  {
+   "id": "l13",
+   "who": "D",
+   "scene": "s7",
+   "show": "Nine cones are finished in stainless steel mesh, while the tenth combines onyx and glass. Every material contributes to the museum's distinctive identity.",
+   "start": 65.689,
+   "end": 75.264
+  },
+  {
+   "id": "l14",
+   "who": "D",
+   "scene": "s8",
+   "show": "And the scale of it?",
+   "start": 75.564,
+   "end": 76.507
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "s8",
+   "show": "Across 80,000 square metres of built-up space, the museum brings together indoor galleries and expansive outdoor exhibition areas.",
+   "start": 76.807,
+   "end": 84.347
+  },
+  {
+   "id": "l16",
+   "who": "D",
+   "scene": "s9",
+   "show": "Guggenheim Abu Dhabi opened to the public on December 11, 2026, marking a new chapter for the UAE's cultural landscape.",
+   "start": 84.647,
+   "end": 93.58
+  },
+  {
+   "id": "l17",
+   "who": "A",
+   "scene": "s10",
+   "show": "Which UAE architectural landmark should we explore next?",
+   "start": 93.88,
+   "end": 96.75
+  },
+  {
+   "id": "l18",
+   "who": "D",
+   "scene": "s10",
+   "show": "Follow Agentoon.ai to discover the engineering behind extraordinary projects.",
+   "start": 97.05,
+   "end": 102.839
+  }
+ ],
+ "words": [
+  {
+   "w": "Twenty",
+   "who": "D",
+   "line": "l1",
+   "s": 0.15,
+   "e": 0.589
+  },
+  {
+   "w": "years",
+   "who": "D",
+   "line": "l1",
+   "s": 0.589,
+   "e": 0.974
+  },
+  {
+   "w": "in",
+   "who": "D",
+   "line": "l1",
+   "s": 0.974,
+   "e": 1.194
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l1",
+   "s": 1.194,
+   "e": 1.468
+  },
+  {
+   "w": "making.",
+   "who": "D",
+   "line": "l1",
+   "s": 1.468,
+   "e": 1.963
+  },
+  {
+   "w": "Abu",
+   "who": "D",
+   "line": "l1",
+   "s": 1.963,
+   "e": 2.237
+  },
+  {
+   "w": "Dhabi's",
+   "who": "D",
+   "line": "l1",
+   "s": 2.237,
+   "e": 2.732
+  },
+  {
+   "w": "extraordinary",
+   "who": "D",
+   "line": "l1",
+   "s": 2.732,
+   "e": 3.555
+  },
+  {
+   "w": "new",
+   "who": "D",
+   "line": "l1",
+   "s": 3.555,
+   "e": 3.83
+  },
+  {
+   "w": "museum",
+   "who": "D",
+   "line": "l1",
+   "s": 3.83,
+   "e": 4.269
+  },
+  {
+   "w": "is",
+   "who": "D",
+   "line": "l1",
+   "s": 4.269,
+   "e": 4.489
+  },
+  {
+   "w": "finally",
+   "who": "D",
+   "line": "l1",
+   "s": 4.489,
+   "e": 4.984
+  },
+  {
+   "w": "open.",
+   "who": "D",
+   "line": "l1",
+   "s": 4.984,
+   "e": 5.368
+  },
+  {
+   "w": "Dawoud,",
+   "who": "A",
+   "line": "l2",
+   "s": 5.668,
+   "e": 5.993
+  },
+  {
+   "w": "let's",
+   "who": "A",
+   "line": "l2",
+   "s": 5.993,
+   "e": 6.247
+  },
+  {
+   "w": "see",
+   "who": "A",
+   "line": "l2",
+   "s": 6.247,
+   "e": 6.427
+  },
+  {
+   "w": "how",
+   "who": "A",
+   "line": "l2",
+   "s": 6.427,
+   "e": 6.608
+  },
+  {
+   "w": "it",
+   "who": "A",
+   "line": "l2",
+   "s": 6.608,
+   "e": 6.753
+  },
+  {
+   "w": "was",
+   "who": "A",
+   "line": "l2",
+   "s": 6.753,
+   "e": 6.934
+  },
+  {
+   "w": "built.",
+   "who": "A",
+   "line": "l2",
+   "s": 6.934,
+   "e": 7.223
+  },
+  {
+   "w": "Where",
+   "who": "D",
+   "line": "l3",
+   "s": 7.523,
+   "e": 7.833
+  },
+  {
+   "w": "exactly",
+   "who": "D",
+   "line": "l3",
+   "s": 7.833,
+   "e": 8.231
+  },
+  {
+   "w": "is",
+   "who": "D",
+   "line": "l3",
+   "s": 8.231,
+   "e": 8.408
+  },
+  {
+   "w": "it?",
+   "who": "D",
+   "line": "l3",
+   "s": 8.408,
+   "e": 8.629
+  },
+  {
+   "w": "This",
+   "who": "A",
+   "line": "l4",
+   "s": 8.929,
+   "e": 9.247
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l4",
+   "s": 9.247,
+   "e": 9.459
+  },
+  {
+   "w": "Guggenheim",
+   "who": "A",
+   "line": "l4",
+   "s": 9.459,
+   "e": 10.094
+  },
+  {
+   "w": "Abu",
+   "who": "A",
+   "line": "l4",
+   "s": 10.094,
+   "e": 10.359
+  },
+  {
+   "w": "Dhabi,",
+   "who": "A",
+   "line": "l4",
+   "s": 10.359,
+   "e": 10.782
+  },
+  {
+   "w": "a",
+   "who": "A",
+   "line": "l4",
+   "s": 10.782,
+   "e": 10.941
+  },
+  {
+   "w": "new",
+   "who": "A",
+   "line": "l4",
+   "s": 10.941,
+   "e": 11.206
+  },
+  {
+   "w": "landmark",
+   "who": "A",
+   "line": "l4",
+   "s": 11.206,
+   "e": 11.735
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "l4",
+   "s": 11.735,
+   "e": 11.947
+  },
+  {
+   "w": "Saadiyat",
+   "who": "A",
+   "line": "l4",
+   "s": 11.947,
+   "e": 12.477
+  },
+  {
+   "w": "Island,",
+   "who": "A",
+   "line": "l4",
+   "s": 12.477,
+   "e": 12.953
+  },
+  {
+   "w": "designed",
+   "who": "A",
+   "line": "l4",
+   "s": 12.953,
+   "e": 13.483
+  },
+  {
+   "w": "by",
+   "who": "A",
+   "line": "l4",
+   "s": 13.483,
+   "e": 13.695
+  },
+  {
+   "w": "legendary",
+   "who": "A",
+   "line": "l4",
+   "s": 13.695,
+   "e": 14.277
+  },
+  {
+   "w": "architect",
+   "who": "A",
+   "line": "l4",
+   "s": 14.277,
+   "e": 14.86
+  },
+  {
+   "w": "Frank",
+   "who": "A",
+   "line": "l4",
+   "s": 14.86,
+   "e": 15.23
+  },
+  {
+   "w": "Gehry.",
+   "who": "A",
+   "line": "l4",
+   "s": 15.23,
+   "e": 15.654
+  },
+  {
+   "w": "The",
+   "who": "D",
+   "line": "l5",
+   "s": 15.954,
+   "e": 16.277
+  },
+  {
+   "w": "project",
+   "who": "D",
+   "line": "l5",
+   "s": 16.277,
+   "e": 16.859
+  },
+  {
+   "w": "was",
+   "who": "D",
+   "line": "l5",
+   "s": 16.859,
+   "e": 17.182
+  },
+  {
+   "w": "announced",
+   "who": "D",
+   "line": "l5",
+   "s": 17.182,
+   "e": 17.893
+  },
+  {
+   "w": "in",
+   "who": "D",
+   "line": "l5",
+   "s": 17.893,
+   "e": 18.152
+  },
+  {
+   "w": "2006.",
+   "who": "D",
+   "line": "l5",
+   "s": 18.152,
+   "e": 18.604
+  },
+  {
+   "w": "After",
+   "who": "D",
+   "line": "l5",
+   "s": 18.604,
+   "e": 19.057
+  },
+  {
+   "w": "early",
+   "who": "D",
+   "line": "l5",
+   "s": 19.057,
+   "e": 19.509
+  },
+  {
+   "w": "foundation",
+   "who": "D",
+   "line": "l5",
+   "s": 19.509,
+   "e": 20.285
+  },
+  {
+   "w": "works",
+   "who": "D",
+   "line": "l5",
+   "s": 20.285,
+   "e": 20.737
+  },
+  {
+   "w": "and",
+   "who": "D",
+   "line": "l5",
+   "s": 20.737,
+   "e": 21.061
+  },
+  {
+   "w": "years",
+   "who": "D",
+   "line": "l5",
+   "s": 21.061,
+   "e": 21.513
+  },
+  {
+   "w": "of",
+   "who": "D",
+   "line": "l5",
+   "s": 21.513,
+   "e": 21.772
+  },
+  {
+   "w": "delays,",
+   "who": "D",
+   "line": "l5",
+   "s": 21.772,
+   "e": 22.354
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l5",
+   "s": 22.354,
+   "e": 22.677
+  },
+  {
+   "w": "main",
+   "who": "D",
+   "line": "l5",
+   "s": 22.677,
+   "e": 23.065
+  },
+  {
+   "w": "construction",
+   "who": "D",
+   "line": "l5",
+   "s": 23.065,
+   "e": 23.97
+  },
+  {
+   "w": "contract",
+   "who": "D",
+   "line": "l5",
+   "s": 23.97,
+   "e": 24.616
+  },
+  {
+   "w": "was",
+   "who": "D",
+   "line": "l5",
+   "s": 24.616,
+   "e": 24.939
+  },
+  {
+   "w": "awarded",
+   "who": "D",
+   "line": "l5",
+   "s": 24.939,
+   "e": 25.521
+  },
+  {
+   "w": "in",
+   "who": "D",
+   "line": "l5",
+   "s": 25.521,
+   "e": 25.78
+  },
+  {
+   "w": "2021.",
+   "who": "D",
+   "line": "l5",
+   "s": 25.78,
+   "e": 26.232
+  },
+  {
+   "w": "So",
+   "who": "A",
+   "line": "l6",
+   "s": 26.532,
+   "e": 26.71
+  },
+  {
+   "w": "twenty",
+   "who": "A",
+   "line": "l6",
+   "s": 26.71,
+   "e": 27.067
+  },
+  {
+   "w": "years",
+   "who": "A",
+   "line": "l6",
+   "s": 27.067,
+   "e": 27.38
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l6",
+   "s": 27.38,
+   "e": 27.558
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l6",
+   "s": 27.558,
+   "e": 27.781
+  },
+  {
+   "w": "journey.",
+   "who": "A",
+   "line": "l6",
+   "s": 27.781,
+   "e": 28.227
+  },
+  {
+   "w": "The",
+   "who": "A",
+   "line": "l6",
+   "s": 28.227,
+   "e": 28.45
+  },
+  {
+   "w": "main",
+   "who": "A",
+   "line": "l6",
+   "s": 28.45,
+   "e": 28.718
+  },
+  {
+   "w": "construction",
+   "who": "A",
+   "line": "l6",
+   "s": 28.718,
+   "e": 29.343
+  },
+  {
+   "w": "took",
+   "who": "A",
+   "line": "l6",
+   "s": 29.343,
+   "e": 29.61
+  },
+  {
+   "w": "about",
+   "who": "A",
+   "line": "l6",
+   "s": 29.61,
+   "e": 29.923
+  },
+  {
+   "w": "five.",
+   "who": "A",
+   "line": "l6",
+   "s": 29.923,
+   "e": 30.235
+  },
+  {
+   "w": "Before",
+   "who": "A",
+   "line": "l7",
+   "s": 30.535,
+   "e": 31.061
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l7",
+   "s": 31.061,
+   "e": 31.39
+  },
+  {
+   "w": "museum",
+   "who": "A",
+   "line": "l7",
+   "s": 31.39,
+   "e": 31.917
+  },
+  {
+   "w": "could",
+   "who": "A",
+   "line": "l7",
+   "s": 31.917,
+   "e": 32.377
+  },
+  {
+   "w": "rise,",
+   "who": "A",
+   "line": "l7",
+   "s": 32.377,
+   "e": 32.838
+  },
+  {
+   "w": "engineers",
+   "who": "A",
+   "line": "l7",
+   "s": 32.838,
+   "e": 33.561
+  },
+  {
+   "w": "installed",
+   "who": "A",
+   "line": "l7",
+   "s": 33.561,
+   "e": 34.285
+  },
+  {
+   "w": "1,511",
+   "who": "A",
+   "line": "l7",
+   "s": 34.285,
+   "e": 34.746
+  },
+  {
+   "w": "foundation",
+   "who": "A",
+   "line": "l7",
+   "s": 34.746,
+   "e": 35.535
+  },
+  {
+   "w": "piles,",
+   "who": "A",
+   "line": "l7",
+   "s": 35.535,
+   "e": 36.061
+  },
+  {
+   "w": "some",
+   "who": "A",
+   "line": "l7",
+   "s": 36.061,
+   "e": 36.456
+  },
+  {
+   "w": "extending",
+   "who": "A",
+   "line": "l7",
+   "s": 36.456,
+   "e": 37.18
+  },
+  {
+   "w": "as",
+   "who": "A",
+   "line": "l7",
+   "s": 37.18,
+   "e": 37.443
+  },
+  {
+   "w": "deep",
+   "who": "A",
+   "line": "l7",
+   "s": 37.443,
+   "e": 37.838
+  },
+  {
+   "w": "as",
+   "who": "A",
+   "line": "l7",
+   "s": 37.838,
+   "e": 38.101
+  },
+  {
+   "w": "35",
+   "who": "A",
+   "line": "l7",
+   "s": 38.101,
+   "e": 38.364
+  },
+  {
+   "w": "metres.",
+   "who": "A",
+   "line": "l7",
+   "s": 38.364,
+   "e": 38.956
+  },
+  {
+   "w": "Thirty-five",
+   "who": "D",
+   "line": "l8",
+   "s": 39.256,
+   "e": 39.921
+  },
+  {
+   "w": "metres",
+   "who": "D",
+   "line": "l8",
+   "s": 39.921,
+   "e": 40.331
+  },
+  {
+   "w": "underground,",
+   "who": "D",
+   "line": "l8",
+   "s": 40.331,
+   "e": 41.047
+  },
+  {
+   "w": "before",
+   "who": "D",
+   "line": "l8",
+   "s": 41.047,
+   "e": 41.457
+  },
+  {
+   "w": "a",
+   "who": "D",
+   "line": "l8",
+   "s": 41.457,
+   "e": 41.61
+  },
+  {
+   "w": "single",
+   "who": "D",
+   "line": "l8",
+   "s": 41.61,
+   "e": 42.02
+  },
+  {
+   "w": "wall.",
+   "who": "D",
+   "line": "l8",
+   "s": 42.02,
+   "e": 42.378
+  },
+  {
+   "w": "The",
+   "who": "D",
+   "line": "l9",
+   "s": 42.678,
+   "e": 42.959
+  },
+  {
+   "w": "main",
+   "who": "D",
+   "line": "l9",
+   "s": 42.959,
+   "e": 43.296
+  },
+  {
+   "w": "construction",
+   "who": "D",
+   "line": "l9",
+   "s": 43.296,
+   "e": 44.083
+  },
+  {
+   "w": "was",
+   "who": "D",
+   "line": "l9",
+   "s": 44.083,
+   "e": 44.364
+  },
+  {
+   "w": "delivered",
+   "who": "D",
+   "line": "l9",
+   "s": 44.364,
+   "e": 44.983
+  },
+  {
+   "w": "by",
+   "who": "D",
+   "line": "l9",
+   "s": 44.983,
+   "e": 45.208
+  },
+  {
+   "w": "BESIX\u2013Six",
+   "who": "D",
+   "line": "l9",
+   "s": 45.208,
+   "e": 45.826
+  },
+  {
+   "w": "Construct",
+   "who": "D",
+   "line": "l9",
+   "s": 45.826,
+   "e": 46.444
+  },
+  {
+   "w": "and",
+   "who": "D",
+   "line": "l9",
+   "s": 46.444,
+   "e": 46.726
+  },
+  {
+   "w": "Trojan",
+   "who": "D",
+   "line": "l9",
+   "s": 46.726,
+   "e": 47.175
+  },
+  {
+   "w": "General",
+   "who": "D",
+   "line": "l9",
+   "s": 47.175,
+   "e": 47.681
+  },
+  {
+   "w": "Contracting,",
+   "who": "D",
+   "line": "l9",
+   "s": 47.681,
+   "e": 48.468
+  },
+  {
+   "w": "transforming",
+   "who": "D",
+   "line": "l9",
+   "s": 48.468,
+   "e": 49.255
+  },
+  {
+   "w": "Gehry's",
+   "who": "D",
+   "line": "l9",
+   "s": 49.255,
+   "e": 49.761
+  },
+  {
+   "w": "ambitious",
+   "who": "D",
+   "line": "l9",
+   "s": 49.761,
+   "e": 50.38
+  },
+  {
+   "w": "design",
+   "who": "D",
+   "line": "l9",
+   "s": 50.38,
+   "e": 50.829
+  },
+  {
+   "w": "into",
+   "who": "D",
+   "line": "l9",
+   "s": 50.829,
+   "e": 51.167
+  },
+  {
+   "w": "a",
+   "who": "D",
+   "line": "l9",
+   "s": 51.167,
+   "e": 51.335
+  },
+  {
+   "w": "real",
+   "who": "D",
+   "line": "l9",
+   "s": 51.335,
+   "e": 51.673
+  },
+  {
+   "w": "building.",
+   "who": "D",
+   "line": "l9",
+   "s": 51.673,
+   "e": 52.291
+  },
+  {
+   "w": "Concrete",
+   "who": "A",
+   "line": "l10",
+   "s": 52.591,
+   "e": 52.989
+  },
+  {
+   "w": "first,",
+   "who": "A",
+   "line": "l10",
+   "s": 52.989,
+   "e": 53.308
+  },
+  {
+   "w": "then",
+   "who": "A",
+   "line": "l10",
+   "s": 53.308,
+   "e": 53.547
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l10",
+   "s": 53.547,
+   "e": 53.746
+  },
+  {
+   "w": "steel.",
+   "who": "A",
+   "line": "l10",
+   "s": 53.746,
+   "e": 54.065
+  },
+  {
+   "w": "How",
+   "who": "D",
+   "line": "l11",
+   "s": 54.365,
+   "e": 54.543
+  },
+  {
+   "w": "do",
+   "who": "D",
+   "line": "l11",
+   "s": 54.543,
+   "e": 54.686
+  },
+  {
+   "w": "you",
+   "who": "D",
+   "line": "l11",
+   "s": 54.686,
+   "e": 54.865
+  },
+  {
+   "w": "build",
+   "who": "D",
+   "line": "l11",
+   "s": 54.865,
+   "e": 55.114
+  },
+  {
+   "w": "something",
+   "who": "D",
+   "line": "l11",
+   "s": 55.114,
+   "e": 55.507
+  },
+  {
+   "w": "like",
+   "who": "D",
+   "line": "l11",
+   "s": 55.507,
+   "e": 55.721
+  },
+  {
+   "w": "that?",
+   "who": "D",
+   "line": "l11",
+   "s": 55.721,
+   "e": 55.971
+  },
+  {
+   "w": "The",
+   "who": "A",
+   "line": "l12",
+   "s": 56.271,
+   "e": 56.533
+  },
+  {
+   "w": "museum's",
+   "who": "A",
+   "line": "l12",
+   "s": 56.533,
+   "e": 57.057
+  },
+  {
+   "w": "signature",
+   "who": "A",
+   "line": "l12",
+   "s": 57.057,
+   "e": 57.633
+  },
+  {
+   "w": "feature",
+   "who": "A",
+   "line": "l12",
+   "s": 57.633,
+   "e": 58.105
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l12",
+   "s": 58.105,
+   "e": 58.315
+  },
+  {
+   "w": "its",
+   "who": "A",
+   "line": "l12",
+   "s": 58.315,
+   "e": 58.577
+  },
+  {
+   "w": "ten",
+   "who": "A",
+   "line": "l12",
+   "s": 58.577,
+   "e": 58.839
+  },
+  {
+   "w": "sculptural",
+   "who": "A",
+   "line": "l12",
+   "s": 58.839,
+   "e": 59.468
+  },
+  {
+   "w": "cones.",
+   "who": "A",
+   "line": "l12",
+   "s": 59.468,
+   "e": 59.887
+  },
+  {
+   "w": "The",
+   "who": "A",
+   "line": "l12",
+   "s": 59.887,
+   "e": 60.149
+  },
+  {
+   "w": "tallest",
+   "who": "A",
+   "line": "l12",
+   "s": 60.149,
+   "e": 60.62
+  },
+  {
+   "w": "reaches",
+   "who": "A",
+   "line": "l12",
+   "s": 60.62,
+   "e": 61.092
+  },
+  {
+   "w": "88",
+   "who": "A",
+   "line": "l12",
+   "s": 61.092,
+   "e": 61.302
+  },
+  {
+   "w": "metres,",
+   "who": "A",
+   "line": "l12",
+   "s": 61.302,
+   "e": 61.773
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l12",
+   "s": 61.773,
+   "e": 62.035
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l12",
+   "s": 62.035,
+   "e": 62.297
+  },
+  {
+   "w": "design",
+   "who": "A",
+   "line": "l12",
+   "s": 62.297,
+   "e": 62.716
+  },
+  {
+   "w": "helps",
+   "who": "A",
+   "line": "l12",
+   "s": 62.716,
+   "e": 63.083
+  },
+  {
+   "w": "provide",
+   "who": "A",
+   "line": "l12",
+   "s": 63.083,
+   "e": 63.555
+  },
+  {
+   "w": "shade",
+   "who": "A",
+   "line": "l12",
+   "s": 63.555,
+   "e": 63.922
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l12",
+   "s": 63.922,
+   "e": 64.184
+  },
+  {
+   "w": "natural",
+   "who": "A",
+   "line": "l12",
+   "s": 64.184,
+   "e": 64.655
+  },
+  {
+   "w": "ventilation.",
+   "who": "A",
+   "line": "l12",
+   "s": 64.655,
+   "e": 65.389
+  },
+  {
+   "w": "Nine",
+   "who": "D",
+   "line": "l13",
+   "s": 65.689,
+   "e": 66.012
+  },
+  {
+   "w": "cones",
+   "who": "D",
+   "line": "l13",
+   "s": 66.012,
+   "e": 66.388
+  },
+  {
+   "w": "are",
+   "who": "D",
+   "line": "l13",
+   "s": 66.388,
+   "e": 66.657
+  },
+  {
+   "w": "finished",
+   "who": "D",
+   "line": "l13",
+   "s": 66.657,
+   "e": 67.195
+  },
+  {
+   "w": "in",
+   "who": "D",
+   "line": "l13",
+   "s": 67.195,
+   "e": 67.41
+  },
+  {
+   "w": "stainless",
+   "who": "D",
+   "line": "l13",
+   "s": 67.41,
+   "e": 68.002
+  },
+  {
+   "w": "steel",
+   "who": "D",
+   "line": "l13",
+   "s": 68.002,
+   "e": 68.379
+  },
+  {
+   "w": "mesh,",
+   "who": "D",
+   "line": "l13",
+   "s": 68.379,
+   "e": 68.755
+  },
+  {
+   "w": "while",
+   "who": "D",
+   "line": "l13",
+   "s": 68.755,
+   "e": 69.132
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l13",
+   "s": 69.132,
+   "e": 69.401
+  },
+  {
+   "w": "tenth",
+   "who": "D",
+   "line": "l13",
+   "s": 69.401,
+   "e": 69.777
+  },
+  {
+   "w": "combines",
+   "who": "D",
+   "line": "l13",
+   "s": 69.777,
+   "e": 70.315
+  },
+  {
+   "w": "onyx",
+   "who": "D",
+   "line": "l13",
+   "s": 70.315,
+   "e": 70.638
+  },
+  {
+   "w": "and",
+   "who": "D",
+   "line": "l13",
+   "s": 70.638,
+   "e": 70.907
+  },
+  {
+   "w": "glass.",
+   "who": "D",
+   "line": "l13",
+   "s": 70.907,
+   "e": 71.337
+  },
+  {
+   "w": "Every",
+   "who": "D",
+   "line": "l13",
+   "s": 71.337,
+   "e": 71.714
+  },
+  {
+   "w": "material",
+   "who": "D",
+   "line": "l13",
+   "s": 71.714,
+   "e": 72.252
+  },
+  {
+   "w": "contributes",
+   "who": "D",
+   "line": "l13",
+   "s": 72.252,
+   "e": 72.951
+  },
+  {
+   "w": "to",
+   "who": "D",
+   "line": "l13",
+   "s": 72.951,
+   "e": 73.166
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l13",
+   "s": 73.166,
+   "e": 73.435
+  },
+  {
+   "w": "museum's",
+   "who": "D",
+   "line": "l13",
+   "s": 73.435,
+   "e": 73.973
+  },
+  {
+   "w": "distinctive",
+   "who": "D",
+   "line": "l13",
+   "s": 73.973,
+   "e": 74.672
+  },
+  {
+   "w": "identity.",
+   "who": "D",
+   "line": "l13",
+   "s": 74.672,
+   "e": 75.264
+  },
+  {
+   "w": "And",
+   "who": "D",
+   "line": "l14",
+   "s": 75.564,
+   "e": 75.745
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l14",
+   "s": 75.745,
+   "e": 75.927
+  },
+  {
+   "w": "scale",
+   "who": "D",
+   "line": "l14",
+   "s": 75.927,
+   "e": 76.181
+  },
+  {
+   "w": "of",
+   "who": "D",
+   "line": "l14",
+   "s": 76.181,
+   "e": 76.326
+  },
+  {
+   "w": "it?",
+   "who": "D",
+   "line": "l14",
+   "s": 76.326,
+   "e": 76.507
+  },
+  {
+   "w": "Across",
+   "who": "A",
+   "line": "l15",
+   "s": 76.807,
+   "e": 77.212
+  },
+  {
+   "w": "80,000",
+   "who": "A",
+   "line": "l15",
+   "s": 77.212,
+   "e": 77.617
+  },
+  {
+   "w": "square",
+   "who": "A",
+   "line": "l15",
+   "s": 77.617,
+   "e": 78.021
+  },
+  {
+   "w": "metres",
+   "who": "A",
+   "line": "l15",
+   "s": 78.021,
+   "e": 78.426
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "l15",
+   "s": 78.426,
+   "e": 78.629
+  },
+  {
+   "w": "built-up",
+   "who": "A",
+   "line": "l15",
+   "s": 78.629,
+   "e": 79.135
+  },
+  {
+   "w": "space,",
+   "who": "A",
+   "line": "l15",
+   "s": 79.135,
+   "e": 79.54
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l15",
+   "s": 79.54,
+   "e": 79.793
+  },
+  {
+   "w": "museum",
+   "who": "A",
+   "line": "l15",
+   "s": 79.793,
+   "e": 80.197
+  },
+  {
+   "w": "brings",
+   "who": "A",
+   "line": "l15",
+   "s": 80.197,
+   "e": 80.602
+  },
+  {
+   "w": "together",
+   "who": "A",
+   "line": "l15",
+   "s": 80.602,
+   "e": 81.108
+  },
+  {
+   "w": "indoor",
+   "who": "A",
+   "line": "l15",
+   "s": 81.108,
+   "e": 81.513
+  },
+  {
+   "w": "galleries",
+   "who": "A",
+   "line": "l15",
+   "s": 81.513,
+   "e": 82.07
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l15",
+   "s": 82.07,
+   "e": 82.323
+  },
+  {
+   "w": "expansive",
+   "who": "A",
+   "line": "l15",
+   "s": 82.323,
+   "e": 82.879
+  },
+  {
+   "w": "outdoor",
+   "who": "A",
+   "line": "l15",
+   "s": 82.879,
+   "e": 83.335
+  },
+  {
+   "w": "exhibition",
+   "who": "A",
+   "line": "l15",
+   "s": 83.335,
+   "e": 83.942
+  },
+  {
+   "w": "areas.",
+   "who": "A",
+   "line": "l15",
+   "s": 83.942,
+   "e": 84.347
+  },
+  {
+   "w": "Guggenheim",
+   "who": "D",
+   "line": "l16",
+   "s": 84.647,
+   "e": 85.413
+  },
+  {
+   "w": "Abu",
+   "who": "D",
+   "line": "l16",
+   "s": 85.413,
+   "e": 85.732
+  },
+  {
+   "w": "Dhabi",
+   "who": "D",
+   "line": "l16",
+   "s": 85.732,
+   "e": 86.178
+  },
+  {
+   "w": "opened",
+   "who": "D",
+   "line": "l16",
+   "s": 86.178,
+   "e": 86.689
+  },
+  {
+   "w": "to",
+   "who": "D",
+   "line": "l16",
+   "s": 86.689,
+   "e": 86.944
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l16",
+   "s": 86.944,
+   "e": 87.263
+  },
+  {
+   "w": "public",
+   "who": "D",
+   "line": "l16",
+   "s": 87.263,
+   "e": 87.774
+  },
+  {
+   "w": "on",
+   "who": "D",
+   "line": "l16",
+   "s": 87.774,
+   "e": 88.029
+  },
+  {
+   "w": "December",
+   "who": "D",
+   "line": "l16",
+   "s": 88.029,
+   "e": 88.667
+  },
+  {
+   "w": "11,",
+   "who": "D",
+   "line": "l16",
+   "s": 88.667,
+   "e": 88.986
+  },
+  {
+   "w": "2026,",
+   "who": "D",
+   "line": "l16",
+   "s": 88.986,
+   "e": 89.433
+  },
+  {
+   "w": "marking",
+   "who": "D",
+   "line": "l16",
+   "s": 89.433,
+   "e": 90.007
+  },
+  {
+   "w": "a",
+   "who": "D",
+   "line": "l16",
+   "s": 90.007,
+   "e": 90.198
+  },
+  {
+   "w": "new",
+   "who": "D",
+   "line": "l16",
+   "s": 90.198,
+   "e": 90.517
+  },
+  {
+   "w": "chapter",
+   "who": "D",
+   "line": "l16",
+   "s": 90.517,
+   "e": 91.092
+  },
+  {
+   "w": "for",
+   "who": "D",
+   "line": "l16",
+   "s": 91.092,
+   "e": 91.411
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l16",
+   "s": 91.411,
+   "e": 91.73
+  },
+  {
+   "w": "UAE's",
+   "who": "D",
+   "line": "l16",
+   "s": 91.73,
+   "e": 92.176
+  },
+  {
+   "w": "cultural",
+   "who": "D",
+   "line": "l16",
+   "s": 92.176,
+   "e": 92.814
+  },
+  {
+   "w": "landscape.",
+   "who": "D",
+   "line": "l16",
+   "s": 92.814,
+   "e": 93.58
+  },
+  {
+   "w": "Which",
+   "who": "A",
+   "line": "l17",
+   "s": 93.88,
+   "e": 94.189
+  },
+  {
+   "w": "UAE",
+   "who": "A",
+   "line": "l17",
+   "s": 94.189,
+   "e": 94.41
+  },
+  {
+   "w": "architectural",
+   "who": "A",
+   "line": "l17",
+   "s": 94.41,
+   "e": 95.072
+  },
+  {
+   "w": "landmark",
+   "who": "A",
+   "line": "l17",
+   "s": 95.072,
+   "e": 95.514
+  },
+  {
+   "w": "should",
+   "who": "A",
+   "line": "l17",
+   "s": 95.514,
+   "e": 95.867
+  },
+  {
+   "w": "we",
+   "who": "A",
+   "line": "l17",
+   "s": 95.867,
+   "e": 96.044
+  },
+  {
+   "w": "explore",
+   "who": "A",
+   "line": "l17",
+   "s": 96.044,
+   "e": 96.441
+  },
+  {
+   "w": "next?",
+   "who": "A",
+   "line": "l17",
+   "s": 96.441,
+   "e": 96.75
+  },
+  {
+   "w": "Follow",
+   "who": "D",
+   "line": "l18",
+   "s": 97.05,
+   "e": 97.582
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "D",
+   "line": "l18",
+   "s": 97.582,
+   "e": 98.447
+  },
+  {
+   "w": "to",
+   "who": "D",
+   "line": "l18",
+   "s": 98.447,
+   "e": 98.714
+  },
+  {
+   "w": "discover",
+   "who": "D",
+   "line": "l18",
+   "s": 98.714,
+   "e": 99.379
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l18",
+   "s": 99.379,
+   "e": 99.712
+  },
+  {
+   "w": "engineering",
+   "who": "D",
+   "line": "l18",
+   "s": 99.712,
+   "e": 100.577
+  },
+  {
+   "w": "behind",
+   "who": "D",
+   "line": "l18",
+   "s": 100.577,
+   "e": 101.109
+  },
+  {
+   "w": "extraordinary",
+   "who": "D",
+   "line": "l18",
+   "s": 101.109,
+   "e": 102.107
+  },
+  {
+   "w": "projects.",
+   "who": "D",
+   "line": "l18",
+   "s": 102.107,
+   "e": 102.839
+  }
+ ]
+}
