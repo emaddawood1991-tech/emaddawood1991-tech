@@ -26,3 +26,6 @@ Blender via bpy 5.3.0, CPU Cycles only; no GPU; no photo-to-3D / face-reconstruc
 - Human presenter = **Dawoud**; series **"Dawoud & Agentoon"**; the robot always calls him Dawoud. No "Emad" anywhere in dialogue, labels or assets.
 - Character = premium 2D vector SVG rig (`remotion-fx/src/style4/dawoud/`), studio = `src/style4/studio/Studio.tsx`. The Blender 3D human is rejected. Approval status: round-2 character, studio and 10 s test APPROVED by the owner on 2026-12-11. Ep01 preview built with Ep41C (`remotion-fx/src/ep41/Ep41C.tsx`); voices are Kokoro stand-ins until the ElevenLabs MP3s are uploaded.
 - Voice: robot = ElevenLabs Adam; Dawoud = approved natural male voice; Kokoro = labelled stand-in; deliver per-speaker dialogue pack when ElevenLabs audio cannot be downloaded.
+
+## Reusable V2 improvements (Ep02 V2, 2026-12-11)
+- `src/style4/studio/StudioV2.tsx`: luxury studio (walnut, gold, black marble, geographic display). `src/ep42/Ep42V2.tsx`: per-line camera shots (`SHOTS`/`SHOT_OF`), exact-landing `Count`, `PhotoMap` plate, `MonthTiles`, detailed `Tower`. Palette #101820 / #171A20 / #C6A66B / #EAE5DA / #36B879 / #D74343. Real OSM data still needs an allowed map host or uploaded export.
