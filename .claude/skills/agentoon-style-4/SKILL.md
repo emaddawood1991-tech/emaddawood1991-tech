@@ -24,5 +24,5 @@ Blender via bpy 5.3.0, CPU Cycles only; no GPU; no photo-to-3D / face-reconstruc
 
 ## 2026-12-11 update: naming and direction (permanent)
 - Human presenter = **Dawoud**; series **"Dawoud & Agentoon"**; the robot always calls him Dawoud. No "Emad" anywhere in dialogue, labels or assets.
-- Character = premium 2D vector SVG rig (`remotion-fx/src/style4/dawoud/`), studio = `src/style4/studio/Studio.tsx`. The Blender 3D human is rejected. Approval status: round-2 character, studio and 10 s test delivered for review; NOT approved until the owner says so.
+- Character = premium 2D vector SVG rig (`remotion-fx/src/style4/dawoud/`), studio = `src/style4/studio/Studio.tsx`. The Blender 3D human is rejected. Approval status: round-2 character, studio and 10 s test APPROVED by the owner on 2026-12-11. Ep01 preview built with Ep41C (`remotion-fx/src/ep41/Ep41C.tsx`); voices are Kokoro stand-ins until the ElevenLabs MP3s are uploaded.
 - Voice: robot = ElevenLabs Adam; Dawoud = approved natural male voice; Kokoro = labelled stand-in; deliver per-speaker dialogue pack when ElevenLabs audio cannot be downloaded.
