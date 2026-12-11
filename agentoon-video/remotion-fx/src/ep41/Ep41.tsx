@@ -25,7 +25,7 @@ const Note: React.FC<{ t: string; at?: number }> = ({ t, at = 0 }) => { const f 
 const S1: React.FC = () => {
   const f = useCurrentFrame(); const p = easeInOutCubic(f / SC.s1.len);
   return <AbsoluteFill><Scene3><Cam pos={[0, 7 - 1.5 * p, 30 - 6 * p]} look={[0, 3.6, 0]} /><Ground /><City skip={(i, j) => Math.abs(i - 6) < 4 && j > 11} /><group position={[0, 0, 2.5]} scale={0.78}><Scale f={f} build={clamp(f / 70)} tilt={interpolate(f, [30, 150], [0.2, 0.02], { extrapolateRight: "clamp" })} /></group></Scene3>
-    <Tag t="STYLE 4 · HUMAN & AI · EP01 · ILLUSTRATIVE" /><Cap text="1 PENTHOUSE OR 10 APARTMENTS?" at={6} y={930} size={84} /></AbsoluteFill>;
+    <Tag t="DAWOUD & AGENTOON · EP01 · ILLUSTRATIVE" /><Cap text="1 PENTHOUSE OR 10 APARTMENTS?" at={6} y={930} size={84} /></AbsoluteFill>;
 };
 
 const S2: React.FC = () => {
@@ -100,7 +100,7 @@ const S7: React.FC = () => {
 const S8: React.FC = () => {
   const f = useCurrentFrame();
   return <AbsoluteFill><Scene3><Cam pos={[0, 6, 30 - 3 * (f / SC.s8.len)]} look={[0, 3.2, 0]} /><Ground /><City seed={3} skip={(i, j) => Math.abs(i - 6) < 4 && j > 11} /><group scale={0.78}><Scale f={f} build={1} tilt={0.03 * Math.sin(f * 0.07)} /></group></Scene3>
-    <Tag t="STYLE 4 · HUMAN & AI · EPISODE 01" /><Note t="Educational content only, not financial advice. Historical prices are not guaranteed returns. Illustrative graphics, not to scale." />
+    <Tag t="DAWOUD & AGENTOON · EPISODE 01" /><Note t="Educational content only, not financial advice. Historical prices are not guaranteed returns. Illustrative graphics, not to scale." />
     <Cap text="1 OR 10?" at={4} y={880} size={110} color={LIME} /><Cap text="WHAT WOULD YOU BUY?" at={30} y={1030} size={56} /><Cap text="FOLLOW @agentoon.ai" at={60} y={1110} size={44} color={GOLD} /></AbsoluteFill>;
 };
 export const SCENES: Record<string, React.FC> = { s1: S1, s2: S2, s3: S3, s4: S4, s5: S5, s6: S6, s7: S7, s8: S8 };

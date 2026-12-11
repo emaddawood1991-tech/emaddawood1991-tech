@@ -12,7 +12,7 @@ const Tower: React.FC<{ x: number; w: number; h: number; base: number; fill: str
   for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) { const on = r() < lit; const flick = (Math.sin(f / 40 + i * 1.7 + j * 0.9 + seed) > 0.985) ? 0.2 : 1; if (on) dots.push(<rect key={`${i}-${j}`} x={x + 4 + i * 9} y={base - h + 6 + j * 13} width={4} height={6} fill={win} opacity={0.55 * flick} />); }
   return <g><rect x={x} y={base - h} width={w} height={h} fill={fill} />{dots}</g>;
 };
-export const Studio: React.FC<{ f: number; chartA?: number; chartB?: number }> = ({ f, chartA = 0, chartB = 0 }) => {
+export const Studio: React.FC<{ f: number; chartA?: number; chartB?: number; floorOnly?: boolean }> = ({ f, chartA = 0, chartB = 0, floorOnly = false }) => {
   const sky: React.ReactNode[] = []; const far = rng(5), mid = rng(9), near = rng(13);
   const WIN = { x: 40, y: 120, w: 1000, h: 730 }; const base = WIN.y + WIN.h - 20;
   let x = WIN.x; while (x < WIN.x + WIN.w) { const w = 26 + far() * 40, h = 90 + far() * 190; sky.push(<Tower key={`f${x}`} x={x} w={w} h={h} base={base} fill="#1d2a52" win="#7f95d6" seed={Math.floor(x)} f={f} lit={0.25} />); x += w + 2; }
@@ -38,6 +38,7 @@ export const Studio: React.FC<{ f: number; chartA?: number; chartB?: number }> =
         <radialGradient id="holo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stopColor="#c8f031" stopOpacity="0.55" /><stop offset="1" stopColor="#c8f031" stopOpacity="0" /></radialGradient>
         <clipPath id="win"><rect x={WIN.x} y={WIN.y} width={WIN.w} height={WIN.h} /></clipPath>
       </defs>
+      {!floorOnly && <g>
       <rect width={W} height={H} fill="url(#wall)" />
       {/* ceiling light strips */}
       {[0, 1, 2].map((i) => <rect key={i} x={140 + i * 300} y={34 + i * 0} width={240} height={6} rx={3} fill="#ffd9a0" opacity={0.55} />)}
@@ -63,6 +64,7 @@ export const Studio: React.FC<{ f: number; chartA?: number; chartB?: number }> =
       <g transform="translate(590,872)"><rect width={430} height={180} rx={10} fill="#050a18" stroke="#2c4a8a" strokeWidth={3} />
         <text x={16} y={26} fontFamily="Inter, Arial, sans-serif" fontSize={16} fontWeight={700} fill="#8ea8e0">ILLUSTRATIVE · PORTFOLIO VIEW</text>
         {Array.from({ length: 10 }, (_, i) => <rect key={i} x={30 + (i % 5) * 76} y={50 + Math.floor(i / 5) * 62} width={60} height={46} rx={6} fill={i === 3 && f > 120 ? "#7a2630" : "#14305f"} stroke={i === 3 && f > 120 ? "#ff5a4d" : "#C8F031"} strokeWidth={1.5} opacity={0.9} />)}</g>
+      </g>}
       {/* floor */}
       <rect x={0} y={1480} width={W} height={440} fill="url(#floor)" />
       <rect x={0} y={1478} width={W} height={3} fill="#C8F031" opacity={0.35} />
