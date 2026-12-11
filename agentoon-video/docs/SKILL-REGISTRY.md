@@ -77,3 +77,10 @@ ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Applied automatically 
 
 ## Style 4 · HUMAN & AI — Investment Series (registered 2026-12-10)
 Skill `.claude/skills/agentoon-style-4/`; CLAUDE.md section "STYLE 4"; assets `agentoon-video/assets/style4/`; Episode 01 = `episodes/41-style4-human-ai-penthouse-or-ten-apartments/`. Status: research done, voice sample generated, character/studio/map pending owner decision (see FEASIBILITY.md).
+
+## Style 4 · Dawoud & Agentoon (registered 2026-12-10, renamed 2026-12-11)
+- Naming rule: human = **Dawoud**, co-host = Agentoon Robot, the robot calls him Dawoud (never "Emad"). Series "Dawoud & Agentoon".
+- Code (Remotion/SVG, all rendered and inspected): `remotion-fx/src/style4/dawoud/{DawoudRig.tsx,dawoudPose.ts,visemes.ts,DawoudSheets.tsx,DawoudStudioTest.tsx}`, studio `remotion-fx/src/style4/studio/Studio.tsx`, episode `remotion-fx/src/ep41/`.
+- Compositions: `DawoudSheet1..3`, `DawoudHeads`, `StudioPreview`, `DawoudStudioTest` (10 s), `Ep41B` (full episode, needs re-point to the Dawoud rig/voices after approval).
+- Slash skills available (doc/skill files exist): /agentoon-director, -motion, -data-motion, -3d-motion, -camera, -kinetic-type, -infographics, -cinematic-fx, -audio, -qc, -style-4. Effects actually used in Ep01 code: three.js 3D scenes, SpringNumber counters, camera orbits/flyovers, kinetic captions. -cinematic-fx / -infographics components are not yet used in the Ep01 scenes.
+- Voices: robot = ElevenLabs Adam `pNInz6obpgDQGcFmaJgB`; Dawoud = approved natural male voice (preview Grant `uul2KsESjcZ9vnXYlxbZ`); Kokoro = stand-in only.

@@ -1,1605 +1,1703 @@
 {
- "total": 83.365,
+ "total": 87.02,
  "lines": [
   {
    "id": "l1",
-   "who": "E",
+   "who": "D",
    "scene": "s1",
    "show": "Same budget. One luxury penthouse, or ten apartments?",
    "start": 0.15,
-   "end": 3.604
+   "end": 3.547
   },
   {
    "id": "l2",
-   "who": "R",
+   "who": "A",
    "scene": "s1",
-   "show": "Two very different investment strategies.",
-   "start": 3.844,
-   "end": 6.044
+   "show": "Two very different investment strategies, Dawoud.",
+   "start": 3.787,
+   "end": 6.32
   },
   {
    "id": "l3",
-   "who": "E",
+   "who": "D",
    "scene": "s2",
    "show": "With ten apartments, I spread my investment across multiple properties.",
-   "start": 6.284,
-   "end": 10.845
+   "start": 6.56,
+   "end": 11.04
   },
   {
    "id": "l4",
-   "who": "R",
+   "who": "A",
    "scene": "s2",
-   "show": "You can diversify rental income, depend less on one tenant, and sell a single unit when you need cash. That doesn't remove market risk.",
-   "start": 11.085,
-   "end": 19.168
+   "show": "Good thinking, Dawoud. You can diversify rental income, depend less on one tenant, and sell a single unit when you need cash. That doesn't remove market risk.",
+   "start": 11.28,
+   "end": 20.152
   },
   {
    "id": "l5",
-   "who": "E",
+   "who": "D",
    "scene": "s3",
    "show": "But what if thousands of similar apartments compete for the same buyers?",
-   "start": 19.408,
-   "end": 23.277
+   "start": 20.392,
+   "end": 24.174
   },
   {
    "id": "l6",
-   "who": "R",
+   "who": "A",
    "scene": "s3",
-   "show": "Then location, supply and differentiation matter.",
-   "start": 23.517,
-   "end": 26.334
+   "show": "Then location, supply and differentiation matter, Dawoud.",
+   "start": 24.414,
+   "end": 27.526
   },
   {
    "id": "l7",
-   "who": "E",
+   "who": "D",
    "scene": "s4",
    "show": "What if I own something that can't easily be replicated?",
-   "start": 26.574,
-   "end": 29.657
+   "start": 27.766,
+   "end": 30.775
   },
   {
    "id": "l8",
-   "who": "R",
+   "who": "A",
    "scene": "s4",
    "show": "A waterfront location, unique views and limited supply can create a different opportunity.",
-   "start": 29.897,
-   "end": 34.97
+   "start": 31.015,
+   "end": 35.999
   },
   {
    "id": "l9",
-   "who": "E",
+   "who": "D",
    "scene": "s5",
    "show": "Take Bulgari Residences. How have prices changed?",
-   "start": 35.21,
-   "end": 38.599
+   "start": 36.239,
+   "end": 39.573
   },
   {
    "id": "l10",
-   "who": "R",
+   "who": "A",
    "scene": "s5",
-   "show": "One analysis of registered transactions shows a median apartment price near four thousand three hundred dirhams per square foot in twenty twenty-one, and near eleven thousand three hundred in twenty twenty-five. A rising median is not an investor's profit, and past prices are not guaranteed returns.",
-   "start": 38.839,
-   "end": 56.098
+   "show": "One analysis of registered transactions shows a median apartment price near four thousand three hundred dirhams per square foot in twenty twenty-one, and near eleven thousand three hundred in twenty twenty-five. A rising median is not an investor's profit, Dawoud, and past prices are not guaranteed returns.",
+   "start": 39.813,
+   "end": 57.257
   },
   {
    "id": "l11",
-   "who": "E",
+   "who": "D",
    "scene": "s6",
    "show": "And those record penthouse sales?",
-   "start": 56.338,
-   "end": 58.16
+   "start": 57.497,
+   "end": 59.291
   },
   {
    "id": "l12",
-   "who": "R",
+   "who": "A",
    "scene": "s6",
    "show": "A record sale was reported at Aman Residences, but reports differ, so we won't quote it. One sale is not the whole market.",
-   "start": 58.4,
-   "end": 65.481
+   "start": 59.531,
+   "end": 66.474
   },
   {
    "id": "l13",
-   "who": "E",
+   "who": "D",
    "scene": "s7",
    "show": "So one strategy is diversified income, the other is owning something exceptional?",
-   "start": 65.721,
-   "end": 70.96
+   "start": 66.714,
+   "end": 71.731
   },
   {
    "id": "l14",
-   "who": "R",
+   "who": "A",
    "scene": "s7",
-   "show": "Exactly. It depends on your goals, costs, holding period and risk tolerance.",
-   "start": 71.2,
-   "end": 75.42
+   "show": "Exactly, Dawoud. It depends on your goals, costs, holding period and risk tolerance.",
+   "start": 71.971,
+   "end": 76.552
   },
   {
    "id": "l15",
-   "who": "E",
+   "who": "D",
    "scene": "s8",
    "show": "Same budget. Which would you choose?",
-   "start": 75.66,
-   "end": 77.638
+   "start": 76.792,
+   "end": 78.699
   },
   {
    "id": "l16",
-   "who": "R",
+   "who": "A",
    "scene": "s8",
-   "show": "One penthouse, or ten apartments? Tell us below, and follow Agentoon.ai.",
-   "start": 77.878,
-   "end": 82.625
+   "show": "One penthouse, or ten apartments? Tell us below, and follow Agentoon.ai for the next Dawoud and Agentoon comparison.",
+   "start": 78.939,
+   "end": 86.28
   }
  ],
  "words": [
   {
    "w": "Same",
-   "who": "E",
+   "who": "D",
    "line": "l1",
    "s": 0.15,
-   "e": 0.484
+   "e": 0.479
   },
   {
    "w": "budget.",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 0.484,
-   "e": 0.986
+   "s": 0.479,
+   "e": 0.972
   },
   {
    "w": "One",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 0.986,
-   "e": 1.264
+   "s": 0.972,
+   "e": 1.246
   },
   {
    "w": "luxury",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 1.264,
-   "e": 1.71
+   "s": 1.246,
+   "e": 1.684
   },
   {
    "w": "penthouse,",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 1.71,
-   "e": 2.378
+   "s": 1.684,
+   "e": 2.342
   },
   {
    "w": "or",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 2.378,
-   "e": 2.601
+   "s": 2.342,
+   "e": 2.561
   },
   {
    "w": "ten",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 2.601,
-   "e": 2.88
+   "s": 2.561,
+   "e": 2.835
   },
   {
    "w": "apartments?",
-   "who": "E",
+   "who": "D",
    "line": "l1",
-   "s": 2.88,
-   "e": 3.604
+   "s": 2.835,
+   "e": 3.547
   },
   {
    "w": "Two",
-   "who": "R",
+   "who": "A",
    "line": "l2",
-   "s": 3.844,
-   "e": 4.078
+   "s": 3.787,
+   "e": 4.013
   },
   {
    "w": "very",
-   "who": "R",
+   "who": "A",
    "line": "l2",
-   "s": 4.078,
-   "e": 4.359
+   "s": 4.013,
+   "e": 4.285
   },
   {
    "w": "different",
-   "who": "R",
+   "who": "A",
    "line": "l2",
-   "s": 4.359,
-   "e": 4.874
+   "s": 4.285,
+   "e": 4.782
   },
   {
    "w": "investment",
-   "who": "R",
+   "who": "A",
    "line": "l2",
-   "s": 4.874,
-   "e": 5.435
+   "s": 4.782,
+   "e": 5.325
   },
   {
-   "w": "strategies.",
-   "who": "R",
+   "w": "strategies,",
+   "who": "A",
    "line": "l2",
-   "s": 5.435,
-   "e": 6.044
+   "s": 5.325,
+   "e": 5.913
+  },
+  {
+   "w": "Dawoud.",
+   "who": "A",
+   "line": "l2",
+   "s": 5.913,
+   "e": 6.32
   },
   {
    "w": "With",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 6.284,
-   "e": 6.618
+   "s": 6.56,
+   "e": 6.888
   },
   {
    "w": "ten",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 6.618,
-   "e": 6.896
+   "s": 6.888,
+   "e": 7.161
   },
   {
    "w": "apartments,",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 6.896,
-   "e": 7.619
+   "s": 7.161,
+   "e": 7.871
   },
   {
    "w": "I",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 7.619,
-   "e": 7.786
+   "s": 7.871,
+   "e": 8.035
   },
   {
    "w": "spread",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 7.786,
-   "e": 8.231
+   "s": 8.035,
+   "e": 8.472
   },
   {
    "w": "my",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 8.231,
-   "e": 8.453
+   "s": 8.472,
+   "e": 8.691
   },
   {
    "w": "investment",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 8.453,
-   "e": 9.121
+   "s": 8.691,
+   "e": 9.346
   },
   {
    "w": "across",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 9.121,
-   "e": 9.566
+   "s": 9.346,
+   "e": 9.783
   },
   {
    "w": "multiple",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 9.566,
-   "e": 10.122
+   "s": 9.783,
+   "e": 10.33
   },
   {
    "w": "properties.",
-   "who": "E",
+   "who": "D",
    "line": "l3",
-   "s": 10.122,
-   "e": 10.845
+   "s": 10.33,
+   "e": 11.04
+  },
+  {
+   "w": "Good",
+   "who": "A",
+   "line": "l4",
+   "s": 11.28,
+   "e": 11.566
+  },
+  {
+   "w": "thinking,",
+   "who": "A",
+   "line": "l4",
+   "s": 11.566,
+   "e": 12.091
+  },
+  {
+   "w": "Dawoud.",
+   "who": "A",
+   "line": "l4",
+   "s": 12.091,
+   "e": 12.52
   },
   {
    "w": "You",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 11.085,
-   "e": 11.338
+   "s": 12.52,
+   "e": 12.759
   },
   {
    "w": "can",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 11.338,
-   "e": 11.59
+   "s": 12.759,
+   "e": 12.997
   },
   {
    "w": "diversify",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 11.59,
-   "e": 12.146
+   "s": 12.997,
+   "e": 13.522
   },
   {
    "w": "rental",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 12.146,
-   "e": 12.55
+   "s": 13.522,
+   "e": 13.903
   },
   {
    "w": "income,",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 12.55,
-   "e": 13.005
+   "s": 13.903,
+   "e": 14.333
   },
   {
    "w": "depend",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 13.005,
-   "e": 13.409
+   "s": 14.333,
+   "e": 14.714
   },
   {
    "w": "less",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 13.409,
-   "e": 13.712
+   "s": 14.714,
+   "e": 15.001
   },
   {
    "w": "on",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 13.712,
-   "e": 13.914
+   "s": 15.001,
+   "e": 15.191
   },
   {
    "w": "one",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 13.914,
-   "e": 14.167
+   "s": 15.191,
+   "e": 15.43
   },
   {
    "w": "tenant,",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 14.167,
-   "e": 14.621
+   "s": 15.43,
+   "e": 15.859
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 14.621,
-   "e": 14.874
+   "s": 15.859,
+   "e": 16.098
   },
   {
    "w": "sell",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 14.874,
-   "e": 15.177
+   "s": 16.098,
+   "e": 16.384
   },
   {
    "w": "a",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 15.177,
-   "e": 15.329
+   "s": 16.384,
+   "e": 16.527
   },
   {
    "w": "single",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 15.329,
-   "e": 15.733
+   "s": 16.527,
+   "e": 16.908
   },
   {
    "w": "unit",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 15.733,
-   "e": 16.036
+   "s": 16.908,
+   "e": 17.195
   },
   {
    "w": "when",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 16.036,
-   "e": 16.339
+   "s": 17.195,
+   "e": 17.481
   },
   {
    "w": "you",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 16.339,
-   "e": 16.592
+   "s": 17.481,
+   "e": 17.719
   },
   {
    "w": "need",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 16.592,
-   "e": 16.895
-  },
-  {
-   "w": "cash.",
-   "who": "R",
-   "line": "l4",
-   "s": 16.895,
-   "e": 17.248
-  },
-  {
-   "w": "That",
-   "who": "R",
-   "line": "l4",
-   "s": 17.248,
-   "e": 17.551
-  },
-  {
-   "w": "doesn't",
-   "who": "R",
-   "line": "l4",
-   "s": 17.551,
+   "s": 17.719,
    "e": 18.006
   },
   {
-   "w": "remove",
-   "who": "R",
+   "w": "cash.",
+   "who": "A",
    "line": "l4",
    "s": 18.006,
-   "e": 18.41
+   "e": 18.339
+  },
+  {
+   "w": "That",
+   "who": "A",
+   "line": "l4",
+   "s": 18.339,
+   "e": 18.626
+  },
+  {
+   "w": "doesn't",
+   "who": "A",
+   "line": "l4",
+   "s": 18.626,
+   "e": 19.055
+  },
+  {
+   "w": "remove",
+   "who": "A",
+   "line": "l4",
+   "s": 19.055,
+   "e": 19.437
   },
   {
    "w": "market",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 18.41,
-   "e": 18.814
+   "s": 19.437,
+   "e": 19.818
   },
   {
    "w": "risk.",
-   "who": "R",
+   "who": "A",
    "line": "l4",
-   "s": 18.814,
-   "e": 19.168
+   "s": 19.818,
+   "e": 20.152
   },
   {
    "w": "But",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 19.408,
-   "e": 19.636
+   "s": 20.392,
+   "e": 20.614
   },
   {
    "w": "what",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 19.636,
-   "e": 19.909
+   "s": 20.614,
+   "e": 20.881
   },
   {
    "w": "if",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 19.909,
-   "e": 20.091
+   "s": 20.881,
+   "e": 21.059
   },
   {
    "w": "thousands",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 20.091,
-   "e": 20.591
+   "s": 21.059,
+   "e": 21.549
   },
   {
    "w": "of",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 20.591,
-   "e": 20.774
+   "s": 21.549,
+   "e": 21.727
   },
   {
    "w": "similar",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 20.774,
-   "e": 21.183
+   "s": 21.727,
+   "e": 22.127
   },
   {
    "w": "apartments",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 21.183,
-   "e": 21.729
+   "s": 22.127,
+   "e": 22.661
   },
   {
    "w": "compete",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 21.729,
-   "e": 22.139
+   "s": 22.661,
+   "e": 23.062
   },
   {
    "w": "for",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 22.139,
-   "e": 22.367
+   "s": 23.062,
+   "e": 23.284
   },
   {
    "w": "the",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 22.367,
-   "e": 22.594
+   "s": 23.284,
+   "e": 23.507
   },
   {
    "w": "same",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 22.594,
-   "e": 22.867
+   "s": 23.507,
+   "e": 23.774
   },
   {
    "w": "buyers?",
-   "who": "E",
+   "who": "D",
    "line": "l5",
-   "s": 22.867,
-   "e": 23.277
+   "s": 23.774,
+   "e": 24.174
   },
   {
    "w": "Then",
-   "who": "R",
+   "who": "A",
    "line": "l6",
-   "s": 23.517,
-   "e": 23.819
+   "s": 24.414,
+   "e": 24.701
   },
   {
    "w": "location,",
-   "who": "R",
+   "who": "A",
    "line": "l6",
-   "s": 23.819,
-   "e": 24.372
+   "s": 24.701,
+   "e": 25.228
   },
   {
    "w": "supply",
-   "who": "R",
+   "who": "A",
    "line": "l6",
-   "s": 24.372,
-   "e": 24.775
+   "s": 25.228,
+   "e": 25.611
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l6",
-   "s": 24.775,
-   "e": 25.026
+   "s": 25.611,
+   "e": 25.85
   },
   {
    "w": "differentiation",
-   "who": "R",
+   "who": "A",
    "line": "l6",
-   "s": 25.026,
-   "e": 25.881
+   "s": 25.85,
+   "e": 26.664
   },
   {
-   "w": "matter.",
-   "who": "R",
+   "w": "matter,",
+   "who": "A",
    "line": "l6",
-   "s": 25.881,
-   "e": 26.334
+   "s": 26.664,
+   "e": 27.095
+  },
+  {
+   "w": "Dawoud.",
+   "who": "A",
+   "line": "l6",
+   "s": 27.095,
+   "e": 27.526
   },
   {
    "w": "What",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 26.574,
-   "e": 26.85
+   "s": 27.766,
+   "e": 28.035
   },
   {
    "w": "if",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 26.85,
-   "e": 27.034
+   "s": 28.035,
+   "e": 28.215
   },
   {
    "w": "I",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 27.034,
-   "e": 27.172
+   "s": 28.215,
+   "e": 28.35
   },
   {
    "w": "own",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 27.172,
-   "e": 27.402
+   "s": 28.35,
+   "e": 28.574
   },
   {
    "w": "something",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 27.402,
-   "e": 27.908
+   "s": 28.574,
+   "e": 29.068
   },
   {
    "w": "that",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 27.908,
-   "e": 28.185
+   "s": 29.068,
+   "e": 29.338
   },
   {
    "w": "can't",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 28.185,
-   "e": 28.507
+   "s": 29.338,
+   "e": 29.652
   },
   {
    "w": "easily",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 28.507,
-   "e": 28.875
+   "s": 29.652,
+   "e": 30.012
   },
   {
    "w": "be",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 28.875,
-   "e": 29.059
+   "s": 30.012,
+   "e": 30.191
   },
   {
    "w": "replicated?",
-   "who": "E",
+   "who": "D",
    "line": "l7",
-   "s": 29.059,
-   "e": 29.657
+   "s": 30.191,
+   "e": 30.775
   },
   {
    "w": "A",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 29.897,
-   "e": 30.043
+   "s": 31.015,
+   "e": 31.159
   },
   {
    "w": "waterfront",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 30.043,
-   "e": 30.629
+   "s": 31.159,
+   "e": 31.734
   },
   {
    "w": "location,",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 30.629,
-   "e": 31.165
+   "s": 31.734,
+   "e": 32.261
   },
   {
    "w": "unique",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 31.165,
-   "e": 31.555
+   "s": 32.261,
+   "e": 32.644
   },
   {
    "w": "views",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 31.555,
-   "e": 31.897
+   "s": 32.644,
+   "e": 32.98
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 31.897,
-   "e": 32.141
+   "s": 32.98,
+   "e": 33.219
   },
   {
    "w": "limited",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 32.141,
-   "e": 32.58
+   "s": 33.219,
+   "e": 33.651
   },
   {
    "w": "supply",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 32.58,
-   "e": 32.97
+   "s": 33.651,
+   "e": 34.034
   },
   {
    "w": "can",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 32.97,
-   "e": 33.214
+   "s": 34.034,
+   "e": 34.274
   },
   {
    "w": "create",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 33.214,
-   "e": 33.604
+   "s": 34.274,
+   "e": 34.657
   },
   {
    "w": "a",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 33.604,
-   "e": 33.751
+   "s": 34.657,
+   "e": 34.801
   },
   {
    "w": "different",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 33.751,
-   "e": 34.287
+   "s": 34.801,
+   "e": 35.328
   },
   {
    "w": "opportunity.",
-   "who": "R",
+   "who": "A",
    "line": "l8",
-   "s": 34.287,
-   "e": 34.97
+   "s": 35.328,
+   "e": 35.999
   },
   {
    "w": "Take",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 35.21,
-   "e": 35.567
+   "s": 36.239,
+   "e": 36.59
   },
   {
    "w": "Bulgari",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 35.567,
-   "e": 36.102
+   "s": 36.59,
+   "e": 37.116
   },
   {
    "w": "Residences.",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 36.102,
-   "e": 36.875
+   "s": 37.116,
+   "e": 37.877
   },
   {
    "w": "How",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 36.875,
-   "e": 37.172
+   "s": 37.877,
+   "e": 38.169
   },
   {
    "w": "have",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 37.172,
-   "e": 37.529
+   "s": 38.169,
+   "e": 38.52
   },
   {
    "w": "prices",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 37.529,
-   "e": 38.004
+   "s": 38.52,
+   "e": 38.988
   },
   {
    "w": "changed?",
-   "who": "E",
+   "who": "D",
    "line": "l9",
-   "s": 38.004,
-   "e": 38.599
+   "s": 38.988,
+   "e": 39.573
   },
   {
    "w": "One",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 38.839,
-   "e": 39.088
+   "s": 39.813,
+   "e": 40.058
   },
   {
    "w": "analysis",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 39.088,
-   "e": 39.585
+   "s": 40.058,
+   "e": 40.548
   },
   {
    "w": "of",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 39.585,
-   "e": 39.784
+   "s": 40.548,
+   "e": 40.744
   },
   {
    "w": "registered",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 39.784,
-   "e": 40.381
+   "s": 40.744,
+   "e": 41.332
   },
   {
    "w": "transactions",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 40.381,
-   "e": 41.077
+   "s": 41.332,
+   "e": 42.018
   },
   {
    "w": "shows",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 41.077,
-   "e": 41.425
+   "s": 42.018,
+   "e": 42.361
   },
   {
    "w": "a",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 41.425,
-   "e": 41.575
+   "s": 42.361,
+   "e": 42.508
   },
   {
    "w": "median",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 41.575,
-   "e": 41.972
+   "s": 42.508,
+   "e": 42.9
   },
   {
    "w": "apartment",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 41.972,
-   "e": 42.52
+   "s": 42.9,
+   "e": 43.439
   },
   {
    "w": "price",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 42.52,
-   "e": 42.868
+   "s": 43.439,
+   "e": 43.782
   },
   {
    "w": "near",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 42.868,
-   "e": 43.166
+   "s": 43.782,
+   "e": 44.076
   },
   {
    "w": "four",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 43.166,
-   "e": 43.465
+   "s": 44.076,
+   "e": 44.37
   },
   {
    "w": "thousand",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 43.465,
-   "e": 43.962
+   "s": 44.37,
+   "e": 44.86
   },
   {
    "w": "three",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 43.962,
-   "e": 44.31
+   "s": 44.86,
+   "e": 45.203
   },
   {
    "w": "hundred",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 44.31,
-   "e": 44.758
+   "s": 45.203,
+   "e": 45.644
   },
   {
    "w": "dirhams",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 44.758,
-   "e": 45.205
+   "s": 45.644,
+   "e": 46.085
   },
   {
    "w": "per",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 45.205,
-   "e": 45.454
+   "s": 46.085,
+   "e": 46.33
   },
   {
    "w": "square",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 45.454,
-   "e": 45.852
+   "s": 46.33,
+   "e": 46.722
   },
   {
    "w": "foot",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 45.852,
-   "e": 46.15
+   "s": 46.722,
+   "e": 47.016
   },
   {
    "w": "in",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 46.15,
-   "e": 46.349
+   "s": 47.016,
+   "e": 47.212
   },
   {
    "w": "twenty",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 46.349,
-   "e": 46.747
+   "s": 47.212,
+   "e": 47.604
   },
   {
    "w": "twenty-one,",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 46.747,
-   "e": 47.394
+   "s": 47.604,
+   "e": 48.241
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 47.394,
-   "e": 47.643
+   "s": 48.241,
+   "e": 48.486
   },
   {
    "w": "near",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 47.643,
-   "e": 47.941
+   "s": 48.486,
+   "e": 48.78
   },
   {
    "w": "eleven",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 47.941,
-   "e": 48.339
+   "s": 48.78,
+   "e": 49.172
   },
   {
    "w": "thousand",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 48.339,
-   "e": 48.836
+   "s": 49.172,
+   "e": 49.662
   },
   {
    "w": "three",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 48.836,
-   "e": 49.184
+   "s": 49.662,
+   "e": 50.005
   },
   {
    "w": "hundred",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 49.184,
-   "e": 49.632
+   "s": 50.005,
+   "e": 50.446
   },
   {
    "w": "in",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 49.632,
-   "e": 49.831
+   "s": 50.446,
+   "e": 50.642
   },
   {
    "w": "twenty",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 49.831,
-   "e": 50.229
+   "s": 50.642,
+   "e": 51.034
   },
   {
    "w": "twenty-five.",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 50.229,
-   "e": 50.925
+   "s": 51.034,
+   "e": 51.72
   },
   {
    "w": "A",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 50.925,
-   "e": 51.074
+   "s": 51.72,
+   "e": 51.867
   },
   {
    "w": "rising",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 51.074,
-   "e": 51.472
+   "s": 51.867,
+   "e": 52.259
   },
   {
    "w": "median",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 51.472,
-   "e": 51.87
+   "s": 52.259,
+   "e": 52.651
   },
   {
    "w": "is",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 51.87,
-   "e": 52.069
+   "s": 52.651,
+   "e": 52.847
   },
   {
    "w": "not",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 52.069,
-   "e": 52.318
+   "s": 52.847,
+   "e": 53.092
   },
   {
    "w": "an",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 52.318,
-   "e": 52.517
+   "s": 53.092,
+   "e": 53.288
   },
   {
    "w": "investor's",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 52.517,
-   "e": 53.114
+   "s": 53.288,
+   "e": 53.876
   },
   {
    "w": "profit,",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 53.114,
-   "e": 53.561
+   "s": 53.876,
+   "e": 54.317
+  },
+  {
+   "w": "Dawoud,",
+   "who": "A",
+   "line": "l10",
+   "s": 54.317,
+   "e": 54.758
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 53.561,
-   "e": 53.81
+   "s": 54.758,
+   "e": 55.003
   },
   {
    "w": "past",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 53.81,
-   "e": 54.108
+   "s": 55.003,
+   "e": 55.297
   },
   {
    "w": "prices",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 54.108,
-   "e": 54.506
+   "s": 55.297,
+   "e": 55.689
   },
   {
    "w": "are",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 54.506,
-   "e": 54.755
+   "s": 55.689,
+   "e": 55.934
   },
   {
    "w": "not",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 54.755,
-   "e": 55.004
+   "s": 55.934,
+   "e": 56.179
   },
   {
    "w": "guaranteed",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 55.004,
-   "e": 55.601
+   "s": 56.179,
+   "e": 56.767
   },
   {
    "w": "returns.",
-   "who": "R",
+   "who": "A",
    "line": "l10",
-   "s": 55.601,
-   "e": 56.098
+   "s": 56.767,
+   "e": 57.257
   },
   {
    "w": "And",
-   "who": "E",
+   "who": "D",
    "line": "l11",
-   "s": 56.338,
-   "e": 56.572
+   "s": 57.497,
+   "e": 57.727
   },
   {
    "w": "those",
-   "who": "E",
+   "who": "D",
    "line": "l11",
-   "s": 56.572,
-   "e": 56.899
+   "s": 57.727,
+   "e": 58.049
   },
   {
    "w": "record",
-   "who": "E",
+   "who": "D",
    "line": "l11",
-   "s": 56.899,
-   "e": 57.272
+   "s": 58.049,
+   "e": 58.417
   },
   {
    "w": "penthouse",
-   "who": "E",
+   "who": "D",
    "line": "l11",
-   "s": 57.272,
-   "e": 57.786
+   "s": 58.417,
+   "e": 58.923
   },
   {
    "w": "sales?",
-   "who": "E",
+   "who": "D",
    "line": "l11",
-   "s": 57.786,
-   "e": 58.16
+   "s": 58.923,
+   "e": 59.291
   },
   {
    "w": "A",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 58.4,
-   "e": 58.545
+   "s": 59.531,
+   "e": 59.674
   },
   {
    "w": "record",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 58.545,
-   "e": 58.933
+   "s": 59.674,
+   "e": 60.054
   },
   {
    "w": "sale",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 58.933,
-   "e": 59.224
+   "s": 60.054,
+   "e": 60.339
   },
   {
    "w": "was",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 59.224,
-   "e": 59.467
+   "s": 60.339,
+   "e": 60.577
   },
   {
    "w": "reported",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 59.467,
-   "e": 59.952
+   "s": 60.577,
+   "e": 61.053
   },
   {
    "w": "at",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 59.952,
-   "e": 60.146
+   "s": 61.053,
+   "e": 61.243
   },
   {
    "w": "Aman",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 60.146,
-   "e": 60.437
+   "s": 61.243,
+   "e": 61.528
   },
   {
    "w": "Residences,",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 60.437,
-   "e": 61.067
+   "s": 61.528,
+   "e": 62.147
   },
   {
    "w": "but",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 61.067,
-   "e": 61.31
+   "s": 62.147,
+   "e": 62.384
   },
   {
    "w": "reports",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 61.31,
-   "e": 61.746
+   "s": 62.384,
+   "e": 62.812
   },
   {
    "w": "differ,",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 61.746,
-   "e": 62.183
+   "s": 62.812,
+   "e": 63.24
   },
   {
    "w": "so",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 62.183,
-   "e": 62.377
+   "s": 63.24,
+   "e": 63.43
   },
   {
    "w": "we",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 62.377,
-   "e": 62.571
+   "s": 63.43,
+   "e": 63.621
   },
   {
    "w": "won't",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 62.571,
-   "e": 62.91
+   "s": 63.621,
+   "e": 63.954
   },
   {
    "w": "quote",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 62.91,
-   "e": 63.25
+   "s": 63.954,
+   "e": 64.286
   },
   {
    "w": "it.",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 63.25,
-   "e": 63.492
+   "s": 64.286,
+   "e": 64.524
   },
   {
    "w": "One",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 63.492,
-   "e": 63.735
+   "s": 64.524,
+   "e": 64.762
   },
   {
    "w": "sale",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 63.735,
-   "e": 64.026
+   "s": 64.762,
+   "e": 65.047
   },
   {
    "w": "is",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 64.026,
-   "e": 64.22
+   "s": 65.047,
+   "e": 65.238
   },
   {
    "w": "not",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 64.22,
-   "e": 64.463
+   "s": 65.238,
+   "e": 65.475
   },
   {
    "w": "the",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 64.463,
-   "e": 64.705
+   "s": 65.475,
+   "e": 65.713
   },
   {
    "w": "whole",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 64.705,
-   "e": 65.045
+   "s": 65.713,
+   "e": 66.046
   },
   {
    "w": "market.",
-   "who": "R",
+   "who": "A",
    "line": "l12",
-   "s": 65.045,
-   "e": 65.481
+   "s": 66.046,
+   "e": 66.474
   },
   {
    "w": "So",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 65.721,
-   "e": 65.944
+   "s": 66.714,
+   "e": 66.927
   },
   {
    "w": "one",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 65.944,
-   "e": 66.223
+   "s": 66.927,
+   "e": 67.194
   },
   {
    "w": "strategy",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 66.223,
-   "e": 66.78
+   "s": 67.194,
+   "e": 67.728
   },
   {
    "w": "is",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 66.78,
-   "e": 67.003
+   "s": 67.728,
+   "e": 67.942
   },
   {
    "w": "diversified",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 67.003,
-   "e": 67.727
+   "s": 67.942,
+   "e": 68.635
   },
   {
    "w": "income,",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 67.727,
-   "e": 68.229
+   "s": 68.635,
+   "e": 69.116
   },
   {
    "w": "the",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 68.229,
-   "e": 68.508
+   "s": 69.116,
+   "e": 69.383
   },
   {
    "w": "other",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 68.508,
-   "e": 68.898
+   "s": 69.383,
+   "e": 69.756
   },
   {
    "w": "is",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 68.898,
-   "e": 69.121
+   "s": 69.756,
+   "e": 69.97
   },
   {
    "w": "owning",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 69.121,
-   "e": 69.567
+   "s": 69.97,
+   "e": 70.397
   },
   {
    "w": "something",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 69.567,
-   "e": 70.18
+   "s": 70.397,
+   "e": 70.984
   },
   {
    "w": "exceptional?",
-   "who": "E",
+   "who": "D",
    "line": "l13",
-   "s": 70.18,
-   "e": 70.96
+   "s": 70.984,
+   "e": 71.731
   },
   {
-   "w": "Exactly.",
-   "who": "R",
+   "w": "Exactly,",
+   "who": "A",
    "line": "l14",
-   "s": 71.2,
-   "e": 71.674
+   "s": 71.971,
+   "e": 72.438
+  },
+  {
+   "w": "Dawoud.",
+   "who": "A",
+   "line": "l14",
+   "s": 72.438,
+   "e": 72.859
   },
   {
    "w": "It",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 71.674,
-   "e": 71.864
+   "s": 72.859,
+   "e": 73.046
   },
   {
    "w": "depends",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 71.864,
-   "e": 72.291
+   "s": 73.046,
+   "e": 73.467
   },
   {
    "w": "on",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 72.291,
-   "e": 72.48
+   "s": 73.467,
+   "e": 73.654
   },
   {
    "w": "your",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 72.48,
-   "e": 72.765
+   "s": 73.654,
+   "e": 73.934
   },
   {
    "w": "goals,",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 72.765,
-   "e": 73.144
+   "s": 73.934,
+   "e": 74.308
   },
   {
    "w": "costs,",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 73.144,
-   "e": 73.523
+   "s": 74.308,
+   "e": 74.682
   },
   {
    "w": "holding",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 73.523,
-   "e": 73.95
+   "s": 74.682,
+   "e": 75.103
   },
   {
    "w": "period",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 73.95,
-   "e": 74.329
+   "s": 75.103,
+   "e": 75.477
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 74.329,
-   "e": 74.567
+   "s": 75.477,
+   "e": 75.711
   },
   {
    "w": "risk",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 74.567,
-   "e": 74.851
+   "s": 75.711,
+   "e": 75.991
   },
   {
    "w": "tolerance.",
-   "who": "R",
+   "who": "A",
    "line": "l14",
-   "s": 74.851,
-   "e": 75.42
+   "s": 75.991,
+   "e": 76.552
   },
   {
    "w": "Same",
-   "who": "E",
+   "who": "D",
    "line": "l15",
-   "s": 75.66,
-   "e": 75.936
+   "s": 76.792,
+   "e": 77.058
   },
   {
    "w": "budget.",
-   "who": "E",
+   "who": "D",
    "line": "l15",
-   "s": 75.936,
-   "e": 76.35
+   "s": 77.058,
+   "e": 77.457
   },
   {
    "w": "Which",
-   "who": "E",
+   "who": "D",
    "line": "l15",
-   "s": 76.35,
-   "e": 76.672
+   "s": 77.457,
+   "e": 77.768
   },
   {
    "w": "would",
-   "who": "E",
+   "who": "D",
    "line": "l15",
-   "s": 76.672,
-   "e": 76.994
+   "s": 77.768,
+   "e": 78.078
   },
   {
    "w": "you",
-   "who": "E",
+   "who": "D",
    "line": "l15",
-   "s": 76.994,
-   "e": 77.224
+   "s": 78.078,
+   "e": 78.3
   },
   {
    "w": "choose?",
-   "who": "E",
+   "who": "D",
    "line": "l15",
-   "s": 77.224,
-   "e": 77.638
+   "s": 78.3,
+   "e": 78.699
   },
   {
    "w": "One",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 77.878,
-   "e": 78.161
+   "s": 78.939,
+   "e": 79.211
   },
   {
    "w": "penthouse,",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 78.161,
-   "e": 78.839
+   "s": 79.211,
+   "e": 79.863
   },
   {
    "w": "or",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 78.839,
-   "e": 79.065
+   "s": 79.863,
+   "e": 80.081
   },
   {
    "w": "ten",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 79.065,
-   "e": 79.347
+   "s": 80.081,
+   "e": 80.353
   },
   {
    "w": "apartments?",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 79.347,
-   "e": 80.082
+   "s": 80.353,
+   "e": 81.06
   },
   {
    "w": "Tell",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 80.082,
-   "e": 80.421
+   "s": 81.06,
+   "e": 81.386
   },
   {
    "w": "us",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 80.421,
-   "e": 80.647
+   "s": 81.386,
+   "e": 81.604
   },
   {
    "w": "below,",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 80.647,
-   "e": 81.099
+   "s": 81.604,
+   "e": 82.039
   },
   {
    "w": "and",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 81.099,
-   "e": 81.382
+   "s": 82.039,
+   "e": 82.31
   },
   {
    "w": "follow",
-   "who": "R",
+   "who": "A",
    "line": "l16",
-   "s": 81.382,
-   "e": 81.834
+   "s": 82.31,
+   "e": 82.745
   },
   {
-   "w": "Agentoon.ai.",
-   "who": "R",
+   "w": "Agentoon.ai",
+   "who": "A",
    "line": "l16",
-   "s": 81.834,
-   "e": 82.625
+   "s": 82.745,
+   "e": 83.452
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "l16",
+   "s": 83.452,
+   "e": 83.724
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l16",
+   "s": 83.724,
+   "e": 83.996
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "l16",
+   "s": 83.996,
+   "e": 84.322
+  },
+  {
+   "w": "Dawoud",
+   "who": "A",
+   "line": "l16",
+   "s": 84.322,
+   "e": 84.757
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l16",
+   "s": 84.757,
+   "e": 85.029
+  },
+  {
+   "w": "Agentoon",
+   "who": "A",
+   "line": "l16",
+   "s": 85.029,
+   "e": 85.573
+  },
+  {
+   "w": "comparison.",
+   "who": "A",
+   "line": "l16",
+   "s": 85.573,
+   "e": 86.28
   }
  ]
 }

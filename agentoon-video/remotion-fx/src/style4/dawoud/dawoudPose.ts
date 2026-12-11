@@ -1,4 +1,4 @@
-import { Pose, NEUTRAL, HANDS, REST_L, REST_R, Arm } from "./EmadRig";
+import { Pose, NEUTRAL, HANDS, REST_L, REST_R, Arm } from "./DawoudRig";
 
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = (x: number) => { const t = clamp(x); return t * t * (3 - 2 * t); };
@@ -22,6 +22,7 @@ export const GEST: Record<string, { L?: Arm; R?: Arm; tilt?: number }> = {
   pinch: { R: { t: [306, 262], hand: HANDS.pinch } },
   thumbsUp: { R: { t: [316, 292], hand: HANDS.thumbsUp } },
   countThree: { R: { t: [322, 238], hand: HANDS.three } },
+  pointUp: { L: { t: [60, 160], hand: HANDS.point } },
   presentChart: { R: { t: [352, 168], hand: HANDS.flat } },
 };
 export const withGesture = (g: string, base: Pose = P()): Pose => ({ ...base, armL: GEST[g].L ?? base.armL, armR: GEST[g].R ?? base.armR });
@@ -38,7 +39,7 @@ export const blinkAt = (f: number, seed = 0) => { const c = (f + seed * 23) % 96
 export type State = "idle" | "talking" | "listening" | "thinking" | "smiling" | "pointing" | "explaining" | "sitting" | "walking" | "presenting" | "reacting";
 
 /** Reusable animation states. `env` = speech loudness 0..1 (talking states), `look` = -1 (toward left of frame) .. 1 (toward right). */
-export function emadState(state: State, f: number, o: { env?: number; look?: number; seed?: number; gesture?: string; gT?: number } = {}): Pose {
+export function dawoudState(state: State, f: number, o: { env?: number; look?: number; seed?: number; gesture?: string; gT?: number } = {}): Pose {
   const env = o.env ?? 0, look = o.look ?? 0, seed = o.seed ?? 0; const br = Math.sin(f / 31 + seed) * 1.0; const bob = Math.sin(f / 26 + seed) * 1.6;
   let p = P({ blink: blinkAt(f, seed), hy: bob * 0.5, by: bob * 0.3, lookX: look * 0.9, turn: look * 0.18, tilt: Math.sin(f / 47 + seed) * 1.4 });
   const sp = viseme(env, f);

@@ -98,7 +98,7 @@ const Leg: React.FC<{ hip: [number, number]; ang: number; knee: number; side: 1 
     <path d={shoe} fill={SHOE} stroke="#000" strokeWidth={1} /></g>);
 };
 
-export const Emad: React.FC<{ p: Pose; view?: [number, number, number, number]; style?: React.CSSProperties; uid?: string }> = ({ p, view = [0, 0, 400, 920], style, uid }) => {
+export const Dawoud: React.FC<{ p: Pose; view?: [number, number, number, number]; style?: React.CSSProperties; uid?: string }> = ({ p, view = [0, 0, 400, 920], style, uid }) => {
   const rid = useId().replace(/:/g, ""); const id = uid ?? rid;
   const SL: [number, number] = [141 + p.bx + p.lean * 0.18, 238 + p.by], SR: [number, number] = [259 + p.bx + p.lean * 0.18, 238 + p.by];
   const toB = (t: [number, number]): [number, number] => [t[0] + p.bx + p.lean * 0.4, t[1] + p.by];
@@ -143,7 +143,7 @@ export const Emad: React.FC<{ p: Pose; view?: [number, number, number, number]; 
         <g transform={`translate(${cx + p.hx + p.lean * 0.2 + t * 5},${112 + p.hy}) rotate(${p.tilt} 0 60)`}>
           {t > -0.4 ? <ellipse cx={-60 * sw} cy={-2} rx={8} ry={15} fill={SKIN_D} /> : null}
           {t < 0.4 ? <ellipse cx={60 * sw} cy={-2} rx={8} ry={15} fill={SKIN_D} /> : null}
-          <path d={`M -59,-22 C -61,-62 -36,-78 0,-78 C 36,-78 61,-62 59,-22 C 60,18 54,50 42,66 C 28,82 12,86 0,86 C -12,86 -28,82 -42,66 C -54,50 -60,18 -59,-22 Z`} fill={SKIN} transform={`scale(${sw},1)`} />
+          <path d={`M -59,-22 C -61,-62 -36,-78 0,-78 C 36,-78 61,-62 59,-22 C 59,18 52,48 40,63 C 27,76 12,80 0,80 C -12,80 -27,76 -40,63 C -52,48 -60,18 -59,-22 Z`} fill={SKIN} transform={`scale(${sw},1)`} />
           <path d={`M 59,-22 C 60,18 54,50 42,68 C 28,86 12,90 0,90 C 20,84 34,66 40,44 C 48,18 52,-6 52,-30 Z`} fill={SKIN_D} opacity={0.28} transform={`scale(${sw},1)`} />
           <ellipse cx={0} cy={-52} rx={34} ry={14} fill={SKIN_L} opacity={0.35} />
           {/* features shift with head turn */}
@@ -151,17 +151,17 @@ export const Emad: React.FC<{ p: Pose; view?: [number, number, number, number]; 
             <Eye cx={-28} side={-1} lookX={p.lookX} lookY={p.lookY} blink={p.blink} wide={Math.max(0, p.browL + p.browIn)} id={id} />
             <Eye cx={28} side={1} lookX={p.lookX} lookY={p.lookY} blink={p.blink} wide={Math.max(0, p.browR + p.browIn)} id={id} />
             {/* brows */}
-            <path d={`M -49,${R(-12 - p.browL * 8 + p.browIn * 3)} C -40,${R(-25 - p.browL * 9)} -20,${R(-27 - p.browL * 9)} -7,${R(-17 - p.browL * 6 - p.browIn * 6)} L -8,${R(-9 - p.browL * 6 - p.browIn * 4)} C -20,${R(-16 - p.browL * 8)} -36,${R(-14 - p.browL * 6)} -48,${R(-3 - p.browL * 4)} Z`} fill={HAIR} />
-            <path d={`M 49,${R(-12 - p.browR * 8 + p.browIn * 3)} C 40,${R(-25 - p.browR * 9)} 20,${R(-27 - p.browR * 9)} 7,${R(-17 - p.browR * 6 - p.browIn * 6)} L 8,${R(-9 - p.browR * 6 - p.browIn * 4)} C 20,${R(-16 - p.browR * 8)} 36,${R(-14 - p.browR * 6)} 48,${R(-3 - p.browR * 4)} Z`} fill={HAIR} />
+            <path d={`M -49,${R(-12 - p.browL * 8 + p.browIn * 3)} C -40,${R(-25 - p.browL * 9)} -20,${R(-27 - p.browL * 9)} -7,${R(-17 - p.browL * 6 - p.browIn * 6)} L -8,${R(-12 - p.browL * 6 - p.browIn * 4)} C -20,${R(-19 - p.browL * 8)} -36,${R(-17 - p.browL * 6)} -48,${R(-6 - p.browL * 4)} Z`} fill={HAIR} />
+            <path d={`M 49,${R(-12 - p.browR * 8 + p.browIn * 3)} C 40,${R(-25 - p.browR * 9)} 20,${R(-27 - p.browR * 9)} 7,${R(-17 - p.browR * 6 - p.browIn * 6)} L 8,${R(-12 - p.browR * 6 - p.browIn * 4)} C 20,${R(-19 - p.browR * 8)} 36,${R(-17 - p.browR * 6)} 48,${R(-6 - p.browR * 4)} Z`} fill={HAIR} />
             {/* nose */}
             <path d="M -4,-6 C -8,10 -10,22 -13,30 C -13,38 -5,42 0,42 C 5,42 13,38 13,30 C 10,26 8,24 7,22 C 6,10 5,2 4,-6" fill={SKIN_L} opacity={0.55} />
             <path d="M 7,0 C 9,12 12,22 13,31 C 11,40 5,43 0,43 C 8,40 12,34 9,22 C 8,12 6,4 5,-2 Z" fill={SKIN_D} opacity={0.55} />
             <ellipse cx={-7} cy={36} rx={3.4} ry={2} fill="#6a3f2a" opacity={0.75} /><ellipse cx={7} cy={36} rx={3.4} ry={2} fill="#6a3f2a" opacity={0.75} />
             <path d="M -17,-2 C -20,4 -18,10 -14,12" stroke={SKIN_D} strokeWidth={1.4} fill="none" opacity={0.6} />
             {/* beard */}
-            <clipPath id={`face${id}`}><path d="M -60,-24 C -62,-62 -37,-79 0,-79 C 37,-79 62,-62 60,-24 C 61,18 55,50 43,67 C 29,83 12,87 0,87 C -12,87 -29,83 -43,67 C -55,50 -61,18 -60,-24 Z" transform={`scale(${sw},1)`} /></clipPath>
-            <g clipPath={`url(#face${id})`}><g transform={`translate(${fx * 0.45},0) scale(${sw},1)`}><path d={`M -57,-24 C -59,-8 -61,6 -58,18 C -56,46 -48,64 -34,76 C -20,86 20,86 34,76 C 48,64 56,46 58,18 C 61,6 59,-8 57,-24 L 53,-22 C 53,0 52,12 48,20 C 42,30 34,36 26,40 C 16,36 8,40 0,38 C -8,40 -16,36 -26,40 C -34,36 -42,30 -48,20 C -52,12 -53,0 -53,-22 Z`} fill={HAIR} />
-            <path d="M -30,70 C -12,79 12,79 30,70" stroke="#34353c" strokeWidth={2} fill="none" opacity={0.7} /><path d="M -46,36 C -42,52 -32,66 -18,73" stroke="#2a2b31" strokeWidth={2} fill="none" opacity={0.7} /><path d="M 46,36 C 42,52 32,66 18,73" stroke="#2a2b31" strokeWidth={2} fill="none" opacity={0.7} /></g></g>
+            <clipPath id={`face${id}`}><path d="M -60,-24 C -62,-62 -37,-79 0,-79 C 37,-79 62,-62 60,-24 C 61,18 53,48 41,64 C 28,78 12,82 0,82 C -12,82 -28,78 -41,64 C -53,48 -61,18 -60,-24 Z" transform={`scale(${sw},1)`} /></clipPath>
+            <g clipPath={`url(#face${id})`}><g transform={`translate(${fx * 0.3},0) scale(${sw},1)`}><path d={`M -57,-20 C -58,-6 -60,8 -57,20 C -55,44 -46,62 -32,73 C -20,81 20,81 32,73 C 46,62 55,44 57,20 C 60,8 58,-6 57,-20 L 54,-18 C 54,-2 53,10 49,19 C 43,29 35,35 26,39 C 16,35 8,39 0,37 C -8,39 -16,35 -26,39 C -35,35 -43,29 -49,19 C -53,10 -54,-2 -54,-18 Z`} fill={HAIR} />
+            <path d="M -28,67 C -12,75 12,75 28,67" stroke="#34353c" strokeWidth={2} fill="none" opacity={0.7} /><path d="M -46,36 C -42,52 -32,66 -18,73" stroke="#2a2b31" strokeWidth={2} fill="none" opacity={0.7} /><path d="M 46,36 C 42,52 32,66 18,73" stroke="#2a2b31" strokeWidth={2} fill="none" opacity={0.7} /></g></g>
             {[[-8, 76], [4, 78], [-16, 72], [14, 74], [0, 66], [-22, 64], [22, 66]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={1.3} fill="#8d8f96" opacity={0.7} />)}
             <path d="M -27,41 C -17,34 -7,40 0,37 C 7,40 17,34 27,41 C 19,51 7,47 0,47 C -7,47 -19,51 -27,41 Z" fill={HAIR} />
             <ellipse cx={0} cy={44} rx={22} ry={10} fill={SKIN_D} opacity={0.0} />
@@ -169,8 +169,9 @@ export const Emad: React.FC<{ p: Pose; view?: [number, number, number, number]; 
             <Mouth open={p.mouthOpen} w={p.mouthW} smile={smile} teeth={p.teeth} />
           </g>
           {/* hair: short trimmed sides, receding temples, natural side-swept top */}
-          <g transform={`translate(${fx * 0.4},0)`}>
-            <path d="M -59,-6 C -64,-50 -42,-82 0,-84 C 42,-82 64,-50 59,-6 L 54,-30 C 52,-44 42,-52 30,-56 C 16,-62 -4,-60 -20,-56 C -34,-52 -46,-44 -52,-30 Z" fill={HAIR} />
+          <clipPath id={`hair${id}`}><path d="M -64,-6 C -68,-56 -44,-90 0,-92 C 44,-90 68,-56 64,-6 L 58,-4 L 0,-20 L -58,-4 Z" transform={`scale(${sw},1)`} /></clipPath>
+          <g clipPath={`url(#hair${id})`} transform={`translate(${fx * 0.12},0)`}>
+            <path d="M -58,-8 C -62,-50 -42,-80 0,-82 C 42,-80 62,-50 58,-8 L 54,-26 C 52,-34 46,-42 38,-48 C 28,-56 14,-58 -4,-56 C -22,-54 -38,-48 -48,-36 C -52,-30 -54,-20 -54,-12 Z" fill={HAIR} />
             <path d="M -40,-66 C -20,-78 14,-80 38,-70 M -48,-52 C -30,-68 2,-72 30,-64 M -52,-40 C -38,-56 -10,-62 18,-58" stroke="#33343b" strokeWidth={2} fill="none" opacity={0.85} />
             <path d="M -50,-40 C -30,-58 -4,-62 22,-57" stroke="#000" strokeWidth={3} fill="none" opacity={0.5} />
           </g>

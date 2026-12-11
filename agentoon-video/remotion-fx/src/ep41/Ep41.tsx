@@ -29,7 +29,7 @@ const S1: React.FC = () => {
 };
 
 const S2: React.FC = () => {
-  const f = useCurrentFrame(); const a = lineF("s2", "R").s; const cams = f / SC.s2.len;
+  const f = useCurrentFrame(); const a = lineF("s2", "A").s; const cams = f / SC.s2.len;
   return <AbsoluteFill><Scene3><Cam pos={[-3 + 6 * cams, 17 - 2 * cams, 15]} look={[0, 0, -3]} /><Ground /><City seed={5} />
     {APT.map((q, i) => {
       const k = easeOutCubic((f - 14 - i * 9) / 18); const vacant = i === 3 && f > a + 95; const sold = i === 7 && f > a + 150; const pulse = 0.55 + 0.45 * Math.sin((f - i * 7) * 0.22);
@@ -43,11 +43,11 @@ const S2: React.FC = () => {
 const S3: React.FC = () => {
   const f = useCurrentFrame(); const p = easeInOutCubic(f / SC.s3.len);
   return <AbsoluteFill><Scene3 fogFar={46}><Cam pos={[0, 9, 10 - 20 * p]} look={[0, 0.8, -8 - 20 * p]} fov={55} /><Ground /><City seed={9} cols={13} rows={34} show={clamp(f / 90)} tint="#101c33" /></Scene3>
-    <Tag t="ILLUSTRATIVE · NO SUPPLY NUMBERS SHOWN" /><Cap text="SUPPLY VS. DEMAND" at={lineF("s3", "R").s} y={960} size={80} /></AbsoluteFill>;
+    <Tag t="ILLUSTRATIVE · NO SUPPLY NUMBERS SHOWN" /><Cap text="SUPPLY VS. DEMAND" at={lineF("s3", "A").s} y={960} size={80} /></AbsoluteFill>;
 };
 
 const S4: React.FC = () => {
-  const f = useCurrentFrame(); const a = lineF("s4", "R").s; const draw = clamp(f / 60); const rise = easeOutCubic((f - 70) / 50);
+  const f = useCurrentFrame(); const a = lineF("s4", "A").s; const draw = clamp(f / 60); const rise = easeOutCubic((f - 70) / 50);
   const pts = useMemo(() => IslandShape.getPoints(160).map((q) => new THREE.Vector3(q.x, 0.07, -q.y)), []);
   const geo = useMemo(() => new THREE.BufferGeometry().setFromPoints(pts), [pts]);
   const orbit = (f / SC.s4.len) * 0.9;
@@ -62,7 +62,7 @@ const S4: React.FC = () => {
 };
 
 const S5: React.FC = () => {
-  const f = useCurrentFrame(); const a = lineF("s5", "R").s; const t1 = a + 110, t2 = a + 205;
+  const f = useCurrentFrame(); const a = lineF("s5", "A").s; const t1 = a + 110, t2 = a + 205;
   const b1 = easeOutCubic((f - t1) / 40), b2 = easeOutCubic((f - t2) / 60); const ang = 0.5 + f * 0.0022;
   return <AbsoluteFill><Scene3 fogFar={50}><Cam pos={[Math.sin(ang) * 23, 7, Math.cos(ang) * 23]} look={[0, 2.4, 0]} fov={44} /><Ground />
     <Box p={[-2.4, (4.328 * 0.3 * b1) / 2, 0]} s={[1.5, Math.max(0.001, 4.328 * 0.3 * b1), 1.5]} c="#1a2a4e" e="#3f78ff" ei={0.45} />
@@ -76,7 +76,7 @@ const S5: React.FC = () => {
 };
 
 const S6: React.FC = () => {
-  const f = useCurrentFrame(); const a = lineF("s6", "R").s; const p = easeInOutCubic(f / (a + 60)); const rise = easeOutCubic((f - a) / 50);
+  const f = useCurrentFrame(); const a = lineF("s6", "A").s; const p = easeInOutCubic(f / (a + 60)); const rise = easeOutCubic((f - a) / 50);
   return <AbsoluteFill><Scene3 fogFar={50}><Cam pos={[-6 + 9 * p, 8 - 2.2 * p, 12 - 7 * p]} look={[2 * p, 1.2, -1 - 4 * p]} fov={48} /><Ground /><City seed={11} cols={13} rows={16} />
     <Box p={[3, (2.6 * rise) / 2, -5]} s={[1.0, Math.max(0.001, 2.6 * rise), 1.0]} c="#1b2c52" e={GOLD} ei={0.5} /><Box p={[3, 2.6 * rise + 0.05, -5]} s={[1.15, 0.1, 1.15]} c={GOLD} e={GOLD} ei={0.7} />
     <mesh position={[3, 0.03, -5]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[1.0 + (f % 40) * 0.05, 1.05 + (f % 40) * 0.05, 48]} /><meshBasicMaterial color={GOLD} transparent opacity={clamp(1 - (f % 40) / 40) * rise} /></mesh></Scene3>
@@ -87,7 +87,7 @@ const S6: React.FC = () => {
 const L1 = ["Diversified rental income", "Multiple tenants", "Potentially greater selling flexibility", "More property management", "Vacancy and maintenance exposure"];
 const L2 = ["Exceptional property scarcity", "Potential capital appreciation", "Concentrated investment risk", "Potentially limited buyer pool", "Significant ownership costs"];
 const S7: React.FC = () => {
-  const f = useCurrentFrame(); const a = lineF("s7", "R").s; const orb = f * 0.004;
+  const f = useCurrentFrame(); const a = lineF("s7", "A").s; const orb = f * 0.004;
   const Item: React.FC<{ t: string; i: number; c: string; at: number; neg?: boolean }> = ({ t, i, c, at, neg }) => { const k = easeOutCubic((f - at - i * 16) / 14); return <div style={{ opacity: k, transform: `translateX(${(1 - k) * 80}px)`, display: "flex", alignItems: "center", gap: 18, margin: "9px 0", fontSize: 40, fontWeight: 700, color: WHITE }}><span style={{ width: 20, height: 20, borderRadius: 6, background: neg && i >= 3 ? "#FF8A5B" : c, boxShadow: `0 0 18px ${c}` }} />{t}</div>; };
   return <AbsoluteFill><Scene3 fogFar={44}><Cam pos={[Math.sin(orb) * 15, 9, Math.cos(orb) * 15]} look={[0, 1, -4]} /><Ground /><City seed={21} /></Scene3>
     <AbsoluteFill style={{ background: "linear-gradient(180deg,#060b16cc,#060b16ee)" }} />
@@ -113,14 +113,14 @@ const Cast: React.FC = () => {
   const f = useCurrentFrame();
   const cur = TL.lines.find((l) => f >= l.sf - 2 && f <= l.ef + 2);
   const sceneId = [...TL.scenes].reverse().find((s) => f >= s.start)!.id;
-  const eEnv = TL.lipE[f] ?? 0; const speakingE = cur?.who === "E"; const speakingR = cur?.who === "R";
+  const eEnv = TL.lipE[f] ?? 0; const speakingE = cur?.who === "D"; const speakingR = cur?.who === "A";
   const pointing = ["s4", "s5", "s6"].includes(sceneId);
   let pose = "idle";
   if (speakingE) pose = eEnv > 0.3 ? (pointing ? "point" : "talk") : "talk2"; else if (speakingR) pose = "listen"; else pose = "idle";
   if (sceneId === "s8" && f > TL.lines[TL.lines.length - 1].ef - 6) pose = "smile";
   const bob = Math.sin(f / 17) * 2.5 + (speakingE ? Math.sin(f / 5) * 1.5 : 0);
   const names = ["idle", "talk", "talk2", "point", "listen", "smile"];
-  const rLines = TL.lines.filter((l) => l.who === "R");
+  const rLines = TL.lines.filter((l) => l.who === "A");
   const gestures: Gest2[] = rLines.map((l) => ({ type: ["s5", "s6"].includes(l.scene) ? "present" : "explain", from: l.sf + 6, to: l.ef - 4, hand: "R" as const }));
   const rp = pose2(f, { lip: { fps: 30, a: TL.lipR }, speaking: rLines.map((l) => [l.sf, l.ef] as [number, number]), gestures, seed: 3 });
   const rw = 250;
@@ -135,10 +135,10 @@ const Cast: React.FC = () => {
 
 export const Subs: React.FC = () => {
   const f = useCurrentFrame(); const l = TL.lines.find((q) => f >= q.sf && f <= q.ef + 4); if (!l) return null;
-  const col = l.who === "E" ? GOLD : LIME;
+  const col = l.who === "D" ? GOLD : LIME;
   const parts = l.text.match(/[^.?!]+[.?!]*\s*/g) ?? [l.text]; const tot = parts.reduce((n, x) => n + x.length, 0); let acc = l.sf; let cur = parts[parts.length - 1];
   for (const x of parts) { const d = ((l.ef - l.sf) * x.length) / tot; if (f < acc + d) { cur = x; break; } acc += d; }
-  return <div style={{ position: "absolute", left: 50, right: 50, top: 1640, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 26, letterSpacing: ".08em" }}>{l.who === "E" ? "EMAD" : "AGENTOON"}</span><br />{cur.trim()}</div>;
+  return <div style={{ position: "absolute", left: 50, right: 50, top: 1640, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 36, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 26, letterSpacing: ".08em" }}>{l.who === "D" ? "DAWOUD" : "AGENTOON"}</span><br />{cur.trim()}</div>;
 };
 
 export const Ep41: React.FC = () => (
