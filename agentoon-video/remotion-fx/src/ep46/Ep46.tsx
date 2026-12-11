@@ -36,7 +36,7 @@ const Film: React.FC<{ shot: keyof typeof COUNT; idx: number; filter?: string; z
     </div>
   </div>;
 };
-const Shade: React.FC<{ top?: number; bottom?: number }> = ({ top = 0.55, bottom = 0.75 }) => <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(5,11,23,${top}) 0%, rgba(5,11,23,0) 20%, rgba(5,11,23,0) 62%, rgba(5,11,23,${bottom}) 100%)` }} />;
+const Shade: React.FC<{ top?: number; bottom?: number; reach?: number }> = ({ top = 0.55, bottom = 0.75, reach = 20 }) => <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(5,11,23,${top}) 0%, rgba(5,11,23,0) ${reach}%, rgba(5,11,23,0) 62%, rgba(5,11,23,${bottom}) 100%)` }} />;
 const Tag: React.FC<{ t: string; c?: string; y?: number }> = ({ t, c = "#b9c8e6", y = 64 }) => <div style={{ position: "absolute", left: 46, right: 46, top: y, fontFamily: theme.mono, fontSize: 24, color: c, letterSpacing: ".05em", textShadow: "0 2px 10px #000d" }}>{t}</div>;
 const Chip: React.FC<{ x: number; y: number; t: string; c?: string; at?: number; size?: number; w?: number; align?: "left" | "center" }> = ({ x, y, t, c = WHITE, at = 0, size = 36, w, align = "left" }) => {
   const f = useCurrentFrame(); const k = easeOutCubic((f - at) / 12); if (f < at) return null;
@@ -48,7 +48,7 @@ const S1: React.FC = () => {
   const f = useCurrentFrame(); const len = SC.s1.len; const p = easeInOutCubic(f / (len * 0.97));
   const year = Math.round(2026 - 20 * p);
   return <AbsoluteFill style={{ background: NAVY }}>
-    <Film shot="A" idx={95 - 95 * p} zoom={1.0 + 0.12 * p} />
+    <Film shot="A" idx={95 - 95 * p} zoom={1.0 + 0.24 * p} />
     <Shade top={0.7} bottom={0.8} />
     <div style={{ position: "absolute", right: 46, top: 128, fontFamily: theme.mono, fontWeight: 800, fontSize: 120, color: GOLD, textShadow: "0 4px 24px #000c", letterSpacing: "-.02em" }}>{year}</div>
     <Tag t="GUGGENHEIM ABU DHABI · VISUAL RECONSTRUCTION (ILLUSTRATIVE)" />
@@ -113,7 +113,7 @@ const S3: React.FC = () => {
     <div style={{ position: "absolute", left: x0 - 4, top: y - 14, width: 4, height: 36, background: c }} /><div style={{ position: "absolute", left: x0 + (x1 - x0) * k, top: y - 14, width: 4, height: 36, background: c }} />
     <div style={{ position: "absolute", left: x0, top: y + 22, width: x1 - x0, textAlign: "center", fontFamily: FONT, fontWeight: 900, fontSize: 34, color: c }}>{t}</div></div>; };
   return <AbsoluteFill style={{ background: NAVY }}>
-    <Film shot="A" idx={4 + 18 * easeInOutCubic(f / len)} filter="brightness(.5) saturate(.8)" zoom={1.1} />
+    <Film shot="A" idx={4 + 18 * easeInOutCubic(f / len)} filter="brightness(.5) saturate(.8)" zoom={1.1 + 0.22 * (f / len)} />
     <Shade top={0.7} bottom={0.8} />
     <Tag t="TIMELINE · DCT / BESIX / HSSG · 2006 ANNOUNCEMENT: REPORTED" />
     <div style={{ position: "absolute", left: 110, top: 856, width: 860 * ax, height: 6, background: "linear-gradient(90deg,#c9a24b,#f4f6fa)", borderRadius: 3 }} />
@@ -134,7 +134,7 @@ const S4: React.FC = () => {
   const f = useCurrentFrame(); const len = SC.s4.len; const a = rel("l7"); const t0 = a + 40; const PXM = 10.5; const top = 950;
   const deepest = PILES.reduce((b, p, i) => (p.m > PILES[b].m ? i : b), 0);
   return <AbsoluteFill style={{ background: NAVY }}>
-    <Film shot="A" idx={14 + 20 * easeInOutCubic(f / len)} zoom={1.05} filter="brightness(.8)" />
+    <Film shot="A" idx={14 + 20 * easeInOutCubic(f / len)} zoom={1.05 + 0.22 * (f / len)} filter="brightness(.8)" />
     <Shade top={0.65} bottom={0.55} />
     <Tag t="ILLUSTRATIVE CONSTRUCTION RECONSTRUCTION · NOT SITE FOOTAGE" />
     <div style={{ position: "absolute", left: 46, top: 150 }}>
@@ -160,7 +160,7 @@ const S4: React.FC = () => {
 const S5: React.FC = () => {
   const f = useCurrentFrame(); const len = SC.s5.len;
   return <AbsoluteFill style={{ background: NAVY }}>
-    <Film shot="A" idx={36 + 23 * easeInOutCubic(f / len)} zoom={1.08} />
+    <Film shot="A" idx={36 + 23 * easeInOutCubic(f / len)} zoom={1.08 + 0.24 * (f / len)} />
     <Shade top={0.6} bottom={0.6} />
     <Tag t="ILLUSTRATIVE RECONSTRUCTION · MAIN CONSTRUCTION 2021–2026" />
     <Chip x={60} y={190} t="MAIN CONTRACTORS" c={GOLD} at={8} size={30} />
@@ -186,7 +186,7 @@ const S6: React.FC = () => {
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: clamp((f - (a + 70)) / 20) }}>
       {FLOW.map((d, i) => <path key={i} d={d} fill="none" stroke="#ffffffaa" strokeWidth={4} strokeLinecap="round" strokeDasharray="34 30" strokeDashoffset={-(f * (4 + i)) % 64} />)}
     </svg>
-    <div style={{ position: "absolute", left: 46, top: 1230, fontFamily: theme.mono, fontSize: 22, color: "#dbe6ff", opacity: clamp((f - (a + 90)) / 16) }}>ILLUSTRATIVE AIRFLOW · NOT AN ENGINEERING SIMULATION</div>
+    <div style={{ position: "absolute", left: 46, top: 1320, fontFamily: theme.mono, fontSize: 22, color: "#dbe6ff", opacity: clamp((f - (a + 90)) / 16) }}>ILLUSTRATIVE AIRFLOW · NOT AN ENGINEERING SIMULATION</div>
     <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
       <line x1={1000} x2={1000} y1={1170} y2={1170 - 640 * lineK} stroke={GOLD} strokeWidth={5} />
       <line x1={980} x2={1020} y1={1170} y2={1170} stroke={GOLD} strokeWidth={5} /><line x1={980} x2={1020} y1={1170 - 640 * lineK} y2={1170 - 640 * lineK} stroke={GOLD} strokeWidth={5} />
@@ -194,7 +194,7 @@ const S6: React.FC = () => {
     {num && <div style={{ position: "absolute", right: 70, top: 480, textAlign: "right", fontFamily: FONT, color: GOLD, textShadow: "0 3px 14px #000" }}><AnimatedCounter from={0} to={88} start={a + 130} dur={40} suffix=" m" size={110} color={GOLD} /></div>}
     <Cap text="10 SCULPTURAL CONES" at={rel("l12")} y={170} size={74} color={WHITE} />
     <Cap text="UP TO 88 METRES" at={rel("l12") + 40} y={260} size={60} color={LIME} />
-    <Chip x={46} y={1290} t="TALLEST CONE: 88 m (DCT) · BESIX REPORTS 91 m" c={"#b9c8e6"} at={a + 170} size={24} w={760} />
+    <Chip x={46} y={1390} t="TALLEST CONE: 88 m (DCT) · BESIX REPORTS 91 m" c={"#b9c8e6"} at={a + 170} size={24} w={760} />
   </AbsoluteFill>;
 };
 
@@ -205,7 +205,7 @@ const S7: React.FC = () => {
   const onyx = f >= sw;
   return <AbsoluteFill style={{ background: NAVY }}>
     <Film shot="C" idx={idx} zoom={1.05} />
-    <Shade top={0.55} bottom={0.65} />
+    <Shade top={0.85} bottom={0.65} reach={34} />
     <Tag t="RECONSTRUCTION · MATERIALS PER DCT / BESIX · NOT SITE PHOTOS" />
     <Cap text={onyx ? "1 × ONYX + GLASS" : "9 × STAINLESS STEEL MESH"} at={onyx ? sw : 8} y={190} size={68} color={onyx ? GOLD : WHITE} />
     <Chip x={60} y={onyx ? 340 : 330} t={onyx ? "THE TENTH CONE" : "THE NINE STEEL CONES"} c={onyx ? GOLD : LIME} at={onyx ? sw + 8 : 24} size={34} />
@@ -217,7 +217,7 @@ const STATS: [number, string, string][] = [[80000, "TOTAL BUILT-UP AREA", GOLD],
 const S8: React.FC = () => {
   const f = useCurrentFrame(); const len = SC.s8.len; const a = rel("l15") + 24;
   return <AbsoluteFill style={{ background: NAVY }}>
-    <Film shot="D" idx={8 + 28 * easeInOutCubic(f / len)} zoom={1.04} />
+    <Film shot="D" idx={8 + 28 * easeInOutCubic(f / len)} zoom={1.04 + 0.2 * (f / len)} />
     <Shade top={0.7} bottom={0.78} />
     <Tag t="FIGURES: DCT, JULY 2026 · OTHER SOURCES: 82,500–84,000 m²" />
     {STATS.map(([v, l, c], i) => { const at = a + i * 30; if (f < at - 6) return null; const k = easeOutCubic((f - at + 6) / 12);
@@ -232,8 +232,8 @@ const S8: React.FC = () => {
 const S9: React.FC = () => {
   const f = useCurrentFrame(); const len = SC.s9.len; const d = wf("l16", "December") - 8;
   return <AbsoluteFill style={{ background: NAVY }}>
-    <Film shot="D" idx={34 + 37 * easeInOutCubic(f / len)} zoom={1.0 + 0.06 * (f / len)} />
-    <Shade top={0.65} bottom={0.7} />
+    <Film shot="D" idx={34 + 37 * easeInOutCubic(f / len)} zoom={1.0 + 0.16 * (f / len)} />
+    <Shade top={0.88} bottom={0.7} reach={42} />
     <Tag t="VISUAL RECONSTRUCTION · NOT OPENING-DAY FOOTAGE" />
     <Cap text="11 DECEMBER 2026" at={d} y={250} size={92} color={GOLD} />
     <Cap text="NOW OPEN" at={d + 18} y={380} size={110} color={LIME} />
