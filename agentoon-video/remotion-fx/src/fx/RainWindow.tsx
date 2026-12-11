@@ -22,7 +22,8 @@ const StreakLayer: React.FC<{ s: Streak[]; p: RainPlate; f: number; blur: number
       return <line key={i} x1={q.x + dx * 0.5} y1={y - q.len * 0.5} x2={q.x - dx * 0.5} y2={y + q.len * 0.5} strokeWidth={q.w} opacity={q.a} />; })}
   </g>);
 
-export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean }> = ({ plate, enabled = true }) => {
+/** unmasked: the caller already clips this layer with the same glass mask (e.g. DubaiSkyline children), so skip the per-layer mask (faster). Default false = unchanged behaviour. */
+export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean; unmasked?: boolean }> = ({ plate, enabled = true, unmasked = false }) => {
   const f = useCurrentFrame(); const [ready, setReady] = useState(false); const [h] = useState(() => delayRender("rain-mask"));
   useEffect(() => { const im = new Image(); im.onload = () => { setReady(true); continueRender(h); }; im.onerror = () => continueRender(h); im.src = staticFile(plate.mask); }, [plate.mask, h]);
   const model = React.useMemo(() => {
@@ -37,7 +38,7 @@ export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean }> = ({ 
   if (!enabled || !ready) return null;
   const { box, scale: S } = plate; const url = `url(${staticFile(plate.mask)})`;
   return (
-    <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, pointerEvents: "none", WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "1080px 1920px", maskSize: "1080px 1920px", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat" }}>
+    <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, pointerEvents: "none", ...(unmasked ? {} : { WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "1080px 1920px", maskSize: "1080px 1920px", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat" }) }}>
       {/* soft reflection of the existing exterior (orange sky / window light) on the glass: very subtle, never darkens or recolours the scene */}
       <div style={{ position: "absolute", left: box.x, top: box.y, width: box.w, height: box.h, mixBlendMode: "screen", opacity: 0.55, background: "linear-gradient(104deg, rgba(255,170,110,0) 12%, rgba(255,176,120,.10) 34%, rgba(255,200,150,.05) 44%, rgba(255,170,110,0) 60%), linear-gradient(180deg, rgba(255,200,160,.06), rgba(255,200,160,0) 40%)" }} />
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>

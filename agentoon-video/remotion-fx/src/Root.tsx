@@ -14,6 +14,8 @@ import { Ep30, Ep30Cover, EP30_FRAMES } from "./ep30/Ep30";
 import { Ep31, Ep31Cover, EP31_FRAMES } from "./ep31/Ep31";
 import { Ep32, Ep32Cover, EP32_FRAMES } from "./ep32/Ep32";
 import { Ep34, Ep34Cover, Ep34QC, EP34_FRAMES } from "./ep34/Ep34";
+import { Ep43, Ep43QC, Ep43Cover, EP43_FRAMES } from "./ep43/Ep43";
+import { SkyArt } from "./fx/DubaiSkylineArt";
 import { Ep35, Ep35Cover, Ep35QC, EP35_FRAMES } from "./ep35/Ep35";
 import { Ep36Cover } from "./ep36/Ep36Cover";
 import { Ep36, EP36_FRAMES } from "./ep36/Ep36";
@@ -65,6 +67,10 @@ export const Root: React.FC = () => (
     <Composition id="Ep30Cover" component={Ep30Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="WinRun6" component={WinRun6} durationInFrames={WIN6_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep34Cover" component={Ep34Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="SkyArt" component={SkyArt} durationInFrames={1} fps={FPS} width={2400} height={1400} defaultProps={{ layer: "sky" as const }} calculateMetadata={({ props }: any) => ({ width: props.layer === "sky" ? 2400 : String(props.layer).startsWith("clouds") ? 3000 : 3040, height: 1400 })} />
+    <Composition id="Ep43Cover" component={Ep43Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Ep43" component={Ep43} durationInFrames={EP43_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep43QC" component={Ep43QC} durationInFrames={EP43_FRAMES} fps={FPS} width={W} height={H} defaultProps={{ pk: "A" as const, s: 1.7, ox: 450, oy: 1250 }} />
     <Composition id="Ep34" component={Ep34} durationInFrames={EP34_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep34QC" component={Ep34QC} durationInFrames={EP34_FRAMES} fps={FPS} width={W} height={H} defaultProps={{ pk: "A" as const, s: 1.7, ox: 450, oy: 1250 }} />
     <Composition id="Ep36Cover" component={Ep36Cover} durationInFrames={1} fps={FPS} width={W} height={H} />

@@ -1,0 +1,47 @@
+
+  Nobody tells you this about your first fifteen seconds.
+  -------------------------------------------------------
+    SPECIFICITY   34  ######
+    ADDRESS       96  ###################
+    STAKES        22  ####
+    CURIOSITY     41  ########
+    BREVITY      100  ####################
+    VERDICT       44  WEAK
+    formula      Contrarian Flip  (1 pattern matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  What if Claude Code could become your entire YouTube production team?
+  ---------------------------------------------------------------------
+    SPECIFICITY   52  ##########
+    ADDRESS       46  #########
+    STAKES        22  ####
+    CURIOSITY     59  ###########
+    BREVITY      100  ####################
+    VERDICT       42  WEAK
+    formula      The Question  (2 patterns matched)
+    weakest      STAKES - name what it costs them to keep doing it the current way
+
+  I cut 40 percent of this video and kept every word that mattered.
+  -----------------------------------------------------------------
+    SPECIFICITY   51  ##########
+    ADDRESS       26  #####
+    STAKES        36  #######
+    CURIOSITY     24  ####
+    BREVITY      100  ####################
+    VERDICT       38  WEAK
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      CURIOSITY - cut the half of the sentence that answers itself
+
+  Hey guys, welcome back to my channel, today we are going to talk about YouTube.
+  ------------------------------------------------------------------------
+    SPECIFICITY   15  ###
+    ADDRESS       26  #####
+    STAKES        22  ####
+    CURIOSITY     24  ####
+    BREVITY      100  ####################
+    VERDICT       28  WEAK
+    formula      Unclassified  (no formula matched - that is usually a summary, not a hook)
+    weakest      SPECIFICITY - swap one adjective for a number, a name or a date
+
+  winner: Nobody tells you this about your first fifteen seconds.  (44, WEAK)
+

@@ -1,0 +1,129 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.1
+  },
+  "C": {
+   "name": "Claude",
+   "voice": "am_michael",
+   "speed": 1.05
+  }
+ },
+ "gap": 0.22,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "What if Claude Code could become your entire YouTube production team?",
+   "show": "What if Claude Code could become your entire YouTube production team?",
+   "pad": 0.2
+  },
+  {
+   "id": "l02",
+   "who": "A",
+   "scene": "problem",
+   "speak": "Research, scripts, edits, planning. Developer Jake Schincariol shipped a free, MIT-licensed set of eleven Claude skills for exactly that.",
+   "show": "Research, scripts, edits, planning. Developer Jake Schincariol shipped a free, MIT-licensed set of eleven Claude skills for exactly that.",
+   "pad": 0.2
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "problem",
+   "speak": "Is that built into Claude Code?",
+   "show": "Is that built into Claude Code?",
+   "pad": 0.2
+  },
+  {
+   "id": "l04",
+   "who": "A",
+   "scene": "install",
+   "speak": "No. It's a third-party project. Ask Claude to install it, or clone the repo and copy the skills folder into dot claude slash skills. No API key needed.",
+   "show": "No. It's a third-party project. Ask Claude to install it, or clone the repo and copy the skills folder into .claude/skills. No API key needed.",
+   "pad": 0.22
+  },
+  {
+   "id": "l05",
+   "who": "A",
+   "scene": "script",
+   "speak": "Slash Y T script turns one idea into five hooks from twenty-one formulas, and scores each. We scored our own opening line: forty-two out of a hundred. Weak. The tool says why: stakes.",
+   "show": "/yt-script turns one idea into five hooks from 21 formulas, and scores each. We scored our own opening line: 42 out of 100. Weak. The tool says why: stakes.",
+   "pad": 0.22
+  },
+  {
+   "id": "l06",
+   "who": "A",
+   "scene": "script",
+   "speak": "That score is a heuristic, calibrated on seventy-four hooks. Not a prediction.",
+   "show": "That score is a heuristic, calibrated on 74 hooks. Not a prediction.",
+   "pad": 0.22
+  },
+  {
+   "id": "l07",
+   "who": "A",
+   "scene": "package",
+   "speak": "Slash Y T package checks the title and thumbnail as one pairing, so they never repeat each other.",
+   "show": "/yt-package checks the title and thumbnail as one pairing, so they never repeat each other.",
+   "pad": 0.22
+  },
+  {
+   "id": "l08",
+   "who": "A",
+   "scene": "edit",
+   "speak": "Slash Y T edit reads a transcript and prints an edit decision list: dead air, filler, repeated takes. It doesn't render video. You apply the cuts.",
+   "show": "/yt-edit reads a transcript and prints an edit decision list: dead air, filler, repeated takes. It doesn't render video. You apply the cuts.",
+   "pad": 0.22
+  },
+  {
+   "id": "l09",
+   "who": "A",
+   "scene": "plan",
+   "speak": "Slash Y T plan builds a week, not a month: one main video, one cheap one, three Shorts, sized to your real hours.",
+   "show": "/yt-plan builds a week, not a month: one main video, one cheap one, three Shorts, sized to your real hours.",
+   "pad": 0.22
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "research",
+   "speak": "Slash Y T viral studies a niche from videos you collect, ranked against each channel's own median. Learn the structure. Never copy another creator.",
+   "show": "/yt-viral studies a niche from videos you collect, ranked against each channel's own median. Learn the structure. Never copy another creator.",
+   "pad": 0.22
+  },
+  {
+   "id": "l11",
+   "who": "A",
+   "scene": "voice",
+   "speak": "First, fill in your voice profile. That's how the scripts sound like you.",
+   "show": "First, fill in your voice profile. That's how the scripts sound like you.",
+   "pad": 0.22
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "workflow",
+   "speak": "Eleven skills in all. Nothing publishes itself. These skills write. You upload.",
+   "show": "Eleven skills in all. Nothing publishes itself. These skills write. You upload.",
+   "pad": 0.2
+  },
+  {
+   "id": "l13",
+   "who": "C",
+   "scene": "close",
+   "speak": "So build it once, and reuse it.",
+   "show": "So build it once, and reuse it.",
+   "pad": 0.2
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "close",
+   "speak": "Better tools. Better content. A smarter workflow. Save this video and follow Agentoon dot A I for more AI skills you can actually use.",
+   "show": "Better tools. Better content. A smarter workflow. Save this video and follow Agentoon.ai for more AI skills you can actually use.",
+   "pad": 0.2
+  }
+ ]
+}

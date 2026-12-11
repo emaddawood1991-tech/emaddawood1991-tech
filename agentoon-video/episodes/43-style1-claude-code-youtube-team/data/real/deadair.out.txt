@@ -1,0 +1,10 @@
+
+  /home/user/emaddawood1991-tech/agentoon-video/episodes/43-style1-claude-code-youtube-team/data/real/sample.srt   22.60s in, 5 cues, dead-air floor 0.45s
+
+    FILLER      3.30 ->     4.10    0.80s   Um
+    DEAD        4.33 ->     8.18    3.85s   4.30s gap
+    REPEAT      8.40 ->    11.00    2.60s   restart of "so the first thing is"
+    DEAD       14.22 ->    19.27    5.05s   5.50s gap
+
+  4 cuts, 12.30s removed, 10.30s out (54.4% shorter)
+

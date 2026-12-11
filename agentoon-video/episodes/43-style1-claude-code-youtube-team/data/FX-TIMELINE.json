@@ -1,0 +1,38 @@
+[
+ {
+  "id": "sky",
+  "skill": "agentoon-3d-motion/motion",
+  "comp": "DubaiSkyline (Remotion)",
+  "start": 0,
+  "end": 90,
+  "clip": null,
+  "note": "rainy Downtown Dubai skyline behind the office glass"
+ },
+ {
+  "id": "ui",
+  "skill": "agentoon-ui",
+  "comp": "ScreenSurface + screens43",
+  "start": 0,
+  "end": 84,
+  "clip": null,
+  "note": "monitor content follows the narration"
+ },
+ {
+  "id": "kin",
+  "skill": "agentoon-kinetic-type",
+  "comp": "Kin",
+  "start": 2,
+  "end": 88,
+  "clip": null,
+  "note": "section titles"
+ },
+ {
+  "id": "num",
+  "skill": "agentoon-data-motion",
+  "comp": "roll counters (11, verdict 42)",
+  "start": 2,
+  "end": 35,
+  "clip": null,
+  "note": "11 skills, 42/100"
+ }
+]
