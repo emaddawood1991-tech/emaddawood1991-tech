@@ -1,0 +1,5 @@
+# PLAN: Style 4 Guggenheim Abu Dhabi, "20 years in the making" (repo episode 46) - PHASE 1 (approval gate)
+Phase 1 delivered: facts + source conflicts (SOURCES.md), reference analysis, Blender model v1, 9-view approval sheet vs references, 8-stage construction stills, 3 s construction proof (cones grow along their axes, cranes slew).
+Phase 2 (after your approval): 110-120 s film. Blender hero shots (aerial construction stages, cone assembly fly-through, materials, final orbit) + Remotion (map, timeline, counters, typography, Dawoud 2D + Agentoon robot, captions) + audio. Hero technique: one fixed high-oblique aerial camera with stage-by-stage change (as the reference), carriers: cranes/cones growing, transition: stage dissolve + camera push.
+Blockers: model accuracy (no CAD/BIM/site plan), real map data (Overpass unreachable), official photos/press kit not downloadable by me, Poly Haven/ambientCG blocked, ElevenLabs audio not downloadable, CPU-only Cycles (about 10-40 s per 960x540 frame; full 110 s at 1080x1920 is hours).
+Fact conflicts and unverified items: see SOURCES.md.
