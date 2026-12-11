@@ -26,6 +26,7 @@ import { Ep39, EP39_FRAMES } from "./ep39/Ep39";
 import { Ep40, EP40_FRAMES } from "./ep40/Ep40";
 import { Ep41Graphics, EP41G_FRAMES } from "./ep41/Ep41Graphics";
 import { Ep41, EP41_FRAMES } from "./ep41/Ep41";
+import { Ep41B, EP41B_FRAMES } from "./ep41/Ep41B";
 import { EmadSheet1, EmadSheet2, EmadSheet3, EmadConvo, EMAD_CONVO_FRAMES } from "./style4/emad/EmadSheets";
 import { WinRun6, WIN6_FRAMES } from "./nine/WinRun6";
 import { Gta6Parents, GTA_FRAMES, Gta6RobotTest, ROBOT_TEST_FRAMES } from "./nine/Gta6Parents";
@@ -72,6 +73,7 @@ export const Root: React.FC = () => (
     <Composition id="Ep40" component={Ep40} durationInFrames={EP40_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep41Graphics" component={Ep41Graphics} durationInFrames={EP41G_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep41" component={Ep41} durationInFrames={EP41_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep41B" component={Ep41B} durationInFrames={EP41B_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="EmadSheet1" component={EmadSheet1} durationInFrames={1} fps={FPS} width={1920} height={1080} />
     <Composition id="EmadSheet2" component={EmadSheet2} durationInFrames={1} fps={FPS} width={1920} height={1080} />
     <Composition id="EmadSheet3" component={EmadSheet3} durationInFrames={1} fps={FPS} width={1920} height={1080} />

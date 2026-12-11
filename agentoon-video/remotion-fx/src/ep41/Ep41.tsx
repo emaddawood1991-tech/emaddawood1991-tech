@@ -16,7 +16,7 @@ import { Cam, Scene3, Box, City, Ground, Scale, Cap, APT, IslandShape, NAVY, GOL
  * Layout (1080x1920): 0-230 tag + source note · 250-1150 3D graphics + captions · 1160-1600 presenters · 1630-1740 subtitles.
  */
 export const EP41_FRAMES = TL.frames;
-const SC = Object.fromEntries(TL.scenes.map((s) => [s.id, s])) as Record<string, { id: string; start: number; len: number }>;
+export const SC = Object.fromEntries(TL.scenes.map((s) => [s.id, s])) as Record<string, { id: string; start: number; len: number }>;
 const lineF = (sceneId: string, who: string) => { const l = TL.lines.find((q) => q.scene === sceneId && q.who === who)!; return { s: l.sf - SC[sceneId].start, e: l.ef - SC[sceneId].start }; };
 
 const Tag: React.FC<{ t: string }> = ({ t }) => <div style={{ position: "absolute", left: 46, right: 46, top: 70, fontFamily: theme.mono, fontSize: 25, color: "#8ea0c4", letterSpacing: ".05em" }}>{t}</div>;
@@ -103,7 +103,7 @@ const S8: React.FC = () => {
     <Tag t="STYLE 4 · HUMAN & AI · EPISODE 01" /><Note t="Educational content only, not financial advice. Historical prices are not guaranteed returns. Illustrative graphics, not to scale." />
     <Cap text="1 OR 10?" at={4} y={880} size={110} color={LIME} /><Cap text="WHAT WOULD YOU BUY?" at={30} y={1030} size={56} /><Cap text="FOLLOW @agentoon.ai" at={60} y={1110} size={44} color={GOLD} /></AbsoluteFill>;
 };
-const SCENES: Record<string, React.FC> = { s1: S1, s2: S2, s3: S3, s4: S4, s5: S5, s6: S6, s7: S7, s8: S8 };
+export const SCENES: Record<string, React.FC> = { s1: S1, s2: S2, s3: S3, s4: S4, s5: S5, s6: S6, s7: S7, s8: S8 };
 
 // ---------------- presenters
 const EM_H = 440; const MAN_PX = 919; const ES = EM_H / MAN_PX; // display scale for Emad stills (rendered 1080x1920, man 1356 px tall)
@@ -133,7 +133,7 @@ const Cast: React.FC = () => {
     </AbsoluteFill>);
 };
 
-const Subs: React.FC = () => {
+export const Subs: React.FC = () => {
   const f = useCurrentFrame(); const l = TL.lines.find((q) => f >= q.sf && f <= q.ef + 4); if (!l) return null;
   const col = l.who === "E" ? GOLD : LIME;
   const parts = l.text.match(/[^.?!]+[.?!]*\s*/g) ?? [l.text]; const tot = parts.reduce((n, x) => n + x.length, 0); let acc = l.sf; let cur = parts[parts.length - 1];
