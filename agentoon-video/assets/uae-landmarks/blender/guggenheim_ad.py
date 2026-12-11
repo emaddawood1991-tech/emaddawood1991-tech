@@ -252,8 +252,9 @@ for k in range(26):  # trees
     o.location = (rnd.uniform(-168, -124), rnd.uniform(-30, 4), 2.8); o.data.materials.append(M["grass"]); put(o, "Landscaping", stage_min=7)
 
 # sea + seabed rim + far land
-bm = bmesh.new(); bmesh.ops.create_grid(bm, x_segments=2, y_segments=2, size=1600); sea = obj_from("Sea", bm); sea.data.materials.append(M["water"]); put(sea, "Site_Terrain")
-beach = poly_slab("Shore_Sand", [(-700, 360), (700, 360), (700, 700), (-700, 700)], -0.5, 1.5, M["sand"], "Site_Terrain")
+bm = bmesh.new(); bmesh.ops.create_grid(bm, x_segments=2, y_segments=2, size=30000); sea = obj_from("Sea", bm); sea.data.materials.append(M["water"]); put(sea, "Site_Terrain")
+_fm, _fnt = new_mat("Far_Land"); _fp = principled(_fnt); setin(_fp, "Base Color", (0.66, 0.57, 0.42, 1)); setin(_fp, "Roughness", 1.0); FARLAND = _fm
+beach = poly_slab("Shore_Sand", [(-9000, 360), (9000, 360), (9000, 9000), (-9000, 9000)], -0.5, 1.5, FARLAND, "Site_Terrain")
 for k in range(36):  # distant low buildings for the horizon
     bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0); o = obj_from(f"Far_{k}", bm); w = rnd.uniform(18, 40); h = rnd.uniform(14, 60)
     o.scale = (w, w, h); o.location = (-420 + k * 26 + rnd.uniform(-8, 8), rnd.uniform(380, 520), h / 2); o.data.materials.append(M["stone"]); put(o, "Site_Terrain")
@@ -267,7 +268,7 @@ sky.sun_elevation = math.radians(16); sky.sun_rotation = math.radians(215); sky.
 L(nt, sky, "Color", bg, "Color"); L(nt, bg, "Background", out, "Surface"); bg.inputs["Strength"].default_value = 0.35
 cam_data = bpy.data.cameras.new("Cam"); cam = bpy.data.objects.new("Cam", cam_data); sc.collection.objects.link(cam); sc.camera = cam
 def look(loc, tgt, lens=35, roll=0.0):
-    cam.location = loc; d = Vector(tgt) - Vector(loc); cam.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); cam_data.lens = lens; cam_data.sensor_width = 36
+    cam.location = loc; d = Vector(tgt) - Vector(loc); cam.rotation_euler = d.to_track_quat("-Z", "Y").to_euler(); cam_data.lens = lens; cam_data.sensor_width = 36; cam_data.clip_end = 60000; cam_data.clip_start = 0.5
 def setup_render(w, h, samples):
     r = sc.render; r.engine = "CYCLES"; r.resolution_x = w; r.resolution_y = h; r.resolution_percentage = 100; r.image_settings.file_format = "PNG"
     c = sc.cycles; c.device = "CPU"; c.samples = samples; c.use_adaptive_sampling = True; c.adaptive_threshold = 0.04; c.use_denoising = True
@@ -335,5 +336,51 @@ elif MODE == "proof":
         ang = math.radians(-6 + 12 * fi / max(1, nfr - 1)); ca, sa = math.cos(ang), math.sin(ang)
         look((loc0[0] * ca - loc0[1] * sa * 0.0 + 0, loc0[1], loc0[2]), tgt, lens)
         cam.location.x = loc0[0] + 30 * math.sin(ang) * 2; render(f"{OUT}/proof_{fi:03d}.png"); print("frame", fi, "stage", st)
+elif MODE == "film":
+    # Portrait hero shots for the documentary: film <outdir> <shot> [samples]; frames skip if present (resumable). 540x960, Remotion upscales.
+    shot = argv[2]; spp = int(argv[3]) if len(argv) > 3 else 12; ONLY = {int(x) for x in argv[4].split(",")} if len(argv) > 4 else set(); setup_render(540, 960, spp); d_ = f"{OUT}/{shot}"; os.makedirs(d_, exist_ok=True)
+    smooth = lambda t: t * t * (3 - 2 * t); lerp = lambda a, b, t: a + (b - a) * t
+    L3 = lambda a, b, t: tuple(lerp(x, y, t) for x, y in zip(a, b))
+    base_rot = {c.name: c.rotation_euler.z for c in CRANES}
+    def grow(st, sub, fi):
+        set_stage(st)
+        for o in CONE_OBJS + [o for o in bpy.data.objects if o.name.startswith("Lattice_")]:
+            idx = o["cone"]; g = 1.0
+            if o.name.startswith("Lattice_") and st == 5: g = max(0.0, min(1.0, sub * 10 - idx * 0.9))
+            if o.name.startswith("Cone_") and st == 6: g = max(0.0, min(1.0, sub * 10 - idx * 0.9))
+            if o.name.startswith("Cone_") and st < 6: g = 0.0
+            o.scale = (1, 1, max(g, 0.001))
+            if g < 0.02 and st in (5, 6): o.hide_render = True
+        for c in CRANES: c.rotation_euler.z = base_rot[c.name] + math.radians(fi * 1.1)
+    if shot == "A_stages":       # fixed high-oblique construction time-lapse (hook is this reversed)
+        n = 96
+        for fi in range(n):
+            f_ = f"{d_}/f_{fi:03d}.png"
+            if os.path.exists(f_) or (ONLY and fi not in ONLY): continue
+            grow(min(7, fi // 12), (fi % 12) / 12.0, fi); look((0, -330, 285), (0, -8, 14), 40); render(f_); print("A", fi)
+    elif shot == "B_cones":      # flythrough while the cone skins are installed one after another
+        n = 60
+        for fi in range(n):
+            f_ = f"{d_}/f_{fi:03d}.png"
+            if os.path.exists(f_) or (ONLY and fi not in ONLY): continue
+            t = smooth(fi / (n - 1)); st = 6; grow(st, min(0.99, 0.08 + 0.9 * fi / (n - 1)), fi)
+            look(L3((-170, -200, 125), (26, -100, 30), t), L3((0, 5, 45), (10, 6, 50), t), lerp(40, 38, t)); render(f_); print("B", fi)
+    elif shot == "C_materials":  # steel panel dolly then onyx cone
+        n = 48; setup_render(540, 960, max(spp, 24)); set_stage(7)
+        for fi in range(n):
+            f_ = f"{d_}/f_{fi:03d}.png"
+            if os.path.exists(f_) or (ONLY and fi not in ONLY): continue
+            if fi < 24:
+                t = smooth(fi / 23.0); look(L3((74, -125, 20), (34, -76, 24), t), (8, -42, 27), 42)
+            else:
+                t = smooth((fi - 24) / 23.0); look(L3((-6, -34, 44), (4, -28, 62), t), (-2, 10, 54), 45)
+            render(f_); print("C", fi)
+    elif shot == "D_orbit":      # final warm-light orbit of the completed museum
+        n = 72; set_stage(7); sky.sun_elevation = math.radians(7); sky.sun_intensity = 0.8
+        for fi in range(n):
+            f_ = f"{d_}/f_{fi:03d}.png"
+            if os.path.exists(f_) or (ONLY and fi not in ONLY): continue
+            t = smooth(fi / (n - 1)); th = math.radians(lerp(-120, -58, t)); r = 330; h = lerp(80, 120, t)
+            look((r * math.cos(th), r * math.sin(th), h), (0, 0, 32), 42); render(f_); print("D", fi)
 elif MODE == "blend":
     bpy.ops.wm.save_as_mainfile(filepath=f"{OUT}/guggenheim_ad.blend"); print("saved")

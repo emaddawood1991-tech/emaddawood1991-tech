@@ -1,0 +1,161 @@
+{
+ "voices": {
+  "D": {
+   "name": "Dawoud",
+   "voice": "am_michael",
+   "speed": 1.09
+  },
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.09
+  }
+ },
+ "gap": 0.2,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "s1",
+   "speak": "Twenty years in the making. Abu Dhabi's extraordinary new museum is finally open.",
+   "show": "Twenty years in the making. Abu Dhabi's extraordinary new museum is finally open.",
+   "pad": 0.1
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "s1",
+   "speak": "Dawoud, let's see how it was built.",
+   "show": "Dawoud, let's see how it was built.",
+   "pad": 0.1
+  },
+  {
+   "id": "l3",
+   "who": "D",
+   "scene": "s2",
+   "speak": "Where exactly is it?",
+   "show": "Where exactly is it?",
+   "pad": 0.1
+  },
+  {
+   "id": "l4",
+   "who": "A",
+   "scene": "s2",
+   "speak": "This is Guggenheim Abu Dhabi, a new landmark on Saadiyat Island, designed by legendary architect Frank Gehry.",
+   "show": "This is Guggenheim Abu Dhabi, a new landmark on Saadiyat Island, designed by legendary architect Frank Gehry.",
+   "pad": 0.1
+  },
+  {
+   "id": "l5",
+   "who": "D",
+   "scene": "s3",
+   "speak": "The project was announced in 2006. After early foundation works and years of delays, the main construction contract was awarded in 2021.",
+   "show": "The project was announced in 2006. After early foundation works and years of delays, the main construction contract was awarded in 2021.",
+   "pad": 0.1
+  },
+  {
+   "id": "l6",
+   "who": "A",
+   "scene": "s3",
+   "speak": "So twenty years is the journey. The main construction took about five.",
+   "show": "So twenty years is the journey. The main construction took about five.",
+   "pad": 0.1
+  },
+  {
+   "id": "l7",
+   "who": "A",
+   "scene": "s4",
+   "speak": "Before the museum could rise, engineers installed one thousand, five hundred and eleven foundation piles, some extending as deep as thirty-five metres.",
+   "show": "Before the museum could rise, engineers installed 1,511 foundation piles, some extending as deep as 35 metres.",
+   "pad": 0.1
+  },
+  {
+   "id": "l8",
+   "who": "D",
+   "scene": "s4",
+   "speak": "Thirty-five metres underground, before a single wall.",
+   "show": "Thirty-five metres underground, before a single wall.",
+   "pad": 0.1
+  },
+  {
+   "id": "l9",
+   "who": "D",
+   "scene": "s5",
+   "speak": "The main construction was delivered by BESIX Six Construct and Trojan General Contracting, transforming Gehry's ambitious design into a real building.",
+   "show": "The main construction was delivered by BESIX\u2013Six Construct and Trojan General Contracting, transforming Gehry's ambitious design into a real building.",
+   "pad": 0.1
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "s5",
+   "speak": "Concrete first, then the steel.",
+   "show": "Concrete first, then the steel.",
+   "pad": 0.1
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "s6",
+   "speak": "How do you build something like that?",
+   "show": "How do you build something like that?",
+   "pad": 0.1
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "s6",
+   "speak": "The museum's signature feature is its ten sculptural cones. The tallest reaches eighty-eight metres, and the design helps provide shade and natural ventilation.",
+   "show": "The museum's signature feature is its ten sculptural cones. The tallest reaches 88 metres, and the design helps provide shade and natural ventilation.",
+   "pad": 0.1
+  },
+  {
+   "id": "l13",
+   "who": "D",
+   "scene": "s7",
+   "speak": "Nine cones are finished in stainless steel mesh, while the tenth combines onyx and glass. Every material contributes to the museum's distinctive identity.",
+   "show": "Nine cones are finished in stainless steel mesh, while the tenth combines onyx and glass. Every material contributes to the museum's distinctive identity.",
+   "pad": 0.1
+  },
+  {
+   "id": "l14",
+   "who": "D",
+   "scene": "s8",
+   "speak": "And the scale of it?",
+   "show": "And the scale of it?",
+   "pad": 0.1
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "s8",
+   "speak": "Across eighty thousand square metres of built-up space, the museum brings together indoor galleries and expansive outdoor exhibition areas.",
+   "show": "Across 80,000 square metres of built-up space, the museum brings together indoor galleries and expansive outdoor exhibition areas.",
+   "pad": 0.1
+  },
+  {
+   "id": "l16",
+   "who": "D",
+   "scene": "s9",
+   "speak": "Guggenheim Abu Dhabi opened to the public on December eleventh, twenty twenty-six, marking a new chapter for the UAE's cultural landscape.",
+   "show": "Guggenheim Abu Dhabi opened to the public on December 11, 2026, marking a new chapter for the UAE's cultural landscape.",
+   "pad": 0.1
+  },
+  {
+   "id": "l17",
+   "who": "A",
+   "scene": "s10",
+   "speak": "Which UAE architectural landmark should we explore next?",
+   "show": "Which UAE architectural landmark should we explore next?",
+   "pad": 0.1
+  },
+  {
+   "id": "l18",
+   "who": "D",
+   "scene": "s10",
+   "speak": "Follow Agentoon dot A I to discover the engineering behind extraordinary projects.",
+   "show": "Follow Agentoon.ai to discover the engineering behind extraordinary projects.",
+   "pad": 0.1
+  }
+ ]
+}
