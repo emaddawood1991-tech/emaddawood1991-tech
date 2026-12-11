@@ -76,7 +76,7 @@ const MapSvg: React.FC<{ f: number }> = ({ f }) => {
 };
 const S2: React.FC = () => {
   const f = useCurrentFrame(); const len = SC.s2.len; const a = rel("l4");
-  const z = 1 + 2.3 * easeInOutCubic((f - 40) / (a + 70)); const hand = clamp((f - (a + 60)) / 50);
+  const z = 1 + 0.9 * easeInOutCubic((f - 40) / (a + 70)); const hand = clamp((f - (a + 60)) / 50);
   const pulse = 1 + 0.35 * Math.abs(Math.sin(f / 11));
   return <AbsoluteFill style={{ background: NAVY }}>
     <div style={{ position: "absolute", inset: 0, opacity: 1 - hand, transformOrigin: `${SAAD[0]}px ${SAAD[1]}px`, transform: `scale(${z})` }}>
@@ -89,7 +89,6 @@ const S2: React.FC = () => {
     <Shade top={0.6} bottom={0.7} />
     <Tag t="ILLUSTRATIVE SCHEMATIC · NOT GEOGRAPHIC DATA" />
     <Chip x={90} y={300} t="SAADIYAT CULTURAL DISTRICT" c={LIME} at={rel("l4") - 6} size={38} />
-    <Cap text="SAADIYAT ISLAND" at={rel("l4") + 18} y={420} size={70} color={WHITE} />
     <Chip x={90} y={640} t="ARCHITECT · FRANK GEHRY" c={GOLD} at={wf("l4", "legendary")} size={34} />
   </AbsoluteFill>;
 };
@@ -224,7 +223,7 @@ const S8: React.FC = () => {
     {STATS.map(([v, l, c], i) => { const at = a + i * 30; if (f < at - 6) return null; const k = easeOutCubic((f - at + 6) / 12);
       return <div key={l} style={{ position: "absolute", left: 40, top: 190 + i * 230, opacity: k, transform: `translateX(${(1 - k) * -40}px)` }}>
         <div style={{ display: "flex", alignItems: "baseline", gap: 14, textShadow: "0 4px 18px #000" }}><AnimatedCounter from={0} to={v} start={at} dur={40} size={120} color={c} /><span style={{ fontFamily: FONT, fontWeight: 900, fontSize: 60, color: c }}>m²</span></div>
-        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 36, color: WHITE, marginTop: 4, letterSpacing: ".02em", textShadow: "0 3px 14px #000" }}>{l}</div></div>; })}
+        <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 36, color: WHITE, marginTop: 16, letterSpacing: ".02em", textShadow: "0 3px 14px #000" }}>{l}</div></div>; })}
     <Chip x={60} y={1270} t="INTERIOR NOT MODELLED · EXTERIOR RECONSTRUCTION ONLY" c={"#b9c8e6"} at={a + 90} size={26} w={960} />
   </AbsoluteFill>;
 };
@@ -249,8 +248,7 @@ const S10: React.FC = () => {
   return <AbsoluteFill>
     <Studio f={SC.s10.start + f} chartA={1} chartB={1} />
     <div style={{ position: "absolute", left: 150, top: 330, width: 780, height: 700, borderRadius: 28, overflow: "hidden", border: `3px solid ${LIME}aa`, boxShadow: `0 0 60px ${LIME}55, inset 0 0 40px #000`, opacity: clamp(f / 18) * (1 - sig) }}>
-      <div style={{ position: "absolute", left: -150, top: -330, width: 1080, height: 1920, transform: "scale(1)" }}><div style={{ position: "absolute", inset: 0, transform: "translate(150px,330px)" }}>
-        <div style={{ position: "absolute", left: -150, top: -230, width: 1080, height: 1920, transform: "scale(.78)", transformOrigin: "540px 700px" }}><Film shot="D" idx={idx} filter="saturate(.7) hue-rotate(150deg) brightness(.9)" /></div></div></div>
+      <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transformOrigin: "0 0", transform: "translate(-120px,-470px) scale(.88)" }}><Film shot="D" idx={idx} filter="saturate(.75) hue-rotate(150deg) brightness(.95)" /></div>
       <div style={{ position: "absolute", inset: 0, background: "repeating-linear-gradient(0deg, #35f2ff14 0 2px, transparent 2px 6px)" }} />
     </div>
     <div style={{ position: "absolute", left: 150, top: 290, fontFamily: theme.mono, fontSize: 24, color: LIME, opacity: (1 - sig) }}>HOLOGRAPHIC MODEL · VISUAL RECONSTRUCTION</div>
@@ -308,7 +306,7 @@ const Cast: React.FC = () => {
 const Subs: React.FC = () => {
   const f = useCurrentFrame(); const l = TL.lines.find((q) => f >= q.sf && f <= q.ef + 4); if (!l) return null;
   const col = l.who === "D" ? GOLD : LIME;
-  const parts = l.text.match(/[^.?!]+[.?!]*\s*/g) ?? [l.text]; const tot = parts.reduce((n, x) => n + x.length, 0); let acc = l.sf; let cur = parts[parts.length - 1];
+  const parts = (l.text.replace(/\.ai/g, "\u2024ai").match(/[^.?!]+[.?!]*\s*/g) ?? [l.text]).map((x) => x.replace(/\u2024/g, ".")); const tot = parts.reduce((n, x) => n + x.length, 0); let acc = l.sf; let cur = parts[parts.length - 1];
   for (const x of parts) { const d = ((l.ef - l.sf) * x.length) / tot; if (f < acc + d) { cur = x; break; } acc += d; }
   return <div style={{ position: "absolute", left: 50, right: 50, top: 1690, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 32, lineHeight: 1.2, color: WHITE, textShadow: "0 3px 14px #000d" }}><span style={{ color: col, fontSize: 26, letterSpacing: ".08em" }}>{l.who === "D" ? "DAWOUD" : "AGENTOON"}</span><br />{cur}</div>;
 };
