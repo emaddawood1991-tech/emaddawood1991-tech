@@ -1,0 +1,153 @@
+{
+ "voices": {
+  "D": {
+   "name": "Dawoud",
+   "voice": "am_michael",
+   "speed": 1.09
+  },
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.09
+  }
+ },
+ "gap": 0.16,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "s1",
+   "speak": "A delayed Dubai apartment could cost you tens of thousands in potential rent.",
+   "show": "A delayed Dubai apartment could cost you tens of thousands in potential rent.",
+   "pad": 0.08
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "s1",
+   "speak": "Delays happen, Dawoud. The question is how long, and whether you planned for them.",
+   "show": "Delays happen, Dawoud. The question is how long, and whether you planned for them.",
+   "pad": 0.08
+  },
+  {
+   "id": "l3",
+   "who": "A",
+   "scene": "s2",
+   "speak": "Dawoud, let's look beyond the luxury renders. Every project has a delivery record, and the Dubai Land Department offers a project status enquiry.",
+   "show": "Dawoud, let's look beyond the luxury renders. Every project has a delivery record, and the Dubai Land Department offers a project status enquiry.",
+   "pad": 0.08
+  },
+  {
+   "id": "l4",
+   "who": "D",
+   "scene": "s2",
+   "speak": "So which developers deliver on time? Is it true that most of them are late?",
+   "show": "So which developers deliver on time? Is it true that most of them are late?",
+   "pad": 0.08
+  },
+  {
+   "id": "l5",
+   "who": "A",
+   "scene": "s2",
+   "speak": "I can't prove that. Figures like forty percent on time circulate online, but name no study, sample or dates. So we won't quote them.",
+   "show": "I can't prove that. Figures like forty percent on time circulate online, but name no study, sample or dates. So we won't quote them.",
+   "pad": 0.08
+  },
+  {
+   "id": "l6",
+   "who": "D",
+   "scene": "s3",
+   "speak": "An attractive payment plan means very little if your property isn't ready when you expect it.",
+   "show": "An attractive payment plan means very little if your property isn't ready when you expect it.",
+   "pad": 0.08
+  },
+  {
+   "id": "l7",
+   "who": "A",
+   "scene": "s3",
+   "speak": "Exactly. Delivery differs by developer and project. Overdue is not unfinished, and neither means failed.",
+   "show": "Exactly. Delivery differs by developer and project. Overdue is not unfinished, and neither means failed.",
+   "pad": 0.08
+  },
+  {
+   "id": "l8",
+   "who": "D",
+   "scene": "s4",
+   "speak": "So how do I compare Emaar, DAMAC, Binghatti or any other developer fairly?",
+   "show": "So how do I compare Emaar, DAMAC, Binghatti or any other developer fairly?",
+   "pad": 0.08
+  },
+  {
+   "id": "l9",
+   "who": "A",
+   "scene": "s4",
+   "speak": "Use the same three measures for every developer: projects completed, projects past handover date, and average delay. Then check each project's status.",
+   "show": "Use the same three measures for every developer: projects completed, projects past handover date, and average delay. Then check each project's status.",
+   "pad": 0.08
+  },
+  {
+   "id": "l10",
+   "who": "D",
+   "scene": "s5",
+   "speak": "So the real question isn't only how much the property costs. It's when it can start generating income.",
+   "show": "So the real question isn't only how much the property costs. It's when it can start generating income.",
+   "pad": 0.08
+  },
+  {
+   "id": "l11",
+   "who": "A",
+   "scene": "s5",
+   "speak": "Exactly. A delay postpones rental income, and it changes your cash flow assumptions.",
+   "show": "Exactly. A delay postpones rental income, and it changes your cash flow assumptions.",
+   "pad": 0.08
+  },
+  {
+   "id": "l12",
+   "who": "D",
+   "scene": "s6",
+   "speak": "Imagine buying a two million dirham apartment, expecting one hundred and twenty thousand dirhams a year in rent.",
+   "show": "Imagine buying a two million dirham apartment, expecting one hundred and twenty thousand dirhams a year in rent.",
+   "pad": 0.08
+  },
+  {
+   "id": "l13",
+   "who": "A",
+   "scene": "s6",
+   "speak": "That's ten thousand a month. A three month delay postpones thirty thousand dirhams, six months sixty thousand, a year one hundred and twenty thousand, in potential gross rent. Illustrative, not guaranteed income.",
+   "show": "That's ten thousand a month. A three month delay postpones thirty thousand dirhams, six months sixty thousand, a year one hundred and twenty thousand, in potential gross rent. Illustrative, not guaranteed income.",
+   "pad": 0.08
+  },
+  {
+   "id": "l14",
+   "who": "D",
+   "scene": "s7",
+   "speak": "Before investing, check the developer's delivery history just as carefully as the price and the location.",
+   "show": "Before investing, check the developer's delivery history just as carefully as the price and the location.",
+   "pad": 0.08
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "s7",
+   "speak": "And verify the individual project, not just the developer's reputation.",
+   "show": "And verify the individual project, not just the developer's reputation.",
+   "pad": 0.08
+  },
+  {
+   "id": "l16",
+   "who": "D",
+   "scene": "s8",
+   "speak": "Don't just invest in the render. Understand the numbers behind it.",
+   "show": "Don't just invest in the render. Understand the numbers behind it.",
+   "pad": 0.08
+  },
+  {
+   "id": "l17",
+   "who": "A",
+   "scene": "s8",
+   "speak": "Follow Agentoon dot A I for more Dubai real estate intelligence.",
+   "show": "Follow @agentoon.ai for more Dubai real estate intelligence.",
+   "pad": 0.08
+  }
+ ]
+}
