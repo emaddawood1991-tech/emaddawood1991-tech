@@ -34,6 +34,7 @@ import { Ep41C, EP41C_FRAMES } from "./ep41/Ep41C";
 import { Ep42, EP42_FRAMES } from "./ep42/Ep42";
 import { Ep42V2, EP42V2_FRAMES } from "./ep42/Ep42V2";
 import { Ep46, EP46_FRAMES } from "./ep46/Ep46";
+import { Ep47, EP47_FRAMES } from "./ep47/Ep47";
 import { StudioPreview } from "./style4/studio/Studio";
 import { DawoudStudioTest, STUDIO_TEST_FRAMES } from "./style4/dawoud/DawoudStudioTest";
 import { DawoudHeads, DawoudSheet1, DawoudSheet2, DawoudSheet3, DawoudConvo, DAWOUD_CONVO_FRAMES } from "./style4/dawoud/DawoudSheets";
@@ -95,6 +96,7 @@ export const Root: React.FC = () => (
     <Composition id="Ep42" component={Ep42} durationInFrames={EP42_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep42V2" component={Ep42V2} durationInFrames={EP42V2_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep46" component={Ep46} durationInFrames={EP46_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep47" component={Ep47} durationInFrames={EP47_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="DawoudStudioTest" component={DawoudStudioTest} durationInFrames={STUDIO_TEST_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="StudioPreview" component={StudioPreview} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="DawoudHeads" component={DawoudHeads} durationInFrames={1} fps={FPS} width={1920} height={1080} />

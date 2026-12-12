@@ -1,0 +1,6 @@
+# Official sources and real assets · Style 2 · Meet Muse
+Read (via Firecrawl, 2026-12-12): https://muse.ai/ and https://ai.meta.com/muse/ (marketing copy, FAQ, brand colours #0064D4 / #FCFCFC / #111112).
+Verified facts used (all from those pages): Muse = Meta's personal AI agent; every user gets a Muse Secure VM, a persistent isolated Linux computer with a full browser you can intervene in; connects email, calendar, Instagram and more; chat in the Muse app (mobile/desktop) or in WhatsApp; keeps working in the background; asks permission before sending messages / purchases; options allow once, always allow, deny; free with usage limits.
+Availability (press reports, not Meta pages I could read): US launch 8 Sep 2026; UK from November; EU (18+) reported 7 Dec 2026. UAE availability NOT verified: the video says "availability varies by country, check muse.ai".
+NOT obtained (hosts blocked: about.fb.com, muse.ai assets; owner declined to allow them): Introducing-Muse_Sizzle-Video.mp4, Muse_Shopping.mp4, the Muse logo, real app/onboarding screens, instagram.com/muse and muse.ai/join pages. Nothing is shown as Muse footage.
+Third-party marks: Instagram and WhatsApp glyphs from simple-icons (CC0 data; trademarks belong to their owners). Email and calendar icons are generic drawings.

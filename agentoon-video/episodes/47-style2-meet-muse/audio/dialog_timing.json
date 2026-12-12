@@ -1,0 +1,622 @@
+{
+ "total": 32.075,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "N",
+   "scene": "s1",
+   "show": "What if your AI could actually do things for you?",
+   "start": 0.15,
+   "end": 2.474
+  },
+  {
+   "id": "l2",
+   "who": "N",
+   "scene": "s2",
+   "show": "Meet Muse, Meta's personal AI agent with its own cloud computer and browser.",
+   "start": 2.874,
+   "end": 7.629
+  },
+  {
+   "id": "l3",
+   "who": "N",
+   "scene": "s3",
+   "show": "Connect Instagram, email and your calendar, or chat through WhatsApp. Muse can research, organize tasks and keep working in the background.",
+   "start": 8.029,
+   "end": 15.864
+  },
+  {
+   "id": "l4",
+   "who": "N",
+   "scene": "s4",
+   "show": "Imagine turning a saved Instagram Reel into a shopping list, without doing everything yourself.",
+   "start": 16.264,
+   "end": 21.802
+  },
+  {
+   "id": "l5",
+   "who": "N",
+   "scene": "s5",
+   "show": "Visit muse.ai, sign in with your Meta account, and choose which apps it can access.",
+   "start": 22.202,
+   "end": 27.084
+  },
+  {
+   "id": "l6",
+   "who": "N",
+   "scene": "s6",
+   "show": "Would you trust an AI agent? Follow Agentoon.ai.",
+   "start": 27.484,
+   "end": 31.175
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "who": "N",
+   "line": "l1",
+   "s": 0.15,
+   "e": 0.382
+  },
+  {
+   "w": "if",
+   "who": "N",
+   "line": "l1",
+   "s": 0.382,
+   "e": 0.537
+  },
+  {
+   "w": "your",
+   "who": "N",
+   "line": "l1",
+   "s": 0.537,
+   "e": 0.77
+  },
+  {
+   "w": "AI",
+   "who": "N",
+   "line": "l1",
+   "s": 0.77,
+   "e": 0.925
+  },
+  {
+   "w": "could",
+   "who": "N",
+   "line": "l1",
+   "s": 0.925,
+   "e": 1.196
+  },
+  {
+   "w": "actually",
+   "who": "N",
+   "line": "l1",
+   "s": 1.196,
+   "e": 1.583
+  },
+  {
+   "w": "do",
+   "who": "N",
+   "line": "l1",
+   "s": 1.583,
+   "e": 1.738
+  },
+  {
+   "w": "things",
+   "who": "N",
+   "line": "l1",
+   "s": 1.738,
+   "e": 2.048
+  },
+  {
+   "w": "for",
+   "who": "N",
+   "line": "l1",
+   "s": 2.048,
+   "e": 2.242
+  },
+  {
+   "w": "you?",
+   "who": "N",
+   "line": "l1",
+   "s": 2.242,
+   "e": 2.474
+  },
+  {
+   "w": "Meet",
+   "who": "N",
+   "line": "l2",
+   "s": 2.874,
+   "e": 3.191
+  },
+  {
+   "w": "Muse,",
+   "who": "N",
+   "line": "l2",
+   "s": 3.191,
+   "e": 3.561
+  },
+  {
+   "w": "Meta's",
+   "who": "N",
+   "line": "l2",
+   "s": 3.561,
+   "e": 3.983
+  },
+  {
+   "w": "personal",
+   "who": "N",
+   "line": "l2",
+   "s": 3.983,
+   "e": 4.512
+  },
+  {
+   "w": "AI",
+   "who": "N",
+   "line": "l2",
+   "s": 4.512,
+   "e": 4.723
+  },
+  {
+   "w": "agent",
+   "who": "N",
+   "line": "l2",
+   "s": 4.723,
+   "e": 5.093
+  },
+  {
+   "w": "with",
+   "who": "N",
+   "line": "l2",
+   "s": 5.093,
+   "e": 5.41
+  },
+  {
+   "w": "its",
+   "who": "N",
+   "line": "l2",
+   "s": 5.41,
+   "e": 5.674
+  },
+  {
+   "w": "own",
+   "who": "N",
+   "line": "l2",
+   "s": 5.674,
+   "e": 5.938
+  },
+  {
+   "w": "cloud",
+   "who": "N",
+   "line": "l2",
+   "s": 5.938,
+   "e": 6.308
+  },
+  {
+   "w": "computer",
+   "who": "N",
+   "line": "l2",
+   "s": 6.308,
+   "e": 6.836
+  },
+  {
+   "w": "and",
+   "who": "N",
+   "line": "l2",
+   "s": 6.836,
+   "e": 7.101
+  },
+  {
+   "w": "browser.",
+   "who": "N",
+   "line": "l2",
+   "s": 7.101,
+   "e": 7.629
+  },
+  {
+   "w": "Connect",
+   "who": "N",
+   "line": "l3",
+   "s": 8.029,
+   "e": 8.467
+  },
+  {
+   "w": "Instagram,",
+   "who": "N",
+   "line": "l3",
+   "s": 8.467,
+   "e": 9.051
+  },
+  {
+   "w": "email",
+   "who": "N",
+   "line": "l3",
+   "s": 9.051,
+   "e": 9.392
+  },
+  {
+   "w": "and",
+   "who": "N",
+   "line": "l3",
+   "s": 9.392,
+   "e": 9.635
+  },
+  {
+   "w": "your",
+   "who": "N",
+   "line": "l3",
+   "s": 9.635,
+   "e": 9.927
+  },
+  {
+   "w": "calendar,",
+   "who": "N",
+   "line": "l3",
+   "s": 9.927,
+   "e": 10.462
+  },
+  {
+   "w": "or",
+   "who": "N",
+   "line": "l3",
+   "s": 10.462,
+   "e": 10.657
+  },
+  {
+   "w": "chat",
+   "who": "N",
+   "line": "l3",
+   "s": 10.657,
+   "e": 10.949
+  },
+  {
+   "w": "through",
+   "who": "N",
+   "line": "l3",
+   "s": 10.949,
+   "e": 11.387
+  },
+  {
+   "w": "WhatsApp.",
+   "who": "N",
+   "line": "l3",
+   "s": 11.387,
+   "e": 11.922
+  },
+  {
+   "w": "Muse",
+   "who": "N",
+   "line": "l3",
+   "s": 11.922,
+   "e": 12.214
+  },
+  {
+   "w": "can",
+   "who": "N",
+   "line": "l3",
+   "s": 12.214,
+   "e": 12.457
+  },
+  {
+   "w": "research,",
+   "who": "N",
+   "line": "l3",
+   "s": 12.457,
+   "e": 12.993
+  },
+  {
+   "w": "organize",
+   "who": "N",
+   "line": "l3",
+   "s": 12.993,
+   "e": 13.479
+  },
+  {
+   "w": "tasks",
+   "who": "N",
+   "line": "l3",
+   "s": 13.479,
+   "e": 13.82
+  },
+  {
+   "w": "and",
+   "who": "N",
+   "line": "l3",
+   "s": 13.82,
+   "e": 14.063
+  },
+  {
+   "w": "keep",
+   "who": "N",
+   "line": "l3",
+   "s": 14.063,
+   "e": 14.355
+  },
+  {
+   "w": "working",
+   "who": "N",
+   "line": "l3",
+   "s": 14.355,
+   "e": 14.793
+  },
+  {
+   "w": "in",
+   "who": "N",
+   "line": "l3",
+   "s": 14.793,
+   "e": 14.988
+  },
+  {
+   "w": "the",
+   "who": "N",
+   "line": "l3",
+   "s": 14.988,
+   "e": 15.231
+  },
+  {
+   "w": "background.",
+   "who": "N",
+   "line": "l3",
+   "s": 15.231,
+   "e": 15.864
+  },
+  {
+   "w": "Imagine",
+   "who": "N",
+   "line": "l4",
+   "s": 16.264,
+   "e": 16.717
+  },
+  {
+   "w": "turning",
+   "who": "N",
+   "line": "l4",
+   "s": 16.717,
+   "e": 17.17
+  },
+  {
+   "w": "a",
+   "who": "N",
+   "line": "l4",
+   "s": 17.17,
+   "e": 17.321
+  },
+  {
+   "w": "saved",
+   "who": "N",
+   "line": "l4",
+   "s": 17.321,
+   "e": 17.674
+  },
+  {
+   "w": "Instagram",
+   "who": "N",
+   "line": "l4",
+   "s": 17.674,
+   "e": 18.227
+  },
+  {
+   "w": "Reel",
+   "who": "N",
+   "line": "l4",
+   "s": 18.227,
+   "e": 18.53
+  },
+  {
+   "w": "into",
+   "who": "N",
+   "line": "l4",
+   "s": 18.53,
+   "e": 18.832
+  },
+  {
+   "w": "a",
+   "who": "N",
+   "line": "l4",
+   "s": 18.832,
+   "e": 18.983
+  },
+  {
+   "w": "shopping",
+   "who": "N",
+   "line": "l4",
+   "s": 18.983,
+   "e": 19.486
+  },
+  {
+   "w": "list,",
+   "who": "N",
+   "line": "l4",
+   "s": 19.486,
+   "e": 19.839
+  },
+  {
+   "w": "without",
+   "who": "N",
+   "line": "l4",
+   "s": 19.839,
+   "e": 20.292
+  },
+  {
+   "w": "doing",
+   "who": "N",
+   "line": "l4",
+   "s": 20.292,
+   "e": 20.644
+  },
+  {
+   "w": "everything",
+   "who": "N",
+   "line": "l4",
+   "s": 20.644,
+   "e": 21.248
+  },
+  {
+   "w": "yourself.",
+   "who": "N",
+   "line": "l4",
+   "s": 21.248,
+   "e": 21.802
+  },
+  {
+   "w": "Visit",
+   "who": "N",
+   "line": "l5",
+   "s": 22.202,
+   "e": 22.547
+  },
+  {
+   "w": "muse.ai,",
+   "who": "N",
+   "line": "l5",
+   "s": 22.547,
+   "e": 23.04
+  },
+  {
+   "w": "sign",
+   "who": "N",
+   "line": "l5",
+   "s": 23.04,
+   "e": 23.336
+  },
+  {
+   "w": "in",
+   "who": "N",
+   "line": "l5",
+   "s": 23.336,
+   "e": 23.533
+  },
+  {
+   "w": "with",
+   "who": "N",
+   "line": "l5",
+   "s": 23.533,
+   "e": 23.829
+  },
+  {
+   "w": "your",
+   "who": "N",
+   "line": "l5",
+   "s": 23.829,
+   "e": 24.125
+  },
+  {
+   "w": "Meta",
+   "who": "N",
+   "line": "l5",
+   "s": 24.125,
+   "e": 24.421
+  },
+  {
+   "w": "account,",
+   "who": "N",
+   "line": "l5",
+   "s": 24.421,
+   "e": 24.914
+  },
+  {
+   "w": "and",
+   "who": "N",
+   "line": "l5",
+   "s": 24.914,
+   "e": 25.161
+  },
+  {
+   "w": "choose",
+   "who": "N",
+   "line": "l5",
+   "s": 25.161,
+   "e": 25.555
+  },
+  {
+   "w": "which",
+   "who": "N",
+   "line": "l5",
+   "s": 25.555,
+   "e": 25.9
+  },
+  {
+   "w": "apps",
+   "who": "N",
+   "line": "l5",
+   "s": 25.9,
+   "e": 26.196
+  },
+  {
+   "w": "it",
+   "who": "N",
+   "line": "l5",
+   "s": 26.196,
+   "e": 26.394
+  },
+  {
+   "w": "can",
+   "who": "N",
+   "line": "l5",
+   "s": 26.394,
+   "e": 26.64
+  },
+  {
+   "w": "access.",
+   "who": "N",
+   "line": "l5",
+   "s": 26.64,
+   "e": 27.084
+  },
+  {
+   "w": "Would",
+   "who": "N",
+   "line": "l6",
+   "s": 27.484,
+   "e": 27.937
+  },
+  {
+   "w": "you",
+   "who": "N",
+   "line": "l6",
+   "s": 27.937,
+   "e": 28.261
+  },
+  {
+   "w": "trust",
+   "who": "N",
+   "line": "l6",
+   "s": 28.261,
+   "e": 28.714
+  },
+  {
+   "w": "an",
+   "who": "N",
+   "line": "l6",
+   "s": 28.714,
+   "e": 28.973
+  },
+  {
+   "w": "AI",
+   "who": "N",
+   "line": "l6",
+   "s": 28.973,
+   "e": 29.232
+  },
+  {
+   "w": "agent?",
+   "who": "N",
+   "line": "l6",
+   "s": 29.232,
+   "e": 29.75
+  },
+  {
+   "w": "Follow",
+   "who": "N",
+   "line": "l6",
+   "s": 29.75,
+   "e": 30.268
+  },
+  {
+   "w": "Agentoon.ai.",
+   "who": "N",
+   "line": "l6",
+   "s": 30.268,
+   "e": 31.175
+  }
+ ]
+}

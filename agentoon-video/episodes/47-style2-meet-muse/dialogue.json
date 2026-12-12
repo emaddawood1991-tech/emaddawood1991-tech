@@ -1,0 +1,60 @@
+{
+ "voices": {
+  "N": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.0
+  }
+ },
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "N",
+   "scene": "s1",
+   "speak": "What if your AI could actually do things for you?",
+   "show": "What if your AI could actually do things for you?",
+   "pad": 0.1
+  },
+  {
+   "id": "l2",
+   "who": "N",
+   "scene": "s2",
+   "speak": "Meet Muse, Meta's personal AI agent with its own cloud computer and browser.",
+   "show": "Meet Muse, Meta's personal AI agent with its own cloud computer and browser.",
+   "pad": 0.1
+  },
+  {
+   "id": "l3",
+   "who": "N",
+   "scene": "s3",
+   "speak": "Connect Instagram, email and your calendar, or chat through WhatsApp. Muse can research, organize tasks and keep working in the background.",
+   "show": "Connect Instagram, email and your calendar, or chat through WhatsApp. Muse can research, organize tasks and keep working in the background.",
+   "pad": 0.1
+  },
+  {
+   "id": "l4",
+   "who": "N",
+   "scene": "s4",
+   "speak": "Imagine turning a saved Instagram Reel into a shopping list, without doing everything yourself.",
+   "show": "Imagine turning a saved Instagram Reel into a shopping list, without doing everything yourself.",
+   "pad": 0.1
+  },
+  {
+   "id": "l5",
+   "who": "N",
+   "scene": "s5",
+   "speak": "Visit muse dot A I, sign in with your Meta account, and choose which apps it can access.",
+   "show": "Visit muse.ai, sign in with your Meta account, and choose which apps it can access.",
+   "pad": 0.1
+  },
+  {
+   "id": "l6",
+   "who": "N",
+   "scene": "s6",
+   "speak": "Would you trust an AI agent? Follow Agentoon dot A I.",
+   "show": "Would you trust an AI agent? Follow Agentoon.ai.",
+   "pad": 0.1
+  }
+ ]
+}
