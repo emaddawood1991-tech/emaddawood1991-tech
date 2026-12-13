@@ -50,3 +50,6 @@ Run (non-rendering): `npx tsc --noEmit && npm test && npm run qc:all && npm run 
 
 ## Episode pattern: realistic stock-footage episode (verified on Hand Pain & Numbness)
 Copy the structure of `src/compositions/HandNumbnessReel.tsx` + `src/lib/handNumbnessPlan.ts` + `scripts/hand-props.ts`. Order: research with cited sources → script (hash-lock) → TTS → footage (Pexels, credits file, mute policy) → stills → full render → convert to yuv420p → mix A (Calm) and, only if the user approved it for that slug, B (Premium Soft FX) → `audio:validate` → black/freeze detect + real-frame review → reports (`docs/<slug>/`). Never claim human approval. Pitfall: `OffthreadVideo` needs `<Sequence>`.
+
+## Slash commands (routing)
+For FMC requests, prefer: `/fmc-motion` (animated Arabic text/cards/arrows/timeline/overlays), `/fmc-medical-vfx` (anatomy reveal, pain map, nerve route, zoom, Power Touch, outro), `/fmc-soft-sfx` (CALM default; PREMIUM SOFT FX only with the slug's recorded approval; `npm run sfx:ab` for the A/B). They are front doors to the existing `fmc-motion-graphics`, `fmc-cinematic-effects`, `fmc-sound-design` and the components; do not reinstall anything per episode. Installed references: Remotion official skills and Barty-Bart `motion-broll`/`sound-effects`/`object-separation` (reference only; see registry).

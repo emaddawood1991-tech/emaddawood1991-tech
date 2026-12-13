@@ -62,3 +62,8 @@ Before production: `npx tsc --noEmit && npm test && npm run qc:all && npm run ve
 - Premium Soft FX stays opt-in per slug (`npm run approve -- audio-preset <slug> --by "Name"`). A cue file may carry a reasoned `spacingOverride` (floor 3 s); it is always disclosed. Validate FX files with `audio:validate` (preset-aware); `audio:qc` applies the Calm rule.
 - Raw Remotion output may be `yuvj420p`: convert to `yuv420p` (tv range) before the final mux. Run `blackdetect/freezedetect` and view real frames of the final MP4.
 - Stock footage is never presented as FMC staff/patients/premises. An emergency-care line (sudden numbness + facial droop/speech/weakness) is a user decision; do not add or omit it silently.
+
+## 13. Slash commands (permanent)
+- `/fmc-motion` → on-screen Arabic motion graphics (`fmc-motion` components). `/fmc-soft-sfx` → CALM (default) or approved PREMIUM SOFT FX sound pass, A/B (`npm run sfx:ab`, `sfx:screen`, `audio:validate`). `/fmc-medical-vfx` → anatomy reveal, pain map, nerve routes, zoom, Power Touch, outro. They delegate to `fmc-motion-graphics`, `fmc-sound-design`, `fmc-cinematic-effects` and are coordinated by `fmc-video-producer`.
+- Installed third-party skills (reference only, details in the registry): `motion-broll`, `sound-effects`, `object-separation` (Barty-Bart, MIT/CC0), official Remotion skills (`remotion-best-practices`, `-markup`, `-captions`, …). Do not use the `sound-effects` default kit or `motion-broll` as the renderer; Remotion stays the timeline. `media-use` stays forbidden.
+- Tests: `npx tsx --test tests/fmc-slash-skills.test.ts` (skills exist, copies identical, referenced files/scripts/components exist, CALM default stated).
