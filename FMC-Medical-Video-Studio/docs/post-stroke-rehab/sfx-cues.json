@@ -1,0 +1,14 @@
+{
+  "spacingOverride": {
+    "minGapSec": 3,
+    "reason": "The production brief fixes the three accents at story moments (opening title, brain anatomy reveal, logo reveal); the first two sit about 9 s apart, so the default 10 s clear-space rule is shortened to 3 s for this episode only."
+  },
+  "cues": [
+    {"id": "accent-1-opening", "asset": "fmc-soft-tonal-movement.wav", "kind": "softTonal", "atSec": 0.5, "trigger": "editorial",
+     "reason": "A very quiet warm tonal bed under the first title reveal so the opening does not start in bare silence (brief: Accent 1)."},
+    {"id": "accent-2-brain-reveal", "asset": "fmc-soft-atmosphere-emphasis.wav", "kind": "atmosphericEmphasis", "atSec": 9.6, "trigger": "editorial",
+     "reason": "A brief atmospheric swell as the real footage hands over to the brain model: the one moment the video moves from the outside of the body to the inside (brief: Accent 2)."},
+    {"id": "accent-3-closing-logo", "asset": "fmc-soft-closing-tone.wav", "kind": "softTonal", "atSec": 74.6, "trigger": "editorial",
+     "reason": "A restrained consonant tone as the original FMC logo and name appear, marking the end of the educational content (brief: Accent 3)."}
+  ]
+}

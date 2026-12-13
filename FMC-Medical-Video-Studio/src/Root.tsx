@@ -4,6 +4,8 @@ import {CharacterPreview} from './compositions/CharacterPreview';
 import {LogoStudy} from './compositions/LogoStudy';
 import {CollageStudy} from './compositions/CollageStudy';
 import {WristStudy} from './compositions/WristStudy';
+import {BrainStudy} from './compositions/BrainStudy';
+import {preloadBrain} from './components/fmc-effects';
 import {PoseLab} from './compositions/PoseLab';
 import {SpineStudy} from './compositions/SpineStudy';
 import {LimbStudy} from './compositions/LimbStudy';
@@ -14,6 +16,7 @@ import {CatCowReel, durationForCatCow} from './compositions/CatCowReel';
 import {CatCowReelV2, durationForCatCow2} from './compositions/CatCowReelV2';
 import {NeckPainReel, durationForNeck} from './compositions/NeckPainReel';
 import {HandNumbnessReel, durationForHand} from './compositions/HandNumbnessReel';
+import {PostStrokeReel, durationForStroke, prepareStroke} from './compositions/PostStrokeReel';
 import {KneeAlignmentEpisode, durationForKnee} from './compositions/KneeAlignmentEpisode';
 import {SpineEarlyDetection, durationForSpineV2} from './compositions/SpineEarlyDetection';
 import {SpineRealisticEpisode, durationForSpine} from './templates/SpineRealisticEpisode';
@@ -58,6 +61,7 @@ export const Root: React.FC = () => (
     <Composition id="FMCMotionKit" component={FMCMotionKit} width={1080} height={1920} fps={FPS} durationInFrames={200} defaultProps={{view: 'typography' as const}} />
     <Composition id="CharacterPreview" component={CharacterPreview} width={1080} height={1920} fps={FPS} durationInFrames={340} defaultProps={{visemes: null}} />
     <Composition id="CollageStudy" component={CollageStudy} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{}} />
+    <Composition id="BrainStudy" component={BrainStudy} width={1080} height={1920} fps={FPS} durationInFrames={120} defaultProps={{}} calculateMetadata={async () => { await preloadBrain(); return {}; }} />
     <Composition id="WristStudy" component={WristStudy} width={1080} height={1920} fps={FPS} durationInFrames={180} defaultProps={{}} />
     <Composition id="CarpalReel" component={CarpalTunnelEpisode} width={1080} height={1920} fps={FPS} durationInFrames={durationForCarpal(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForCarpal(props)})} />
     <Composition id="SpineStudy" component={SpineStudy} width={1080} height={1920} fps={FPS} durationInFrames={1} defaultProps={{view: 'lateral'}} />
@@ -74,6 +78,7 @@ export const Root: React.FC = () => (
     <Composition id="CatCowReelV2" component={CatCowReelV2} width={1080} height={1920} fps={FPS} durationInFrames={durationForCatCow2(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForCatCow2(props)})} />
     <Composition id="NeckPainReel" component={NeckPainReel} width={1080} height={1920} fps={FPS} durationInFrames={durationForNeck(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForNeck(props)})} />
     <Composition id="HandNumbnessReel" component={HandNumbnessReel} width={1080} height={1920} fps={FPS} durationInFrames={durationForHand(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForHand(props)})} />
+    <Composition id="PostStrokeReel" component={PostStrokeReel} width={1080} height={1920} fps={FPS} durationInFrames={durationForStroke(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={async ({props}) => prepareStroke(props)} />
     <Composition id="PoseLab" component={PoseLab} width={1080} height={1920} fps={FPS} durationInFrames={1} defaultProps={{}} />
     <Composition id="LogoStudy" component={LogoStudy} width={1080} height={1920} fps={FPS} durationInFrames={1} defaultProps={{}} />
     <Composition id="DoctorPreview" component={DoctorPreview} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{}} />

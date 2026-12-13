@@ -1,0 +1,178 @@
+{
+  "slug": "post-stroke-rehab",
+  "topic": {
+    "ar": "إعادة التأهيل بعد السكتة الدماغية",
+    "en": "Post-stroke neurological rehabilitation"
+  },
+  "services": [
+    "التأهيل العصبي",
+    "العلاج الطبيعي"
+  ],
+  "instagramCaption": "التأهيل العصبي بعد السكتة الدماغية: خطة تُحدَّد بحسب حالة كل شخص وقدراته وأهدافه، وتختلف النتائج من شخص إلى آخر. مركز الفيصل الطبي — الرعاية المثالية",
+  "hashtags": [
+    "#مركز_الفيصل_الطبي",
+    "#التأهيل_العصبي",
+    "#السكتة_الدماغية",
+    "#العلاج_الطبيعي"
+  ],
+  "sources": [
+    {
+      "title": "European Stroke Organisation (ESO) — Motor Rehabilitation Guideline 2025",
+      "url": "https://academic.oup.com/esj/article/10/4/1160/8377197"
+    },
+    {
+      "title": "Canadian Stroke Best Practices — Stroke Rehabilitation",
+      "url": "https://www.strokebestpractices.ca/"
+    }
+  ],
+  "timing": {
+    "lead": 6,
+    "tail": 8
+  },
+  "approvals": {
+    "grammarReview": null,
+    "medicalTerminologyReview": null,
+    "medicalAccuracyReview": null,
+    "scriptApproved": {
+      "by": "Emad (narration supplied verbatim in the production brief, 2026-12-13)",
+      "date": "2026-12-13T19:50:53.049Z",
+      "notes": "Diacritics only in ttsText; user's diacritic marks on تحدد moved to ttsText; no native-speaker or clinician review yet"
+    },
+    "pronunciationApproved": null,
+    "approvedHash": "5f256058044e20ddfa752a6c2f0f8f8d76c36262cc7c51355dd71f16a53111ef"
+  },
+  "scenes": [
+    {
+      "id": "ps_hook",
+      "sceneType": "A",
+      "plannedSec": 7,
+      "narration": "بعد السكتة الدماغية، قد تتأثر الحركة والتوازن والقدرة على أداء الأنشطة اليومية.",
+      "ttsText": "بعد السَّكْتَةِ الدِّمَاغِيَّةِ، قد تتأثر الحركة والتوازن والقدرة على أداء الأنشطة اليومية.",
+      "onScreen": {
+        "title": "إعادة التأهيل بعد السكتة الدماغية"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "ps_hook"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "ps_brain",
+      "sceneType": "C",
+      "plannedSec": 12,
+      "narration": "قد تؤثر السكتة الدماغية في مناطق الدماغ المسؤولة عن التحكم بالحركة، فتظهر صعوبات تختلف من شخص إلى آخر.",
+      "ttsText": "قد تؤثر السَّكْتَةُ الدِّمَاغِيَّةُ في مناطق الدماغ المسؤولة عن التحكم بالحركة، فتظهر صعوبات تختلف من شخص إلى آخر.",
+      "onScreen": {
+        "title": "كيف تؤثر السكتة الدماغية في الحركة؟"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "ps_brain"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "ps_difficulty",
+      "sceneType": "B",
+      "plannedSec": 11,
+      "narration": "وقد تشمل التحديات ضعف الذراع أو الساق، وصعوبة المشي والتوازن، أو التحكم في حركة اليد.",
+      "ttsText": "وقد تشمل التحديات ضعف الذراع أو الساق، وصعوبة المشي والتوازن، أو التحكم في حركة اليد.",
+      "onScreen": {
+        "title": "ماذا قد يتغير؟",
+        "bullets": [
+          "ضعف الحركة",
+          "صعوبة المشي",
+          "اختلال التوازن"
+        ]
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "ps_difficulty"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "ps_rehab",
+      "sceneType": "E",
+      "plannedSec": 17,
+      "narration": "يعتمد التأهيل العصبي على تدريب الحركات والمهام الوظيفية بشكل متكرر ومتدرج، مثل الوقوف والمشي والتوازن وتحريك الذراع واليد.",
+      "ttsText": "يعتمد التَّأْهِيلُ الْعَصَبِيُّ على تدريب الحركات والمهام الوظيفية بشكل متكرر ومتدرج، مثل الوقوف والمشي والتوازن وتحريك الذراع واليد.",
+      "onScreen": {
+        "title": "التأهيل العصبي خطوة بخطوة"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "ps_rehab"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "ps_individual",
+      "sceneType": "D",
+      "plannedSec": 14,
+      "narration": "تحدد خطة التأهيل بحسب حالة المريض وقدراته وأهدافه، مع متابعة التقدم وتعديل التمارين عند الحاجة.",
+      "ttsText": "تُحَدَّدُ خطة التأهيل بحسب حالة المريض وقدراته وأهدافه، مع متابعة التقدم وتعديل التمارين عند الحاجة.",
+      "onScreen": {
+        "title": "خطة تأهيل تناسب كل حالة"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "ps_individual"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "ps_progress",
+      "sceneType": "E",
+      "plannedSec": 10,
+      "narration": "قد يساعد التأهيل المنتظم على تحسين الوظائف الحركية والاستقلالية، وتختلف النتائج من شخص إلى آخر.",
+      "ttsText": "قد يساعد التأهيل المنتظم على تحسين الوظائف الحركية والاستقلالية، وتختلف النتائج من شخص إلى آخر.",
+      "onScreen": {
+        "title": "كل خطوة في التأهيل مهمة"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "ps_progress"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "closing",
+      "sceneType": "F",
+      "plannedSec": 9,
+      "narration": "في مركز الفيصل الطبي، نرافقك في رحلة التأهيل بخطة تراعي احتياجاتك.",
+      "ttsText": "في مَرْكَزِ الْفَيْصَلِ الطِّبِّيِّ، نرافقك في رحلة التأهيل بخطة تراعي احتياجاتك.",
+      "onScreen": {
+        "title": "مركز الفيصل الطبي",
+        "subtitle": "الرعاية المثالية"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "closing"
+      },
+      "footageQueries": [],
+      "sfx": []
+    }
+  ]
+}
