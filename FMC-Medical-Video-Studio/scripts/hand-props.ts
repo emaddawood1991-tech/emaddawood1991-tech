@@ -1,0 +1,13 @@
+/** Writes .tmp/hand-props.json (content + manifest + visemes) for `remotion render/still HandNumbnessReel --props=…`. No rendering, no network. */
+import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {loadContent, p} from '../lib/common';
+import {ManifestSchema, VideoPropsSchema} from '../src/lib/schema';
+
+const slug = 'hand-numbness';
+const content = loadContent(slug);
+const manifest = ManifestSchema.parse(JSON.parse(readFileSync(p('assets', 'audio', slug, 'manifest.json'), 'utf8')));
+const visemes = null;
+const props = VideoPropsSchema.parse({content, manifest, footage: null, preview: false, label: null, visemes, styleKey: 'documentary', music: null, sfx: null});
+mkdirSync(p('.tmp'), {recursive: true});
+writeFileSync(p('.tmp', 'hand-props.json'), JSON.stringify(props));
+console.log('wrote .tmp/hand-props.json');

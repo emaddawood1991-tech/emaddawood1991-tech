@@ -12,12 +12,21 @@ export type Issue = {level: 'ERROR' | 'WARN'; code: string; msg: string};
 /** File names use - _ . as separators; word-boundary patterns need spaces. */
 const norm = (s: string) => s.replace(/\.[a-z0-9]{2,4}$/i, '').replace(/[-_.\/]+/g, ' ');
 
-export const validateSoftFxCues = (cues: SoftFxCue[], ctx: {totalSec: number; seamsSec: number[]; preset: FMCAudioPresetId}): Issue[] => {
+export type SpacingOverride = {minGapSec: number; reason: string};
+export const validateSoftFxCues = (cues: SoftFxCue[], ctx: {totalSec: number; seamsSec: number[]; preset: FMCAudioPresetId; spacingOverride?: SpacingOverride | null}): Issue[] => {
   const out: Issue[] = [];
   const E = (code: string, msg: string) => out.push({level: 'ERROR', code, msg});
   const W = (code: string, msg: string) => out.push({level: 'WARN', code, msg});
   if (ctx.preset === 'calm') { if (cues.length) E('calm-has-sfx', `FMC CALM must contain no sound effects but ${cues.length} cue(s) were supplied`); return out; }
   const R = SOFT_FX_RULES;
+  // Default spacing = 10 s. An episode may shorten it only through an explicit, reasoned override (never below the floor); the override is reported, never silent.
+  let gap: number = R.minGapSec;
+  if (ctx.spacingOverride) {
+    const o = ctx.spacingOverride;
+    if (!o.reason || o.reason.trim().length < R.minOverrideReasonChars) E('spacing-override', `spacing override needs a specific reason (≥ ${R.minOverrideReasonChars} characters)`);
+    else if (!(o.minGapSec >= R.overrideFloorSec)) E('spacing-override', `spacing override ${o.minGapSec}s is below the ${R.overrideFloorSec}s floor`);
+    else { gap = Math.min(R.minGapSec, o.minGapSec); W('spacing-override', `cue spacing shortened from ${R.minGapSec}s to ${gap}s by episode override: ${o.reason.trim()}`); }
+  }
   const per60 = ctx.totalSec > 0 ? (cues.length / ctx.totalSec) * 60 : cues.length;
   if (per60 > R.maxCuesPer60s + 1e-9) E('too-many', `${cues.length} cues in ${ctx.totalSec.toFixed(1)} s (${per60.toFixed(1)}/min) — limit is ${R.maxCuesPer60s} per 60 s`);
   const ids = new Set<string>();
@@ -35,8 +44,8 @@ export const validateSoftFxCues = (cues: SoftFxCue[], ctx: {totalSec: number; se
   }
   const s = [...cues].sort((a, b) => a.atSec - b.atSec);
   for (let i = 1; i < s.length; i++) {
-    if (s[i].asset === s[i - 1].asset && s[i].atSec - s[i - 1].atSec < R.minGapSec * 1.5) E('duplicate', `cues ${s[i - 1].id} and ${s[i].id} repeat the same asset ${(s[i].atSec - s[i - 1].atSec).toFixed(1)} s apart`);
-    if (s[i].atSec - (s[i - 1].atSec + s[i - 1].durationSec) < R.minGapSec) E('too-close', `cues ${s[i - 1].id} and ${s[i].id} are closer than ${R.minGapSec} s`);
+    if (s[i].asset === s[i - 1].asset && s[i].atSec - s[i - 1].atSec < gap * 1.5) E('duplicate', `cues ${s[i - 1].id} and ${s[i].id} repeat the same asset ${(s[i].atSec - s[i - 1].atSec).toFixed(1)} s apart`);
+    if (s[i].atSec - (s[i - 1].atSec + s[i - 1].durationSec) < gap) E('too-close', `cues ${s[i - 1].id} and ${s[i].id} are closer than ${gap} s`);
   }
   const aligned = cues.filter((c) => ctx.seamsSec.some((t) => Math.abs(t - c.atSec) <= R.seamWindowSec));
   if (cues.length >= 2 && aligned.length / cues.length > R.maxSeamAlignedFraction) E('seam-aligned', `${aligned.length}/${cues.length} cues sit on scene seams (±${R.seamWindowSec} s) — this behaves like an automatic transition sound`);

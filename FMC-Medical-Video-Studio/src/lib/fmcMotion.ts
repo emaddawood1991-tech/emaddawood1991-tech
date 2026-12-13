@@ -103,7 +103,8 @@ export type Pt = {x: number; y: number};
 export type MovementKind =
   | 'neckRotation' | 'neckLateralFlexion' | 'neckFlexion' | 'neckExtension' | 'chinTuck'
   | 'shoulderElevation' | 'shoulderExternalRotation' | 'scapularRetraction'
-  | 'kneeExtension' | 'kneeFlexion' | 'spineFlexion' | 'spineExtension' | 'muscleStretch' | 'nerveGlide' | 'sportsLunge';
+  | 'kneeExtension' | 'kneeFlexion' | 'spineFlexion' | 'spineExtension' | 'muscleStretch' | 'nerveGlide' | 'sportsLunge'
+  | 'fingerFlexion' | 'fingerExtension' | 'wristNeutralHold';
 export type Facing = 'left' | 'right';
 export type MovementGeometry = {kind: MovementKind; shape: 'line' | 'arc' | 'pair'; paths: Pt[][]; label: string; direction: string};
 /** Unit-box (0..1) paths in a reference pose where the subject FACES RIGHT in profile views (x → anterior). `mirror` flips for a subject facing left. */
@@ -122,6 +123,9 @@ const UNIT: Record<MovementKind, {shape: 'line' | 'arc' | 'pair'; paths: Pt[][];
   spineExtension: {shape: 'arc', paths: [arc(0.9, 0.5, 0.55, 0.45, -40, -140)], label: 'مد الظهر بلطف', direction: 'sagittal extension (spine sags / chest lifts)'},
   muscleStretch: {shape: 'pair', paths: [[{x: 0.5, y: 0.45}, {x: 0.5, y: 0.05}], [{x: 0.5, y: 0.55}, {x: 0.5, y: 0.95}]], label: 'إطالة العضلة', direction: 'two ends move apart along the muscle'},
   nerveGlide: {shape: 'line', paths: [[{x: 0.1, y: 0.5}, {x: 0.9, y: 0.5}], [{x: 0.9, y: 0.5}, {x: 0.1, y: 0.5}]], label: 'انزلاق العصب', direction: 'gentle back-and-forth gliding along the nerve path'},
+  fingerFlexion: {shape: 'arc', paths: [arc(0.15, 0.1, 0.7, 0.75, -15, 75)], label: 'ثني الأصابع بلطف', direction: 'fingers curl towards the palm (flexion)'},
+  fingerExtension: {shape: 'arc', paths: [arc(0.15, 0.1, 0.7, 0.75, 75, -15)], label: 'فرد الأصابع بلطف', direction: 'fingers open out from the palm (extension)'},
+  wristNeutralHold: {shape: 'pair', paths: [[{x: 0.5, y: 0.02}, {x: 0.5, y: 0.38}], [{x: 0.5, y: 0.98}, {x: 0.5, y: 0.62}]], label: 'الرسغ في وضع مستقيم', direction: 'two arrows converge on the wrist line — hold it straight (neutral)'},
   sportsLunge: {shape: 'line', paths: [[{x: 0.15, y: 0.7}, {x: 0.85, y: 0.7}]], label: 'خطوة للأمام', direction: 'forward step'},
 };
 /** Points along an elliptical arc (degrees, screen coordinates: 0° = +x, angles grow clockwise because y points down). */

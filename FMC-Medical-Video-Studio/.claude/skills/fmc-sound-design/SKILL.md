@@ -34,3 +34,6 @@ Narration always intelligible and first; bed felt, not heard; no clipping, no lo
 
 ## Validation
 `npm run audio:qc` (code/composition audit, includes nested-composition and SFX-source checks); `npm run audio:validate -- --audio <mp4|wav> --slug <slug>` (sources, duplicate/unexpected SFX, footage audio, loudness spikes, clipping, abrupt cuts, narration gaps/timing); `npx tsx --test tests/fmc-audio-presets.test.ts tests/audio-policy.test.ts`. Human listening approval is always required and not claimed here.
+
+## Added with Hand Pain & Numbness
+Cue files may be an array or `{spacingOverride:{minGapSec,reason}, cues}`; override floor 3 s, reason ≥ 30 chars, always a WARN and written to `mix-report`. Third original soft texture `fmc-soft-closing-tone.wav`. Use `--stems <dir>` per version (`stems/A_calm`, `stems/B_premium`): `mix-audio --audio-only` ignores `--out`. `audio:qc` applies the Calm rule to the stem set (it flags soft-FX stems); `audio:validate` is the preset-aware check. Gains are starting references; no listening approval exists.

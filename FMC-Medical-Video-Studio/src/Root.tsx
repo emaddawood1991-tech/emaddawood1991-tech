@@ -13,6 +13,7 @@ import {SportsInjuryReel, durationForSports} from './compositions/SportsInjuryRe
 import {CatCowReel, durationForCatCow} from './compositions/CatCowReel';
 import {CatCowReelV2, durationForCatCow2} from './compositions/CatCowReelV2';
 import {NeckPainReel, durationForNeck} from './compositions/NeckPainReel';
+import {HandNumbnessReel, durationForHand} from './compositions/HandNumbnessReel';
 import {KneeAlignmentEpisode, durationForKnee} from './compositions/KneeAlignmentEpisode';
 import {SpineEarlyDetection, durationForSpineV2} from './compositions/SpineEarlyDetection';
 import {SpineRealisticEpisode, durationForSpine} from './templates/SpineRealisticEpisode';
@@ -72,6 +73,7 @@ export const Root: React.FC = () => (
     <Composition id="CatCowReel" component={CatCowReel} width={1080} height={1920} fps={FPS} durationInFrames={durationForCatCow(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForCatCow(props)})} />
     <Composition id="CatCowReelV2" component={CatCowReelV2} width={1080} height={1920} fps={FPS} durationInFrames={durationForCatCow2(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForCatCow2(props)})} />
     <Composition id="NeckPainReel" component={NeckPainReel} width={1080} height={1920} fps={FPS} durationInFrames={durationForNeck(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForNeck(props)})} />
+    <Composition id="HandNumbnessReel" component={HandNumbnessReel} width={1080} height={1920} fps={FPS} durationInFrames={durationForHand(defaults)} schema={VideoPropsSchema} defaultProps={defaults} calculateMetadata={({props}) => ({durationInFrames: durationForHand(props)})} />
     <Composition id="PoseLab" component={PoseLab} width={1080} height={1920} fps={FPS} durationInFrames={1} defaultProps={{}} />
     <Composition id="LogoStudy" component={LogoStudy} width={1080} height={1920} fps={FPS} durationInFrames={1} defaultProps={{}} />
     <Composition id="DoctorPreview" component={DoctorPreview} width={1080} height={1920} fps={FPS} durationInFrames={60} defaultProps={{}} />

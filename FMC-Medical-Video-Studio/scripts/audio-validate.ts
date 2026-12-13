@@ -59,7 +59,7 @@ const tl = existsSync(mf) ? computeTimeline(c, ManifestSchema.parse(JSON.parse(r
 const speech = tl.filter((t) => t.audioFile).map((t) => [(t.from + t.audioFrom) / FPS, (t.from + t.audioFrom + t.audioFrames) / FPS] as [number, number]);
 const seams = tl.slice(1).map((t) => t.from / FPS);
 // ── 4) cues (duplicates / automatic / seam aligned) ──
-if (mixReport) add(validateSoftFxCues(mixReport.sfxCues?.map((x: any) => ({id: x.id, asset: x.asset, kind: x.kind, atSec: x.atSec, durationSec: x.durationSec ?? 2, relDb: x.relDb ?? -28, reason: x.reason ?? 'recorded in mix plan', trigger: x.trigger ?? 'editorial', humanReviewed: x.humanReviewed})) ?? [], {totalSec: mixReport.totalSec, seamsSec: seams, preset}));
+if (mixReport) add(validateSoftFxCues(mixReport.sfxCues?.map((x: any) => ({id: x.id, asset: x.asset, kind: x.kind, atSec: x.atSec, durationSec: x.durationSec ?? 2, relDb: x.relDb ?? -28, reason: x.reason ?? 'recorded in mix plan', trigger: x.trigger ?? 'editorial', humanReviewed: x.humanReviewed})) ?? [], {totalSec: mixReport.totalSec, seamsSec: seams, preset, spacingOverride: mixReport.spacingOverride ?? null}));
 // ── 5) loudness, peak, clipping ──
 const lu = loudness(audio);
 if (Math.abs(lu.lufs - FMC_AUDIO_TARGETS.finalLufs) > 1.5) issues.push({level: 'WARN', code: 'loudness', msg: `integrated ${lu.lufs} LUFS (target ${FMC_AUDIO_TARGETS.finalLufs} ±1.5)`});

@@ -12,7 +12,7 @@
 import React from 'react';
 import {FMC_AUDIO_TARGETS, NarrationAudio} from '../../lib/audioPolicy';
 import {requireAudioPreset, softFxGainDb, type FMCAudioPresetId, type PresetApproval} from './FMCAudioPresets';
-import {auditSources, validateSoftFxCues, type Issue, type SoftFxCue, type SourceItem} from './FMCAudioValidation';
+import {auditSources, validateSoftFxCues, type Issue, type SoftFxCue, type SourceItem, type SpacingOverride} from './FMCAudioValidation';
 
 export type NarrationScene = {id: string; file: string; startSec: number; durationSec: number; lufs: number};
 
@@ -39,6 +39,8 @@ export type MixPlanInput = {
   cues?: SoftFxCue[];
   assetLufs?: Record<string, number>;
   footageAudioFiles?: string[];
+  /** Optional, reasoned per-episode shortening of the cue spacing (see SOFT_FX_RULES.overrideFloorSec). */
+  spacingOverride?: SpacingOverride | null;
 };
 export type MixPlan = {
   preset: FMCAudioPresetId; presetReason: string; totalSec: number;
@@ -49,12 +51,13 @@ export type MixPlan = {
   final: {lufs: number; truePeakCeilingDb: number};
   sources: SourceItem[];
   issues: Issue[];
+  spacingOverride: SpacingOverride | null;
 };
 
 export const buildMixPlan = (i: MixPlanInput): MixPlan => {
   const res = requireAudioPreset(i.preset, i.approval, {allowFixture: i.allowFixtureApproval});
   const cues = i.cues ?? [];
-  const issues = validateSoftFxCues(cues, {totalSec: i.totalSec, seamsSec: i.seamsSec, preset: res.id});
+  const issues = validateSoftFxCues(cues, {totalSec: i.totalSec, seamsSec: i.seamsSec, preset: res.id, spacingOverride: i.spacingOverride});
   const narration = i.scenes.map((s) => ({id: s.id, gainDb: FMC_AUDIO_TARGETS.narrationLufs - s.lufs, delayMs: Math.round(s.startSec * 1000)}));
   const musicGain = (i.musicLufs ?? FMC_AUDIO_TARGETS.musicLufs) - i.musicSourceLufs;
   const sfx = res.id === 'calm' ? [] : cues.map((c) => ({id: c.id, asset: c.asset, kind: c.kind, atSec: c.atSec, delayMs: Math.round(c.atSec * 1000), gainDb: softFxGainDb(FMC_AUDIO_TARGETS.narrationLufs, i.assetLufs?.[c.asset] ?? -30, c.relDb)}));
@@ -66,7 +69,7 @@ export const buildMixPlan = (i: MixPlanInput): MixPlan => {
   ];
   issues.push(...auditSources(res.id, sources));
   return {preset: res.id, presetReason: res.reason, totalSec: i.totalSec, narration, music: {gainDb: musicGain, chain: musicChain(musicGain, i.totalSec)}, duck: DUCK_FILTER, sfx,
-    final: {lufs: FMC_AUDIO_TARGETS.finalLufs, truePeakCeilingDb: FMC_AUDIO_TARGETS.truePeakCeilingDb}, sources, issues};
+    final: {lufs: FMC_AUDIO_TARGETS.finalLufs, truePeakCeilingDb: FMC_AUDIO_TARGETS.truePeakCeilingDb}, sources, issues, spacingOverride: i.spacingOverride ?? null};
 };
 
 export const planErrors = (p: MixPlan) => p.issues.filter((x) => x.level === 'ERROR');

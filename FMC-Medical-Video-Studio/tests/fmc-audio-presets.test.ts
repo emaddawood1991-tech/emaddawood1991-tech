@@ -87,3 +87,15 @@ test('measurement validators: spikes, clipping, abrupt cuts, narration gaps, nar
   assert.equal(checkNarrationTiming([{id: 'a', startFrame: 30}], [{id: 'a', firstSoundSec: 1.02}]).length, 0);
   assert.ok(checkNarrationTiming([{id: 'a', startFrame: 30}], [{id: 'a', firstSoundSec: 1.8}]).length > 0);
 });
+
+test('spacing override: explicit + reasoned + floored; default 10 s rule unchanged for every other video', () => {
+  const mk = (atSec: number, id: string): SoftFxCue => ({id, asset: `a${id}.wav`, kind: 'softTonal', atSec, durationSec: 3, relDb: -28, reason: 'a specific editorial reason here', trigger: 'editorial', humanReviewed: false});
+  const cs = [mk(0.5, 'a'), mk(7.0, 'b')];
+  const base = {totalSec: 70, seamsSec: [] as number[], preset: 'premium-soft-fx' as const};
+  const errs = (o?: {minGapSec: number; reason: string}) => validateSoftFxCues(cs, {...base, spacingOverride: o}).filter((i) => i.level === 'ERROR').map((i) => i.code);
+  assert.ok(errs().includes('too-close'), 'default 10 s rule still refuses 3.5 s of clear space');
+  assert.deepEqual(errs({minGapSec: 3, reason: 'the brief fixes the opening and anatomy accents at these story points'}), []);
+  assert.ok(errs({minGapSec: 3, reason: 'short'}).includes('spacing-override'), 'reason required');
+  assert.ok(errs({minGapSec: 1, reason: 'the brief fixes the opening and anatomy accents at these story points'}).includes('spacing-override'), 'floor enforced');
+  assert.ok(validateSoftFxCues(cs, {...base, spacingOverride: {minGapSec: 3, reason: 'the brief fixes the opening and anatomy accents at these story points'}}).some((i) => i.code === 'spacing-override' && i.level === 'WARN'), 'override is always reported');
+});

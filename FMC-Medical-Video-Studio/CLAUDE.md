@@ -55,3 +55,10 @@ Before production: `npx tsc --noEmit && npm test && npm run qc:all && npm run ve
 - **Motion rules:** frame-driven only (no wall clock, timers, CSS transitions, GSAP); whole-word Arabic animation, never letter by letter; one purposeful visual change every 3–5 s; nerve routes/anatomy labels are schematic and need clinician review; pain map and comparisons are educational (never imaging, never before/after).
 - **Checks without rendering:** `npx tsc --noEmit`, `npx tsx --test tests/*.test.ts`, `npm run audio:qc`, `npm run verify:skills`; component stills only via `npx remotion still FMCMotionKit …` (use the installed headless shell via `--browser-executable`). Report: `FMC_MOTION_SOUND_SKILLS_UPGRADE.md`.
 
+
+## 12. Episode presets and lessons (Hand Pain & Numbness, `HandNumbnessReel`)
+- Reuse `src/compositions/HandNumbnessReel.tsx` + `src/lib/handNumbnessPlan.ts` as the pattern for a **realistic stock-footage episode**: a `Clip` helper (OffthreadVideo **inside** `<Sequence>`, zoom/pan/fade, overlays registered to the footage), per-scene coordinates kept in one plan file, chapters via `chaptersFromTimeline`, outro via `FMCBrandedOutro`. Props via `scripts/hand-props.ts`.
+- New components: `FMCSensoryTerritory` (digits only; mirrored by default to match the 3D model), `FMCCervicalRoots` (schematic, no single root singled out), nerve route `ulnarMedial`. All schematic and **need clinician review**.
+- Premium Soft FX stays opt-in per slug (`npm run approve -- audio-preset <slug> --by "Name"`). A cue file may carry a reasoned `spacingOverride` (floor 3 s); it is always disclosed. Validate FX files with `audio:validate` (preset-aware); `audio:qc` applies the Calm rule.
+- Raw Remotion output may be `yuvj420p`: convert to `yuv420p` (tv range) before the final mux. Run `blackdetect/freezedetect` and view real frames of the final MP4.
+- Stock footage is never presented as FMC staff/patients/premises. An emergency-care line (sudden numbness + facial droop/speech/weakness) is a user decision; do not add or omit it silently.

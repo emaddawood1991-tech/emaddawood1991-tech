@@ -127,3 +127,51 @@ test('visual style: realistic by default; 3D only on explicit request; cartoon n
 });
 
 test('progress is clamped and monotone', () => { assert.equal(progress(-5, 0, 10), 0); assert.equal(progress(50, 0, 10), 1); });
+
+// ───── hand-numbness episode additions: sensory territories + ulnar route ─────
+import {SENSORY_TERRITORY, nerveOfDigit, digitStartFrame, DIGIT_ORDER} from '../src/lib/fmcSensory';
+
+test('sensory territories follow AAOS: median = thumb/index/middle/radial ring; ulnar = ulnar ring + little; little finger is never median', () => {
+  assert.deepEqual(SENSORY_TERRITORY.median, ['thumb', 'index', 'middle', 'ring-radial']);
+  assert.deepEqual(SENSORY_TERRITORY.ulnar, ['ring-ulnar', 'little']);
+  assert.ok(!SENSORY_TERRITORY.median.includes('little' as any) && !SENSORY_TERRITORY.median.includes('ring-ulnar' as any));
+  for (const d of DIGIT_ORDER) assert.ok(['median', 'ulnar'].includes(nerveOfDigit(d)));
+  const all = [...SENSORY_TERRITORY.median, ...SENSORY_TERRITORY.ulnar]; assert.equal(new Set(all).size, all.length, 'every digit belongs to exactly one nerve');
+});
+
+test('sensory reveal timing: only the selected nerve digits ever start; compare starts all six in order', () => {
+  assert.equal(digitStartFrame('little', 0, 'median'), Infinity);
+  assert.equal(digitStartFrame('thumb', 0, 'ulnar'), Infinity);
+  const starts = DIGIT_ORDER.map((d) => digitStartFrame(d, 100, 'compare')); assert.ok(starts.every((s, i) => i === 0 || s > starts[i - 1]));
+  assert.ok(digitStartFrame('ring-ulnar', 0, 'ulnar') < digitStartFrame('little', 0, 'ulnar'));
+});
+
+test('ulnar route: cubital tunnel (behind medial epicondyle) and Guyon canal flagged; ends in little finger; runs proximal→distal', () => {
+  const u = NERVE_ROUTES.ulnarMedial;
+  assert.ok(u.trunk.find((w) => w.id === 'epicondyle')?.compressionSite);
+  assert.ok(u.trunk.find((w) => w.id === 'guyon')?.compressionSite);
+  const ys = u.trunk.map((w) => w.y); assert.deepEqual([...ys].sort((a, b) => a - b), ys);
+  const last = branchPoints(u, 'digital').pop()!; assert.equal(last.id, 'little');
+  assert.ok(!u.branches.flatMap((b) => b.points).some((w) => ['thumb', 'index', 'middle'].includes(w.id)), 'ulnar route never reaches thumb/index/middle');
+  assert.ok(!NERVE_ROUTES.medianAnterior.branches.flatMap((b) => b.points).some((w) => w.id === 'little'), 'median route never reaches the little finger');
+});
+
+test('hand movement kinds: finger flexion curls toward the palm (downwards in the reference pose), extension is its reverse; neutral hold converges on the wrist line', () => {
+  const box = {x: 0, y: 0, w: 100, h: 100};
+  const fl = movementGeometry('fingerFlexion', box).paths[0], ex = movementGeometry('fingerExtension', box).paths[0];
+  assert.ok(fl[fl.length - 1].y > fl[0].y, 'flexion ends lower than it starts (curling down)');
+  assert.ok(ex[ex.length - 1].y < ex[0].y, 'extension ends higher than it starts (opening)');
+  const n = movementGeometry('wristNeutralHold', box).paths;
+  assert.ok(endTangent(n[0]).y > 0 && endTangent(n[1]).y < 0, 'the two arrows converge on the wrist line');
+});
+
+import {cervicalRootsGeometry, PLEXUS_LEVELS} from '../src/lib/fmcCervical';
+test('cervical roots: 8 vertebrae C1–T1; only C5–C8 and T1 roots drawn (brachial plexus); roots leave on the arm side; unreviewed schematic', () => {
+  const g = cervicalRootsGeometry({x: 500, y: 100, height: 400, armSide: 'left', armEnd: {x: 200, y: 700}});
+  assert.deepEqual(g.vertebrae.map((v) => v.name), ['C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'C7', 'T1']);
+  assert.deepEqual(g.roots.map((r) => r.level), [...PLEXUS_LEVELS]); assert.equal(g.roots.length, 5);
+  for (const r of g.roots) { assert.ok(r.pts[r.pts.length - 1].x < 500, 'left arm side: roots end left of the spine'); assert.ok(r.pts[0].y >= 100 + 400 * 0.5, 'plexus roots exit at C5 or below (lower half of the column)'); }
+  const ys = g.roots.map((r) => r.pts[0].y); assert.deepEqual([...ys].sort((a, b) => a - b), ys, 'roots exit top→bottom in order C5…T1');
+  assert.equal(g.reviewed, false); assert.equal(g.schematic, true);
+  const right = cervicalRootsGeometry({x: 500, y: 100, height: 400, armSide: 'right', armEnd: {x: 800, y: 700}}); assert.ok(right.roots[0].pts[1].x > 500);
+});

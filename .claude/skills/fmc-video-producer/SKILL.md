@@ -47,3 +47,6 @@ Defaults: 1080×1920, 9:16, 30 fps, h264 yuv420p + AAC; Arabic narration; origin
 
 ## 4. Before finishing any task
 Run (non-rendering): `npx tsc --noEmit && npm test && npm run qc:all && npm run verify:skills`. After a render: `npm run audio:qc -- --video <file>` and `npm run standards:qc -- --video <file>`, then review real frames. Report honestly: automated results, what a human still must check (Arabic, pronunciation, medical accuracy, listening comfort). Never claim a check that was not run. Never overwrite earlier outputs; new path per video.
+
+## Episode pattern: realistic stock-footage episode (verified on Hand Pain & Numbness)
+Copy the structure of `src/compositions/HandNumbnessReel.tsx` + `src/lib/handNumbnessPlan.ts` + `scripts/hand-props.ts`. Order: research with cited sources → script (hash-lock) → TTS → footage (Pexels, credits file, mute policy) → stills → full render → convert to yuv420p → mix A (Calm) and, only if the user approved it for that slug, B (Premium Soft FX) → `audio:validate` → black/freeze detect + real-frame review → reports (`docs/<slug>/`). Never claim human approval. Pitfall: `OffthreadVideo` needs `<Sequence>`.

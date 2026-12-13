@@ -34,6 +34,9 @@ export const SOFT_FX_RULES = Object.freeze({
   relativeToNarrationDb: Object.freeze({default: -28, min: -32, max: -24}),
   maxCuesPer60s: 4,
   minGapSec: 10,
+  /** An episode may shorten the spacing ONLY with an explicit, reasoned override written in its cue sheet (e.g. the user fixed the accent positions in the brief). Never below this floor. */
+  overrideFloorSec: 3,
+  minOverrideReasonChars: 30,
   maxDurationSec: 3.5,
   /** A cue closer than this to a scene seam counts as "seam aligned". */
   seamWindowSec: 0.3,

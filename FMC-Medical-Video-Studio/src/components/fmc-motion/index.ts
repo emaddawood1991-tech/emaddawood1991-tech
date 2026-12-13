@@ -5,3 +5,4 @@ export {FMCMedicalInfoCard, FMCNumberReveal} from './FMCMedicalInfoCard';
 export {FMCChapterTimeline} from './FMCChapterTimeline';
 export {FMCMovementArrows} from './FMCMovementArrows';
 export {FMCMedicalComparison} from './FMCMedicalComparison';
+export {FMCSensoryTerritory} from './FMCSensoryTerritory';

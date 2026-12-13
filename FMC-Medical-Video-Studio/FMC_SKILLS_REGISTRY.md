@@ -278,3 +278,11 @@ Environment note: plugins are installed at *user scope* in the container's `~/.c
 - `npm run hf -- lint | check | timeline | keyframes` (guarded; others refused with exit 3).
 - `npm run verify:skills` (add `-- --fresh-session` to also start a headless `claude -p` session and check skill discovery; it makes one tiny model call).
 - `npm run audio:qc`, `npm run standards:qc`, `npm run arabic:check -- <slug>`, `npm run qc:all`, `npm test`, `npm run anim:qc`.
+
+## Hand Pain & Numbness episode (HandNumbnessReel) — what it added and its real status
+- **Rendered:** `output/HandNumbness/hand-numbness-picture.mp4` (Remotion, 1080×1920, 30 fps, 73.0 s) → muxed A (Calm) and B (Premium Soft FX, final). Status: **automated checks passed, nothing human-reviewed, no listening approval.**
+- **New reusable pieces (implemented + unit-tested, used in this episode):** `FMCSensoryTerritory` (digit-only median/ulnar territories), `FMCCervicalRoots` (schematic C5–C8/T1, none singled out), `smoothPath` + `anchors/color/smooth` props on `FMCNervePathway`, route `ulnarMedial` (schematic, `reviewed:false`), movement kinds `fingerFlexion/fingerExtension/wristNeutralHold`, episode registration data `src/lib/handNumbnessPlan.ts`, preset composition `src/compositions/HandNumbnessReel.tsx`.
+- **Audio:** per-episode `spacingOverride` (floor 3 s, reason ≥ 30 chars, disclosed as WARN) for cue files; third original soft texture `fmc-soft-closing-tone.wav` (`scripts/audio/compose_soft_fx_closing.py`, generated into git-ignored `assets/audio/sfx-optional/`). Approval recorded for slug `hand-numbness` only.
+- **Not done:** parallax, a true match cut; HyperFrames/Lemo not invoked (existing guidance only); Agentoon source inaccessible; `standards:qc` framing/typography is presenter-specific and does not run for this slug; `audio:qc` flags any SFX stem under the Calm rule (use `audio:validate` for Premium Soft FX files).
+- **Lesson:** `OffthreadVideo` must be wrapped in `<Sequence from=…>`; otherwise it plays from absolute composition time.
+- Reports: `docs/hand-numbness/01…09`.

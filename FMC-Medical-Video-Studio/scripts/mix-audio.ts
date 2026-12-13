@@ -54,7 +54,10 @@ const approvalsFile = p('config', 'audio-preset-approvals.json');
 const recorded: PresetApproval | null = existsSync(approvalsFile) ? (JSON.parse(readFileSync(approvalsFile, 'utf8'))[slug] ?? null) : null;
 const approval: PresetApproval | null = arg('preset-approval') ? {presetId: 'premium-soft-fx', approvalId: arg('preset-approval'), approvedBy: arg('approved-by'), approvedOn: arg('approved-on', new Date().toISOString())} : recorded;
 const cuesFile = arg('sfx-cues');
-const rawCues = cuesFile ? (JSON.parse(readFileSync(p(cuesFile), 'utf8')) as Array<Partial<SoftFxCue>>) : [];
+// cue sheet: either an array of cues, or {spacingOverride?: {minGapSec, reason}, cues: [...]} (the override must be explicit and reasoned — see SOFT_FX_RULES)
+const cueDoc = cuesFile ? JSON.parse(readFileSync(p(cuesFile), 'utf8')) : [];
+const rawCues = (Array.isArray(cueDoc) ? cueDoc : cueDoc.cues ?? []) as Array<Partial<SoftFxCue>>;
+const spacingOverride = Array.isArray(cueDoc) ? null : (cueDoc.spacingOverride ?? null);
 
 // ── measure inputs, then build and validate the plan ──────────────────────────────────────────────────
 const items = tl.filter((t) => t.audioFile);
@@ -73,7 +76,7 @@ const assetLufs: Record<string, number> = {};
 for (const cue of cues) { const f = join3(sfxDir, cue.asset); if (!existsSync(f)) throw new Error(`SFX asset not found: assets/audio/sfx-optional/${cue.asset}`); assetLufs[cue.asset] = loudness(f).lufs; }
 const seams = tl.slice(1).map((t) => t.from / FPS);
 const FIXTURE = AUDIO_ONLY && flag('test-fixture'); // engine test only: lets a TEST… approval id through; never usable with a video mux
-const plan = buildMixPlan({preset: requested, approval, allowFixtureApproval: FIXTURE, totalSec: total, scenes, seamsSec: seams, musicLufs: MUSIC_LUFS, musicSourceLufs: loudness(mRaw).lufs, cues, assetLufs});
+const plan = buildMixPlan({preset: requested, approval, allowFixtureApproval: FIXTURE, totalSec: total, scenes, seamsSec: seams, musicLufs: MUSIC_LUFS, musicSourceLufs: loudness(mRaw).lufs, cues, assetLufs, spacingOverride});
 const errs = planErrors(plan);
 if (errs.length) throw new Error(`FMC audio mix plan refused (${plan.preset}):\n${errs.map((e) => ` - [${e.code}] ${e.msg}`).join('\n')}`);
 console.log(`Audio preset: ${plan.preset} — ${plan.presetReason}${plan.sfx.length ? ` · ${plan.sfx.length} soft cue(s)` : ' · no sound effects'}`);
@@ -127,12 +130,12 @@ if (STEMS) {
 {
   const fl = loudness(fin);
   const report = {slug, testFixture: FIXTURE, preset: plan.preset, presetReason: plan.presetReason, audioOnly: AUDIO_ONLY, totalSec: +total.toFixed(2), sources: plan.sources, narrationScenes: plan.narration, music: {gainDb: +mGain.toFixed(2), chain: plan.music.chain},
-    sfxCues: plan.sfx, finalGainDb: +g.toFixed(2), measured: {integratedLufs: fl.lufs, truePeakDb: fl.truePeakDb}, targets: plan.final, issues: plan.issues,
+    sfxCues: plan.sfx, spacingOverride: plan.spacingOverride, finalGainDb: +g.toFixed(2), measured: {integratedLufs: fl.lufs, truePeakDb: fl.truePeakDb}, targets: plan.final, issues: plan.issues,
     note: 'Gains and EQ are starting references. A human listening review is still required before this mix is called approved.'};
   const dir = STEMS ?? tmp;
   mkdirSync(dir, {recursive: true});
   writeFileSync(`${dir}/mix-report.json`, JSON.stringify(report, null, 2));
-  writeFileSync(`${dir}/mix-report.md`, `# Mix report — ${slug}\n\n- Preset: **${plan.preset}** (${plan.presetReason})${FIXTURE ? ' — TEST FIXTURE, not a user approval' : ''}\n- Sources: ${plan.sources.map((s) => `${s.kind}:${s.name}`).join('; ')}\n- Measured: ${fl.lufs} LUFS, ${fl.truePeakDb} dBTP (targets ${plan.final.lufs} LUFS, ≤ ${plan.final.truePeakCeilingDb} dBTP)\n- SFX cues: ${plan.sfx.length ? plan.sfx.map((c) => `${c.asset}@${c.atSec}s (${c.gainDb.toFixed(1)} dB)`).join(', ') : 'none (no SFX source in this mix)'}\n- Issues: ${plan.issues.length ? plan.issues.map((i) => `${i.level}:${i.code}`).join(', ') : 'none'}\n- Not approved until a human has listened.\n`);
+  writeFileSync(`${dir}/mix-report.md`, `# Mix report — ${slug}\n\n- Preset: **${plan.preset}** (${plan.presetReason})${FIXTURE ? ' — TEST FIXTURE, not a user approval' : ''}\n- Sources: ${plan.sources.map((s) => `${s.kind}:${s.name}`).join('; ')}\n- Measured: ${fl.lufs} LUFS, ${fl.truePeakDb} dBTP (targets ${plan.final.lufs} LUFS, ≤ ${plan.final.truePeakCeilingDb} dBTP)\n- Cue spacing: ${plan.spacingOverride ? `OVERRIDE ${plan.spacingOverride.minGapSec}s — ${plan.spacingOverride.reason}` : 'default (10 s)'}\n- SFX cues: ${plan.sfx.length ? plan.sfx.map((c) => `${c.asset}@${c.atSec}s (${c.gainDb.toFixed(1)} dB)`).join(', ') : 'none (no SFX source in this mix)'}\n- Issues: ${plan.issues.length ? plan.issues.map((i) => `${i.level}:${i.code}`).join(', ') : 'none'}\n- Not approved until a human has listened.\n`);
   console.log(`mix report → ${dir}/mix-report.json`);
 }
 if (AUDIO_ONLY) { console.log(`audio-only: ${fin}`); process.exit(0); }

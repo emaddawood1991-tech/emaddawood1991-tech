@@ -1,0 +1,182 @@
+{
+  "slug": "hand-numbness",
+  "topic": {
+    "ar": "آلام وتنميل اليد",
+    "en": "Hand pain and numbness"
+  },
+  "services": [
+    "العلاج الطبيعي",
+    "طب العظام"
+  ],
+  "instagramCaption": "تنميل اليد؟ التقييم الصحيح يحدد السبب، ثم خطة تأهيل تناسب حالتك. مركز الفيصل الطبي — الرعاية المثالية",
+  "hashtags": [
+    "#مركز_الفيصل_الطبي",
+    "#العلاج_الطبيعي",
+    "#تنميل_اليد"
+  ],
+  "sources": [
+    {
+      "title": "AAOS OrthoInfo — Carpal Tunnel Syndrome",
+      "url": "https://orthoinfo.aaos.org/en/diseases--conditions/carpal-tunnel-syndrome/"
+    },
+    {
+      "title": "AAOS OrthoInfo — Ulnar Nerve Entrapment at the Elbow",
+      "url": "https://orthoinfo.aaos.org/en/diseases--conditions/ulnar-nerve-entrapment-at-the-elbow/"
+    },
+    {
+      "title": "NHS inform — Cervical radiculopathy",
+      "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/cervical-radiculopathy/"
+    }
+  ],
+  "timing": {
+    "lead": 6,
+    "tail": 8
+  },
+  "approvals": {
+    "grammarReview": null,
+    "medicalTerminologyReview": null,
+    "medicalAccuracyReview": null,
+    "scriptApproved": {
+      "by": "Emad (script supplied verbatim in the production brief, 2026-12-13)",
+      "date": "2026-12-13T18:11:32.270Z",
+      "notes": "Tanween/diacritics moved to ttsText only; ellipsis typed as one character; no native-speaker or clinician review yet"
+    },
+    "pronunciationApproved": null,
+    "approvedHash": "6de0167b049d25df24b90c5ad2648e6fe447f1de382543f3c9328984bc58482e"
+  },
+  "scenes": [
+    {
+      "id": "hn_hook",
+      "sceneType": "A",
+      "plannedSec": 6,
+      "narration": "هل تشعر بألم أو وخز أو تنميل في أصابع يدك؟",
+      "ttsText": "هل تشعر بألم أو وخز أو تَنْمِيلٍ في أصابع يدك؟",
+      "onScreen": {
+        "title": "تنميل اليد… من أين يأتي؟"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "hn_hook"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "hn_median",
+      "sceneType": "B",
+      "plannedSec": 13,
+      "narration": "قد يكون السبب ضغطا على العصب المتوسط في الرسغ، مما قد يؤثر في الإبهام والسبابة والوسطى وجانب من البنصر.",
+      "ttsText": "قد يكون السبب ضغطًا على الْعَصَبِ الْمُتَوَسِّطِ في الرسغ، مما قد يؤثر في الْإِبْهَامِ والسَّبَّابَةِ والْوُسْطَى وجانب من البنصر.",
+      "onScreen": {
+        "title": "العصب المتوسط",
+        "subtitle": "متلازمة النفق الرسغي"
+      },
+      "visual": {
+        "model": "wrist-hand",
+        "highlight": "median-nerve",
+        "camera": "",
+        "description": "hn_median"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "hn_ulnar",
+      "sceneType": "C",
+      "plannedSec": 11,
+      "narration": "أما تنميل الخنصر وجانب من البنصر، فقد يرتبط بتهيج العصب الزندي، خصوصا عند المرفق.",
+      "ttsText": "أما تَنْمِيلُ الخنصر وجانب من البنصر، فقد يرتبط بتهيج العصب الزندي، خصوصًا عند المرفق.",
+      "onScreen": {
+        "title": "العصب الزندي"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "hn_ulnar"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "hn_neck",
+      "sceneType": "B",
+      "plannedSec": 9,
+      "narration": "وأحيانا قد يرتبط التنميل بمشكلة في جذور الأعصاب عند الرقبة.",
+      "ttsText": "وأحيانًا قد يرتبط التَّنْمِيلُ بمشكلة في جذور الأعصاب عند الرقبة.",
+      "onScreen": {
+        "title": "أحيانا يكون السبب من الرقبة"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "hn_neck"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "hn_assess",
+      "sceneType": "D",
+      "plannedSec": 10,
+      "narration": "لذلك، يساعد تقييم مكان التنميل وقوة العضلات وحركة المفاصل على تحديد السبب.",
+      "ttsText": "لذلك، يساعد تقييم مكان التَّنْمِيلِ وقوة العضلات وحركة المفاصل على تحديد السبب.",
+      "onScreen": {
+        "title": "التقييم الصحيح يحدد السبب",
+        "bullets": [
+          "مكان التنميل",
+          "قوة العضلات",
+          "حركة المفاصل"
+        ]
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "hn_assess"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "hn_rehab",
+      "sceneType": "E",
+      "plannedSec": 16,
+      "narration": "وقد تشمل الخطة تعديل بعض الأنشطة، وتمارين مناسبة، وتقوية العضلات، أو استخدام جبيرة عند الحاجة، بحسب التشخيص.",
+      "ttsText": "وقد تشمل الخطة تعديل بعض الأنشطة، وتمارين مناسبة، وتقوية العضلات، أو استخدام جَبِيرَةٍ عند الحاجة، بحسب التشخيص.",
+      "onScreen": {
+        "title": "العلاج الطبيعي بحسب الحالة"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "hn_rehab"
+      },
+      "footageQueries": [],
+      "sfx": []
+    },
+    {
+      "id": "closing",
+      "sceneType": "F",
+      "plannedSec": 10,
+      "narration": "في مركز الفيصل الطبي، نهتم بتقييم حالتك واختيار خطة التأهيل المناسبة.",
+      "ttsText": "في مَرْكَزِ الْفَيْصَلِ الطِّبِّيِّ، نهتم بتقييم حالتك واختيار خطة التأهيل المناسبة.",
+      "onScreen": {
+        "title": "مركز الفيصل الطبي",
+        "subtitle": "الرعاية المثالية"
+      },
+      "visual": {
+        "model": "none",
+        "highlight": "regions",
+        "camera": "",
+        "description": "closing"
+      },
+      "footageQueries": [],
+      "sfx": []
+    }
+  ]
+}

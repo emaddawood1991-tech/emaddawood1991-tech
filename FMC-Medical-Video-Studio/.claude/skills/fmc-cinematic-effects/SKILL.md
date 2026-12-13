@@ -37,3 +37,6 @@ Anatomy is simplified teaching anatomy and labelled so; one educational purpose 
 
 ## Validation
 `npx tsc --noEmit`; `npx tsx --test tests/fmc-motion.test.ts tests/fmc-components.test.ts`; render stills of `FMCMotionKit` views `effects`/`outro` and inspect: label overlap, logo aspect, safe zones, anatomy alignment. A clinician must review anatomy and routes before a final export.
+
+## Added with Hand Pain & Numbness
+`FMCCervicalRoots` (C5–C8/T1 schematic; never label or single out one root), `FMCNervePathway` now accepts `anchors`, `color`, `smooth` (exported `smoothPath`) and a `null` caption; route `ulnarMedial` (epicondyle and Guyon flagged as compression sites; `reviewed:false`). Anchors must be registered to the footage per episode in a plan file. Parallax and a true match cut are not implemented.

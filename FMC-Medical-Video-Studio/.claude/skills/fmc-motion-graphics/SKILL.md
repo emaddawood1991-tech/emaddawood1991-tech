@@ -36,3 +36,6 @@ Whole words move; Arabic joining is never broken; subtitles stay readable (near-
 
 ## Validation
 `npx tsc --noEmit`; `npx tsx --test tests/fmc-motion.test.ts tests/fmc-components.test.ts`; still check: `npx remotion still FMCMotionKit out.png --props='{"view":"typography"}' --frame=120 --gl=angle` (use the installed headless shell via `--browser-executable`). Look at the PNG (RTL order, overlap, safe zones). Report what was and was not verified.
+
+## Added with Hand Pain & Numbness
+`FMCSensoryTerritory` (props `mode: median|ulnar|compare`, `mirror` default true, `gap`, `from/to`, `x/y/width`), movement kinds `fingerFlexion`, `fingerExtension`, `wristNeutralHold`. Digits only; add the "schematic, varies between people" caption; never imply a finger pattern confirms a diagnosis. Unit tests: `tests/fmc-motion.test.ts`.
