@@ -8,7 +8,7 @@
      "reason": "A very quiet warm tonal bed under the first title reveal so the opening does not start in bare silence (brief: Accent 1)."},
     {"id": "accent-2-brain-reveal", "asset": "fmc-soft-atmosphere-emphasis.wav", "kind": "atmosphericEmphasis", "atSec": 9.6, "trigger": "editorial",
      "reason": "A brief atmospheric swell as the real footage hands over to the brain model: the one moment the video moves from the outside of the body to the inside (brief: Accent 2)."},
-    {"id": "accent-3-closing-logo", "asset": "fmc-soft-closing-tone.wav", "kind": "softTonal", "atSec": 74.6, "trigger": "editorial",
+    {"id": "accent-3-closing-logo", "asset": "fmc-soft-closing-tone.wav", "kind": "softTonal", "atSec": 74.2, "trigger": "editorial",
      "reason": "A restrained consonant tone as the original FMC logo and name appear, marking the end of the educational content (brief: Accent 3)."}
   ]
 }

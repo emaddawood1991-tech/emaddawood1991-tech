@@ -18,7 +18,7 @@ export const PS = {
   difficulty: {
     clips: [
       {id: '7517385', at: 0, len: 3.9, ss: 1.5, zoom: [1.0, 1.1], origin: '50% 50%'},
-      {id: '32767737', at: 3.5, len: 3.9, ss: 0.0, zoom: [1.0, 1.1], origin: '50% 55%'},
+      {id: '32767737', at: 3.5, len: 3.9, ss: 4.2, zoom: [1.0, 1.1], origin: '50% 55%'},
       {id: '7522220', at: 7.0, len: 4.4, ss: 7.0, zoom: [1.0, 1.1], origin: '50% 55%'},
     ] as ClipSpec[],
     labels: [['ضعف الحركة', 0.9, 3.6], ['صعوبة المشي', 4.3, 7.1], ['اختلال التوازن', 7.8, 10.8]] as [string, number, number][],

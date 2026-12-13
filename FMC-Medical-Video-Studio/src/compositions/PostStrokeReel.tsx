@@ -18,7 +18,7 @@ export const prepareStroke = async (p: VideoProps) => { await preloadBrain(); re
 const W = 1080, H = 1920;
 const FOOT = (id: string) => staticFile(`footage/post-stroke/raw/${id}.mp4`);
 const sec = (s: number) => Math.round(s * 30);
-const TOP_SCRIM = 'linear-gradient(180deg, rgba(6,16,28,0.66) 0%, rgba(6,16,28,0) 100%)';
+const TOP_SCRIM = 'linear-gradient(180deg, rgba(6,16,28,0.82) 0%, rgba(6,16,28,0.4) 55%, rgba(6,16,28,0) 100%)';
 
 /** Stock clip (muted) with a slow push-in and edge cross-fades. All timing is frame-driven; `from`/`dur` are absolute frames. */
 const Clip: React.FC<{c: ClipSpec; base: number; fade?: number; children?: React.ReactNode}> = ({c, base, fade = 10, children}) => {
@@ -72,6 +72,7 @@ const BrainLayer: React.FC<{base: number}> = ({base}) => {
   const lt = f - base;
   const k = progress(lt, sec(B.rotAt[0]), sec(B.rotAt[1]) - sec(B.rotAt[0]), 'smooth');
   const rot = B.rotFrom.map((a, i) => a + (B.rotTo[i] - a) * k) as [number, number, number];
+  rot[1] += 0.035 * Math.max(0, lt / 30 - B.rotAt[1]); // slow continued drift so the model never freezes after the turn
   const motor = progress(lt, sec(B.motorAt), sec(B.motorFull) - sec(B.motorAt), 'smooth');
   const appear = progress(lt, sec(B.reveal.at), 30, 'smooth');
   return (
@@ -150,7 +151,7 @@ export const PostStrokeReel: React.FC<VideoProps> = (props) => {
       {frame >= outroFrom - 12 ? <FMCBrandedOutro from={outroFrom} width={W} height={H} logoSize={380} top={640} /> : null}
 
       {/* overlays */}
-      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 460, background: TOP_SCRIM, pointerEvents: 'none', opacity: frame >= outroFrom - 8 ? 0 : 1}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 520, background: TOP_SCRIM, pointerEvents: 'none', opacity: frame >= outroFrom - 8 ? 0 : 1}} />
       <FMCChapterTimeline chapters={chapters} layout={layout} showFrom={sec(1.2)} showTo={cl.from + 6} size={24} />
       <FMCLogoOverlay size={132} top={58} right={58} opacity={frame < outroFrom - 6 ? 1 : Math.max(0, 1 - (frame - (outroFrom - 6)) / 10)} />
       {tl.map((item) => (item.audioFile ? <NarrationAudio key={`a-${item.id}`} file={item.audioFile} from={item.from + item.audioFrom} frames={item.audioFrames} /> : null))}

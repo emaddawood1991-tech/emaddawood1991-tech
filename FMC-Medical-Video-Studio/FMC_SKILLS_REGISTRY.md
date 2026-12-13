@@ -297,3 +297,13 @@ Environment note: plugins are installed at *user scope* in the container's `~/.c
 | `/fmc-soft-sfx` | project skill + `npm run sfx:screen`, `npm run sfx:ab` | yes | `sfx:ab` run on the Hand Numbness picture (A: 0 SFX sources, B: 3 cues, both validator PASS); `sfx:screen` measured 103 CC0 files, **0 qualify as soft accents**; synthetic-signal unit test |
 | `/fmc-medical-vfx` | project skill | yes | routes to the 6 effect components + cervical roots + nerve routes; Blender **not installed** here (scripts in `v7/blender/` only) |
 Nothing here is approved by a human; no sound was listened to.
+
+## Post-stroke rehabilitation episode (PostStrokeReel): what it added and its real status
+| Item | Status |
+|---|---|
+| `FMCBrain` + `v7/blender/brain.py` + `assets/medical/brain/fmc-brain.glb` | IMPLEMENTED, stills + render checked; simplified procedural model, unreviewed by a clinician |
+| `FMCCareSteps` | IMPLEMENTED, rendered |
+| `PostStrokeReel`, `postStrokePlan.ts`, `stroke-props.ts` | IMPLEMENTED; picture rendered; closing narration pending (TTS quota) |
+| `tests/post-stroke.test.ts` | 4 pass |
+| HyperFrames registry / Lemo Opuscar | NOT run (plugins not installed); `media-use` forbidden; `sound-effects` defaults not used |
+Approved: nothing (no human listening, Arabic or clinical review).
