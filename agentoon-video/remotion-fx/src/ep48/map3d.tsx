@@ -52,23 +52,27 @@ export const Prism: React.FC<{ x: number; y: number; s: number; h: number; hue?:
   </div>;
 };
 
-/** The ground plane: grid, islands, optional children (prisms, svg overlays rendered in map metres). */
+/** The ground plane. Islands + grid are drawn as a FLAT 2D SVG using the same projection as the 3D layer (deterministic, no huge raster layer);
+ *  prisms (children) and small overlays (svgOver, metres) use CSS 3D. */
 export const MapPlane: React.FC<{ cam: Cam; f: number; showIslands?: ("maryah" | "reem" | "saadiyat")[]; hi?: Record<string, string>; children?: React.ReactNode; svgOver?: React.ReactNode; fillAlpha?: number }> = ({ cam, f, showIslands = ["maryah", "reem", "saadiyat"], hi = {}, children, svgOver, fillAlpha = 1 }) => {
-  const sw = 3 / cam.z; const R = Math.min(9000, 2600 / cam.z); const X0 = cam.cx - R, Y0 = cam.cy - R;
-  const grid: React.ReactNode[] = []; const step = cam.z > 0.3 ? 250 : cam.z > 0.12 ? 1000 : 2000;
-  const gx0 = Math.floor(X0 / step) * step, gy0 = Math.floor(Y0 / step) * step;
-  for (let g = gx0; g <= X0 + 2 * R; g += step) grid.push(<line key={"v" + g} x1={g} y1={Y0} x2={g} y2={Y0 + 2 * R} stroke="#5a78b8" strokeOpacity={0.16} strokeWidth={sw * 0.5} />);
-  for (let g = gy0; g <= Y0 + 2 * R; g += step) grid.push(<line key={"h" + g} x1={X0} y1={g} x2={X0 + 2 * R} y2={g} stroke="#5a78b8" strokeOpacity={0.16} strokeWidth={sw * 0.5} />);
-  return <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, perspective: P_DIST, perspectiveOrigin: `540px ${CY_SCREEN}px`, overflow: "hidden" }}>
-    <div style={{ position: "absolute", left: 540, top: CY_SCREEN, width: 0, height: 0, transformStyle: "preserve-3d",
-      transform: `rotateX(${cam.tilt}deg) rotateZ(${cam.rot}deg) scale(${cam.z}) translate(${-cam.cx}px, ${-cam.cy}px)` }}>
-      <svg width={2 * R} height={2 * R} viewBox={`${X0} ${Y0} ${2 * R} ${2 * R}`} style={{ position: "absolute", left: X0, top: Y0 }}>
-        <rect x={X0} y={Y0} width={2 * R} height={2 * R} fill="#0a1a33" />
-        {grid}
-        {showIslands.map((k) => <path key={k} d={d(ISLANDS[k])} fill={hi[k] ? "#22406a" : "#1c2740"} fillOpacity={fillAlpha} stroke={hi[k] ?? "#c9a24b"} strokeOpacity={hi[k] ? 1 : 0.55} strokeWidth={hi[k] ? sw * 1.6 : sw} strokeLinejoin="round" />)}
-        {svgOver}
-      </svg>
-      {children}
+  const R = Math.min(12000, 2600 / cam.z); const step = cam.z > 0.3 ? 250 : cam.z > 0.12 ? 1000 : 2000;
+  const P = (x: number, y: number) => { const [sx, sy] = proj(cam, x, y, 0); return `${sx.toFixed(1)},${sy.toFixed(1)}`; };
+  const grid: React.ReactNode[] = [];
+  const gx0 = Math.floor((cam.cx - R) / step) * step, gy0 = Math.floor((cam.cy - R) / step) * step;
+  for (let g = gx0; g <= cam.cx + R; g += step) grid.push(<polyline key={"v" + g} points={`${P(g, cam.cy - R)} ${P(g, cam.cy + R)}`} stroke="#5a78b8" strokeOpacity={0.2} strokeWidth={1.2} fill="none" />);
+  for (let g = gy0; g <= cam.cy + R; g += step) grid.push(<polyline key={"h" + g} points={`${P(cam.cx - R, g)} ${P(cam.cx + R, g)}`} stroke="#5a78b8" strokeOpacity={0.2} strokeWidth={1.2} fill="none" />);
+  const r2 = Math.min(2000, 2600 / cam.z);
+  return <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, overflow: "hidden", background: "#0a1a33" }}>
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", left: 0, top: 0 }}>
+      {grid}
+      {showIslands.map((k) => <polygon key={k} points={ISLANDS[k].map(([x, y]) => P(x, y)).join(" ")} fill={hi[k] ? "#22406a" : "#1c2740"} fillOpacity={fillAlpha} stroke={hi[k] ?? "#c9a24b"} strokeOpacity={hi[k] ? 1 : 0.6} strokeWidth={hi[k] ? 4 : 2.5} strokeLinejoin="round" />)}
+    </svg>
+    <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, perspective: P_DIST, perspectiveOrigin: `540px ${CY_SCREEN}px` }}>
+      <div style={{ position: "absolute", left: 540, top: CY_SCREEN, width: 0, height: 0, transformStyle: "preserve-3d",
+        transform: `rotateX(${cam.tilt}deg) rotateZ(${cam.rot}deg) scale(${cam.z}) translate(${-cam.cx}px, ${-cam.cy}px)` }}>
+        {svgOver && <svg width={2 * r2} height={2 * r2} viewBox={`${cam.cx - r2} ${cam.cy - r2} ${2 * r2} ${2 * r2}`} style={{ position: "absolute", left: cam.cx - r2, top: cam.cy - r2 }}>{svgOver}</svg>}
+        {children}
+      </div>
     </div>
   </div>;
 };
