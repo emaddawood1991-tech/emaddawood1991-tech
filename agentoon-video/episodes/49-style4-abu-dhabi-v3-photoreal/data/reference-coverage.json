@@ -1,0 +1,303 @@
+{
+ "reference": "yeldar.abudhabi_c9351b171132470f9b870f34261d31d8.mp4 (72.7 s)",
+ "coverage_rule": "A row is DONE only when the item appears in the revised video AND status is VERIFIED/CORRECTED.",
+ "items": [
+  {
+   "id": "R01",
+   "reference_time_s": "0.0-4.0",
+   "info": "Headline: $71 TRILLION gathered in Abu Dhabi (aerial of Abu Dhabi, green beam)",
+   "verified_meaning": "Assets managed by institutions whose executives attend ADFW; NOT invested in Abu Dhabi",
+   "sources": [
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s1",
+   "status": "VERIFIED (wording corrected)"
+  },
+  {
+   "id": "R02",
+   "reference_time_s": "4.0-6.5",
+   "info": "Logos: BlackRock, Bridgewater, Citi, Standard Chartered, Carlyle linked to Al Maryah",
+   "verified_meaning": "Institutions named as CONFIRMED SPEAKERS, not investors",
+   "sources": [
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s2",
+   "status": "VERIFIED; logos supplied: BlackRock, Citi, StanChart, Carlyle; Bridgewater MISSING"
+  },
+  {
+   "id": "R03",
+   "reference_time_s": "6.5-9.0",
+   "info": "From December 7th to 10th (2026) \u00b7 Al Maryah Island",
+   "verified_meaning": "ADFW 2026, 7-10 Dec, hosted by ADGM, Al Maryah Island",
+   "sources": [
+    "https://www.adfw.com/event/2026/home",
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s2",
+   "status": "VERIFIED"
+  },
+  {
+   "id": "R04",
+   "reference_time_s": "9.0-13.5",
+   "info": "Abu Dhabi Finance Week; Entrepreneur ME card (04.12.2026): ADFW 2026 To Convene Financial Leaders Representing US$71 Trillion In Assets",
+   "verified_meaning": "Real article, Entrepreneur Middle East, Dec 04 2026",
+   "sources": [
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s2",
+   "status": "VERIFIED; ADFW logo + card must be recreated from the page or supplied"
+  },
+  {
+   "id": "R05",
+   "reference_time_s": "13.5-17.0",
+   "info": "35,000 participants",
+   "verified_meaning": "Organisers EXPECTED 35,000+ participants (gulfbusinessconsulting); Media Office: 1,000+ speakers. Label as expected",
+   "sources": [
+    "https://gulfbusinessconsulting.com/blog/abu-dhabi-finance-week-2026-opens-today"
+   ],
+   "our_scene": "s2",
+   "status": "PARTIAL (source quality low; label 'expected')"
+  },
+  {
+   "id": "R06",
+   "reference_time_s": "17.0-19.5",
+   "info": "BlackRock CEO Larry Fink (portrait + logo)",
+   "verified_meaning": "Chairman and CEO of BlackRock; confirmed speaker",
+   "sources": [
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s2",
+   "status": "VERIFIED title; portrait supplied (06 or 15, identity to be confirmed by you)"
+  },
+  {
+   "id": "R07",
+   "reference_time_s": "19.5-22.0",
+   "info": "Ray Dalio, Founder, Bridgewater (portrait + logo)",
+   "verified_meaning": "Founder of Bridgewater Associates; confirmed speaker",
+   "sources": [
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s2",
+   "status": "VERIFIED title; Bridgewater logo MISSING; portrait supplied (identity to be confirmed)"
+  },
+  {
+   "id": "R08",
+   "reference_time_s": "22.0-24.0",
+   "info": "Banks: Citi, Standard Chartered; Funds: Carlyle",
+   "verified_meaning": "Jane Fraser (Citi), Bill Winters (StanChart), David Rubenstein (Carlyle) are the named confirmed speakers",
+   "sources": [
+    "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets"
+   ],
+   "our_scene": "s2",
+   "status": "VERIFIED; their portraits NOT supplied"
+  },
+  {
+   "id": "R09",
+   "reference_time_s": "24.4-27.0",
+   "info": "...for Abu Dhabi itself (aerial of Abu Dhabi island)",
+   "verified_meaning": "Geography: Abu Dhabi island + Al Maryah + Al Reem",
+   "sources": [],
+   "our_scene": "s3",
+   "status": "NEEDS real satellite/aerial data"
+  },
+  {
+   "id": "R10",
+   "reference_time_s": "26.8-29.0",
+   "info": "Gulf News card: ADGM assets jump 54%, workforce nears 50,000",
+   "verified_meaning": "Real article (Gulf News, Sep 2026): AUM +54% H1 2026; workforce 49,027",
+   "sources": [
+    "https://gulfnews.com/business/markets/adgm-assets-jump-54-workforce-nears-50000-1.500666929",
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s3",
+   "status": "VERIFIED"
+  },
+  {
+   "id": "R11",
+   "reference_time_s": "29.2-31.5",
+   "info": "ADGM financial centre (logo, green beam)",
+   "verified_meaning": "ADGM at Al Maryah Island",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s3",
+   "status": "VERIFIED; ADGM logo MISSING"
+  },
+  {
+   "id": "R12",
+   "reference_time_s": "31.6-34.0",
+   "info": "Assets under management in ADGM 100% a year ago -> 150% now, +50% in a year",
+   "verified_meaning": "Official: +54% YoY to mid-2026 (Mubadala) / +50% Q3 (Fortune). Reference bars (150) do not match; use 154 / +54%",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s3",
+   "status": "CORRECTED"
+  },
+  {
+   "id": "R13",
+   "reference_time_s": "31.6-34.0",
+   "info": "Number of employees",
+   "verified_meaning": "49,027 across Al Maryah and Al Reem, +34% YoY",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s3",
+   "status": "VERIFIED"
+  },
+  {
+   "id": "R14",
+   "reference_time_s": "34.0-36.4",
+   "info": "Mubadala and Aldar (logos)",
+   "verified_meaning": "Aldar 60% / Mubadala 40% JV",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s4",
+   "status": "VERIFIED; logos supplied (Mubadala, Aldar)"
+  },
+  {
+   "id": "R15",
+   "reference_time_s": "36.4-39.0",
+   "info": "Forbes ME card 07.12.2026: Mubadala, Aldar To Begin $16.3B Al Maryah Island Expansion In 2027",
+   "verified_meaning": "Real article, Forbes Middle East, Dec 07 2026 (reference card text read as $14.3B; real headline $16.3B)",
+   "sources": [
+    "https://www.forbesmiddleeast.com/industry/real-estate/mubadala-aldar-to-begin-%24163b-al-maryah-island-expansion-in-2027"
+   ],
+   "our_scene": "s4",
+   "status": "VERIFIED"
+  },
+  {
+   "id": "R16",
+   "reference_time_s": "38.8-41.0",
+   "info": "Expansion zone outlined (north Al Maryah) ",
+   "verified_meaning": "Announced; exact boundary needs official masterplan",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s4",
+   "status": "NEEDS official masterplan"
+  },
+  {
+   "id": "R17",
+   "reference_time_s": "41.2-43.6",
+   "info": "AED 60B+",
+   "verified_meaning": "Announced value of the development; not capital deployed",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027",
+    "https://www.forbesmiddleeast.com/industry/real-estate/mubadala-aldar-to-begin-%24163b-al-maryah-island-expansion-in-2027"
+   ],
+   "our_scene": "s4",
+   "status": "VERIFIED"
+  },
+  {
+   "id": "R18",
+   "reference_time_s": "43.6-48.0",
+   "info": "455,000 -> 460,000 m2 premium offices (extruded blue towers)",
+   "verified_meaning": "460,000+ sqm Grade A office; doubles island's existing space",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s4",
+   "status": "VERIFIED (455,000 is a transitional counter value; not used)"
+  },
+  {
+   "id": "R19",
+   "reference_time_s": "48.0-50.5",
+   "info": "1,100+ residences, 3 hotels",
+   "verified_meaning": "1,100+ waterfront homes, 3 hotels, 19,000 sqm retail; 770,000 sqm GFA; 12,000+ residents",
+   "sources": [
+    "https://www.mubadala.com/en/news/mubadala-and-aldar-to-commence-aed-60-billion-mixed-use-expansion-of-al-maryah-island-in-2027"
+   ],
+   "our_scene": "s4",
+   "status": "VERIFIED"
+  },
+  {
+   "id": "R20",
+   "reference_time_s": "50.8-55.0",
+   "info": "Arab News card (CBRE): UAE office rents surge...; Abu Dhabi occupancy 96%",
+   "verified_meaning": "CBRE: Abu Dhabi occupancy ~96% (Q2 2026), rental growth nearly 16% (Arab News)",
+   "sources": [
+    "https://www.arabnews.com/business/uae-office-rents-surge-as-residential-hospitality-cool-cbre-2652556"
+   ],
+   "our_scene": "s5",
+   "status": "VERIFIED (source dated 2026)"
+  },
+  {
+   "id": "R21",
+   "reference_time_s": "55.6-60.0",
+   "info": "Capital -> Companies -> Professionals (icons)",
+   "verified_meaning": "Narrative chain (analytical, not a statistic)",
+   "sources": [],
+   "our_scene": "s5",
+   "status": "STRUCTURE kept; our chain: capital, companies, jobs, property demand"
+  },
+  {
+   "id": "R22",
+   "reference_time_s": "60.4-70.0",
+   "info": "Saadiyat + Al Reem outlines; number of new projects struck out; economic growth, capital inflow, new jobs create real demand for property",
+   "verified_meaning": "Investment insight: look at economic activity, not project count. Growth supports demand; no return guarantee",
+   "sources": [],
+   "our_scene": "s6",
+   "status": "STRUCTURE kept; needs real satellite geography"
+  }
+ ],
+ "people": [
+  {
+   "name": "Larry Fink",
+   "title": "Chairman and CEO, BlackRock",
+   "role": "Confirmed ADFW 2026 speaker (not documented as investor in Abu Dhabi)",
+   "source": "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets",
+   "photo": "to confirm: refs/supplied/06 or 15",
+   "logo": "17-logo-blackrock.jpg"
+  },
+  {
+   "name": "Ray Dalio",
+   "title": "Founder, Bridgewater Associates",
+   "role": "Confirmed ADFW 2026 speaker",
+   "source": "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets",
+   "photo": "to confirm: refs/supplied/06 or 15",
+   "logo": "MISSING (Bridgewater)"
+  },
+  {
+   "name": "Jane Fraser",
+   "title": "Chair and CEO, Citi",
+   "role": "Confirmed speaker",
+   "source": "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets",
+   "photo": "NOT SUPPLIED",
+   "logo": "14-logo-citi.jpg"
+  },
+  {
+   "name": "Bill Winters",
+   "title": "Group Chief Executive, Standard Chartered",
+   "role": "Confirmed speaker",
+   "source": "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets",
+   "photo": "NOT SUPPLIED",
+   "logo": "04-logo-standard-chartered.jpg"
+  },
+  {
+   "name": "David Rubenstein",
+   "title": "Co-founder and Co-Chairman, Carlyle",
+   "role": "Confirmed speaker",
+   "source": "https://mena.entrepreneur.com/finance/abu-dhabi-finance-week-2026-to-convene-financial-leaders-representing-us71-trillion-in-assets",
+   "photo": "NOT SUPPLIED",
+   "logo": "03-logo-carlyle.jpg"
+  },
+  {
+   "name": "Khaldoon Khalifa Al Mubarak",
+   "title": "Managing Director and Group CEO, Mubadala Investment Company",
+   "role": "Mubadala co-announced the AED 60B+ Al Maryah expansion (JV with Aldar, 40%)",
+   "source": "https://www.mubadala.com/en/who-we-are/investment-committee/khaldoon-al-mubarak",
+   "photo": "to confirm: refs/supplied/02 or 12",
+   "logo": "01-logo-mubadala.jpg"
+  },
+  {
+   "name": "Talal Al Dhiyebi",
+   "title": "Group CEO, Aldar (TO VERIFY on aldar.com)",
+   "role": "Aldar (60% JV partner)",
+   "source": "UNVERIFIED",
+   "photo": "to confirm: refs/supplied/02 or 12",
+   "logo": "10-logo-aldar.jpg"
+  }
+ ]
+}
