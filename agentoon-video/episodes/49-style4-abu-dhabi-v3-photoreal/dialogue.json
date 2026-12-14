@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "D": {
+   "name": "Dawoud",
+   "voice": "am_michael",
+   "speed": 1.09
+  },
+  "A": {
+   "name": "Agentoon",
+   "voice": "am_adam",
+   "speed": 1.09
+  }
+ },
+ "gap": 0.2,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "s1",
+   "speak": "What happens when the world's biggest financial institutions turn their attention to Abu Dhabi?",
+   "show": "What happens when the world's biggest financial institutions turn their attention to Abu Dhabi?",
+   "pad": 0.1
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "s1",
+   "speak": "Follow the capital.",
+   "show": "Follow the capital.",
+   "pad": 0.1
+  },
+  {
+   "id": "l3",
+   "who": "A",
+   "scene": "s2",
+   "speak": "From the seventh to the tenth of December, Abu Dhabi Finance Week gathered global leaders on Al Maryah Island.",
+   "show": "From the seventh to the tenth of December, Abu Dhabi Finance Week gathered global leaders on Al Maryah Island.",
+   "pad": 0.1
+  },
+  {
+   "id": "l4",
+   "who": "D",
+   "scene": "s2",
+   "speak": "Seventy-one trillion dollars?",
+   "show": "Seventy-one trillion dollars?",
+   "pad": 0.1
+  },
+  {
+   "id": "l5",
+   "who": "A",
+   "scene": "s2",
+   "speak": "Dawoud, that is assets those institutions manage worldwide, not money invested in Abu Dhabi.",
+   "show": "Dawoud, that is assets those institutions manage worldwide, not money invested in Abu Dhabi.",
+   "pad": 0.1
+  },
+  {
+   "id": "l6",
+   "who": "D",
+   "scene": "s3",
+   "speak": "So who is actually speaking?",
+   "show": "So who is actually speaking?",
+   "pad": 0.1
+  },
+  {
+   "id": "l7",
+   "who": "A",
+   "scene": "s3",
+   "speak": "Confirmed speakers include Larry Fink of BlackRock and Ray Dalio of Bridgewater, plus leaders from Citi, Standard Chartered and Carlyle.",
+   "show": "Confirmed speakers include Larry Fink of BlackRock and Ray Dalio of Bridgewater, plus leaders from Citi, Standard Chartered and Carlyle.",
+   "pad": 0.1
+  },
+  {
+   "id": "l8",
+   "who": "A",
+   "scene": "s4",
+   "speak": "Inside ADGM, assets under management rose fifty-four percent year on year, to mid twenty twenty-six.",
+   "show": "Inside ADGM, assets under management rose fifty-four percent year on year, to mid twenty twenty-six.",
+   "pad": 0.1
+  },
+  {
+   "id": "l9",
+   "who": "D",
+   "scene": "s4",
+   "speak": "And nearly fourteen thousand active licences, with forty-nine thousand people working across Al Maryah and Al Reem.",
+   "show": "And nearly fourteen thousand active licences, with forty-nine thousand people working across Al Maryah and Al Reem.",
+   "pad": 0.1
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "s4",
+   "speak": "Its four existing office towers are ninety-nine percent occupied.",
+   "show": "Its four existing office towers are ninety-nine percent occupied.",
+   "pad": 0.1
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "s5",
+   "speak": "So what are Mubadala and Aldar doing next?",
+   "show": "So what are Mubadala and Aldar doing next?",
+   "pad": 0.1
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "s5",
+   "speak": "They announced an Al Maryah expansion worth over sixty billion dirhams, starting in twenty twenty-seven. That is announced value, not capital deployed.",
+   "show": "They announced an Al Maryah expansion worth over sixty billion dirhams, starting in twenty twenty-seven. That is announced value, not capital deployed.",
+   "pad": 0.1
+  },
+  {
+   "id": "l13",
+   "who": "A",
+   "scene": "s5",
+   "speak": "Phase one: four hundred sixty thousand square metres of offices, eleven hundred homes, three hotels.",
+   "show": "Phase one: four hundred sixty thousand square metres of offices, eleven hundred homes, three hotels.",
+   "pad": 0.1
+  },
+  {
+   "id": "l14",
+   "who": "D",
+   "scene": "s6",
+   "speak": "And office space is already tight?",
+   "show": "And office space is already tight?",
+   "pad": 0.1
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "s6",
+   "speak": "CBRE puts Abu Dhabi office occupancy near ninety-six percent. Capital brings companies, companies bring jobs, and jobs can bring demand. No guaranteed returns.",
+   "show": "CBRE puts Abu Dhabi office occupancy near ninety-six percent. Capital brings companies, companies bring jobs, and jobs can bring demand. No guaranteed returns.",
+   "pad": 0.1
+  },
+  {
+   "id": "l16",
+   "who": "D",
+   "scene": "s7",
+   "speak": "When I study real estate, I don't just look at new buildings. I look at the economic activity behind them.",
+   "show": "When I study real estate, I don't just look at new buildings. I look at the economic activity behind them.",
+   "pad": 0.1
+  },
+  {
+   "id": "l17",
+   "who": "A",
+   "scene": "s7",
+   "speak": "Because long-term demand depends on more than construction. Al Maryah is financial, Al Reem residential, Saadiyat cultural.",
+   "show": "Because long-term demand depends on more than construction. Al Maryah is financial, Al Reem residential, Saadiyat cultural.",
+   "pad": 0.1
+  },
+  {
+   "id": "l18",
+   "who": "D",
+   "scene": "s8",
+   "speak": "Don't just follow the buildings. Understand what's driving the demand.",
+   "show": "Don't just follow the buildings. Understand what's driving the demand.",
+   "pad": 0.1
+  },
+  {
+   "id": "l19",
+   "who": "A",
+   "scene": "s8",
+   "speak": "Follow Agentoon dot A I for the next investment story.",
+   "show": "Follow Agentoon.ai for the next investment story.",
+   "pad": 0.1
+  }
+ ]
+}
