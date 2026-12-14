@@ -54,14 +54,16 @@ export const Prism: React.FC<{ x: number; y: number; s: number; h: number; hue?:
 
 /** The ground plane: grid, islands, optional children (prisms, svg overlays rendered in map metres). */
 export const MapPlane: React.FC<{ cam: Cam; f: number; showIslands?: ("maryah" | "reem" | "saadiyat")[]; hi?: Record<string, string>; children?: React.ReactNode; svgOver?: React.ReactNode; fillAlpha?: number }> = ({ cam, f, showIslands = ["maryah", "reem", "saadiyat"], hi = {}, children, svgOver, fillAlpha = 1 }) => {
-  const sw = 3 / cam.z; const R = 14000;
+  const sw = 3 / cam.z; const R = Math.min(9000, 2600 / cam.z); const X0 = cam.cx - R, Y0 = cam.cy - R;
   const grid: React.ReactNode[] = []; const step = cam.z > 0.3 ? 250 : cam.z > 0.12 ? 1000 : 2000;
-  for (let g = -R; g <= R; g += step) { grid.push(<line key={"v" + g} x1={g} y1={-R} x2={g} y2={R} stroke="#5a78b8" strokeOpacity={0.16} strokeWidth={sw * 0.5} />); grid.push(<line key={"h" + g} x1={-R} y1={g} x2={R} y2={g} stroke="#5a78b8" strokeOpacity={0.16} strokeWidth={sw * 0.5} />); }
+  const gx0 = Math.floor(X0 / step) * step, gy0 = Math.floor(Y0 / step) * step;
+  for (let g = gx0; g <= X0 + 2 * R; g += step) grid.push(<line key={"v" + g} x1={g} y1={Y0} x2={g} y2={Y0 + 2 * R} stroke="#5a78b8" strokeOpacity={0.16} strokeWidth={sw * 0.5} />);
+  for (let g = gy0; g <= Y0 + 2 * R; g += step) grid.push(<line key={"h" + g} x1={X0} y1={g} x2={X0 + 2 * R} y2={g} stroke="#5a78b8" strokeOpacity={0.16} strokeWidth={sw * 0.5} />);
   return <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, perspective: P_DIST, perspectiveOrigin: `540px ${CY_SCREEN}px`, overflow: "hidden" }}>
     <div style={{ position: "absolute", left: 540, top: CY_SCREEN, width: 0, height: 0, transformStyle: "preserve-3d",
       transform: `rotateX(${cam.tilt}deg) rotateZ(${cam.rot}deg) scale(${cam.z}) translate(${-cam.cx}px, ${-cam.cy}px)` }}>
-      <svg width={2 * R} height={2 * R} viewBox={`${-R} ${-R} ${2 * R} ${2 * R}`} style={{ position: "absolute", left: -R, top: -R, overflow: "visible" }}>
-        <rect x={-R} y={-R} width={2 * R} height={2 * R} fill="#0a1a33" />
+      <svg width={2 * R} height={2 * R} viewBox={`${X0} ${Y0} ${2 * R} ${2 * R}`} style={{ position: "absolute", left: X0, top: Y0 }}>
+        <rect x={X0} y={Y0} width={2 * R} height={2 * R} fill="#0a1a33" />
         {grid}
         {showIslands.map((k) => <path key={k} d={d(ISLANDS[k])} fill={hi[k] ? "#22406a" : "#1c2740"} fillOpacity={fillAlpha} stroke={hi[k] ?? "#c9a24b"} strokeOpacity={hi[k] ? 1 : 0.55} strokeWidth={hi[k] ? sw * 1.6 : sw} strokeLinejoin="round" />)}
         {svgOver}

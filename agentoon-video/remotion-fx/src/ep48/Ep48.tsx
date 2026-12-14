@@ -154,12 +154,12 @@ const S4: React.FC = () => {
       <div style={{ display: "flex", justifyContent: "center", alignItems: "baseline", gap: 10, opacity: f >= at0 - 6 ? 1 : 0 }}><span style={{ fontWeight: 900, fontSize: 60, color: GOLD }}>AED</span><AnimatedCounter from={0} to={60} start={at0} dur={40} size={170} color={GOLD} /><span style={{ fontWeight: 900, fontSize: 60, color: GOLD }}>B+</span></div>
       <div style={{ fontWeight: 800, fontSize: 26, color: "#ff8a7a" }}>ANNOUNCED VALUE · NOT CAPITAL DEPLOYED · COMMENCING 2027</div>
     </div>
-    <div style={{ position: "absolute", left: 40, right: 40, top: 1020, fontFamily: FONT, color: WHITE, opacity: clamp((f - a10) / 12) }}>
+    <div style={{ position: "absolute", left: 40, right: 40, top: 880, fontFamily: FONT, color: WHITE, opacity: clamp((f - a10) / 12) }}>
       {([[460000, "m²", "GRADE A OFFICES", LIME, 0], [1100, "+", "WATERFRONT HOMES", GOLD, 18], [3, "", "HOTELS", WHITE, 36]] as [number, string, string, string, number][]).map(([v, u, l, c, d], i) => (
         <div key={l} style={{ display: "flex", alignItems: "baseline", gap: 14, opacity: clamp((f - a10 - d) / 10), marginBottom: 2 }}>
           <AnimatedCounter from={0} to={v} start={a10 + d} dur={34} size={84} color={c} /><span style={{ fontWeight: 900, fontSize: 38, color: c }}>{u}</span><span style={{ fontWeight: 900, fontSize: 32, color: WHITE }}>{l}</span></div>))}
     </div>
-    <div style={{ position: "absolute", left: 40, right: 40, top: 1296, fontFamily: FONT, opacity: clamp((f - a10 - 50) / 14) }}>
+    <div style={{ position: "absolute", left: 40, right: 40, top: 1170, fontFamily: FONT, opacity: clamp((f - a10 - 50) / 14) }}>
       <div style={{ display: "flex", gap: 8 }}>{([["EXISTING", "2026 · TOWERS OCCUPIED", LIME, 3], ["ANNOUNCED", "2027 · EXPANSION STARTS", GOLD, 3], ["ONE MARYAH PLACE", "98,000 m² · H1 2028", "#8fa3cc", 3]] as [string, string, string, number][]).map(([a, b, c]) => (
         <div key={a} style={{ flex: 1, borderTop: `8px solid ${c}`, paddingTop: 8 }}><div style={{ fontWeight: 900, fontSize: 24, color: c }}>{a}</div><div style={{ fontWeight: 700, fontSize: 20, color: "#c9d6f0" }}>{b}</div></div>))}</div></div>
   </AbsoluteFill>;
