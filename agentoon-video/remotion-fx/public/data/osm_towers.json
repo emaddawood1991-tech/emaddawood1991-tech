@@ -1,0 +1,68 @@
+{
+ "attribution": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. Positions and heights are OSM tag values; footprints are NOT included (estimated for display).",
+ "towers": [
+  {
+   "name": "Al Khatem Tower",
+   "lat": 24.5017397,
+   "lon": 54.3895649,
+   "height_m": 155,
+   "levels": 37
+  },
+  {
+   "name": "Al Sarab Tower",
+   "lat": 24.5021291,
+   "lon": 54.3887311,
+   "height_m": 131,
+   "levels": 31
+  },
+  {
+   "name": "Al Maqam Tower",
+   "lat": 24.5005214,
+   "lon": 54.3893976,
+   "height_m": 155,
+   "levels": 37
+  },
+  {
+   "name": "Al Sila Tower",
+   "lat": 24.5003145,
+   "lon": 54.3884375,
+   "height_m": 131,
+   "levels": 31
+  },
+  {
+   "name": "Four Seasons Hotel",
+   "lat": 24.5032058,
+   "lon": 54.3877855,
+   "height_m": 144,
+   "levels": 34
+  },
+  {
+   "name": "Rosewood Maryah Island",
+   "lat": 24.4997259,
+   "lon": 54.3873072,
+   "height_m": 140,
+   "levels": 33
+  },
+  {
+   "name": "ADGM building",
+   "lat": 24.5012518,
+   "lon": 54.3885307,
+   "height_m": 42,
+   "levels": null
+  },
+  {
+   "name": "The Galleria",
+   "lat": 24.5014346,
+   "lon": 54.3885723,
+   "height_m": 15,
+   "levels": 2
+  },
+  {
+   "name": "Galleria Mall",
+   "lat": 24.5009713,
+   "lon": 54.3906476,
+   "height_m": 22,
+   "levels": 8
+  }
+ ]
+}

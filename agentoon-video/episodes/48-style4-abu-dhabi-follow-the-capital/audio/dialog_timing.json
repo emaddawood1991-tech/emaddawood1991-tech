@@ -1,0 +1,1585 @@
+{
+ "total": 86.153,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "s1",
+   "show": "What happens when the world's biggest financial institutions turn their attention to Abu Dhabi?",
+   "start": 0.15,
+   "end": 5.531
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "s1",
+   "show": "Follow the capital.",
+   "start": 5.831,
+   "end": 6.826
+  },
+  {
+   "id": "l3",
+   "who": "D",
+   "scene": "s2",
+   "show": "Abu Dhabi Finance Week gathered leaders from institutions managing over seventy-one trillion dollars.",
+   "start": 7.126,
+   "end": 13.697
+  },
+  {
+   "id": "l4",
+   "who": "A",
+   "scene": "s2",
+   "show": "Dawoud, that figure is assets those institutions manage worldwide. It is not money invested in Abu Dhabi.",
+   "start": 13.997,
+   "end": 20.278
+  },
+  {
+   "id": "l5",
+   "who": "A",
+   "scene": "s3",
+   "show": "Inside ADGM, assets under management rose fifty-four percent year on year, to mid twenty twenty-six.",
+   "start": 20.578,
+   "end": 26.366
+  },
+  {
+   "id": "l6",
+   "who": "D",
+   "scene": "s3",
+   "show": "Nearly fourteen thousand active licences, and forty-nine thousand people working across Al Maryah and Al Reem.",
+   "start": 26.666,
+   "end": 33.802
+  },
+  {
+   "id": "l7",
+   "who": "A",
+   "scene": "s3",
+   "show": "Its four existing office towers are ninety-nine percent occupied.",
+   "start": 34.102,
+   "end": 37.638
+  },
+  {
+   "id": "l8",
+   "who": "D",
+   "scene": "s4",
+   "show": "So what comes next on Al Maryah Island?",
+   "start": 37.938,
+   "end": 40.181
+  },
+  {
+   "id": "l9",
+   "who": "A",
+   "scene": "s4",
+   "show": "An announced expansion worth over sixty billion dirhams, starting in twenty twenty-seven. Announced value, not capital deployed.",
+   "start": 40.481,
+   "end": 47.499
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "s4",
+   "show": "Phase one: four hundred sixty thousand square metres of offices, eleven hundred homes, three hotels.",
+   "start": 47.799,
+   "end": 53.407
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "s5",
+   "show": "So capital brings companies?",
+   "start": 53.707,
+   "end": 55.362
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "s5",
+   "show": "Companies bring jobs, and jobs can bring property demand. It can support demand. It does not guarantee returns.",
+   "start": 55.662,
+   "end": 62.313
+  },
+  {
+   "id": "l13",
+   "who": "D",
+   "scene": "s6",
+   "show": "When I study real estate, I don't just look at new buildings. I look at the economic activity behind them.",
+   "start": 62.613,
+   "end": 69.207
+  },
+  {
+   "id": "l14",
+   "who": "A",
+   "scene": "s6",
+   "show": "Because long-term demand depends on more than construction.",
+   "start": 69.507,
+   "end": 72.553
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "s6",
+   "show": "Al Maryah is financial. Al Reem is mostly residential. Saadiyat is cultural.",
+   "start": 72.853,
+   "end": 77.732
+  },
+  {
+   "id": "l16",
+   "who": "D",
+   "scene": "s7",
+   "show": "Don't just follow the buildings. Understand what's driving the demand.",
+   "start": 78.032,
+   "end": 81.776
+  },
+  {
+   "id": "l17",
+   "who": "A",
+   "scene": "s7",
+   "show": "Follow Agentoon.ai for the next investment story.",
+   "start": 82.076,
+   "end": 85.353
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "who": "D",
+   "line": "l1",
+   "s": 0.15,
+   "e": 0.444
+  },
+  {
+   "w": "happens",
+   "who": "D",
+   "line": "l1",
+   "s": 0.444,
+   "e": 0.884
+  },
+  {
+   "w": "when",
+   "who": "D",
+   "line": "l1",
+   "s": 0.884,
+   "e": 1.177
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l1",
+   "s": 1.177,
+   "e": 1.422
+  },
+  {
+   "w": "world's",
+   "who": "D",
+   "line": "l1",
+   "s": 1.422,
+   "e": 1.862
+  },
+  {
+   "w": "biggest",
+   "who": "D",
+   "line": "l1",
+   "s": 1.862,
+   "e": 2.302
+  },
+  {
+   "w": "financial",
+   "who": "D",
+   "line": "l1",
+   "s": 2.302,
+   "e": 2.84
+  },
+  {
+   "w": "institutions",
+   "who": "D",
+   "line": "l1",
+   "s": 2.84,
+   "e": 3.525
+  },
+  {
+   "w": "turn",
+   "who": "D",
+   "line": "l1",
+   "s": 3.525,
+   "e": 3.819
+  },
+  {
+   "w": "their",
+   "who": "D",
+   "line": "l1",
+   "s": 3.819,
+   "e": 4.161
+  },
+  {
+   "w": "attention",
+   "who": "D",
+   "line": "l1",
+   "s": 4.161,
+   "e": 4.699
+  },
+  {
+   "w": "to",
+   "who": "D",
+   "line": "l1",
+   "s": 4.699,
+   "e": 4.895
+  },
+  {
+   "w": "Abu",
+   "who": "D",
+   "line": "l1",
+   "s": 4.895,
+   "e": 5.14
+  },
+  {
+   "w": "Dhabi?",
+   "who": "D",
+   "line": "l1",
+   "s": 5.14,
+   "e": 5.531
+  },
+  {
+   "w": "Follow",
+   "who": "A",
+   "line": "l2",
+   "s": 5.831,
+   "e": 6.177
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l2",
+   "s": 6.177,
+   "e": 6.393
+  },
+  {
+   "w": "capital.",
+   "who": "A",
+   "line": "l2",
+   "s": 6.393,
+   "e": 6.826
+  },
+  {
+   "w": "Abu",
+   "who": "D",
+   "line": "l3",
+   "s": 7.126,
+   "e": 7.412
+  },
+  {
+   "w": "Dhabi",
+   "who": "D",
+   "line": "l3",
+   "s": 7.412,
+   "e": 7.812
+  },
+  {
+   "w": "Finance",
+   "who": "D",
+   "line": "l3",
+   "s": 7.812,
+   "e": 8.326
+  },
+  {
+   "w": "Week",
+   "who": "D",
+   "line": "l3",
+   "s": 8.326,
+   "e": 8.669
+  },
+  {
+   "w": "gathered",
+   "who": "D",
+   "line": "l3",
+   "s": 8.669,
+   "e": 9.24
+  },
+  {
+   "w": "leaders",
+   "who": "D",
+   "line": "l3",
+   "s": 9.24,
+   "e": 9.754
+  },
+  {
+   "w": "from",
+   "who": "D",
+   "line": "l3",
+   "s": 9.754,
+   "e": 10.097
+  },
+  {
+   "w": "institutions",
+   "who": "D",
+   "line": "l3",
+   "s": 10.097,
+   "e": 10.897
+  },
+  {
+   "w": "managing",
+   "who": "D",
+   "line": "l3",
+   "s": 10.897,
+   "e": 11.469
+  },
+  {
+   "w": "over",
+   "who": "D",
+   "line": "l3",
+   "s": 11.469,
+   "e": 11.811
+  },
+  {
+   "w": "seventy-one",
+   "who": "D",
+   "line": "l3",
+   "s": 11.811,
+   "e": 12.554
+  },
+  {
+   "w": "trillion",
+   "who": "D",
+   "line": "l3",
+   "s": 12.554,
+   "e": 13.126
+  },
+  {
+   "w": "dollars.",
+   "who": "D",
+   "line": "l3",
+   "s": 13.126,
+   "e": 13.697
+  },
+  {
+   "w": "Dawoud,",
+   "who": "A",
+   "line": "l4",
+   "s": 13.997,
+   "e": 14.457
+  },
+  {
+   "w": "that",
+   "who": "A",
+   "line": "l4",
+   "s": 14.457,
+   "e": 14.763
+  },
+  {
+   "w": "figure",
+   "who": "A",
+   "line": "l4",
+   "s": 14.763,
+   "e": 15.171
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l4",
+   "s": 15.171,
+   "e": 15.376
+  },
+  {
+   "w": "assets",
+   "who": "A",
+   "line": "l4",
+   "s": 15.376,
+   "e": 15.784
+  },
+  {
+   "w": "those",
+   "who": "A",
+   "line": "l4",
+   "s": 15.784,
+   "e": 16.142
+  },
+  {
+   "w": "institutions",
+   "who": "A",
+   "line": "l4",
+   "s": 16.142,
+   "e": 16.857
+  },
+  {
+   "w": "manage",
+   "who": "A",
+   "line": "l4",
+   "s": 16.857,
+   "e": 17.265
+  },
+  {
+   "w": "worldwide.",
+   "who": "A",
+   "line": "l4",
+   "s": 17.265,
+   "e": 17.878
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "l4",
+   "s": 17.878,
+   "e": 18.082
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l4",
+   "s": 18.082,
+   "e": 18.286
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "l4",
+   "s": 18.286,
+   "e": 18.542
+  },
+  {
+   "w": "money",
+   "who": "A",
+   "line": "l4",
+   "s": 18.542,
+   "e": 18.899
+  },
+  {
+   "w": "invested",
+   "who": "A",
+   "line": "l4",
+   "s": 18.899,
+   "e": 19.41
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "l4",
+   "s": 19.41,
+   "e": 19.614
+  },
+  {
+   "w": "Abu",
+   "who": "A",
+   "line": "l4",
+   "s": 19.614,
+   "e": 19.869
+  },
+  {
+   "w": "Dhabi.",
+   "who": "A",
+   "line": "l4",
+   "s": 19.869,
+   "e": 20.278
+  },
+  {
+   "w": "Inside",
+   "who": "A",
+   "line": "l5",
+   "s": 20.578,
+   "e": 20.977
+  },
+  {
+   "w": "ADGM,",
+   "who": "A",
+   "line": "l5",
+   "s": 20.977,
+   "e": 21.326
+  },
+  {
+   "w": "assets",
+   "who": "A",
+   "line": "l5",
+   "s": 21.326,
+   "e": 21.726
+  },
+  {
+   "w": "under",
+   "who": "A",
+   "line": "l5",
+   "s": 21.726,
+   "e": 22.075
+  },
+  {
+   "w": "management",
+   "who": "A",
+   "line": "l5",
+   "s": 22.075,
+   "e": 22.674
+  },
+  {
+   "w": "rose",
+   "who": "A",
+   "line": "l5",
+   "s": 22.674,
+   "e": 22.973
+  },
+  {
+   "w": "fifty-four",
+   "who": "A",
+   "line": "l5",
+   "s": 22.973,
+   "e": 23.572
+  },
+  {
+   "w": "percent",
+   "who": "A",
+   "line": "l5",
+   "s": 23.572,
+   "e": 24.021
+  },
+  {
+   "w": "year",
+   "who": "A",
+   "line": "l5",
+   "s": 24.021,
+   "e": 24.32
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "l5",
+   "s": 24.32,
+   "e": 24.52
+  },
+  {
+   "w": "year,",
+   "who": "A",
+   "line": "l5",
+   "s": 24.52,
+   "e": 24.869
+  },
+  {
+   "w": "to",
+   "who": "A",
+   "line": "l5",
+   "s": 24.869,
+   "e": 25.069
+  },
+  {
+   "w": "mid",
+   "who": "A",
+   "line": "l5",
+   "s": 25.069,
+   "e": 25.318
+  },
+  {
+   "w": "twenty",
+   "who": "A",
+   "line": "l5",
+   "s": 25.318,
+   "e": 25.717
+  },
+  {
+   "w": "twenty-six.",
+   "who": "A",
+   "line": "l5",
+   "s": 25.717,
+   "e": 26.366
+  },
+  {
+   "w": "Nearly",
+   "who": "D",
+   "line": "l6",
+   "s": 26.666,
+   "e": 27.116
+  },
+  {
+   "w": "fourteen",
+   "who": "D",
+   "line": "l6",
+   "s": 27.116,
+   "e": 27.677
+  },
+  {
+   "w": "thousand",
+   "who": "D",
+   "line": "l6",
+   "s": 27.677,
+   "e": 28.239
+  },
+  {
+   "w": "active",
+   "who": "D",
+   "line": "l6",
+   "s": 28.239,
+   "e": 28.689
+  },
+  {
+   "w": "licences,",
+   "who": "D",
+   "line": "l6",
+   "s": 28.689,
+   "e": 29.307
+  },
+  {
+   "w": "and",
+   "who": "D",
+   "line": "l6",
+   "s": 29.307,
+   "e": 29.588
+  },
+  {
+   "w": "forty-nine",
+   "who": "D",
+   "line": "l6",
+   "s": 29.588,
+   "e": 30.262
+  },
+  {
+   "w": "thousand",
+   "who": "D",
+   "line": "l6",
+   "s": 30.262,
+   "e": 30.824
+  },
+  {
+   "w": "people",
+   "who": "D",
+   "line": "l6",
+   "s": 30.824,
+   "e": 31.273
+  },
+  {
+   "w": "working",
+   "who": "D",
+   "line": "l6",
+   "s": 31.273,
+   "e": 31.779
+  },
+  {
+   "w": "across",
+   "who": "D",
+   "line": "l6",
+   "s": 31.779,
+   "e": 32.229
+  },
+  {
+   "w": "Al",
+   "who": "D",
+   "line": "l6",
+   "s": 32.229,
+   "e": 32.453
+  },
+  {
+   "w": "Maryah",
+   "who": "D",
+   "line": "l6",
+   "s": 32.453,
+   "e": 32.903
+  },
+  {
+   "w": "and",
+   "who": "D",
+   "line": "l6",
+   "s": 32.903,
+   "e": 33.184
+  },
+  {
+   "w": "Al",
+   "who": "D",
+   "line": "l6",
+   "s": 33.184,
+   "e": 33.409
+  },
+  {
+   "w": "Reem.",
+   "who": "D",
+   "line": "l6",
+   "s": 33.409,
+   "e": 33.802
+  },
+  {
+   "w": "Its",
+   "who": "A",
+   "line": "l7",
+   "s": 34.102,
+   "e": 34.338
+  },
+  {
+   "w": "four",
+   "who": "A",
+   "line": "l7",
+   "s": 34.338,
+   "e": 34.621
+  },
+  {
+   "w": "existing",
+   "who": "A",
+   "line": "l7",
+   "s": 34.621,
+   "e": 35.092
+  },
+  {
+   "w": "office",
+   "who": "A",
+   "line": "l7",
+   "s": 35.092,
+   "e": 35.469
+  },
+  {
+   "w": "towers",
+   "who": "A",
+   "line": "l7",
+   "s": 35.469,
+   "e": 35.846
+  },
+  {
+   "w": "are",
+   "who": "A",
+   "line": "l7",
+   "s": 35.846,
+   "e": 36.082
+  },
+  {
+   "w": "ninety-nine",
+   "who": "A",
+   "line": "l7",
+   "s": 36.082,
+   "e": 36.695
+  },
+  {
+   "w": "percent",
+   "who": "A",
+   "line": "l7",
+   "s": 36.695,
+   "e": 37.119
+  },
+  {
+   "w": "occupied.",
+   "who": "A",
+   "line": "l7",
+   "s": 37.119,
+   "e": 37.638
+  },
+  {
+   "w": "So",
+   "who": "D",
+   "line": "l8",
+   "s": 37.938,
+   "e": 38.125
+  },
+  {
+   "w": "what",
+   "who": "D",
+   "line": "l8",
+   "s": 38.125,
+   "e": 38.405
+  },
+  {
+   "w": "comes",
+   "who": "D",
+   "line": "l8",
+   "s": 38.405,
+   "e": 38.732
+  },
+  {
+   "w": "next",
+   "who": "D",
+   "line": "l8",
+   "s": 38.732,
+   "e": 39.013
+  },
+  {
+   "w": "on",
+   "who": "D",
+   "line": "l8",
+   "s": 39.013,
+   "e": 39.2
+  },
+  {
+   "w": "Al",
+   "who": "D",
+   "line": "l8",
+   "s": 39.2,
+   "e": 39.387
+  },
+  {
+   "w": "Maryah",
+   "who": "D",
+   "line": "l8",
+   "s": 39.387,
+   "e": 39.76
+  },
+  {
+   "w": "Island?",
+   "who": "D",
+   "line": "l8",
+   "s": 39.76,
+   "e": 40.181
+  },
+  {
+   "w": "An",
+   "who": "A",
+   "line": "l9",
+   "s": 40.481,
+   "e": 40.673
+  },
+  {
+   "w": "announced",
+   "who": "A",
+   "line": "l9",
+   "s": 40.673,
+   "e": 41.202
+  },
+  {
+   "w": "expansion",
+   "who": "A",
+   "line": "l9",
+   "s": 41.202,
+   "e": 41.731
+  },
+  {
+   "w": "worth",
+   "who": "A",
+   "line": "l9",
+   "s": 41.731,
+   "e": 42.067
+  },
+  {
+   "w": "over",
+   "who": "A",
+   "line": "l9",
+   "s": 42.067,
+   "e": 42.356
+  },
+  {
+   "w": "sixty",
+   "who": "A",
+   "line": "l9",
+   "s": 42.356,
+   "e": 42.692
+  },
+  {
+   "w": "billion",
+   "who": "A",
+   "line": "l9",
+   "s": 42.692,
+   "e": 43.125
+  },
+  {
+   "w": "dirhams,",
+   "who": "A",
+   "line": "l9",
+   "s": 43.125,
+   "e": 43.605
+  },
+  {
+   "w": "starting",
+   "who": "A",
+   "line": "l9",
+   "s": 43.605,
+   "e": 44.086
+  },
+  {
+   "w": "in",
+   "who": "A",
+   "line": "l9",
+   "s": 44.086,
+   "e": 44.278
+  },
+  {
+   "w": "twenty",
+   "who": "A",
+   "line": "l9",
+   "s": 44.278,
+   "e": 44.663
+  },
+  {
+   "w": "twenty-seven.",
+   "who": "A",
+   "line": "l9",
+   "s": 44.663,
+   "e": 45.384
+  },
+  {
+   "w": "Announced",
+   "who": "A",
+   "line": "l9",
+   "s": 45.384,
+   "e": 45.913
+  },
+  {
+   "w": "value,",
+   "who": "A",
+   "line": "l9",
+   "s": 45.913,
+   "e": 46.297
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "l9",
+   "s": 46.297,
+   "e": 46.538
+  },
+  {
+   "w": "capital",
+   "who": "A",
+   "line": "l9",
+   "s": 46.538,
+   "e": 46.97
+  },
+  {
+   "w": "deployed.",
+   "who": "A",
+   "line": "l9",
+   "s": 46.97,
+   "e": 47.499
+  },
+  {
+   "w": "Phase",
+   "who": "A",
+   "line": "l10",
+   "s": 47.799,
+   "e": 48.137
+  },
+  {
+   "w": "one:",
+   "who": "A",
+   "line": "l10",
+   "s": 48.137,
+   "e": 48.427
+  },
+  {
+   "w": "four",
+   "who": "A",
+   "line": "l10",
+   "s": 48.427,
+   "e": 48.718
+  },
+  {
+   "w": "hundred",
+   "who": "A",
+   "line": "l10",
+   "s": 48.718,
+   "e": 49.153
+  },
+  {
+   "w": "sixty",
+   "who": "A",
+   "line": "l10",
+   "s": 49.153,
+   "e": 49.491
+  },
+  {
+   "w": "thousand",
+   "who": "A",
+   "line": "l10",
+   "s": 49.491,
+   "e": 49.975
+  },
+  {
+   "w": "square",
+   "who": "A",
+   "line": "l10",
+   "s": 49.975,
+   "e": 50.361
+  },
+  {
+   "w": "metres",
+   "who": "A",
+   "line": "l10",
+   "s": 50.361,
+   "e": 50.748
+  },
+  {
+   "w": "of",
+   "who": "A",
+   "line": "l10",
+   "s": 50.748,
+   "e": 50.941
+  },
+  {
+   "w": "offices,",
+   "who": "A",
+   "line": "l10",
+   "s": 50.941,
+   "e": 51.425
+  },
+  {
+   "w": "eleven",
+   "who": "A",
+   "line": "l10",
+   "s": 51.425,
+   "e": 51.812
+  },
+  {
+   "w": "hundred",
+   "who": "A",
+   "line": "l10",
+   "s": 51.812,
+   "e": 52.247
+  },
+  {
+   "w": "homes,",
+   "who": "A",
+   "line": "l10",
+   "s": 52.247,
+   "e": 52.633
+  },
+  {
+   "w": "three",
+   "who": "A",
+   "line": "l10",
+   "s": 52.633,
+   "e": 52.972
+  },
+  {
+   "w": "hotels.",
+   "who": "A",
+   "line": "l10",
+   "s": 52.972,
+   "e": 53.407
+  },
+  {
+   "w": "So",
+   "who": "D",
+   "line": "l11",
+   "s": 53.707,
+   "e": 53.908
+  },
+  {
+   "w": "capital",
+   "who": "D",
+   "line": "l11",
+   "s": 53.908,
+   "e": 54.359
+  },
+  {
+   "w": "brings",
+   "who": "D",
+   "line": "l11",
+   "s": 54.359,
+   "e": 54.76
+  },
+  {
+   "w": "companies?",
+   "who": "D",
+   "line": "l11",
+   "s": 54.76,
+   "e": 55.362
+  },
+  {
+   "w": "Companies",
+   "who": "A",
+   "line": "l12",
+   "s": 55.662,
+   "e": 56.225
+  },
+  {
+   "w": "bring",
+   "who": "A",
+   "line": "l12",
+   "s": 56.225,
+   "e": 56.583
+  },
+  {
+   "w": "jobs,",
+   "who": "A",
+   "line": "l12",
+   "s": 56.583,
+   "e": 56.941
+  },
+  {
+   "w": "and",
+   "who": "A",
+   "line": "l12",
+   "s": 56.941,
+   "e": 57.197
+  },
+  {
+   "w": "jobs",
+   "who": "A",
+   "line": "l12",
+   "s": 57.197,
+   "e": 57.504
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "l12",
+   "s": 57.504,
+   "e": 57.76
+  },
+  {
+   "w": "bring",
+   "who": "A",
+   "line": "l12",
+   "s": 57.76,
+   "e": 58.118
+  },
+  {
+   "w": "property",
+   "who": "A",
+   "line": "l12",
+   "s": 58.118,
+   "e": 58.629
+  },
+  {
+   "w": "demand.",
+   "who": "A",
+   "line": "l12",
+   "s": 58.629,
+   "e": 59.09
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "l12",
+   "s": 59.09,
+   "e": 59.294
+  },
+  {
+   "w": "can",
+   "who": "A",
+   "line": "l12",
+   "s": 59.294,
+   "e": 59.55
+  },
+  {
+   "w": "support",
+   "who": "A",
+   "line": "l12",
+   "s": 59.55,
+   "e": 60.011
+  },
+  {
+   "w": "demand.",
+   "who": "A",
+   "line": "l12",
+   "s": 60.011,
+   "e": 60.471
+  },
+  {
+   "w": "It",
+   "who": "A",
+   "line": "l12",
+   "s": 60.471,
+   "e": 60.676
+  },
+  {
+   "w": "does",
+   "who": "A",
+   "line": "l12",
+   "s": 60.676,
+   "e": 60.983
+  },
+  {
+   "w": "not",
+   "who": "A",
+   "line": "l12",
+   "s": 60.983,
+   "e": 61.239
+  },
+  {
+   "w": "guarantee",
+   "who": "A",
+   "line": "l12",
+   "s": 61.239,
+   "e": 61.801
+  },
+  {
+   "w": "returns.",
+   "who": "A",
+   "line": "l12",
+   "s": 61.801,
+   "e": 62.313
+  },
+  {
+   "w": "When",
+   "who": "D",
+   "line": "l13",
+   "s": 62.613,
+   "e": 62.925
+  },
+  {
+   "w": "I",
+   "who": "D",
+   "line": "l13",
+   "s": 62.925,
+   "e": 63.08
+  },
+  {
+   "w": "study",
+   "who": "D",
+   "line": "l13",
+   "s": 63.08,
+   "e": 63.444
+  },
+  {
+   "w": "real",
+   "who": "D",
+   "line": "l13",
+   "s": 63.444,
+   "e": 63.755
+  },
+  {
+   "w": "estate,",
+   "who": "D",
+   "line": "l13",
+   "s": 63.755,
+   "e": 64.223
+  },
+  {
+   "w": "I",
+   "who": "D",
+   "line": "l13",
+   "s": 64.223,
+   "e": 64.378
+  },
+  {
+   "w": "don't",
+   "who": "D",
+   "line": "l13",
+   "s": 64.378,
+   "e": 64.742
+  },
+  {
+   "w": "just",
+   "who": "D",
+   "line": "l13",
+   "s": 64.742,
+   "e": 65.053
+  },
+  {
+   "w": "look",
+   "who": "D",
+   "line": "l13",
+   "s": 65.053,
+   "e": 65.365
+  },
+  {
+   "w": "at",
+   "who": "D",
+   "line": "l13",
+   "s": 65.365,
+   "e": 65.573
+  },
+  {
+   "w": "new",
+   "who": "D",
+   "line": "l13",
+   "s": 65.573,
+   "e": 65.832
+  },
+  {
+   "w": "buildings.",
+   "who": "D",
+   "line": "l13",
+   "s": 65.832,
+   "e": 66.455
+  },
+  {
+   "w": "I",
+   "who": "D",
+   "line": "l13",
+   "s": 66.455,
+   "e": 66.611
+  },
+  {
+   "w": "look",
+   "who": "D",
+   "line": "l13",
+   "s": 66.611,
+   "e": 66.922
+  },
+  {
+   "w": "at",
+   "who": "D",
+   "line": "l13",
+   "s": 66.922,
+   "e": 67.13
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l13",
+   "s": 67.13,
+   "e": 67.39
+  },
+  {
+   "w": "economic",
+   "who": "D",
+   "line": "l13",
+   "s": 67.39,
+   "e": 67.909
+  },
+  {
+   "w": "activity",
+   "who": "D",
+   "line": "l13",
+   "s": 67.909,
+   "e": 68.428
+  },
+  {
+   "w": "behind",
+   "who": "D",
+   "line": "l13",
+   "s": 68.428,
+   "e": 68.844
+  },
+  {
+   "w": "them.",
+   "who": "D",
+   "line": "l13",
+   "s": 68.844,
+   "e": 69.207
+  },
+  {
+   "w": "Because",
+   "who": "A",
+   "line": "l14",
+   "s": 69.507,
+   "e": 69.91
+  },
+  {
+   "w": "long-term",
+   "who": "A",
+   "line": "l14",
+   "s": 69.91,
+   "e": 70.403
+  },
+  {
+   "w": "demand",
+   "who": "A",
+   "line": "l14",
+   "s": 70.403,
+   "e": 70.761
+  },
+  {
+   "w": "depends",
+   "who": "A",
+   "line": "l14",
+   "s": 70.761,
+   "e": 71.164
+  },
+  {
+   "w": "on",
+   "who": "A",
+   "line": "l14",
+   "s": 71.164,
+   "e": 71.344
+  },
+  {
+   "w": "more",
+   "who": "A",
+   "line": "l14",
+   "s": 71.344,
+   "e": 71.612
+  },
+  {
+   "w": "than",
+   "who": "A",
+   "line": "l14",
+   "s": 71.612,
+   "e": 71.881
+  },
+  {
+   "w": "construction.",
+   "who": "A",
+   "line": "l14",
+   "s": 71.881,
+   "e": 72.553
+  },
+  {
+   "w": "Al",
+   "who": "A",
+   "line": "l15",
+   "s": 72.853,
+   "e": 73.072
+  },
+  {
+   "w": "Maryah",
+   "who": "A",
+   "line": "l15",
+   "s": 73.072,
+   "e": 73.511
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l15",
+   "s": 73.511,
+   "e": 73.73
+  },
+  {
+   "w": "financial.",
+   "who": "A",
+   "line": "l15",
+   "s": 73.73,
+   "e": 74.388
+  },
+  {
+   "w": "Al",
+   "who": "A",
+   "line": "l15",
+   "s": 74.388,
+   "e": 74.607
+  },
+  {
+   "w": "Reem",
+   "who": "A",
+   "line": "l15",
+   "s": 74.607,
+   "e": 74.936
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l15",
+   "s": 74.936,
+   "e": 75.155
+  },
+  {
+   "w": "mostly",
+   "who": "A",
+   "line": "l15",
+   "s": 75.155,
+   "e": 75.594
+  },
+  {
+   "w": "residential.",
+   "who": "A",
+   "line": "l15",
+   "s": 75.594,
+   "e": 76.361
+  },
+  {
+   "w": "Saadiyat",
+   "who": "A",
+   "line": "l15",
+   "s": 76.361,
+   "e": 76.91
+  },
+  {
+   "w": "is",
+   "who": "A",
+   "line": "l15",
+   "s": 76.91,
+   "e": 77.129
+  },
+  {
+   "w": "cultural.",
+   "who": "A",
+   "line": "l15",
+   "s": 77.129,
+   "e": 77.732
+  },
+  {
+   "w": "Don't",
+   "who": "D",
+   "line": "l16",
+   "s": 78.032,
+   "e": 78.356
+  },
+  {
+   "w": "just",
+   "who": "D",
+   "line": "l16",
+   "s": 78.356,
+   "e": 78.633
+  },
+  {
+   "w": "follow",
+   "who": "D",
+   "line": "l16",
+   "s": 78.633,
+   "e": 79.003
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l16",
+   "s": 79.003,
+   "e": 79.234
+  },
+  {
+   "w": "buildings.",
+   "who": "D",
+   "line": "l16",
+   "s": 79.234,
+   "e": 79.788
+  },
+  {
+   "w": "Understand",
+   "who": "D",
+   "line": "l16",
+   "s": 79.788,
+   "e": 80.343
+  },
+  {
+   "w": "what's",
+   "who": "D",
+   "line": "l16",
+   "s": 80.343,
+   "e": 80.713
+  },
+  {
+   "w": "driving",
+   "who": "D",
+   "line": "l16",
+   "s": 80.713,
+   "e": 81.129
+  },
+  {
+   "w": "the",
+   "who": "D",
+   "line": "l16",
+   "s": 81.129,
+   "e": 81.36
+  },
+  {
+   "w": "demand.",
+   "who": "D",
+   "line": "l16",
+   "s": 81.36,
+   "e": 81.776
+  },
+  {
+   "w": "Follow",
+   "who": "A",
+   "line": "l17",
+   "s": 82.076,
+   "e": 82.536
+  },
+  {
+   "w": "Agentoon.ai",
+   "who": "A",
+   "line": "l17",
+   "s": 82.536,
+   "e": 83.283
+  },
+  {
+   "w": "for",
+   "who": "A",
+   "line": "l17",
+   "s": 83.283,
+   "e": 83.571
+  },
+  {
+   "w": "the",
+   "who": "A",
+   "line": "l17",
+   "s": 83.571,
+   "e": 83.858
+  },
+  {
+   "w": "next",
+   "who": "A",
+   "line": "l17",
+   "s": 83.858,
+   "e": 84.203
+  },
+  {
+   "w": "investment",
+   "who": "A",
+   "line": "l17",
+   "s": 84.203,
+   "e": 84.893
+  },
+  {
+   "w": "story.",
+   "who": "A",
+   "line": "l17",
+   "s": 84.893,
+   "e": 85.353
+  }
+ ]
+}
