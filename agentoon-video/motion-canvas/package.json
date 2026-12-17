@@ -1,0 +1,1 @@
+{"name":"mc-proof","private":true,"type":"module","scripts":{"dev":"vite --port 9000 --host 127.0.0.1"},"dependencies":{"@motion-canvas/core":"^3.17.2","@motion-canvas/2d":"^3.17.2","@motion-canvas/vite-plugin":"^3.17.2","@motion-canvas/ui":"^3.17.2","vite":"^4.5.0"}}
