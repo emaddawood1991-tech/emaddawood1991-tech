@@ -84,3 +84,42 @@ Skill `.claude/skills/agentoon-style-4/`; CLAUDE.md section "STYLE 4"; assets `a
 - Compositions: `DawoudSheet1..3`, `DawoudHeads`, `StudioPreview`, `DawoudStudioTest` (10 s), `Ep41B` (full episode, needs re-point to the Dawoud rig/voices after approval).
 - Slash skills available (doc/skill files exist): /agentoon-director, -motion, -data-motion, -3d-motion, -camera, -kinetic-type, -infographics, -cinematic-fx, -audio, -qc, -style-4. Effects actually used in Ep01 code: three.js 3D scenes, SpringNumber counters, camera orbits/flyovers, kinetic captions. -cinematic-fx / -infographics components are not yet used in the Ep01 scenes.
 - Voices: robot = ElevenLabs Adam `pNInz6obpgDQGcFmaJgB`; Dawoud = approved natural male voice (preview Grant `uul2KsESjcZ9vnXYlxbZ`); Kokoro = stand-in only.
+
+
+# V4 UPGRADE 2026-12-17 (production-system upgrade; no episode was regenerated)
+## 1. Already installed before V4
+Agentoon skills (12): director, motion, camera, typography, robot, ui, 3d, morph, diagrams, audio, transitions, qc; plus data-motion, 3d-motion, 3d-showcase, number-motion, kinetic-type, infographics, logo-motion, cinematic-fx, data-flow, cinematic-cuts, carousel, style-3, style-4, video-producer; effect skills scrapbook-collage, explainer-panel-reel, neon-outline, ui-depth-reel, news-broadcast, video-effects, motion-graphics, cinematic-camera, terminal-inserts, article-highlights, human-writing. Plugins: `remotion:*` (official Remotion skills), `figma:*` (Figma plugin skills), Vercel, HyperFrames kit.
+## 2. New in V4
+| Item | Source | Licence | Notes |
+|---|---|---|---|
+| `/map-animation`, `/animation-principles` | github.com/iart-ai/map-animation-skills @b612231, iart-ai/motion-skills @eaa7341 | MIT (LICENSE-iart-ai kept in each folder) | scripts reviewed: only ffmpeg/ffprobe helpers, no network. Google Earth Studio path of map-animation is NOT used |
+| `/agentoon-figma`, `/agentoon-map-motion`, `/agentoon-architecture`, `/agentoon-ui-motion`, `/agentoon-character-motion` | created here | project | each points at working code; validated by `validate-skills.py` (17/17) |
+| `src/lib4/` motion library | created here | project | see its README |
+| d3-shape 3.2, d3-scale 4.0 | npm | ISC | used by `GrowthLine` |
+| Motion Canvas 3.17.2 | npm `@motion-canvas/*` | MIT | `agentoon-video/motion-canvas/` (one scene); headless render verified |
+## 3. Reviewed and NOT installed (reasons)
+| Repo | Decision |
+|---|---|
+| iart-ai/kinetic-typography-skills, data-animation-skills | MIT; overlap `/agentoon-kinetic-type`, `/agentoon-data-motion`, `/agentoon-infographics`; not copied |
+| iart-ai/motion-skills (other 8 skills) | MIT; overlap existing explainer/chart/infographic/lower-third work; not copied |
+| mos-ski/motion-video-skill | MIT; its own engine + venv setup; Figma→Remotion idea reproduced by `/agentoon-figma`; description would trigger on any video; not copied |
+| figma/mcp-server-guide | the `figma:*` plugin skills are already installed; no LICENSE seen at repo root; not copied |
+| remotion-dev/skills | duplicates the installed `remotion:*` plugin skills; no LICENSE seen at repo root (same decision as 2026-11-15) |
+| BlenderGIS, MapLibre GL JS, deck.gl | not installed or tested: need map-tile/Overpass hosts that are blocked here; licences not re-verified in this session. The flat projected OSM map (`ep48/map3d.tsx`) covers the need |
+| react-three-fiber, d3 (full) | already in use (R3F via `fx/three.tsx`); only d3-shape/d3-scale added |
+## 4. Integrations verified in this session
+- Figma MCP: `whoami` OK (Starter team, View seat), `create_new_file` OK (file key v4HThCv1RZhjr64D45hrUu), `use_figma` built components 1:2 TechniqueChip and 1:6 InvestorCard, `get_screenshot` PNG downloaded and viewed.
+- Motion Canvas: dev server + Playwright "Render" produced 151 PNG frames (1080x1920); encoded to `public/v4/mc-flow.mp4`; used in Showcase4.
+- Remotion render + Studio (HTTP 200) for composition `Showcase4`; npm and github.com clone worked.
+- NOT verified/used: Vercel (no preview needed), Pexels, Gemini/Veo (need approval, cost), Lemo Opuscar, OneTake, Shotcut, HyperFrames, Blender (bpy venv lost with the old container; the Blender-made plates/frames reused were rendered earlier).
+## 5. Components and where each was exercised (Showcase4)
+Style 1: office plates + RainWindow + DubaiSkyline (existing), `ScreenSurface` + `lerpQ` screen insert, `TerminalType`, `FileTree`, `MaskReveal`, robot `pose2` gestures. Style 2: `StrikeThrough`, `BrowserWindow`, `CursorClick`, `FileTree`, Motion Canvas clip, `TextScan`, `BeforeAfter`. Style 3: excerpt of approved Ep38 (cube manipulation, not re-rendered), `Bars3D`, `GrowthLine`. Style 4: `MapFly`/`BoundaryTrace`/`GeoPin` (real OSM), `InvestorCard` (Figma 1:6), `RollingDigits`, `ConstructionTimeline`, `ArchAnnotation`, Dawoud + robot rigs. Created but not yet rendered in a video: `OrbitStage`, `ExplodedView`, `RackFocus`, `LightDarkFlip`, `MatchCutRing`.
+## 6. Output
+`agentoon-video/episodes/V4-showcase/out/AGENTOON-V4-MOTION-SHOWCASE-INTERNAL.mp4`: 58.0 s, 1080x1920, 30 fps, H.264 yuv420p, silent AAC track. Internal capability test, not an episode.
+## 7. Limitations (honest)
+- Showcase has NO sound design or voice: loudness validator fails by design (silent).
+- `motion-profile.sh`: mean energy 1.4, 1 burst/min, 8 static stretches, longest gap 47.5 s. Fine for a component demo, NOT acceptable for an episode (episodes must keep a burst about every 3 s).
+- Style 2 browser frame is recreated (not a recording); Style 1 skyline is a stylised vector layer; Style 3 segment is an excerpt of an old render; charts in Style 3 are illustrative.
+- Style 1 terminal text is real output of `validate-skills.py` from this session. Style 4 card uses the Forbes ME headline of 7 Dec 2026 (announced value, not spent) from Ep49 sources; the timeline dates come from the Guggenheim brief supplied for Ep46.
+- No photoreal architecture and no Dubai OSM data in this container (hosts blocked). Figma seat is View: writes worked, but permissions can differ per account.
+- `public/ep24/claude/clips.json` is gitignored; a stub was created locally so the Remotion bundle compiles.

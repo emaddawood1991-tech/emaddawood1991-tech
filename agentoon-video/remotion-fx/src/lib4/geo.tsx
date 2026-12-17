@@ -1,10 +1,12 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
-import { Cam, MapPlane, Prism, ISLANDS, TOWERS, EXAG, MX, MY, proj, lerpCam } from "../ep48/map3d";
+import type { Cam } from "../ep48/map3d";
+import { MapPlane, Prism, ISLANDS, TOWERS, EXAG, MX, MY, proj, lerpCam } from "../ep48/map3d";
 import { T, prog, eio3 } from "./tokens";
 
 /** Real OSM data (ODbL, © OpenStreetMap contributors) via ep48/map3d: Al Maryah / Al Reem / Saadiyat outlines and tower positions + OSM height tags (vertical exaggeration stated on screen). */
-export { Cam, ISLANDS, TOWERS, MX, MY };
+export type { Cam };
+export { ISLANDS, TOWERS, MX, MY };
 export const CAMS: Record<string, Cam> = {
   abuDhabi: { cx: 1500, cy: -1300, z: 0.12, tilt: 48, rot: 0 },
   maryah: { cx: 0, cy: 0, z: 0.5, tilt: 56, rot: -18 },
