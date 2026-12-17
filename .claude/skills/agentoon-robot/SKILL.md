@@ -31,3 +31,6 @@ Write the acting plan first (feeling / looking at / doing / reaction / stays cle
 
 ## Remotion / Blender
 Remotion: render the kit robot as an HTML overlay clip (HyperFrames render of a robot-only composition to a transparent/muted MP4 or PNG sequence) and place it with `<OffthreadVideo>`; do not rebuild the SVG in React unless the owner asks. Blender robot animation only when an approved rig exists (see `/agentoon-3d`).
+
+## Legs must always show (permanent, 2026-12-17)
+Every shot with the robot shows head, torso, both legs and both feet with a contact shadow. Never crop or cover the legs with subtitles, HUD, cards, desks or phones; reserve the space first (feet >= 40 px above the subtitle band). Use `RobotRig2` leg/foot/walk controls; add a standing wide shot in Style 1 and Style 3. See the repo CLAUDE.md rule.

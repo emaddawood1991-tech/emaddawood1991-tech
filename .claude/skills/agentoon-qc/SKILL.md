@@ -29,6 +29,7 @@ python3 .claude/skills/agentoon-director/scripts/validate-skills.py   # if the s
 - **Readability:** text >= 28 px, commands >= 32 px, nothing cropped, captions in the caption band and clear of code/transformations, contrast OK on light and dark scenes.
 - **Narration:** matches visuals and sources; pace 155-170 wpm while speaking; no unexplained jump.
 - **Robot lip-sync:** crop the robot at one silent frame and two speaking frames: mouth closed vs open; blinking and gestures present; robot never covers the main content; outro robot and CTA correct.
+- **Robot legs (permanent):** in the contact sheet of every scene with the robot, head, torso, both legs and both feet are visible and not covered by subtitles, HUD, cards or furniture; otherwise FAIL.
 - **Motion:** no broken scenes or flashes of unstyled content; no overlapping text outside transitions; no dead hold over 3 s; no moving light sweeps or persistent glowing dots; effect variety (not one transition repeated).
 - **Format/audio:** 1080x1920, 30 fps, within the duration brief (60-90 s, max 110 s); voice above music, no clipping, SFX subtle.
 - **Honesty of tools:** report exactly which engines ran (Remotion / HyperFrames / bpy / TTS), which did not, and why.
