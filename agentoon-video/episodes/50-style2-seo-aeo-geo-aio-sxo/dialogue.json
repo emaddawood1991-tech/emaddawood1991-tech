@@ -1,0 +1,68 @@
+{
+ "voices": {
+  "A": {
+   "name": "Agentoon (Kokoro stand-in for Adam)",
+   "voice": "am_adam",
+   "speed": 1.2
+  }
+ },
+ "gap": 0.3,
+ "lines": [
+  {
+   "id": "hook",
+   "who": "A",
+   "scene": "hook",
+   "speak": "SEO alone isn't the whole picture. Here are five ways to help customers discover your business in the AI era.",
+   "show": "SEO alone isn't the whole picture. Here are five ways to help customers discover your business in the AI era.",
+   "pad": 0.25
+  },
+  {
+   "id": "seo",
+   "who": "A",
+   "scene": "seo",
+   "speak": "First, SEO. Search Engine Optimization helps people discover your website on Google. Useful content, descriptive titles, relevant keywords and a technically healthy website build your search visibility.",
+   "show": "First, SEO. Search Engine Optimization helps people discover your website on Google. Useful content, descriptive titles, relevant keywords and a technically healthy website build your search visibility.",
+   "pad": 0.25
+  },
+  {
+   "id": "aeo",
+   "who": "A",
+   "scene": "aeo",
+   "speak": "AEO means Answer Engine Optimization. Give clear answers to real customer questions. Use descriptive headings and helpful information so search engines can understand your answers.",
+   "show": "AEO means Answer Engine Optimization. Give clear answers to real customer questions. Use descriptive headings and helpful information so search engines can understand your answers.",
+   "pad": 0.25
+  },
+  {
+   "id": "geo",
+   "who": "A",
+   "scene": "geo",
+   "speak": "GEO is Generative Engine Optimization. Publish original, trustworthy information and support it with evidence so AI search tools can more easily reference your content.",
+   "show": "GEO is Generative Engine Optimization. Publish original, trustworthy information and support it with evidence so AI search tools can more easily reference your content.",
+   "pad": 0.25
+  },
+  {
+   "id": "aio",
+   "who": "A",
+   "scene": "aio",
+   "speak": "AIO, or AI Optimization, is a broader approach. Keep your business details consistent, your information accurate, and your website accessible to systems that retrieve and interpret content.",
+   "show": "AIO, or AI Optimization, is a broader approach. Keep your business details consistent, your information accurate, and your website accessible to systems that retrieve and interpret content.",
+   "pad": 0.25
+  },
+  {
+   "id": "sxo",
+   "who": "A",
+   "scene": "sxo",
+   "speak": "Finally, SXO. Search Experience Optimization improves what happens after someone discovers your website. Make it fast, mobile friendly, accessible and easy to navigate.",
+   "show": "Finally, SXO. Search Experience Optimization improves what happens after someone discovers your website. Make it fast, mobile friendly, accessible and easy to navigate.",
+   "pad": 0.25
+  },
+  {
+   "id": "end",
+   "who": "A",
+   "scene": "end",
+   "speak": "Different names, connected goals. Help customers discover, understand and trust your business. Save this guide and follow Agentoon dot A I.",
+   "show": "Different names, connected goals. Help customers discover, understand and trust your business. Save this guide and follow Agentoon .ai.",
+   "pad": 0.25
+  }
+ ]
+}

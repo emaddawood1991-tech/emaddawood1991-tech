@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "shared": {
+    "background": "#101820",
+    "range": [
+      0,
+      9.6
+    ],
+    "size": {
+      "x": 1080,
+      "y": 1920
+    }
+  },
+  "rendering": {
+    "fps": 30,
+    "resolutionScale": 1,
+    "colorSpace": "srgb",
+    "exporter": {
+      "name": "@motion-canvas/core/image-sequence",
+      "options": {
+        "fileType": "image/png",
+        "quality": 100,
+        "groupByScene": false
+      }
+    }
+  }
+}
