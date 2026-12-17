@@ -26,8 +26,8 @@ export const ExplodedView: React.FC<{ layers: { label: string; color: string; su
 export const RackFocus: React.FC<{ near: React.ReactNode; far: React.ReactNode; at: number; dur?: number; maxBlur?: number }> = ({ near, far, at, dur = 18, maxBlur = 14 }) => {
   const f = useCurrentFrame(); const p = prog(f, at, at + dur, eio3);
   return <div style={{ position: "absolute", inset: 0 }}>
-    <div style={{ position: "absolute", inset: 0, filter: `blur(${p * maxBlur}px)`, opacity: 1 - p * 0.65, transform: `scale(${1 + p * 0.06})` }}>{near}</div>
-    <div style={{ position: "absolute", inset: 0, filter: `blur(${(1 - p) * maxBlur}px)`, opacity: 0.35 + p * 0.65, transform: `scale(${0.96 + p * 0.04})` }}>{far}</div></div>;
+    <div style={{ position: "absolute", inset: 0, filter: `blur(${p * maxBlur}px)`, opacity: 1 - p, transform: `scale(${1 + p * 0.06})` }}>{near}</div>
+    <div style={{ position: "absolute", inset: 0, filter: `blur(${(1 - p) * maxBlur}px)`, opacity: p, transform: `scale(${0.96 + p * 0.04})` }}>{far}</div></div>;
 };
 
 /** LightDarkFlip: a purposeful theme change: the `dark` scene is revealed through a diagonal sweep over the `light` scene at `at`. One use per scene. */

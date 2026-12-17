@@ -52,6 +52,7 @@ import { TestB } from "./tests/TestB";
 import { TestC } from "./tests/TestC";
 import { Showcase, SHOWCASE_FRAMES } from "./showcase/Showcase";
 import { Showcase4, SHOWCASE4_FRAMES } from "./showcase4/Showcase4";
+import { Showcase4B, SHOWCASE4B_FRAMES } from "./showcase4/Showcase4B";
 import { SCENES } from "./showcase/scenes";
 import { RobotTake } from "./nine/RobotTake";
 import { DEMOS, DEMO_FRAMES } from "./nine/demos";
@@ -61,6 +62,7 @@ export const Root: React.FC = () => (
     <Composition id="TestA" component={TestA} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="TestB" component={TestB} durationInFrames={150} fps={FPS} width={W} height={H} />
     <Composition id="TestC" component={TestC} durationInFrames={150} fps={FPS} width={W} height={H} />
+    <Composition id="Showcase4B" component={Showcase4B} durationInFrames={SHOWCASE4B_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Showcase4" component={Showcase4} durationInFrames={SHOWCASE4_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Showcase" component={Showcase} durationInFrames={SHOWCASE_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="RobotTake" component={RobotTake} durationInFrames={170} fps={FPS} width={W} height={H} />
