@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dawoud studio-voice processing (PROPOSED 2026-12-19; not the default until the owner approves a sample).
+"""Dawoud studio-voice processing. B_studio was APPROVED by the owner on 2026-12-19 and is now Dawoud's default (see kit/voices/voices.json); this script is the A/B/C comparison tool.
 
 Takes a raw Chatterbox narration of Dawoud (the owner's own voice) and writes three loudness-matched versions:
   A_original   no tonal processing (only 24->48 kHz resample and one linear gain to the matched loudness)
@@ -23,12 +23,8 @@ CEIL = 0.84                  # -1.5 dBFS sample-peak ceiling for the safety limi
 PRE = ["adeclip", "highpass=f=70:poles=2"]                      # repair the full-scale samples, remove sub-bass rumble
 DENOISE = ["afftdn=nr=6:nf=-50:tn=0"]                            # very light: the take is already clean (floor below -45 dBFS)
 PRESETS = {
-    "B_studio": PRE + DENOISE + [
-        "equalizer=f=300:t=q:w=1.0:g=-2.5",                      # take the box out of the low mids
-        "equalizer=f=3000:t=q:w=0.9:g=3",                        # presence / intelligibility
-        "deesser=i=0.3:m=0.5:f=0.5",                             # guard the sibilants after the presence lift
-        "acompressor=threshold=0.1:ratio=2:attack=20:release=250:makeup=1.5",   # gentle, ~2:1
-    ],
+    # B_studio is APPROVED (2026-12-19) and lives in kit/voices/voices.json (dawoud.post_processing); it is read from there so the two never drift.
+    "B_studio": [x for x in json.load(open(pathlib.Path(__file__).resolve().parents[1] / "voices/voices.json"))["voices"]["dawoud"]["post_processing"]["ffmpeg_chain"] if not x.startswith("alimiter")],
     "C_broadcast": PRE + DENOISE + [
         "bass=g=2.5:f=120:w=0.7",                                # warmth: the fundamental is thin in the raw take
         "equalizer=f=300:t=q:w=1.0:g=-2.5",

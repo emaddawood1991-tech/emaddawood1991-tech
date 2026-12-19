@@ -7,17 +7,49 @@
       "reference": "assets/style4/voices/robot-chatterbox-reference.wav",
       "reference_origin": "one 13 s take of the ElevenLabs premade 'Michael - Genuine and Approachable' (ljX1ZrXuDIIRVcmiVSyR), generated once on 2026-12-19",
       "sample": "assets/style4/voices/robot-chatterbox-sample-michael.mp3",
-      "exaggeration": 0.45, "cfg_weight": 0.4
+      "exaggeration": 0.45,
+      "cfg_weight": 0.4
     },
     "dawoud": {
       "label": "Dawoud (the owner's own voice)",
       "reference": "assets/style4/voices/dawoud-chatterbox-reference.wav",
       "reference_origin": "12 s cut of the owner's own 48 s recording (dawoud-owner-voice-full.m4a)",
       "sample": "assets/style4/voices/dawoud-chatterbox-approved-sample-A.mp3",
-      "exaggeration": 0.45, "cfg_weight": 0.4
+      "exaggeration": 0.45,
+      "cfg_weight": 0.4,
+      "post_processing": {
+        "name": "Dawoud Studio Voice (version B)",
+        "approved": "2026-12-19 by the owner (chosen over A original and C broadcast)",
+        "applied_by": "kit/py/agentoon_voice.py, automatically for 'dawoud' only (robot unchanged); raw takes are kept in outdir/raw/",
+        "sample": "assets/style4/voices/dawoud-studio-approved-sample-B.mp3",
+        "mix_target_lufs": "none per line; the episode mix normalises (about -15 LUFS). Samples were compared at -18 LUFS.",
+        "ffmpeg_chain": [
+          "adeclip",
+          "highpass=f=70:poles=2",
+          "afftdn=nr=6:nf=-50:tn=0",
+          "equalizer=f=300:t=q:w=1.0:g=-2.5",
+          "equalizer=f=3000:t=q:w=0.9:g=3",
+          "deesser=i=0.3:m=0.5:f=0.5",
+          "acompressor=threshold=0.1:ratio=2:attack=20:release=250:makeup=1.5",
+          "alimiter=limit=0.84:level=disabled:attack=5:release=60"
+        ],
+        "never": "no pitch shift, no time stretch, no formant change; do not stack extra effects on top",
+        "alternative_not_default": "C broadcast (warmer, denser) remains in kit/py/dawoud_studio.py for documentary-style episodes only if the owner asks"
+      }
     }
   },
-  "superseded_not_to_use": ["ElevenLabs Adam pNInz6obpgDQGcFmaJgB", "ElevenLabs Alan nia4v8gpciXL8QXq9Q3K", "ElevenLabs Michael ljX1ZrXuDIIRVcmiVSyR (as live generation)", "ElevenLabs Grant uul2KsESjcZ9vnXYlxbZ", "Kokoro am_adam / am_michael for the robot and Dawoud"],
+  "superseded_not_to_use": [
+    "ElevenLabs Adam pNInz6obpgDQGcFmaJgB",
+    "ElevenLabs Alan nia4v8gpciXL8QXq9Q3K",
+    "ElevenLabs Michael ljX1ZrXuDIIRVcmiVSyR (as live generation)",
+    "ElevenLabs Grant uul2KsESjcZ9vnXYlxbZ",
+    "Kokoro am_adam / am_michael for the robot and Dawoud"
+  ],
   "unchanged": "The Claude Code mascot voice (Style 1, Kokoro am_michael) is not part of this change.",
-  "rules": ["Never regenerate or alter previous videos.", "Short 10 s sample for any new/changed reference before use.", "Lip-sync from the actual generated audio envelope.", "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice."]
+  "rules": [
+    "Never regenerate or alter previous videos.",
+    "Short 10 s sample for any new/changed reference before use.",
+    "Lip-sync from the actual generated audio envelope.",
+    "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice."
+  ]
 }

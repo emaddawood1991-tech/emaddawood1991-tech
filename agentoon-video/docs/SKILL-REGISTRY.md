@@ -135,4 +135,4 @@ Limits: Blender/bpy and Shotcut are not installed in a fresh container; HyperFra
 - Verified by composition `OutlineTest` and `docs/outline/outline-comparison.png` (dark/light, standing/walking, off/on). Previous renders not regenerated.
 
 ## Permanent voice system (2026-12-19)
-- `kit/voices/voices.json` (registry) + `kit/py/agentoon_voice.py` (retrieval/generation). Robot = local Chatterbox clone of the ElevenLabs Michael reference take; Dawoud = owner's own cloned voice. ElevenLabs no longer used. Previous episodes untouched.
+- `kit/voices/voices.json` (registry) + `kit/py/agentoon_voice.py` (retrieval/generation). Robot = local Chatterbox clone of the ElevenLabs Michael reference take; Dawoud = owner's own cloned voice. ElevenLabs no longer used. Previous episodes untouched. **Dawoud Studio Voice (B) approved 2026-12-19:** `voices.json` `dawoud.post_processing` holds the ffmpeg chain, `agentoon_voice.py` applies it automatically (raw kept in `outdir/raw/`), `dawoud_studio.py` is the A/B/C comparison tool, approved sample `assets/style4/voices/dawoud-studio-approved-sample-B.mp3`. Robot unchanged.
