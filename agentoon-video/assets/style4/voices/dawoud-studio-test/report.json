@@ -1,0 +1,81 @@
+{
+ "target_lufs": -18.0,
+ "chains": {
+  "A_original": "aresample only (+ one gain)",
+  "B_studio": [
+   "adeclip",
+   "highpass=f=70:poles=2",
+   "afftdn=nr=6:nf=-50:tn=0",
+   "equalizer=f=300:t=q:w=1.0:g=-2.5",
+   "equalizer=f=3000:t=q:w=0.9:g=3",
+   "deesser=i=0.3:m=0.5:f=0.5",
+   "acompressor=threshold=0.1:ratio=2:attack=20:release=250:makeup=1.5"
+  ],
+  "C_broadcast": [
+   "adeclip",
+   "highpass=f=70:poles=2",
+   "afftdn=nr=6:nf=-50:tn=0",
+   "bass=g=2.5:f=120:w=0.7",
+   "equalizer=f=300:t=q:w=1.0:g=-2.5",
+   "equalizer=f=3200:t=q:w=0.9:g=4",
+   "deesser=i=0.35:m=0.5:f=0.5",
+   "acompressor=threshold=0.09:ratio=3:attack=12:release=200:makeup=2"
+  ]
+ },
+ "files": {
+  "A_original": {
+   "I": -18.0,
+   "LRA": 6.6,
+   "TP": -1.8,
+   "gain_db": -1.8,
+   "dur_s": 20.73,
+   "sample_peak_db": -1.8,
+   "full_scale_samples": 0,
+   "crest_db": 16.1,
+   "quiet_floor_p10_db": -47.4,
+   "speech_p95_db": -11.0,
+   "pct_energy_below_150Hz": 1.43,
+   "pct_200_400Hz": 19.82,
+   "pct_2_5kHz": 0.35,
+   "pct_5_9kHz_sibilance": 0.51,
+   "centroid_hz": 566,
+   "mp3_tp": -2.0
+  },
+  "B_studio": {
+   "I": -18.0,
+   "LRA": 3.8,
+   "TP": -1.5,
+   "gain_db": 1.0,
+   "dur_s": 20.73,
+   "sample_peak_db": -1.51,
+   "full_scale_samples": 0,
+   "crest_db": 16.4,
+   "quiet_floor_p10_db": -43.6,
+   "speech_p95_db": -12.6,
+   "pct_energy_below_150Hz": 2.13,
+   "pct_200_400Hz": 21.27,
+   "pct_2_5kHz": 1.12,
+   "pct_5_9kHz_sibilance": 1.63,
+   "centroid_hz": 685,
+   "mp3_tp": -1.8
+  },
+  "C_broadcast": {
+   "I": -18.0,
+   "LRA": 2.8,
+   "TP": -1.5,
+   "gain_db": 0.9,
+   "dur_s": 20.73,
+   "sample_peak_db": -1.51,
+   "full_scale_samples": 0,
+   "crest_db": 16.5,
+   "quiet_floor_p10_db": -41.4,
+   "speech_p95_db": -13.2,
+   "pct_energy_below_150Hz": 3.46,
+   "pct_200_400Hz": 22.95,
+   "pct_2_5kHz": 1.71,
+   "pct_5_9kHz_sibilance": 2.64,
+   "centroid_hz": 766,
+   "mp3_tp": -1.8
+  }
+ }
+}
