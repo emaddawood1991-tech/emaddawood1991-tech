@@ -48,3 +48,6 @@ Details: `references/reference-analysis.md`, `references/episode-plan.md`.
 
 ## Character outline (permanent, 2026-12-19)
 The robot and the style-3 arm/hand overlay (`ArmOverlay`) carry the thin soft-gold outline automatically (`fx/outline.tsx`). Keep it on; light-background scenes use `mode="light"`.
+
+## Voice system (permanent, 2026-12-19)
+Robot and Dawoud voices come ONLY from the registry in `agentoon-video/kit/voices/` via `kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir` (local Chatterbox: robot = Michael-reference clone, Dawoud = the owner's own voice). No ElevenLabs generation, no Kokoro for these two characters. The Claude mascot's Kokoro voice is unchanged. See CLAUDE.md "Permanent voice system".

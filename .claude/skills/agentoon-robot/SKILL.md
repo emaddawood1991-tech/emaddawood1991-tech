@@ -37,3 +37,6 @@ Every shot with the robot shows head, torso, both legs and both feet with a cont
 
 ## Character outline (permanent, 2026-12-19)
 Every robot render gets the thin soft-gold silhouette outline automatically (`remotion-fx/src/fx/outline.tsx`; `Robot2 outline` prop; kit `Robot.create(host,{outline,outlineMode})`). On light backgrounds use `mode="light"`. Never remove it to hide a layout problem; the legs and feet must stay clearly visible. See CLAUDE.md "Permanent character outline".
+
+## Voice system (permanent, 2026-12-19)
+Robot and Dawoud voices come ONLY from the registry in `agentoon-video/kit/voices/` via `kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir` (local Chatterbox: robot = Michael-reference clone, Dawoud = the owner's own voice). No ElevenLabs generation, no Kokoro for these two characters. The Claude mascot's Kokoro voice is unchanged. See CLAUDE.md "Permanent voice system".

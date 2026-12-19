@@ -32,3 +32,6 @@ Blender via bpy 5.3.0, CPU Cycles only; no GPU; no photo-to-3D / face-reconstruc
 
 ## Character outline (permanent, 2026-12-19)
 Dawoud and the robot both carry the thin soft-gold outline (`Dawoud outline/px` props, `Robot2 outline`). On light studio scenes wrap in `<CharacterOutline mode="light">`. Verify with the `OutlineTest` still. Appearance, voices and animations are unchanged.
+
+## Voice system (permanent, 2026-12-19)
+Robot and Dawoud voices come ONLY from the registry in `agentoon-video/kit/voices/` via `kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir` (local Chatterbox: robot = Michael-reference clone, Dawoud = the owner's own voice). No ElevenLabs generation, no Kokoro for these two characters. The Claude mascot's Kokoro voice is unchanged. See CLAUDE.md "Permanent voice system".

@@ -46,3 +46,6 @@ Mouse click: `tick` at the exact frame of the real click/ring hop. Keyboard: `ty
 
 ## Pre-delivery audio checks
 `bash .claude/skills/agentoon-video-producer/scripts/validate-render.sh <mp4> <words>`; confirm: integrated -17..-13 LUFS (target -15), true peak <= -1 dBTP, no silence >= 1 s, voice never masked by SFX (listen to the first 8 s and the CTA). Record numbers in `data/QC-REPORT.md`.
+
+## Voice system (permanent, 2026-12-19)
+Robot and Dawoud voices come ONLY from the registry in `agentoon-video/kit/voices/` via `kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir` (local Chatterbox: robot = Michael-reference clone, Dawoud = the owner's own voice). No ElevenLabs generation, no Kokoro for these two characters. The Claude mascot's Kokoro voice is unchanged. See CLAUDE.md "Permanent voice system".

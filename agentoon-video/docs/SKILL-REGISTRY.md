@@ -133,3 +133,6 @@ Limits: Blender/bpy and Shotcut are not installed in a fresh container; HyperFra
 ## Character outline upgrade (2026-12-19)
 - Shared module `remotion-fx/src/fx/outline.tsx`; applied in `fx/RobotRig2.tsx`, `style4/dawoud/DawoudRig.tsx`, `style3/cubes.tsx` + `cubesV.tsx` (ArmOverlay) and `kit/robot.js` (HyperFrames).
 - Verified by composition `OutlineTest` and `docs/outline/outline-comparison.png` (dark/light, standing/walking, off/on). Previous renders not regenerated.
+
+## Permanent voice system (2026-12-19)
+- `kit/voices/voices.json` (registry) + `kit/py/agentoon_voice.py` (retrieval/generation). Robot = local Chatterbox clone of the ElevenLabs Michael reference take; Dawoud = owner's own cloned voice. ElevenLabs no longer used. Previous episodes untouched.

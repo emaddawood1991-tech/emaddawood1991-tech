@@ -1,0 +1,23 @@
+{
+  "_doc": "Permanent Agentoon.ai voice registry (2026-12-19). All four styles. Local, free, open-source Chatterbox (MIT) zero-shot clones; NO ElevenLabs generation after the one-off reference takes. Retrieve with kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir.",
+  "engine": "chatterbox-tts (CPU, Python 3.11 venv, setuptools<81, torch from PyPI)",
+  "voices": {
+    "robot": {
+      "label": "Agentoon.ai robot",
+      "reference": "assets/style4/voices/robot-chatterbox-reference.wav",
+      "reference_origin": "one 13 s take of the ElevenLabs premade 'Michael - Genuine and Approachable' (ljX1ZrXuDIIRVcmiVSyR), generated once on 2026-12-19",
+      "sample": "assets/style4/voices/robot-chatterbox-sample-michael.mp3",
+      "exaggeration": 0.45, "cfg_weight": 0.4
+    },
+    "dawoud": {
+      "label": "Dawoud (the owner's own voice)",
+      "reference": "assets/style4/voices/dawoud-chatterbox-reference.wav",
+      "reference_origin": "12 s cut of the owner's own 48 s recording (dawoud-owner-voice-full.m4a)",
+      "sample": "assets/style4/voices/dawoud-chatterbox-approved-sample-A.mp3",
+      "exaggeration": 0.45, "cfg_weight": 0.4
+    }
+  },
+  "superseded_not_to_use": ["ElevenLabs Adam pNInz6obpgDQGcFmaJgB", "ElevenLabs Alan nia4v8gpciXL8QXq9Q3K", "ElevenLabs Michael ljX1ZrXuDIIRVcmiVSyR (as live generation)", "ElevenLabs Grant uul2KsESjcZ9vnXYlxbZ", "Kokoro am_adam / am_michael for the robot and Dawoud"],
+  "unchanged": "The Claude Code mascot voice (Style 1, Kokoro am_michael) is not part of this change.",
+  "rules": ["Never regenerate or alter previous videos.", "Short 10 s sample for any new/changed reference before use.", "Lip-sync from the actual generated audio envelope.", "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice."]
+}
