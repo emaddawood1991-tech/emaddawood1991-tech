@@ -1,0 +1,297 @@
+{
+ "meta": {
+  "episode": "50-style2-seo-aeo-geo-aio-sxo",
+  "topic": "SEO, AEO, GEO, AIO, SXO explained with a coffee shop",
+  "style": "style2",
+  "duration_s": 68.8,
+  "promise": "Five ways to help customers discover your business in the AI era",
+  "note": "Retro-fitted from the delivered EP50 timeline as a linter test fixture. A creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3,
+   "phase": "HOOK",
+   "narration": "SEO alone isn't the whole picture.",
+   "information": "Claim that SEO is incomplete",
+   "curiosity": "If not SEO alone, what else?",
+   "hook": "confound",
+   "visual": "3D coffee shop + headline",
+   "changes": 2,
+   "motion": "camera orbit, headline build",
+   "robot": "robot beside the shop, waves",
+   "legs_visible": false,
+   "sfx": "soft pulse",
+   "transition": "none",
+   "risk": "low",
+   "claims": []
+  },
+  {
+   "t0": 3,
+   "t1": 6.5,
+   "phase": "BOOST",
+   "narration": "Here are five ways to help customers discover your business in the AI era.",
+   "information": "Preview: five concepts",
+   "curiosity": "Which five?",
+   "hook": "preview",
+   "visual": "five acronym pills fly in from five directions and dock",
+   "changes": 3,
+   "motion": "HUD docking, 3D lights per pill",
+   "robot": "presents the shop",
+   "legs_visible": false,
+   "sfx": "five soft pops",
+   "transition": "pill fly-in",
+   "risk": "low"
+  },
+  {
+   "t0": 6.5,
+   "t1": 11.5,
+   "phase": "VALUE",
+   "narration": "First, SEO. Search Engine Optimization helps people discover your website on Google.",
+   "information": "What SEO is",
+   "curiosity": "How does it work?",
+   "hook": "",
+   "visual": "indexing diagram website -> index -> results",
+   "changes": 3,
+   "motion": "nodes build, packets travel",
+   "robot": "points at diagram",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "circle reveal from SEO tab",
+   "risk": "low"
+  },
+  {
+   "t0": 11.5,
+   "t1": 17.7,
+   "phase": "REHOOK",
+   "narration": "Useful content, descriptive titles, relevant keywords and a technically healthy website build your search visibility.",
+   "information": "Four ingredients, each pinned to a result card",
+   "curiosity": "What do they look like?",
+   "hook": "new information",
+   "visual": "recreated search page with callouts on the narrated words",
+   "changes": 4,
+   "motion": "typing, callouts pop",
+   "robot": "explains with hand",
+   "legs_visible": false,
+   "sfx": "typing, ticks",
+   "transition": "none",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "SEO ingredients",
+     "status": "verified",
+     "source": "Google SEO Starter Guide"
+    },
+    {
+     "text": "result cards",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 17.7,
+   "t1": 23.7,
+   "phase": "REHOOK",
+   "narration": "AEO means Answer Engine Optimization. Give clear answers to real customer questions.",
+   "information": "Question + wall of text",
+   "curiosity": "How does a paragraph become an answer?",
+   "hook": "transformation",
+   "visual": "paragraph collapses into H2 + question",
+   "changes": 3,
+   "motion": "collapse, question mark",
+   "robot": "present gesture",
+   "legs_visible": false,
+   "sfx": "pop",
+   "transition": "circle reveal from AEO tab",
+   "risk": "medium"
+  },
+  {
+   "t0": 23.7,
+   "t1": 28.3,
+   "phase": "PROOF",
+   "narration": "Use descriptive headings and helpful information so search engines can understand your answers.",
+   "information": "Answer card + voice assistant",
+   "curiosity": "",
+   "hook": "",
+   "visual": "answer card + voice-assistant bars (illustrative)",
+   "changes": 3,
+   "motion": "answer reveal, waveform",
+   "robot": "explain gesture",
+   "legs_visible": false,
+   "sfx": "sparkle",
+   "transition": "none",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "example answer",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 28.3,
+   "t1": 33.3,
+   "phase": "REHOOK",
+   "narration": "GEO is Generative Engine Optimization. Publish original, trustworthy information and support it with evidence.",
+   "information": "Information flows from sources into an AI engine",
+   "curiosity": "What comes out?",
+   "hook": "new information",
+   "visual": "sources -> AI engine flow (Motion Canvas clip)",
+   "changes": 3,
+   "motion": "packets travel into the AI node",
+   "robot": "points at flow",
+   "legs_visible": false,
+   "sfx": "ticks",
+   "transition": "circle reveal from GEO tab",
+   "risk": "medium"
+  },
+  {
+   "t0": 33.3,
+   "t1": 38.1,
+   "phase": "REHOOK",
+   "narration": "...so AI search tools can more easily reference your content.",
+   "information": "Answer with citations",
+   "curiosity": "Does my site get cited?",
+   "hook": "unexpected result",
+   "visual": "answer card with citation chips (explanatory illustration)",
+   "changes": 3,
+   "motion": "answer + citations build",
+   "robot": "both hands",
+   "legs_visible": false,
+   "sfx": "sparkle",
+   "transition": "none",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "AI answer",
+     "status": "illustrative"
+    },
+    {
+     "text": "GEO paper",
+     "status": "verified",
+     "source": "arXiv 2311.09735"
+    }
+   ]
+  },
+  {
+   "t0": 38.1,
+   "t1": 43.1,
+   "phase": "REHOOK",
+   "narration": "AIO, or AI Optimization, is a broader approach. Keep your business details consistent.",
+   "information": "Knowledge graph of business details",
+   "curiosity": "What do machines need to know?",
+   "hook": "new information",
+   "visual": "knowledge graph builds node by node",
+   "changes": 4,
+   "motion": "graph draws, nodes pop",
+   "robot": "present gesture",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "circle reveal from AIO tab",
+   "risk": "medium"
+  },
+  {
+   "t0": 43.1,
+   "t1": 48.8,
+   "phase": "PROOF",
+   "narration": "...your information accurate, and your website accessible to systems that retrieve and interpret content.",
+   "information": "Checks on each node + AI system reading them",
+   "curiosity": "",
+   "hook": "real demonstration",
+   "visual": "checks appear, AI system scans the graph",
+   "changes": 3,
+   "motion": "checks, scan rings",
+   "robot": "points at AI system",
+   "legs_visible": false,
+   "sfx": "tick + sparkle",
+   "transition": "none",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "knowledge graph",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 48.8,
+   "t1": 53.8,
+   "phase": "REHOOK",
+   "narration": "Finally, SXO. Search Experience Optimization improves what happens after someone discovers your website.",
+   "information": "Customer journey steps",
+   "curiosity": "What happens after the click?",
+   "hook": "new question",
+   "visual": "journey nodes light one by one",
+   "changes": 3,
+   "motion": "journey builds and travels",
+   "robot": "explains",
+   "legs_visible": false,
+   "sfx": "ticks",
+   "transition": "circle reveal from SXO tab",
+   "risk": "medium"
+  },
+  {
+   "t0": 53.8,
+   "t1": 58.6,
+   "phase": "REHOOK",
+   "narration": "Make it fast, mobile friendly, accessible and easy to navigate.",
+   "information": "Hard-to-use vs easy-to-use site with load times",
+   "curiosity": "Which site would you use?",
+   "hook": "transformation",
+   "visual": "two illustrative phones, counters, checklist chips",
+   "changes": 4,
+   "motion": "phones sway, counters, chips",
+   "robot": "points at phones",
+   "legs_visible": false,
+   "sfx": "ticks",
+   "transition": "none",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "load times 4.7s vs 1.9s",
+     "status": "illustrative"
+    },
+    {
+     "text": "Core Web Vitals thresholds",
+     "status": "verified",
+     "source": "Google Search Central"
+    }
+   ]
+  },
+  {
+   "t0": 58.6,
+   "t1": 64.5,
+   "phase": "PAYOFF",
+   "narration": "Different names, connected goals. Help customers discover, understand and trust your business.",
+   "information": "All five connected in one journey",
+   "curiosity": "",
+   "hook": "",
+   "visual": "five stations path + lit coffee shop",
+   "changes": 3,
+   "motion": "path draws, stations light",
+   "robot": "presents",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "circle reveal",
+   "risk": "low",
+   "delivers_promise": true
+  },
+  {
+   "t0": 64.5,
+   "t1": 68.8,
+   "phase": "CTA",
+   "narration": "Save this guide and follow Agentoon.ai.",
+   "information": "One CTA + signature",
+   "curiosity": "",
+   "hook": "",
+   "visual": "signature end card with robot",
+   "changes": 2,
+   "motion": "card builds",
+   "robot": "invites",
+   "legs_visible": false,
+   "sfx": "chime",
+   "transition": "fade to card",
+   "risk": "low"
+  }
+ ]
+}

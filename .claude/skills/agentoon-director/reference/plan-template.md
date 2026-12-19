@@ -3,7 +3,8 @@
 Video topic:
 Target audience:
 Takeaway (one sentence):
-Hook (real result in 0-3 s):
+Hook (real result in 0-3 s) + the ONE promise it makes (paid off in PAYOFF):
+Retention map: data/retention-map.json (linted by /agentoon-retention-storytelling; re-hooks listed with timestamps and types):
 Main visual concept (hero technique / carrier / palette / typography):
 Selected slash skills (+ one-line reason each):
 Skills NOT used (and why):

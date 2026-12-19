@@ -23,7 +23,7 @@ Topic and the one-sentence takeaway; audience; real material available (recordin
 
 ## 3. Choose skills
 Run `python3 ${CLAUDE_SKILL_DIR}/scripts/select-skills.py "<brief text>"` for a scored starting point, then apply judgement with `reference/selection-matrix.md`. Rules:
-1. Always: `/agentoon-robot`, `/agentoon-audio`, `/agentoon-qc`. Add `/agentoon-typography` unless the video is captionless by design.
+1. Always: `/agentoon-retention-storytelling` (retention map + hooks), `/agentoon-robot`, `/agentoon-audio`, `/agentoon-qc`. Add `/agentoon-typography` unless the video is captionless by design.
 2. Add a specialist only when a signal in the matrix is present AND you can name the scene it serves. Typical total: 6-8 skills; never more than 9.
 3. Software or tool tutorial: `/agentoon-ui` (+ `/agentoon-diagrams` when two systems connect). Before/after of real results: `/agentoon-morph`. A place, object or product that is the subject: `/agentoon-3d`. Camera language beyond zooms: `/agentoon-camera`. Scene changes: `/agentoon-transitions` (pick 1-2 families). Everything moves: `/agentoon-motion`.
 4. Two different briefs must not end with the same plan. If the plan equals the previous episode's, change the hero technique, carrier, transition family and environment.
@@ -32,6 +32,7 @@ Run `python3 ${CLAUDE_SKILL_DIR}/scripts/select-skills.py "<brief text>"` for a 
 One **hero technique** (the signature, e.g. a ruler that climbs, a D-pad focus ring, a patch cable), one **carrier** (what physically moves scenes on), at most **two transition families**, one **palette pair**, one **display typeface treatment**. Register them in the ledger. A motion burst about every 3 s; every hold keeps moving; but no effect repeats more than three times.
 
 ## 5. Write the plan
+Before the plan table, run `/agentoon-retention-storytelling`: audience, the one hook promise, three candidate hooks (pick one), and `data/retention-map.json` linted with `scripts/retention-lint.py` (zero errors, zero BORING rows). The plan's scene table must follow the map's timings.
 Create `<episode>/data/PLAN.md` from `reference/plan-template.md`: topic, audience, hook (real result in 0-3 s), visual concept, selected skills with the reason for each, scene table (time, narration line, visual, engine, effect, robot action, real or concept label), real demos vs labelled concept visuals, audio direction, expected duration, MUST RECORD list. Keep it to one page.
 
 ## 6. Hand off and gate

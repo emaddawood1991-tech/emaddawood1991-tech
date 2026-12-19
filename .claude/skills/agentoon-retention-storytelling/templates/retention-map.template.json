@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "episode": "NN-slug",
+    "topic": "",
+    "style": "style1|style2|style3|style4",
+    "duration_s": 75,
+    "promise": "the ONE result the hook promises and the payoff delivers",
+    "note": "Creative hypothesis written before production; NOT measured audience analytics."
+  },
+  "rows": [
+    {
+      "t0": 0, "t1": 3, "phase": "HOOK",
+      "narration": "", "information": "", "curiosity": "what makes the viewer stay",
+      "hook": "hook type from hook-library.md (empty only for VALUE/PROOF/PAYOFF/CTA rows that add nothing new)",
+      "visual": "composition", "changes": 1, "motion": "motion graphics (what communicates what)",
+      "robot": "acting (or none)", "legs_visible": true,
+      "sfx": "", "transition": "", "risk": "low|medium|high",
+      "claims": [{"text": "", "status": "verified|illustrative|hypothetical|simulated", "source": ""}]
+    }
+  ]
+}

@@ -9,3 +9,5 @@ ATTRACT → EDUCATE → CONNECT → BUILD TRUST → GROW. Goal: people stop, wat
 7. **Community:** conversational narration; a specific reason to follow. Claims like "we test these tools so you don't have to" are allowed only when all tools shown were actually installed and tested.
 8. **Analytics (only when the user provides them):** opening retention, average watch time, completion, drop-off, replays, saves, shares, comments, new followers → next hook, pacing, story, visuals. Never invent numbers.
 9. **Brand:** preserve both styles' characters, voices, authentic demos and synchronized SFX.
+
+See also: `/agentoon-retention-storytelling` (2026-12-19) for the attention structure, retention map + linter, hook/re-hook library and analytics ledger that implement items 2, 5 and 8 above.

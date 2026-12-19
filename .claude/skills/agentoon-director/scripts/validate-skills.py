@@ -5,7 +5,7 @@ Usage: python3 validate-skills.py"""
 import os, re, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "..", ".."))
 SK = os.path.join(ROOT, ".claude", "skills")
-NAMES = ["agentoon-director", "agentoon-motion", "agentoon-camera", "agentoon-typography", "agentoon-robot", "agentoon-ui", "agentoon-3d", "agentoon-morph", "agentoon-diagrams", "agentoon-audio", "agentoon-transitions", "agentoon-qc", "agentoon-figma", "agentoon-map-motion", "agentoon-architecture", "agentoon-ui-motion", "agentoon-character-motion"]
+NAMES = ["agentoon-director", "agentoon-motion", "agentoon-camera", "agentoon-typography", "agentoon-robot", "agentoon-ui", "agentoon-3d", "agentoon-morph", "agentoon-diagrams", "agentoon-audio", "agentoon-transitions", "agentoon-qc", "agentoon-figma", "agentoon-map-motion", "agentoon-architecture", "agentoon-ui-motion", "agentoon-character-motion", "agentoon-retention-storytelling"]
 try:
     import yaml
 except Exception:

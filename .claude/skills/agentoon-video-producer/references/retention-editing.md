@@ -1,5 +1,7 @@
 # Retention-first editing: hooks, pacing, story, narration
 
+> Extended by `/agentoon-retention-storytelling` (added 2026-12-19): attention structure HOOK → BOOST → VALUE → RE-HOOK → PROOF → RE-HOOK → PAYOFF → CTA, a retention map linted before production, hook/re-hook library, QA checklist, analytics loop. Nothing below is replaced: the 5–8 s new-information beat and 2–4 s visual-change beat are the same numbers; "hook 0–2 s" means the hook starts within 2 s and is complete by 3 s.
+
 Design every video to keep viewers watching. Never use meaningless visual movement just to fill time.
 
 ## Hook (0–2 s)

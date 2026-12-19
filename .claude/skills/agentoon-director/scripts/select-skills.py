@@ -2,7 +2,7 @@
 """Score an Agentoon.ai video brief and suggest which specialist skills to use. Deterministic keyword scoring: a starting point for /agentoon-director, which still applies judgement.
 Usage: python3 select-skills.py "<brief text>" [--json]"""
 import json, os, re, sys
-ALWAYS = {"agentoon-robot": "presenter in every scene", "agentoon-audio": "narration, music, sound", "agentoon-qc": "final gate"}
+ALWAYS = {"agentoon-retention-storytelling": "retention map: HOOK>BOOST>VALUE>RE-HOOK>PROOF>PAYOFF>CTA, linted before production", "agentoon-robot": "presenter in every scene", "agentoon-audio": "narration, music, sound", "agentoon-qc": "final gate"}
 RULES = {
  "agentoon-ui": (r"\b(tutorial|terminal|cli|github|repo|website|browser|app|software|settings|dashboard|login|sign[- ]?up|connector|screen|ui|dev tools|install|command|setup|how to|chatgpt|gemini|claude|tool|prompt)\b", "real software or web screens to show, zoom and highlight"),
  "agentoon-diagrams": (r"\b(mcp|api|webhook|agent|pipeline|workflow|connect(?:s|ion|ed)?|integration|server|protocol|oauth|data flow|network|call(?:s|ing)? (?:your )?phone|(?:system|software) architecture)\b", "two or more systems connect: build the flow on the narration"),

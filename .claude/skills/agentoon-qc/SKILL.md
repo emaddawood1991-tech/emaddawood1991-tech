@@ -18,6 +18,7 @@ bash $S/motion-profile.sh <mp4>                         # bursts, static stretch
 bash $S/mobile-check.sh <episode>                       # large commands, safe areas, captions off code
 bash $S/no-placeholders.sh <episode>                    # no placeholder strings/ribbons in a deliverable
 bash $S/final-gate.sh <episode>                         # needs data/OFFICIAL-SOURCES.md + data/QC-REPORT.md complete
+python3 .claude/skills/agentoon-retention-storytelling/scripts/retention-lint.py <episode>/data/retention-map.json   # structure, re-hook rhythm, BORING rows (before rendering)
 npx hyperframes check                                   # lint, layout, contrast, text floor (HyperFrames episodes)
 bash ${CLAUDE_SKILL_DIR}/scripts/sample-frames.sh <mp4> # contact sheets + robot crops for lip-sync
 python3 .claude/skills/agentoon-director/scripts/validate-skills.py   # if the skill set itself changed
@@ -30,6 +31,7 @@ python3 .claude/skills/agentoon-director/scripts/validate-skills.py   # if the s
 - **Narration:** matches visuals and sources; pace 155-170 wpm while speaking; no unexplained jump.
 - **Robot lip-sync:** crop the robot at one silent frame and two speaking frames: mouth closed vs open; blinking and gestures present; robot never covers the main content; outro robot and CTA correct.
 - **Robot legs (permanent):** in the contact sheet of every scene with the robot, head, torso, both legs and both feet are visible and not covered by subtitles, HUD, cards or furniture; otherwise FAIL.
+- **Retention (permanent):** hook within 3 s, BOOST by 10 s, a story-advancing re-hook every 5-8 s, PAYOFF before CTA, no BORING row left (full list: `.claude/skills/agentoon-retention-storytelling/references/qa-checklist.md`); a missing or failing retention map blocks FINAL.
 - **Motion:** no broken scenes or flashes of unstyled content; no overlapping text outside transitions; no dead hold over 3 s; no moving light sweeps or persistent glowing dots; effect variety (not one transition repeated).
 - **Format/audio:** 1080x1920, 30 fps, within the duration brief (60-90 s, max 110 s); voice above music, no clipping, SFX subtle.
 - **Honesty of tools:** report exactly which engines ran (Remotion / HyperFrames / bpy / TTS), which did not, and why.
