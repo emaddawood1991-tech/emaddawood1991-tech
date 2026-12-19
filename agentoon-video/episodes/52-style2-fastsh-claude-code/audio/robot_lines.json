@@ -1,0 +1,30 @@
+[
+ {
+  "id": "l1",
+  "text": "Can Claude Code finish the same task almost twice as fast? This open-source tool cuts command overhead."
+ },
+ {
+  "id": "l2",
+  "text": "It's called Fast S H: a native Windows command runner with an MCP server for AI coding agents."
+ },
+ {
+  "id": "l3",
+  "text": "Instead of launching a new shell for every command, Fast S H keeps one running, batches independent commands, and returns compact output. Fewer tool calls, less context."
+ },
+ {
+  "id": "l4",
+  "text": "In the developer's own Windows benchmark, Claude Code dropped from thirty-nine to twenty-one seconds. Eleven tool calls became two, and API cost fell about forty-eight percent."
+ },
+ {
+  "id": "l5",
+  "text": "Install it on Windows from GitHub Releases. Pick x86-64 or ARM64, verify the SHA-256 checksum, and preview with dash dash dry run."
+ },
+ {
+  "id": "l6",
+  "text": "Then install with rules, review the config changes first, restart Claude Code, and run Fast S H doctor."
+ },
+ {
+  "id": "l7",
+  "text": "It also supports Codex and Google Antigravity. Results depend on your workload. Save this, and follow Agentoon dot A I."
+ }
+]

@@ -1,0 +1,8 @@
+# OFFICIAL WEBSITES & REAL VISUAL ASSETS — Episode 52 (Fastsh)
+- Repo: https://github.com/QwinkleTee/fastsh (MIT, cloned read-only at commit 60da827, v1.6.0, 2026-12-19). Description: "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe".
+- Benchmarks: https://github.com/QwinkleTee/fastsh/blob/main/BENCHMARKS.md (section 1: Claude Code CLI stock 39.06 s / 25.21 s tools / 4 turns, 11 calls / $0.4292; fastsh 21.32 s / 0.75 s / 3 turns, 2 calls / $0.2217, -48.3%). Developer-reported, one 22-check workload on Windows 11.
+- Releases: https://github.com/QwinkleTee/fastsh/releases (v1.6.0: fastsh-windows-x86_64.exe 16.6 MB, fastsh-windows-arm64.exe 14.6 MB, SHA256SUMS.txt; install commands in the notes; not yet Authenticode-signed).
+- README install section: Get-FileHash, install --dry-run, install --with-rules, fastsh doctor, 23 supported clients (incl. Claude Code, Codex CLI, Antigravity). SECURITY.md: --root is not an OS sandbox.
+- Real visuals used: Playwright screenshots of the three github.com pages (public/ep52/github/*.png); recorded side-by-side clip from the repo's docs/showcase.gif (MIT repo, converted to mp4).
+- Illustrative (labelled): the batching diagram. Documented-not-run (labelled): all Windows commands. Character: Claude Code pixel mascot, "Agentoon.ai animated interpretation of the Claude Code mascot, not an official Anthropic production".
+- NOT available / not used: official logos of Windows, Claude Code, Codex, Google Antigravity (no logo files offline; shown as text chips and labelled), Blender 3D laptop (bpy not installed: CSS 3D laptop used), Motion Canvas and Figma (not used).

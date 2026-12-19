@@ -1,0 +1,329 @@
+{
+ "meta": {
+  "episode": "52-style2-fastsh-claude-code",
+  "topic": "Fastsh: native Windows command runner / MCP server that speeds up Claude Code",
+  "style": "style2-claude-code-edition",
+  "duration_s": 63.3,
+  "promise": "Show the real benchmark and the documented install steps for Fastsh, honestly labelled",
+  "note": "Creative hypothesis written alongside the render; NOT measured audience analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "Can Claude Code finish the same task almost twice as fast?",
+   "information": "Two bars race: 39.1 s vs 21.3 s",
+   "curiosity": "Is that real?",
+   "hook": "question",
+   "visual": "parallel progress bars, giant numbers",
+   "changes": 3,
+   "motion": "bars fill in parallel",
+   "robot": "robot reacts, Claude bounces",
+   "legs_visible": true,
+   "sfx": "power hit, ticks",
+   "transition": "starts on the result",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "39.1 s -> 21.3 s, Claude Code CLI",
+     "status": "verified",
+     "source": "BENCHMARKS.md section 1"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 6.5,
+   "phase": "BOOST",
+   "narration": "This open-source tool cuts command overhead.",
+   "information": "1.83x faster badge, tool time 25.2 s -> 0.75 s",
+   "curiosity": "What is it?",
+   "hook": "surprising number",
+   "visual": "'1.83x FASTER' badge + 'almost 2x as fast'",
+   "changes": 3,
+   "motion": "badge pops",
+   "robot": "robot gestures 'both'",
+   "legs_visible": true,
+   "sfx": "tick",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "1.83x wall time, tool time 25.21 s -> 0.75 s",
+     "status": "verified",
+     "source": "BENCHMARKS.md section 1"
+    }
+   ]
+  },
+  {
+   "t0": 6.6,
+   "t1": 13.4,
+   "phase": "REHOOK",
+   "narration": "It's called Fastsh: a native Windows command runner with an MCP server for AI coding agents.",
+   "information": "What Fastsh is",
+   "curiosity": "How does it work?",
+   "hook": "new information",
+   "visual": "real repo page on a 3D laptop",
+   "changes": 3,
+   "motion": "laptop push-in, pills pop",
+   "robot": "robot presents, Claude looks",
+   "legs_visible": true,
+   "sfx": "pops",
+   "transition": "pixel curtain",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Fast native Windows 10/11 command runner, smart web distiller and MCP server in a standalone Rust .exe",
+     "status": "verified",
+     "source": "GitHub repo About"
+    }
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 20.0,
+   "phase": "VALUE",
+   "narration": "Instead of launching a new shell for every command, Fastsh keeps one running, batches independent commands...",
+   "information": "The problem: a new shell per command (~150 ms+ each)",
+   "curiosity": "Why is that slow?",
+   "hook": "common mistake",
+   "visual": "labelled diagram: 4 separate shells with waits",
+   "changes": 3,
+   "motion": "rows build on words",
+   "robot": "robot points, Claude walks slowly",
+   "legs_visible": true,
+   "sfx": "pop",
+   "transition": "pixel curtain",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "~150 ms+ start-up per command; agents keep waiting on open pipes",
+     "status": "verified",
+     "source": "README 'Why AI agents are slow on Windows'"
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 24.4,
+   "phase": "REHOOK",
+   "narration": "...and returns compact output. Fewer tool calls, less context.",
+   "information": "The fix: one run_batch, compact output",
+   "curiosity": "What changes?",
+   "hook": "surprising feature",
+   "visual": "commands merge into one batch; Claude runs",
+   "changes": 3,
+   "motion": "merge animation",
+   "robot": "robot gestures 'both'",
+   "legs_visible": true,
+   "sfx": "sparkle",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "run_batch up to 10-15 commands; digest < 8.8 KB",
+     "status": "verified",
+     "source": "README"
+    }
+   ]
+  },
+  {
+   "t0": 24.5,
+   "t1": 30.3,
+   "phase": "PROOF",
+   "narration": "In the developer's own Windows benchmark, Claude Code dropped from thirty-nine to twenty-one seconds.",
+   "information": "Real benchmark table, Claude Code CLI row",
+   "curiosity": "Is it measured?",
+   "hook": "surprising number",
+   "visual": "BENCHMARKS.md screenshot, row highlighted, wall time card counts",
+   "changes": 3,
+   "motion": "counter ticks",
+   "robot": "robot points at numbers",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "pixel curtain",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "39.06 s -> 21.32 s",
+     "status": "verified",
+     "source": "BENCHMARKS.md section 1"
+    }
+   ]
+  },
+  {
+   "t0": 30.3,
+   "t1": 35.3,
+   "phase": "REHOOK",
+   "narration": "Eleven tool calls became two, and API cost fell about forty-eight percent.",
+   "information": "Calls 11 -> 2, cost $0.43 -> $0.22 (-48%)",
+   "curiosity": "What else improves?",
+   "hook": "surprising number",
+   "visual": "two more counting cards, repo recording clip",
+   "changes": 3,
+   "motion": "counters + chime",
+   "robot": "Claude celebrates",
+   "legs_visible": true,
+   "sfx": "chime",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "11 -> 2 calls; $0.4292 -> $0.2217 (-48.3%)",
+     "status": "verified",
+     "source": "BENCHMARKS.md section 1"
+    },
+    {
+     "text": "Developer-reported single workload",
+     "status": "verified",
+     "source": "BENCHMARKS.md caveats"
+    }
+   ]
+  },
+  {
+   "t0": 35.4,
+   "t1": 41.5,
+   "phase": "REHOOK",
+   "narration": "Install it on Windows from GitHub Releases. Pick x86-64 or ARM64...",
+   "information": "Which download to pick",
+   "curiosity": "Which file?",
+   "hook": "real demonstration",
+   "visual": "real v1.6.0 release page, x86_64 vs arm64 chips",
+   "changes": 3,
+   "motion": "chips pop on words",
+   "robot": "robot points at x86-64",
+   "legs_visible": true,
+   "sfx": "pops",
+   "transition": "pixel curtain",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "fastsh-windows-x86_64.exe (Intel/AMD), fastsh-windows-arm64.exe (Snapdragon/Windows on ARM)",
+     "status": "verified",
+     "source": "v1.6.0 release page"
+    }
+   ]
+  },
+  {
+   "t0": 41.5,
+   "t1": 47.1,
+   "phase": "REHOOK",
+   "narration": "...verify the SHA-256 checksum, and preview with dash dash dry run.",
+   "information": "Verify, then preview",
+   "curiosity": "Is it safe?",
+   "hook": "real demonstration",
+   "visual": "typed Get-FileHash and install --dry-run (labelled not run)",
+   "changes": 3,
+   "motion": "typing",
+   "robot": "robot explains",
+   "legs_visible": true,
+   "sfx": "type",
+   "transition": "none",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "Get-FileHash ... SHA256; install --dry-run",
+     "status": "verified",
+     "source": "release notes (documented, NOT RUN)"
+    }
+   ]
+  },
+  {
+   "t0": 47.2,
+   "t1": 50.8,
+   "phase": "REHOOK",
+   "narration": "Then install with rules, review the config changes first...",
+   "information": "What the install changes",
+   "curiosity": "What gets modified?",
+   "hook": "new information",
+   "visual": "checklist: install --with-rules, review changes",
+   "changes": 3,
+   "motion": "steps slide in",
+   "robot": "robot points",
+   "legs_visible": true,
+   "sfx": "type, pop",
+   "transition": "pixel curtain",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "--with-rules writes rules/hooks, .fastsh.bak backups, --only/--no-hooks",
+     "status": "verified",
+     "source": "README install section"
+    }
+   ]
+  },
+  {
+   "t0": 50.8,
+   "t1": 54.5,
+   "phase": "PAYOFF",
+   "narration": "...restart Claude Code, and run Fastsh doctor.",
+   "information": "The finished workflow: restart, doctor, /mcp check",
+   "curiosity": "So that is the whole setup",
+   "hook": "real demonstration",
+   "visual": "steps 3-5 with the /mcp check labelled not run",
+   "changes": 3,
+   "motion": "steps build",
+   "robot": "robot presents",
+   "legs_visible": true,
+   "sfx": "chime",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "fastsh doctor benchmarks your PC in about 1 second",
+     "status": "verified",
+     "source": "README"
+    },
+    {
+     "text": "/mcp lists Fastsh",
+     "status": "reported",
+     "source": "not run here; viewer check"
+    }
+   ],
+   "delivers_promise": true
+  },
+  {
+   "t0": 54.6,
+   "t1": 59.0,
+   "phase": "REHOOK",
+   "narration": "It also supports Codex and Google Antigravity. Results depend on your workload.",
+   "information": "Other clients, honest limits",
+   "curiosity": "Does it work elsewhere?",
+   "hook": "surprising feature",
+   "visual": "client chips + results-vary banner",
+   "changes": 3,
+   "motion": "chips pop",
+   "robot": "robot presents, Claude waves",
+   "legs_visible": true,
+   "sfx": "pops",
+   "transition": "pixel curtain",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Codex CLI and Antigravity in the 23-client list",
+     "status": "verified",
+     "source": "README"
+    }
+   ]
+  },
+  {
+   "t0": 59.0,
+   "t1": 62.6,
+   "phase": "CTA",
+   "narration": "Save this, and follow Agentoon dot A I.",
+   "information": "Save and follow",
+   "curiosity": "",
+   "hook": "preview",
+   "visual": "save + follow card, signature line",
+   "changes": 3,
+   "motion": "text builds",
+   "robot": "robot invites, Claude celebrates",
+   "legs_visible": true,
+   "sfx": "sparkle",
+   "transition": "none",
+   "risk": "low",
+   "claims": []
+  }
+ ]
+}

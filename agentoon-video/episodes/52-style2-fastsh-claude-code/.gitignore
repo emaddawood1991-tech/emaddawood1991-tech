@@ -1,0 +1,5 @@
+audio/*.wav
+audio/alan/*.wav
+out/*.mp4
+out/*.mobile/
+out/*-review/
