@@ -1,0 +1,34 @@
+[
+ {
+  "id": "l1",
+  "text": "What if Claude Code could show you what happens inside your body when you move?"
+ },
+ {
+  "id": "l3",
+  "text": "There's an open-source skill on GitHub called Anatomy. You name a movement, and it cuts the joint open and tracks it frame by frame."
+ },
+ {
+  "id": "l5",
+  "text": "It's from Nyxera Zero X. We run N P X skills add, then the setup steps."
+ },
+ {
+  "id": "l6",
+  "text": "First, a biceps curl. The elbow bends from sixty-seven to one hundred thirty-two degrees, read straight off the video."
+ },
+ {
+  "id": "l8",
+  "text": "Now a push-up. The triceps pulls two centimetres from the elbow, while the hand pushes twenty-five out. About thirteen times the push."
+ },
+ {
+  "id": "l10",
+  "text": "Every result is also a live page. Drag the joint, click a muscle, slide the tissue map."
+ },
+ {
+  "id": "l12",
+  "text": "Potentially. But it's AI-generated anatomy, so it needs expert verification. It's not clinical."
+ },
+ {
+  "id": "l14",
+  "text": "Claude Code isn't just for building apps. It can help us explore how the body works."
+ }
+]

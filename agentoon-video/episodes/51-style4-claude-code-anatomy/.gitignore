@@ -1,0 +1,7 @@
+# large, regenerable (mix/ambience wavs, rendered mp4 and review sheets)
+audio/*.wav
+audio/dawoud.log
+out/*.mp4
+out/*.mobile/
+out/*-review/
+out/qc-review/
