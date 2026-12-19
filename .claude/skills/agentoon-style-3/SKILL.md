@@ -45,3 +45,6 @@ ElevenLabs premade Adam (`pNInz6obpgDQGcFmaJgB`): 10 s sample first, approval, t
 ## Episode procedure
 1. `/agentoon-director` plan (audience, hooks, cube labels, towers). 2. Edit `CUBES` in `make_labels.py` and `SLOTS` in `build_style3_assets.py`, run both with `/tmp/bpyenv/bin/python` (full run ≈ 15 min CPU; `--quick` for a check; `--extra` renders the wide towers plate + overhead/wide label anchors). 3. Narration via `kit/py/build_dialog.py` (am_adam, 155-170 wpm, 10 s sample first). 4. `make_ep*_data.py`, then compose. 5. `make_ep*_audio.py` + `style3_audio.py`. 6. Render, validate (`validate-render.sh`, `motion-profile.sh`), watch, `/agentoon-qc`.
 Details: `references/reference-analysis.md`, `references/episode-plan.md`.
+
+## Character outline (permanent, 2026-12-19)
+The robot and the style-3 arm/hand overlay (`ArmOverlay`) carry the thin soft-gold outline automatically (`fx/outline.tsx`). Keep it on; light-background scenes use `mode="light"`.

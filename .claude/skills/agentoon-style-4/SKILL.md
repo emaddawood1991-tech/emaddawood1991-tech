@@ -29,3 +29,6 @@ Blender via bpy 5.3.0, CPU Cycles only; no GPU; no photo-to-3D / face-reconstruc
 
 ## Reusable V2 improvements (Ep02 V2, 2026-12-11)
 - `src/style4/studio/StudioV2.tsx`: luxury studio (walnut, gold, black marble, geographic display). `src/ep42/Ep42V2.tsx`: per-line camera shots (`SHOTS`/`SHOT_OF`), exact-landing `Count`, `PhotoMap` plate, `MonthTiles`, detailed `Tower`. Palette #101820 / #171A20 / #C6A66B / #EAE5DA / #36B879 / #D74343. Real OSM data still needs an allowed map host or uploaded export.
+
+## Character outline (permanent, 2026-12-19)
+Dawoud and the robot both carry the thin soft-gold outline (`Dawoud outline/px` props, `Robot2 outline`). On light studio scenes wrap in `<CharacterOutline mode="light">`. Verify with the `OutlineTest` still. Appearance, voices and animations are unchanged.

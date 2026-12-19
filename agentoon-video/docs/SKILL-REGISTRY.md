@@ -129,3 +129,7 @@ New project skill `/agentoon-retention-storytelling` (`.claude/skills/agentoon-r
 Integration (extends, replaces nothing): `agentoon-video-producer` (step 3 retention map, step 6 QA checklist, references note), `/agentoon-director` (always-on skill, plan step, plan template fields), `/agentoon-qc` (lint command + retention checks), `select-skills.py` (ALWAYS list), `validate-skills.py` (18 skills), root `CLAUDE.md` section, `retention-editing.md` and `audience-growth-system.md` pointers.
 Verified 2026-12-19: `validate-skills.py` all valid; `retention-lint.py` FAILS the bare template (9 errors), FAILS the as-built Ep50 map (the legs rule plus an 11 s gap with no new reason to continue in the AEO scene) and PASSES the fixed map; the skill appears in the harness skill list. Not verified: effect on real audience retention (no analytics provided; a formula never guarantees reach).
 Limits: Blender/bpy and Shotcut are not installed in a fresh container; HyperFrames was not reported by `check-env.sh` this session (Remotion deps present, Kokoro model present).
+
+## Character outline upgrade (2026-12-19)
+- Shared module `remotion-fx/src/fx/outline.tsx`; applied in `fx/RobotRig2.tsx`, `style4/dawoud/DawoudRig.tsx`, `style3/cubes.tsx` + `cubesV.tsx` (ArmOverlay) and `kit/robot.js` (HyperFrames).
+- Verified by composition `OutlineTest` and `docs/outline/outline-comparison.png` (dark/light, standing/walking, off/on). Previous renders not regenerated.

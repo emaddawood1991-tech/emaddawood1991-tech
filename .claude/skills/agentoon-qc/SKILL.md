@@ -41,3 +41,6 @@ python3 .claude/skills/agentoon-director/scripts/validate-skills.py   # if the s
 
 ## Do not
 Pass a video because the plan was good, hide a failing check, or edit the video during QC (report, then fix upstream and re-render under a new filename).
+
+## Character outline check (added 2026-12-19)
+Fail an episode where the robot or Dawoud lacks the thin soft-gold (dark bg) / darker (light bg) outline, where the outline is thick, glowing or detached from the moving geometry, or where legs/feet are not clearly distinguishable. Reference frame: `agentoon-video/docs/outline/outline-comparison.png`.

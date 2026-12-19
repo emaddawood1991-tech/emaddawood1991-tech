@@ -17,9 +17,16 @@
     const svg = el("svg", { viewBox: "0 0 200 280", width: o.w, height: o.w * 1.4 }, wrap);
     const stroke = { stroke: C.line, "stroke-width": 4, "stroke-linejoin": "round", "stroke-linecap": "round" };
     const P = { wrap, svg, k };
+    // permanent soft-gold silhouette outline (follows the animated groups; o.outline=false disables, o.outlineMode="light" for light backgrounds)
+    const olOn = o.outline !== false; const olCol = o.outlineMode === "light" ? "#6E5320" : "#F2D58C"; const olId = o.id + "-ol"; const olR = 2.2 / k;
+    if (olOn) { const defs = el("defs", {}, svg); const f = el("filter", { id: olId, x: "-12%", y: "-12%", width: "124%", height: "124%", "color-interpolation-filters": "sRGB" }, defs);
+      el("feMorphology", { in: "SourceAlpha", operator: "dilate", radius: olR, result: "d" }, f); el("feGaussianBlur", { in: "d", stdDeviation: olR * 0.35, result: "b" }, f);
+      const ct = el("feComponentTransfer", { in: "b", result: "s" }, f); el("feFuncA", { type: "linear", slope: 3.2, intercept: -0.45 }, ct);
+      el("feFlood", { "flood-color": olCol, "flood-opacity": 0.95, result: "c" }, f); el("feComposite", { in: "c", in2: "s", operator: "in", result: "o" }, f);
+      const m = el("feMerge", {}, f); el("feMergeNode", { in: "o" }, m); el("feMergeNode", { in: "SourceGraphic" }, m); }
 
     P.shadow = el("ellipse", { cx: 100, cy: 272, rx: 52, ry: 8, fill: "#000", opacity: 0.22 }, svg);
-    P.flip = el("g", {}, svg);
+    P.flip = el("g", olOn ? { filter: "url(#" + olId + ")" } : {}, svg);
     P.legL = el("g", {}, P.flip); P.legR = el("g", {}, P.flip);
     el("rect", Object.assign({ x: 72, y: 222, width: 20, height: 38, rx: 10, fill: C.tealD }, stroke), P.legL);
     el("ellipse", Object.assign({ cx: 80, cy: 264, rx: 17, ry: 8, fill: C.line }, {}), P.legL);

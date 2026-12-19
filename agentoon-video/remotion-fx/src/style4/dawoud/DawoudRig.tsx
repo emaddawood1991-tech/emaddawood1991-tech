@@ -1,4 +1,5 @@
 import React, { useId } from "react";
+import { useCharacterOutline, OutlineMode } from "../../fx/outline";
 
 /**
  * STYLE 4 · EMAD 2D VECTOR RIG (permanent reusable character, original design from the owner's photographs).
@@ -98,7 +99,10 @@ const Leg: React.FC<{ hip: [number, number]; ang: number; knee: number; side: 1 
     <path d={shoe} fill={SHOE} stroke="#000" strokeWidth={1} /></g>);
 };
 
-export const Dawoud: React.FC<{ p: Pose; view?: [number, number, number, number]; style?: React.CSSProperties; uid?: string }> = ({ p, view = [0, 0, 400, 920], style, uid }) => {
+export const Dawoud: React.FC<{ p: Pose; view?: [number, number, number, number]; style?: React.CSSProperties; uid?: string; outline?: boolean | OutlineMode; px?: number }> = ({ p, view = [0, 0, 400, 920], style, uid, outline, px }) => {
+  // px = screen pixels per viewBox unit (default from a numeric style.height, else 0.47 ~ full body at 430 px tall)
+  const scale = px ?? (typeof style?.height === "number" ? style.height / view[3] : 0.47);
+  const ol = useCharacterOutline(outline, 1 / scale);
   const rid = useId().replace(/:/g, ""); const id = uid ?? rid;
   const SL: [number, number] = [141 + p.bx + p.lean * 0.18, 238 + p.by], SR: [number, number] = [259 + p.bx + p.lean * 0.18, 238 + p.by];
   const toB = (t: [number, number]): [number, number] => [t[0] + p.bx + p.lean * 0.4, t[1] + p.by];
@@ -117,8 +121,10 @@ export const Dawoud: React.FC<{ p: Pose; view?: [number, number, number, number]
     </g>);
   return (
     <svg viewBox={view.join(" ")} style={style} xmlns="http://www.w3.org/2000/svg">
+      {ol.defs}
       <g transform={`translate(${p.bx},${p.by})`}>
         {p.chair && <g><rect x={96} y={560} width={250} height={16} rx={7} fill="#3b3f4a" /><rect x={104} y={560} width={14} height={320} fill="#2c2f38" /><rect x={322} y={576} width={14} height={300} fill="#2c2f38" /><rect x={84} y={340} width={22} height={236} rx={9} fill="#3b3f4a" /></g>}
+        <g filter={ol.filter}>{/* character only (the chair stays unoutlined) */}
         {/* legs */}
         {p.legs === "stand" && <><Leg hip={[166, hipY]} ang={-0.05} knee={0.0} side={-1} /><Leg hip={[234, hipY]} ang={0.05} knee={0.0} side={1} /></>}
         {p.legs === "walk" && (() => { const s = Math.sin(ph), s2 = Math.sin(ph + Math.PI); return <><Leg hip={[166, hipY]} ang={-0.05 + s * 0.14} knee={Math.max(0, -s) * 0.5} side={-1} /><Leg hip={[234, hipY]} ang={0.05 + s2 * 0.14} knee={Math.max(0, -s2) * 0.5} side={1} /></>; })()}
@@ -175,6 +181,7 @@ export const Dawoud: React.FC<{ p: Pose; view?: [number, number, number, number]
             <path d="M -40,-66 C -20,-78 14,-80 38,-70 M -48,-52 C -30,-68 2,-72 30,-64 M -52,-40 C -38,-56 -10,-62 18,-58" stroke="#33343b" strokeWidth={2} fill="none" opacity={0.85} />
             <path d="M -50,-40 C -30,-58 -4,-62 22,-57" stroke="#000" strokeWidth={3} fill="none" opacity={0.5} />
           </g>
+        </g>
         </g>
       </g>
     </svg>);

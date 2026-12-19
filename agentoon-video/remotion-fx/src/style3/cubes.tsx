@@ -1,4 +1,5 @@
 import React from "react";
+import { useCharacterOutline } from "../fx/outline";
 import { Img, staticFile } from "remotion";
 import { Pose2 } from "../fx/RobotRig2";
 import TL from "../../public/data/ep38-timeline.json";
@@ -92,15 +93,16 @@ const C = { line: "#0B0F1A", teal: "#19B5A5", hand: "#E9EDF2" };
 /** arm pills redrawn above the desk surface (cube drawn over them) and hands drawn on top of the cube, so the cube is clearly gripped between two hands */
 type ArmG = { side: "L" | "R"; ang: number; ext: number; s: P; w: number };
 const OV: React.CSSProperties = { position: "absolute", left: 0, top: 0, overflow: "visible" };
-export const ArmOverlay: React.FC<{ arms: ArmG[]; part: "arm" | "hand" }> = ({ arms, part }) => (
+export const ArmOverlay: React.FC<{ arms: ArmG[]; part: "arm" | "hand" }> = ({ arms, part }) => { const ol = useCharacterOutline(undefined, 1); return (
   <svg width={1080} height={1920} style={{ ...OV, clipPath: `inset(1230px 0 ${1920 - CLIP_BOTTOM}px 0)` }}>
+    {ol.defs}
     {arms.map((a) => (
-      <g key={a.side} transform={`translate(${a.s.x},${a.s.y}) rotate(${a.ang})`} opacity={clamp(a.w * 3)}>
+      <g key={a.side} filter={ol.filter} transform={`translate(${a.s.x},${a.s.y}) rotate(${a.ang})`} opacity={clamp(a.w * 3)}>
         {part === "arm" ? <rect x={-9 * K_} y={-6 * K_} width={18 * K_} height={52 * a.ext * K_} rx={9 * K_} fill={C.teal} stroke={C.line} strokeWidth={4 * K_} strokeLinejoin="round" />
           : <circle cx={0} cy={52 * a.ext * K_} r={(11 + (a.ext > 1.1 ? 1.5 : 0)) * K_} fill={C.hand} stroke={C.line} strokeWidth={4 * K_} />}
       </g>))}
   </svg>
-);
+); };
 
 export const CubeSprite: React.FC<{ slug: string; st: NonNullable<ReturnType<typeof cubeState>> }> = ({ slug, st }) => {
   const sp = SPR[slug]; const sl = slotC(slug);

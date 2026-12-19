@@ -43,3 +43,6 @@ Principle: **SAME BRAND. DIFFERENT VISUAL EXPERIENCE. EVERY VIDEO.** The brand e
 ## Attribution and licensing
 - Free tools used for style or motion must be credited where their licence requires it. Stock footage (for example Pexels) is credited in the caption where practical ("Footage: Pexels").
 - Never reuse code or assets from noncommercial-licensed projects (OneTake).
+
+## Character outline (permanent, 2026-12-19)
+Both characters use a thin soft-gold silhouette outline (darker warm outline on light backgrounds), added through the shared rig components. Design, colours and proportions are unchanged.

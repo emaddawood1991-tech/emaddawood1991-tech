@@ -34,3 +34,6 @@ Remotion: render the kit robot as an HTML overlay clip (HyperFrames render of a 
 
 ## Legs must always show (permanent, 2026-12-17)
 Every shot with the robot shows head, torso, both legs and both feet with a contact shadow. Never crop or cover the legs with subtitles, HUD, cards, desks or phones; reserve the space first (feet >= 40 px above the subtitle band). Use `RobotRig2` leg/foot/walk controls; add a standing wide shot in Style 1 and Style 3. See the repo CLAUDE.md rule.
+
+## Character outline (permanent, 2026-12-19)
+Every robot render gets the thin soft-gold silhouette outline automatically (`remotion-fx/src/fx/outline.tsx`; `Robot2 outline` prop; kit `Robot.create(host,{outline,outlineMode})`). On light backgrounds use `mode="light"`. Never remove it to hide a layout problem; the legs and feet must stay clearly visible. See CLAUDE.md "Permanent character outline".
