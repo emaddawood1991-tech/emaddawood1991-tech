@@ -1,0 +1,125 @@
+{
+ "total": 83.962,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "s1",
+   "show": "What if Claude Code could show you what happens inside your body when you move?",
+   "start": 0.15,
+   "end": 4.11
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "s2",
+   "show": "Wait. Claude Code can make anatomy animations now?",
+   "start": 4.27,
+   "end": 7.462
+  },
+  {
+   "id": "l3",
+   "who": "D",
+   "scene": "s2",
+   "show": "There's an open-source skill on GitHub called Anatomy. You name a movement, and it cuts the joint open and tracks it frame by frame.",
+   "start": 7.622,
+   "end": 13.822
+  },
+  {
+   "id": "l4",
+   "who": "A",
+   "scene": "s3",
+   "show": "Let's install it. One command.",
+   "start": 13.982,
+   "end": 16.086
+  },
+  {
+   "id": "l5",
+   "who": "D",
+   "scene": "s3",
+   "show": "It's from Nyxera0x. We run npx skills add, then the setup steps.",
+   "start": 16.246,
+   "end": 20.999
+  },
+  {
+   "id": "l6",
+   "who": "D",
+   "scene": "s4",
+   "show": "First, a biceps curl. The elbow bends from 67 to 132 degrees, read straight off the video.",
+   "start": 21.279,
+   "end": 27.817
+  },
+  {
+   "id": "l7",
+   "who": "A",
+   "scene": "s4",
+   "show": "And the biceps lever? That follows a textbook curve, not a measurement. The repo says so.",
+   "start": 27.977,
+   "end": 33.762
+  },
+  {
+   "id": "l8",
+   "who": "D",
+   "scene": "s5",
+   "show": "Now a push-up. The triceps pulls about 2 cm from the elbow, while the hand pushes 25 cm out. Roughly 10 to 14 times the push.",
+   "start": 33.922,
+   "end": 41.751
+  },
+  {
+   "id": "l9",
+   "who": "A",
+   "scene": "s5",
+   "show": "And the calf raise. The heel lifts 69 mm, and on one foot the Achilles pulls 2.3 times body weight.",
+   "start": 41.911,
+   "end": 49.918
+  },
+  {
+   "id": "l10",
+   "who": "D",
+   "scene": "s6",
+   "show": "Every result is also a live page. Drag the joint, click a muscle, slide the tissue map.",
+   "start": 50.078,
+   "end": 55.337
+  },
+  {
+   "id": "l11",
+   "who": "A",
+   "scene": "s6",
+   "show": "So students, trainers and physios could use this?",
+   "start": 55.617,
+   "end": 59.111
+  },
+  {
+   "id": "l12",
+   "who": "D",
+   "scene": "s6",
+   "show": "Potentially. But it's AI-generated anatomy, so it needs expert verification. It's not clinical.",
+   "start": 59.271,
+   "end": 65.869
+  },
+  {
+   "id": "l13",
+   "who": "A",
+   "scene": "s7",
+   "show": "New movements need an image model and a video model, about $3 each. So we ran only the three included examples.",
+   "start": 66.029,
+   "end": 73.98
+  },
+  {
+   "id": "l14",
+   "who": "D",
+   "scene": "s8",
+   "show": "Claude Code isn't just for building apps. It can help us explore how the body works.",
+   "start": 74.26,
+   "end": 78.411
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "s8",
+   "show": "Follow Agentoon.ai. Let's discover what AI can build next.",
+   "start": 78.571,
+   "end": 83.302
+  }
+ ]
+}

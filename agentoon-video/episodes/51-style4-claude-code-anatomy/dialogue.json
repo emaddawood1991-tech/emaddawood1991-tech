@@ -1,0 +1,107 @@
+[
+ {
+  "id": "l1",
+  "who": "D",
+  "scene": "s1",
+  "say": "What if Claude Code could show you what happens inside your body when you move?",
+  "show": "What if Claude Code could show you what happens inside your body when you move?"
+ },
+ {
+  "id": "l2",
+  "who": "A",
+  "scene": "s2",
+  "say": "Wait. Claude Code can make anatomy animations now?",
+  "show": "Wait. Claude Code can make anatomy animations now?"
+ },
+ {
+  "id": "l3",
+  "who": "D",
+  "scene": "s2",
+  "say": "There's an open-source skill on GitHub called Anatomy. You name a movement, and it cuts the joint open and tracks it frame by frame.",
+  "show": "There's an open-source skill on GitHub called Anatomy. You name a movement, and it cuts the joint open and tracks it frame by frame."
+ },
+ {
+  "id": "l4",
+  "who": "A",
+  "scene": "s3",
+  "say": "Let's install it. One command.",
+  "show": "Let's install it. One command."
+ },
+ {
+  "id": "l5",
+  "who": "D",
+  "scene": "s3",
+  "say": "It's from Nyxera Zero X. We run N P X skills add, then the setup steps.",
+  "show": "It's from Nyxera0x. We run npx skills add, then the setup steps."
+ },
+ {
+  "id": "l6",
+  "who": "D",
+  "scene": "s4",
+  "say": "First, a biceps curl. The elbow bends from sixty-seven to one hundred thirty-two degrees, read straight off the video.",
+  "show": "First, a biceps curl. The elbow bends from 67 to 132 degrees, read straight off the video."
+ },
+ {
+  "id": "l7",
+  "who": "A",
+  "scene": "s4",
+  "say": "And the biceps lever? That follows a textbook curve, not a measurement. The repo says so.",
+  "show": "And the biceps lever? That follows a textbook curve, not a measurement. The repo says so."
+ },
+ {
+  "id": "l8",
+  "who": "D",
+  "scene": "s5",
+  "say": "Now a push-up. The triceps pulls two centimetres from the elbow, while the hand pushes twenty-five out. Roughly ten to fourteen times the push.",
+  "show": "Now a push-up. The triceps pulls about 2 cm from the elbow, while the hand pushes 25 cm out. Roughly 10 to 14 times the push."
+ },
+ {
+  "id": "l9",
+  "who": "A",
+  "scene": "s5",
+  "say": "And the calf raise. The heel lifts sixty-nine millimetres, and on one foot the Achilles pulls two point three times body weight.",
+  "show": "And the calf raise. The heel lifts 69 mm, and on one foot the Achilles pulls 2.3 times body weight."
+ },
+ {
+  "id": "l10",
+  "who": "D",
+  "scene": "s6",
+  "say": "Every result is also a live page. Drag the joint, click a muscle, slide the tissue map.",
+  "show": "Every result is also a live page. Drag the joint, click a muscle, slide the tissue map."
+ },
+ {
+  "id": "l11",
+  "who": "A",
+  "scene": "s6",
+  "say": "So students, trainers and physios could use this?",
+  "show": "So students, trainers and physios could use this?"
+ },
+ {
+  "id": "l12",
+  "who": "D",
+  "scene": "s6",
+  "say": "Potentially. But it's AI-generated anatomy, so it needs expert verification. It's not clinical.",
+  "show": "Potentially. But it's AI-generated anatomy, so it needs expert verification. It's not clinical."
+ },
+ {
+  "id": "l13",
+  "who": "A",
+  "scene": "s7",
+  "say": "New movements need an image model and a video model, about three dollars each. So we ran only the three included examples.",
+  "show": "New movements need an image model and a video model, about $3 each. So we ran only the three included examples."
+ },
+ {
+  "id": "l14",
+  "who": "D",
+  "scene": "s8",
+  "say": "Claude Code isn't just for building apps. It can help us explore how the body works.",
+  "show": "Claude Code isn't just for building apps. It can help us explore how the body works."
+ },
+ {
+  "id": "l15",
+  "who": "A",
+  "scene": "s8",
+  "say": "Follow Agentoon dot A I. Let's discover what A I can build next.",
+  "show": "Follow Agentoon.ai. Let's discover what AI can build next."
+ }
+]

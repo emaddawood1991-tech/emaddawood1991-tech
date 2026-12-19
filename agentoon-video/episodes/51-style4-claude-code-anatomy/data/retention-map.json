@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "episode": "51-style4-claude-code-anatomy",
+  "topic": "Claude Code Anatomy skill: movement in, live anatomy out",
+  "style": "style4",
+  "duration_s": 85.8,
+  "promise": "Show what happens inside the body when you move, using the real open-source Anatomy skill, and be honest about what it can and cannot do",
+  "note": "Creative hypothesis written before the render; NOT measured audience analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "What if Claude Code could show you what happens inside your body when you move?",
+   "information": "Real cut-open elbow from the skill moves immediately",
+   "curiosity": "Is that real? What is it?",
+   "hook": "question",
+   "visual": "real biceps-curl film, amber angle gauge counting, headline CLAUDE CODE \u00d7 HUMAN ANATOMY",
+   "changes": 2,
+   "motion": "tracked callouts follow the biceps and tendon, live angle gauge",
+   "robot": "Dawoud gestures open palm; robot beside him",
+   "legs_visible": true,
+   "sfx": "power hit, soft ticks",
+   "transition": "none (starts on the result)",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Film is a real output of the Anatomy skill built from the repo's bundled AI-generated clip",
+     "status": "verified",
+     "source": "github.com/Nyxera0x/anatomy (MIT); our make.py run"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 7.5,
+   "phase": "BOOST",
+   "narration": "Wait. Claude Code can make anatomy animations now?",
+   "information": "The surprise: Claude Code + anatomy animations",
+   "curiosity": "How?",
+   "hook": "question",
+   "visual": "workflow diagram builds node by node on the narration (Claude Code -> skill -> image+video model -> OpenCV -> film + page)",
+   "changes": 2,
+   "motion": "progressive diagram build, numbered nodes",
+   "robot": "robot reacts with surprise then presents",
+   "legs_visible": true,
+   "sfx": "whoosh, pops",
+   "transition": "slide into diagram",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Open-source skill, MIT licence; pipeline = image model, video model, OpenCV tracking, film + live page",
+     "status": "verified",
+     "source": "README + SKILL.md, github.com/Nyxera0x/anatomy"
+    }
+   ]
+  },
+  {
+   "t0": 7.5,
+   "t1": 10.0,
+   "phase": "REHOOK",
+   "narration": "There's an open-source skill on GitHub called Anatomy.",
+   "information": "New information: a free open-source GitHub skill named Anatomy",
+   "curiosity": "What does it do exactly?",
+   "hook": "new information",
+   "visual": "workflow diagram builds node by node on the narration (Claude Code -> skill -> image+video model -> OpenCV -> film + page)",
+   "changes": 2,
+   "motion": "progressive diagram build, numbered nodes",
+   "robot": "robot reacts with surprise then presents",
+   "legs_visible": true,
+   "sfx": "whoosh, pops",
+   "transition": "slide into diagram",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Open-source skill, MIT licence; pipeline = image model, video model, OpenCV tracking, film + live page",
+     "status": "verified",
+     "source": "README + SKILL.md, github.com/Nyxera0x/anatomy"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 13.9,
+   "phase": "VALUE",
+   "narration": "You name a movement, and it cuts the joint open and tracks it frame by frame.",
+   "information": "How it works: two poses, a clip, tracked frame by frame",
+   "curiosity": "Does it really measure?",
+   "hook": "",
+   "visual": "diagram completes with the 30 s film + live page node",
+   "changes": 2,
+   "motion": "node reveal on 'tracks' and 'frame by frame'",
+   "robot": "Dawoud pointing up at the diagram",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "none",
+   "risk": "low"
+  },
+  {
+   "t0": 13.9,
+   "t1": 21.2,
+   "phase": "REHOOK",
+   "narration": "Let's install it. One command. It's from Nyxera0x. We run npx skills add, then the setup steps.",
+   "information": "The actual install command, run for real",
+   "curiosity": "Does it install cleanly?",
+   "hook": "real demonstration",
+   "visual": "real github.com screenshot zoomed on the command, then a terminal typing it with the verbatim result",
+   "changes": 3,
+   "motion": "zoom on the README command, typed terminal, verbatim output lines",
+   "robot": "robot points at the command",
+   "legs_visible": true,
+   "sfx": "keyboard typing",
+   "transition": "whoosh",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "npx skills add Nyxera0x/anatomy -g -a claude-code installs the skill; output shown is our own isolated-HOME run",
+     "status": "verified",
+     "source": "our run log; README Install section"
+    }
+   ]
+  },
+  {
+   "t0": 21.2,
+   "t1": 27.9,
+   "phase": "PROOF",
+   "narration": "First, a biceps curl. The elbow bends from 67 to 132 degrees, read straight off the video.",
+   "information": "Measured 67.3\u00b0 to 131.6\u00b0 off the clip",
+   "curiosity": "Does the muscle really move like that?",
+   "hook": "surprising number",
+   "visual": "biceps film chapter tendon/brachialis with amber gauge and tracked callouts",
+   "changes": 3,
+   "motion": "callouts attach to tracked tendon, elbow, brachialis",
+   "robot": "Dawoud explains; robot listens",
+   "legs_visible": true,
+   "sfx": "ticks per callout",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Elbow flexes 67.3-131.6 degrees measured by the skill on the clip",
+     "status": "verified",
+     "source": "our make.py biceps-curl run (flexion read off the clip: 67.3 to 131.6 deg); README"
+    }
+   ]
+  },
+  {
+   "t0": 27.9,
+   "t1": 33.8,
+   "phase": "REHOOK",
+   "narration": "And the biceps lever? That follows a textbook curve, not a measurement. The repo says so.",
+   "information": "Honest limit: the lever is not measured for the biceps",
+   "curiosity": "What else is not measured?",
+   "hook": "common mistake",
+   "visual": "red LEVER NOT MEASURED card over the film",
+   "changes": 2,
+   "motion": "red card, film keeps moving",
+   "robot": "robot points at the card",
+   "legs_visible": true,
+   "sfx": "soft tick",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Biceps lever follows the textbook curve over the measured angle",
+     "status": "verified",
+     "source": "SKILL.md and README commit 72b6016"
+    }
+   ]
+  },
+  {
+   "t0": 33.8,
+   "t1": 41.9,
+   "phase": "PROOF",
+   "narration": "Now a push-up. The triceps pulls about 2 cm from the elbow, the hand pushes 25 cm out. Roughly 10 to 14 times the push.",
+   "information": "Triceps lever vs hand lever gives a 10-14x ratio in our run",
+   "curiosity": "Why does the push feel so heavy?",
+   "hook": "surprising number",
+   "visual": "push-up film with amber elbow gauge, tracked olecranon callout, ratio chip",
+   "changes": 3,
+   "motion": "callout on the olecranon, chips pop",
+   "robot": "Dawoud presents; robot listens",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "film swap slide",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Triceps lever 1.75-2.38 cm, hand 25 cm, ratio 10.35-14.10 (README says about 13x)",
+     "status": "verified",
+     "source": "our make.py push-up run log; README"
+    }
+   ]
+  },
+  {
+   "t0": 41.9,
+   "t1": 50.0,
+   "phase": "REHOOK",
+   "narration": "And the calf raise. The heel lifts 69 mm, and on one foot the Achilles pulls 2.3 times body weight.",
+   "information": "Calf raise numbers: 69 mm heel rise, Achilles 5.6 cm lever, x2.30",
+   "curiosity": "How much load on one tendon?",
+   "hook": "surprising number",
+   "visual": "calf-raise film with chips for heel rise and Achilles load",
+   "changes": 3,
+   "motion": "film swap, chips",
+   "robot": "robot points at the heel",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "slide swap",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Heel rises 69.1 mm; Achilles lever 5.6 cm; x2.30 on one foot",
+     "status": "verified",
+     "source": "our make.py calf-raise run log; README"
+    }
+   ]
+  },
+  {
+   "t0": 50.0,
+   "t1": 55.4,
+   "phase": "REHOOK",
+   "narration": "Every result is also a live page. Drag the joint, click a muscle, slide the tissue map.",
+   "information": "The interactive page: drag the joint, click a muscle, slide the tissue map",
+   "curiosity": "Can I play with it?",
+   "hook": "real demonstration",
+   "visual": "phone-framed recording of the real live page: hotspot cards, slider drag, tissue split",
+   "changes": 3,
+   "motion": "three control chips pop on the words, audience chips",
+   "robot": "robot asks the question",
+   "legs_visible": true,
+   "sfx": "pops",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Live page: drag the joint, click a muscle or tendon, slide the tissue divider",
+     "status": "verified",
+     "source": "README; our Playwright recording of biceps-curl.html"
+    }
+   ]
+  },
+  {
+   "t0": 55.4,
+   "t1": 59.3,
+   "phase": "REHOOK",
+   "narration": "So students, trainers and physios could use this?",
+   "information": "New question: who could use it (students, trainers, physios)",
+   "curiosity": "Who is it really for?",
+   "hook": "new question",
+   "visual": "three audience chips pop while the live page keeps playing",
+   "changes": 2,
+   "motion": "three control chips pop on the words, audience chips",
+   "robot": "robot asks the question",
+   "legs_visible": true,
+   "sfx": "pops",
+   "transition": "none",
+   "risk": "low"
+  },
+  {
+   "t0": 59.3,
+   "t1": 62.5,
+   "phase": "REHOOK",
+   "narration": "Potentially. But it's AI-generated anatomy.",
+   "information": "Answer: potentially yes, but the anatomy is AI-generated",
+   "curiosity": "But?",
+   "hook": "surprising feature",
+   "visual": "live page keeps playing, amber label AI-GENERATED appears",
+   "changes": 2,
+   "motion": "disclaimer card spring-in",
+   "robot": "Dawoud serious open palm",
+   "legs_visible": true,
+   "sfx": "none",
+   "transition": "none",
+   "risk": "low"
+  },
+  {
+   "t0": 62.5,
+   "t1": 66.0,
+   "phase": "REHOOK",
+   "narration": "So it needs expert verification. It's not clinical.",
+   "information": "New fact: NOT CLINICALLY VALIDATED, needs expert verification",
+   "curiosity": "What should I not use it for?",
+   "hook": "common mistake",
+   "visual": "amber/red disclaimer card over the live page",
+   "changes": 2,
+   "motion": "disclaimer card spring-in",
+   "robot": "Dawoud serious open palm",
+   "legs_visible": true,
+   "sfx": "none",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "AI-generated educational visualisation, not clinically validated",
+     "status": "verified",
+     "source": "our editorial position; README says anatomy is generated"
+    }
+   ]
+  },
+  {
+   "t0": 66.0,
+   "t1": 74.2,
+   "phase": "REHOOK",
+   "narration": "New movements need an image model and a video model, about three dollars each. So we ran only the three included examples.",
+   "information": "New fact: what a new movement costs and what we did not run (hand, knee, shoulder are not repo examples)",
+   "curiosity": "What would it cost me to make my own?",
+   "hook": "fact",
+   "visual": "limits card rows: 2 models, about $3, 3 examples, hand/knee/shoulder not in repo",
+   "changes": 3,
+   "motion": "rows build on the words, thumbnails of the three real films",
+   "robot": "robot explains the limits",
+   "legs_visible": true,
+   "sfx": "paper rustle",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "About $3 of generation per new movement",
+     "status": "reported",
+     "source": "SKILL.md 'Expect about $3 of generation per movement'"
+    }
+   ]
+  },
+  {
+   "t0": 74.2,
+   "t1": 78.5,
+   "phase": "PAYOFF",
+   "narration": "Claude Code isn't just for building apps. It can help us explore how the body works.",
+   "information": "Delivers the promise: real tracked anatomy of three movements, from one open-source skill",
+   "curiosity": "satisfied",
+   "hook": "",
+   "visual": "montage of the three real films side by side",
+   "changes": 3,
+   "motion": "panels slide in, CTA spring",
+   "robot": "both smile, robot presents",
+   "legs_visible": true,
+   "sfx": "chime, sparkle",
+   "transition": "none",
+   "risk": "low",
+   "delivers_promise": true
+  },
+  {
+   "t0": 78.5,
+   "t1": 85.8,
+   "phase": "CTA",
+   "narration": "Follow Agentoon dot A I. Let's discover what A I can build next.",
+   "information": "Follow Agentoon.ai for the next real AI tool test",
+   "curiosity": "What will they build next?",
+   "hook": "preview",
+   "visual": "three-film montage, INSIDE THE HUMAN MACHINE, disclaimer line, FOLLOW @agentoon.ai",
+   "changes": 3,
+   "motion": "panels slide in, CTA spring",
+   "robot": "both smile, robot presents",
+   "legs_visible": true,
+   "sfx": "chime, sparkle",
+   "transition": "none",
+   "risk": "low"
+  }
+ ]
+}

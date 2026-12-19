@@ -1,0 +1,1 @@
+Anatomy skill: github.com/Nyxera0x/anatomy, MIT License. Footage in this episode = films and live pages built locally with the repository's own scripts from the example clips bundled in the repository. AI-generated specimen imagery. Educational visualisation, not clinically validated.

@@ -1,0 +1,12 @@
+# VERBATIM excerpt of: HOME=<scratch>/fakehome npx -y skills add Nyxera0x/anatomy -g -a claude-code -y   (2026-12-19, isolated HOME so the real ~/.claude was not touched)
+|    copy → Claude Code      |
+!  [SKILLS_AUDIT_SKIPPED] Skipped security assessments for Nyxera0x/anatomy: GitHub did not confirm it is public, often because of a rate limit
+|  ╰▶ fix: Set GITHUB_TOKEN or run gh auth login so GitHub can confirm it
+o  Installation complete
+o  Installed 1 skill ------------+
+|  ✓ anatomy (copied)            |
+|    → ~/.claude/skills/anatomy  |
+—  Done!  Review skills before use; they run with full agent permissions.
+EXIT 0
+# Resulting file: <HOME>/.claude/skills/anatomy/SKILL.md (verified present).
+# Then, in a scratch copy of the repo: npm install (5 packages) and pip install -r requirements.txt (opencv-python, numpy, pillow). `npm run setup` additionally downloads Chromium; we used the container's existing Chromium via the skill's CHROMIUM env var instead.
