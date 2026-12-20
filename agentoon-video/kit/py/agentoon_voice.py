@@ -13,8 +13,13 @@ if pp: (out / "raw").mkdir(exist_ok=True)
 def studio(src, dst):           # ffmpeg built-ins only; same sample rate and mono, so every episode script keeps working
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(src), "-af", ",".join(pp["ffmpeg_chain"]), "-ac", "1", "-c:a", "pcm_s16le", str(dst)], check=True)
 m = ChatterboxTTS.from_pretrained(device="cpu")
+import re
+LEX = sorted(reg.get("pronunciation", {}).get("replace", {}).items(), key=lambda kv: -len(kv[0]))   # brand pronunciation, longest key first
+def say(t):
+    for k, v in LEX: t = re.sub(re.escape(k), v, t, flags=re.I)
+    return t
 for l in lines:
-    w = m.generate(l["text"], audio_prompt_path=str(ROOT / v["reference"]), exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"])
+    w = m.generate(say(l["text"]), audio_prompt_path=str(ROOT / v["reference"]), exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"])
     final = out / f'{l["id"]}.wav'
     if pp:
         ta.save(str(out / "raw" / f'{l["id"]}.wav'), w, m.sr); studio(out / "raw" / f'{l["id"]}.wav', final)

@@ -51,5 +51,16 @@
     "Short 10 s sample for any new/changed reference before use.",
     "Lip-sync from the actual generated audio envelope.",
     "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice."
-  ]
+  ],
+  "pronunciation": {
+    "status": "PROVISIONAL 2026-12-20: Ajen-toon spelling chosen from a recognizer test; owner confirms by ear (see CLAUDE.md). Ep53 said 'Agent toon' as two words (heard as 'agent tune').",
+    "applies_to": "every speaker, applied automatically by kit/py/agentoon_voice.py before generation; on-screen text keeps the correct spelling (use the 'show' field)",
+    "replace": {
+      "Agentoon dot A I": "Ajen-toon dot A I",
+      "Agentoon.ai": "Ajen-toon dot A I",
+      "@agentoon.ai": "at Ajen-toon dot A I",
+      "Agentoon": "Ajen-toon",
+      "Agent toon": "Ajen-toon"
+    }
+  }
 }
