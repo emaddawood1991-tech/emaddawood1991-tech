@@ -1,0 +1,38 @@
+[
+ {
+  "id": "l1",
+  "text": "What if fifteen seconds of your workout could become a complete AI movement analysis?"
+ },
+ {
+  "id": "l3",
+  "text": "Not by itself. Claude Code can help you build a computer vision system that analyzes the footage frame by frame."
+ },
+ {
+  "id": "l4",
+  "text": "It uses Media Pipe to estimate thirty three body landmarks, Open C V to process the video, and Python to calculate the measurements."
+ },
+ {
+  "id": "l7",
+  "text": "Exactly. It can estimate joint angles, track timing, count repetitions and compare patterns across the whole set."
+ },
+ {
+  "id": "l9",
+  "text": "Only as an estimate. Without a measured scale, we use body heights per second, not meters."
+ },
+ {
+  "id": "l10",
+  "text": "To start, create an isolated Python environment and install mediapipe, Open C V python and num pie. You'll also need F F mpeg and the pose model file."
+ },
+ {
+  "id": "l11",
+  "text": "Then tell Claude Code what you want: track landmarks, find repetitions, estimate angles, export an annotated video and a report."
+ },
+ {
+  "id": "l13",
+  "text": "Potentially, as a support tool. Thirty clients paying two hundred dollars is six thousand dollars a month gross, before costs. An illustration, not guaranteed income."
+ },
+ {
+  "id": "l14",
+  "text": "AI can help analyze movement, but it's not a replacement for qualified coaching or clinical assessment."
+ }
+]

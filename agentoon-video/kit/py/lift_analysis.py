@@ -71,12 +71,9 @@ def peaks(sig, fps, min_gap_s=0.8, prom_frac=0.35):
     return sorted(keep)
 
 
-def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("video"); ap.add_argument("out")
-    ap.add_argument("--model", default="pose_landmarker_full.task"); ap.add_argument("--driver", default="wrists", choices=["wrists", "hips"])
-    ap.add_argument("--height-cm", type=float, default=None); a = ap.parse_args()
-    out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    rows, fps, W, H = track(a.video, a.model); A, ndet = fill(rows); T = len(A); t = np.arange(T) / fps
+def analyze(A, ndet, fps, W, H, driver="wrists", height_cm=None, source="clip"):
+    """All measurements from a (T,33,4) landmark array. Used for real clips AND for the labelled demo data, so both go through identical math."""
+    T = len(A); t = np.arange(T) / fps
     P = A[:, :, :2] * np.array([W, H])                                     # pixel coordinates
     vis = {s: np.mean([A[:, v, 3].mean() for v in d.values()]) for s, d in SIDES.items()}; side = max(vis, key=vis.get); S = SIDES[side]
     wr = (P[:, 15] + P[:, 16]) / 2; wr = np.stack([smooth(wr[:, 0]), smooth(wr[:, 1])], 1)    # bar-path proxy
@@ -85,28 +82,41 @@ def main():
     knee = np.array([ang(P[i, S["hip"]], P[i, S["kn"]], P[i, S["an"]]) for i in range(T)])
     d = P[:, S["sh"]] - P[:, S["hip"]]; lean = np.degrees(np.arctan2(np.abs(d[:, 0]), -d[:, 1]))  # torso from vertical
     elbow, knee, lean = smooth(elbow), smooth(knee), smooth(lean)
-    drv = -wr[:, 1] if a.driver == "wrists" else -smooth(P[:, S["hip"], 1])                      # higher on screen = larger
+    drv = -wr[:, 1] if driver == "wrists" else -smooth(P[:, S["hip"], 1])                        # higher on screen = larger
     spd = np.gradient(smooth(-wr[:, 1]), 1 / fps) / body_px                                        # BH/s, upward positive
     pk = peaks(smooth(drv, 7), fps); reps = []
     for n, p in enumerate(pk):
         lo = pk[n - 1] if n else 0; hi = pk[n + 1] if n + 1 < len(pk) else T - 1
-        s0 = lo + int(np.argmin(drv[lo:p + 1])); e0 = p + int(np.argmin(drv[p:hi + 1]))
+        s0 = lo + int(np.argmin(drv[lo:p + 1]))
+        thr = drv[s0] + 0.12 * (drv[p] - drv[s0]); back = np.where(drv[p:hi + 1] <= thr)[0]       # rep ends when the bar is back near its start height,
+        e0 = p + (int(back[0]) if len(back) else int(np.argmin(drv[p:hi + 1])))                    # so it never swallows the NEXT rep's dip
         sl = slice(s0, e0 + 1); path = float(np.sum(np.linalg.norm(np.diff(wr[sl], axis=0), axis=1)))
         reps.append(dict(rep=n + 1, t_start=round(t[s0], 2), t_peak=round(t[p], 2), t_end=round(t[e0], 2), up_s=round(t[p] - t[s0], 2), down_s=round(t[e0] - t[p], 2),
                          elbow_max_deg=round(float(elbow[sl].max()), 1), elbow_min_deg=round(float(elbow[sl].min()), 1), knee_min_deg=round(float(knee[sl].min()), 1),
                          torso_lean_max_deg=round(float(lean[sl].max()), 1), rise_BH=round(float((drv[p] - drv[s0]) / body_px), 3),
                          path_px=round(path), peak_up_speed_BHs=round(float(spd[sl].max()), 2), frames=[int(s0), int(p), int(e0)]))
     cal = None
-    if a.height_cm: cal = dict(cm_per_px=round(a.height_cm * 0.92 / body_px, 4), note="ESTIMATE (+/-10 %): assumes nose-to-ankle is about 92 % of standing height; landmarks are not a calibrated measuring system")
-    m = dict(source=str(pathlib.Path(a.video).name), fps=fps, frames=T, size=[W, H], detected_frames=ndet, detection_rate=round(ndet / T, 3), side_used=side,
-             driver=a.driver, body_height_px=round(body_px), scale="body heights (BH) per second unless calibration is present", calibration=cal, reps=reps,
+    if height_cm: cal = dict(cm_per_px=round(height_cm * 0.92 / body_px, 4), note="ESTIMATE (+/-10 %): assumes nose-to-ankle is about 92 % of standing height; landmarks are not a calibrated measuring system")
+    m = dict(source=source, fps=fps, frames=T, size=[W, H], detected_frames=ndet, detection_rate=round(ndet / T, 3), side_used=side,
+             driver=driver, body_height_px=round(body_px), scale="body heights (BH) per second unless calibration is present", calibration=cal, reps=reps,
              speed_drop_first_to_last_pct=(round(100 * (1 - reps[-1]["peak_up_speed_BHs"] / reps[0]["peak_up_speed_BHs"]), 1) if len(reps) > 1 and reps[0]["peak_up_speed_BHs"] > 0 else None),
              caveats=["bar path = wrist midpoint (proxy); the barbell is not detected", "comparison between reps only; not a clinical assessment or injury diagnosis", "interpolated frames: %d" % (T - ndet)])
-    (out / "metrics.json").write_text(json.dumps(m, indent=1))
     rep_of = np.zeros(T, int)
     for r in reps: rep_of[r["frames"][0]:r["frames"][2] + 1] = r["rep"]
-    (out / "series.json").write_text(json.dumps(dict(fps=fps, t=[round(x, 3) for x in t], elbow=[round(x, 1) for x in elbow], knee=[round(x, 1) for x in knee], lean=[round(x, 1) for x in lean],
-        wrist_xy=[[round(x / W, 4), round(y / H, 4)] for x, y in wr], speed_BHs=[round(float(x), 3) for x in spd], rep=rep_of.tolist())))
+    series = dict(fps=fps, t=[round(x, 3) for x in t], elbow=[round(x, 1) for x in elbow], knee=[round(x, 1) for x in knee], lean=[round(x, 1) for x in lean],
+                  wrist_xy=[[round(x / W, 4), round(y / H, 4)] for x, y in wr], speed_BHs=[round(float(x), 3) for x in spd], rep=rep_of.tolist())
+    return m, series, dict(P=P, wr=wr, elbow=elbow, knee=knee, lean=lean, rep_of=rep_of, side=side)
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("video"); ap.add_argument("out")
+    ap.add_argument("--model", default="pose_landmarker_full.task"); ap.add_argument("--driver", default="wrists", choices=["wrists", "hips"])
+    ap.add_argument("--height-cm", type=float, default=None); a = ap.parse_args()
+    out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    rows, fps, W, H = track(a.video, a.model); A, ndet = fill(rows); T = len(A)
+    m, series, X = analyze(A, ndet, fps, W, H, a.driver, a.height_cm, pathlib.Path(a.video).name)
+    P, wr, elbow, knee, lean, rep_of, side, reps, cal = X["P"], X["wr"], X["elbow"], X["knee"], X["lean"], X["rep_of"], X["side"], m["reps"], m["calibration"]
+    (out / "metrics.json").write_text(json.dumps(m, indent=1)); (out / "series.json").write_text(json.dumps(series))
     (out / "landmarks.json").write_text(json.dumps(dict(fps=fps, size=[W, H], frames=[[[round(float(c), 4) for c in lmk] for lmk in fr] for fr in A])))
     # annotated MP4 (analysis proof; the episode itself is composed in Remotion from series.json / landmarks.json)
     cap = cv2.VideoCapture(str(a.video)); tmp = out / "_raw.mp4"; vw = cv2.VideoWriter(str(tmp), cv2.VideoWriter_fourcc(*"mp4v"), fps, (W, H)); i = 0

@@ -1,0 +1,125 @@
+{
+ "total": 78.324,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "D",
+   "scene": "hook",
+   "show": "What if fifteen seconds of your workout could become a complete AI movement analysis?",
+   "start": 0.15,
+   "end": 4.255
+  },
+  {
+   "id": "l2",
+   "who": "A",
+   "scene": "hook",
+   "show": "Wait, Dawoud! Is Claude actually measuring every movement?",
+   "start": 4.415,
+   "end": 7.642
+  },
+  {
+   "id": "l3",
+   "who": "D",
+   "scene": "discover",
+   "show": "Not by itself. Claude Code can help you build a computer vision system that analyzes the footage frame by frame.",
+   "start": 7.922,
+   "end": 13.531
+  },
+  {
+   "id": "l4",
+   "who": "D",
+   "scene": "how",
+   "show": "It uses MediaPipe to estimate 33 body landmarks, OpenCV to process the video, and Python to calculate the measurements.",
+   "start": 13.811,
+   "end": 20.97
+  },
+  {
+   "id": "l5",
+   "who": "A",
+   "scene": "how",
+   "show": "So video in, pose detection, movement numbers, then a report out.",
+   "start": 21.13,
+   "end": 25.428
+  },
+  {
+   "id": "l6",
+   "who": "A",
+   "scene": "analysis",
+   "show": "So it can compare every repetition?",
+   "start": 25.708,
+   "end": 27.808
+  },
+  {
+   "id": "l7",
+   "who": "D",
+   "scene": "analysis",
+   "show": "Exactly. It can estimate joint angles, track timing, count repetitions and compare patterns across the whole set.",
+   "start": 27.968,
+   "end": 34.818
+  },
+  {
+   "id": "l8",
+   "who": "A",
+   "scene": "analysis",
+   "show": "And the speed of the bar?",
+   "start": 34.978,
+   "end": 35.924
+  },
+  {
+   "id": "l9",
+   "who": "D",
+   "scene": "analysis",
+   "show": "Only as an estimate. Without a measured scale, we use body heights per second, not meters.",
+   "start": 36.084,
+   "end": 40.142
+  },
+  {
+   "id": "l10",
+   "who": "D",
+   "scene": "build",
+   "show": "To start, create an isolated Python environment and install mediapipe, opencv-python and numpy. You'll also need FFmpeg and the pose model file.",
+   "start": 40.422,
+   "end": 47.944
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "build",
+   "show": "Then tell Claude Code what you want: track landmarks, find repetitions, estimate angles, export an annotated video and a report.",
+   "start": 48.104,
+   "end": 55.956
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "biz",
+   "show": "Could coaches use this for online clients?",
+   "start": 56.236,
+   "end": 58.595
+  },
+  {
+   "id": "l13",
+   "who": "D",
+   "scene": "biz",
+   "show": "Potentially, as a support tool. 30 clients paying $200 is $6,000 a month gross, before costs. An illustration, not guaranteed income.",
+   "start": 58.755,
+   "end": 67.927
+  },
+  {
+   "id": "l14",
+   "who": "D",
+   "scene": "end",
+   "show": "AI can help analyze movement, but it's not a replacement for qualified coaching or clinical assessment.",
+   "start": 68.207,
+   "end": 74.302
+  },
+  {
+   "id": "l15",
+   "who": "A",
+   "scene": "end",
+   "show": "Save this workflow and follow Agentoon.ai!",
+   "start": 74.462,
+   "end": 77.664
+  }
+ ]
+}

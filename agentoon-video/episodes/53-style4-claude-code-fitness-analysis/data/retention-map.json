@@ -1,0 +1,367 @@
+{
+ "meta": {
+  "episode": "53-style4-claude-code-fitness-analysis",
+  "topic": "Claude Code builds a computer-vision movement analysis (MediaPipe + OpenCV)",
+  "style": "style4-dawoud-agentoon",
+  "duration_s": 78.3,
+  "promise": "Show how the pipeline works, with honest labels: workout movement is a simulation until the owner shares real clips",
+  "note": "Creative hypothesis written alongside the render; NOT measured audience analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "What if fifteen seconds of your workout could become a complete AI movement analysis?",
+   "information": "15 s of workout -> a full AI movement analysis, shown live",
+   "curiosity": "Is that real?",
+   "hook": "question",
+   "visual": "live skeleton on a lab stage, headline",
+   "changes": 3,
+   "motion": "skeleton moves, trail draws",
+   "robot": "Dawoud presents, robot watches",
+   "legs_visible": true,
+   "sfx": "power hit",
+   "transition": "starts on the result",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "movement analysis from a short clip",
+     "status": "simulated",
+     "source": "labelled DEMO DATA on screen"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 7.6,
+   "phase": "BOOST",
+   "narration": "(Dawoud's question finishes) Wait, Dawoud! Is Claude actually measuring every movement?",
+   "information": "Readout panel appears: reps, elbow, knee, torso lean, bar speed",
+   "curiosity": "Is Claude measuring every movement?",
+   "hook": "question",
+   "visual": "5 rolling readouts slide in",
+   "changes": 3,
+   "motion": "numbers roll with the lifter",
+   "robot": "robot reacts with surprise, says Dawoud",
+   "legs_visible": true,
+   "sfx": "pop",
+   "transition": "panel slides in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "live joint angles and counters",
+     "status": "simulated",
+     "source": "computed by analyze() from DEMO landmarks"
+    }
+   ]
+  },
+  {
+   "t0": 7.9,
+   "t1": 13.5,
+   "phase": "REHOOK",
+   "narration": "Not by itself. Claude Code can help you build a computer vision system that analyzes the footage frame by frame.",
+   "information": "Not Claude alone: Claude Code BUILDS the computer-vision system; creator idea credited",
+   "curiosity": "So how is it built?",
+   "hook": "new information",
+   "visual": "creator quote card, frame-by-frame filmstrip, Claude Code card",
+   "changes": 4,
+   "motion": "filmstrip slides, steps tick on words",
+   "robot": "Dawoud points at Claude Code",
+   "legs_visible": true,
+   "sfx": "pops",
+   "transition": "card stack",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "@0xJeyx posted the idea on 7 Dec 2026",
+     "status": "reported",
+     "source": "x.com/0xJeyx/status/2129996505377300945 (mirror text)"
+    }
+   ]
+  },
+  {
+   "t0": 13.8,
+   "t1": 21.0,
+   "phase": "REHOOK",
+   "narration": "It uses MediaPipe to estimate 33 body landmarks, OpenCV to process the video, and Python to calculate the measurements.",
+   "information": "The real stack: MediaPipe (33 landmarks), OpenCV, Python - shown on their real GitHub pages",
+   "curiosity": "What do the 33 points look like?",
+   "hook": "surprising number",
+   "visual": "real GitHub screenshots, workflow nodes build on the words",
+   "changes": 4,
+   "motion": "nodes build progressively",
+   "robot": "Dawoud names each tool, robot nods",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "cards tilt in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Pose Landmarker returns 33 body landmarks",
+     "status": "verified",
+     "source": "MediaPipe Pose Landmarker docs / our own run"
+    },
+    {
+     "text": "MediaPipe and OpenCV are open-source projects",
+     "status": "verified",
+     "source": "github.com screenshots"
+    }
+   ]
+  },
+  {
+   "t0": 21.1,
+   "t1": 27.8,
+   "phase": "VALUE",
+   "narration": "So video in, pose detection, movement numbers, then a report out. So it can compare every repetition?",
+   "information": "Workflow summarised: video, pose, numbers, report; robot asks about comparing every rep",
+   "curiosity": "Can it compare every rep?",
+   "hook": "question",
+   "visual": "4-node workflow completes, dashboard cut-in",
+   "changes": 3,
+   "motion": "last node lights up",
+   "robot": "robot points at the chain",
+   "legs_visible": true,
+   "sfx": "tick",
+   "transition": "cut to analysis stage",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "pipeline: video -> pose -> measurements -> report",
+     "status": "verified",
+     "source": "kit/py/lift_analysis.py"
+    }
+   ]
+  },
+  {
+   "t0": 28.0,
+   "t1": 32.0,
+   "phase": "PROOF",
+   "narration": "Exactly. It can estimate joint angles, track timing, count repetitions and compare patterns across the whole set. And the speed of the bar?",
+   "information": "Angles, timing, rep count and per-rep patterns appear as live graphs",
+   "curiosity": "What does a rep comparison look like?",
+   "hook": "real demonstration",
+   "visual": "stage zoom on joint angle arcs, charts draw on the data",
+   "changes": 5,
+   "motion": "zoom to knee/elbow, charts draw, rep markers",
+   "robot": "Dawoud gestures at angles and timing",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "zoom move",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "angles, timing, reps from landmark geometry",
+     "status": "simulated",
+     "source": "analyze() on DEMO landmarks"
+    }
+   ]
+  },
+  {
+   "t0": 32.0,
+   "t1": 35.9,
+   "phase": "REHOOK",
+   "narration": "Exactly. It can estimate joint angles, track timing, count repetitions and compare patterns across the whole set. And the speed of the bar?",
+   "information": "Patterns compared across the whole set, then the bar-speed question",
+   "curiosity": "How fast was the bar?",
+   "hook": "question",
+   "visual": "rep markers on the charts, rep-by-rep bars preview",
+   "changes": 5,
+   "motion": "zoom to knee/elbow, charts draw, rep markers",
+   "robot": "Dawoud gestures at angles and timing",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "zoom move",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "angles, timing, reps from landmark geometry",
+     "status": "simulated",
+     "source": "analyze() on DEMO landmarks"
+    }
+   ]
+  },
+  {
+   "t0": 36.1,
+   "t1": 40.1,
+   "phase": "REHOOK",
+   "narration": "Only as an estimate. Without a measured scale, we use body heights per second, not meters.",
+   "information": "Honest limit: speed in body heights per second, not metres, unless calibrated",
+   "curiosity": "Why not metres?",
+   "hook": "common mistake",
+   "visual": "per-rep bars appear (up time, lower time, knee min, peak speed)",
+   "changes": 4,
+   "motion": "bars grow per rep",
+   "robot": "Dawoud raises a finger",
+   "legs_visible": true,
+   "sfx": "pop",
+   "transition": "bars replace charts",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "no metric calibration -> body heights per second",
+     "status": "verified",
+     "source": "lift_analysis.py design"
+    }
+   ]
+  },
+  {
+   "t0": 40.4,
+   "t1": 47.9,
+   "phase": "PROOF",
+   "narration": "To start, create an isolated Python environment and install mediapipe, opencv-python and numpy. You'll also need FFmpeg and the pose model f",
+   "information": "Isolated environment and the three pip packages, typed; our sandbox confirms the versions",
+   "curiosity": "Does it install cleanly?",
+   "hook": "real demonstration",
+   "visual": "terminal typing, VERBATIM mediapipe 1.5.0 / cv2 5.1.0",
+   "changes": 3,
+   "motion": "typing, result line",
+   "robot": "Dawoud counts the steps",
+   "legs_visible": true,
+   "sfx": "typing",
+   "transition": "new scene",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "mediapipe 1.5.0 and OpenCV 5.1.0 installed in our sandbox venv",
+     "status": "verified",
+     "source": "our own run, 2026-12-20"
+    }
+   ]
+  },
+  {
+   "t0": 48.1,
+   "t1": 56.0,
+   "phase": "REHOOK",
+   "narration": "Then tell Claude Code what you want: track landmarks, find repetitions, estimate angles, export an annotated video and a report.",
+   "information": "The exact Claude Code instruction and a real code excerpt it produced",
+   "curiosity": "What does Claude Code actually write?",
+   "hook": "new information",
+   "visual": "instruction card types out, then a VERBATIM code excerpt",
+   "changes": 3,
+   "motion": "typed prompt, code lines",
+   "robot": "Dawoud points up at Claude",
+   "legs_visible": true,
+   "sfx": "ticks",
+   "transition": "cards stack",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "lift_analysis.py written with Claude Code in this project",
+     "status": "verified",
+     "source": "agentoon-video/kit/py/lift_analysis.py"
+    }
+   ]
+  },
+  {
+   "t0": 56.2,
+   "t1": 58.6,
+   "phase": "REHOOK",
+   "narration": "Could coaches use this for online clients?",
+   "information": "Robot asks whether coaches could use this for online clients",
+   "curiosity": "Is there a business here?",
+   "hook": "question",
+   "visual": "client report mini-cards",
+   "changes": 3,
+   "motion": "cards fade in",
+   "robot": "robot presents",
+   "legs_visible": true,
+   "sfx": "pop",
+   "transition": "-",
+   "risk": "low",
+   "claims": []
+  },
+  {
+   "t0": 58.8,
+   "t1": 63.0,
+   "phase": "REHOOK",
+   "narration": "Potentially, as a support tool. 30 clients paying $200 is $6,000 a month gross, before costs. An illustration, not guaranteed income.",
+   "information": "The calculation builds: 30 clients x $200 = $6,000 a month gross",
+   "curiosity": "Is it really that simple?",
+   "hook": "surprising number",
+   "visual": "rolling calculation, red illustrative label, three 'still required' cards",
+   "changes": 5,
+   "motion": "counters roll, cards pop",
+   "robot": "Dawoud explains the illustration",
+   "legs_visible": true,
+   "sfx": "pops, chime",
+   "transition": "calc builds",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "30 x $200 = $6,000 monthly gross",
+     "status": "illustrative",
+     "source": "arithmetic only, not guaranteed income"
+    }
+   ]
+  },
+  {
+   "t0": 63.0,
+   "t1": 67.9,
+   "phase": "PAYOFF",
+   "narration": "Potentially, as a support tool. 30 clients paying $200 is $6,000 a month gross, before costs. An illustration, not guaranteed income.",
+   "information": "But finding clients, expenses and qualified coach review are still required",
+   "curiosity": "What is missing from the number?",
+   "hook": "common mistake",
+   "visual": "rolling calculation, red illustrative label, three 'still required' cards",
+   "changes": 5,
+   "motion": "counters roll, cards pop",
+   "robot": "Dawoud explains the illustration",
+   "legs_visible": true,
+   "sfx": "pops, chime",
+   "transition": "calc builds",
+   "risk": "medium",
+   "claims": [
+    {
+     "text": "30 x $200 = $6,000 monthly gross",
+     "status": "illustrative",
+     "source": "arithmetic only, not guaranteed income"
+    }
+   ],
+   "delivers_promise": true
+  },
+  {
+   "t0": 68.2,
+   "t1": 74.3,
+   "phase": "PAYOFF",
+   "narration": "AI can help analyze movement, but it's not a replacement for qualified coaching or clinical assessment.",
+   "information": "The takeaway: AI assists movement analysis; it does not replace qualified coaching or clinical assessment",
+   "curiosity": "Where are the limits?",
+   "hook": "common mistake",
+   "visual": "large disclaimer text",
+   "changes": 2,
+   "motion": "text builds line by line",
+   "robot": "Dawoud closes, robot listens",
+   "legs_visible": true,
+   "sfx": "-",
+   "transition": "text build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "single-camera pose estimation is not a clinical assessment",
+     "status": "verified",
+     "source": "MediaPipe limitations; owner brief"
+    }
+   ],
+   "delivers_promise": true
+  },
+  {
+   "t0": 74.5,
+   "t1": 78.3,
+   "phase": "CTA",
+   "narration": "Save this workflow and follow Agentoon.ai!",
+   "information": "Save this workflow and follow Agentoon.ai",
+   "curiosity": "What is next?",
+   "hook": "new information",
+   "visual": "CTA lockup: SAVE THIS WORKFLOW / FOLLOW @agentoon.ai / Real AI Tools",
+   "changes": 2,
+   "motion": "lockup pops",
+   "robot": "both smile, robot presents",
+   "legs_visible": true,
+   "sfx": "sparkle",
+   "transition": "fade out",
+   "risk": "low",
+   "claims": []
+  }
+ ]
+}

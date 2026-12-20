@@ -21,3 +21,11 @@ remotion-fx/public/ep32/
 episodes/32-three-ui-libraries/showcase/node_modules/
 episodes/32-three-ui-libraries/showcase/.next/
 episodes/32-three-ui-libraries/plates/
+
+# Episode 53 (large regenerable files)
+episodes/53-style4-claude-code-fitness-analysis/audio/**/*.wav
+episodes/53-style4-claude-code-fitness-analysis/audio/mix*.wav
+episodes/53-style4-claude-code-fitness-analysis/out/*.mp4
+episodes/53-style4-claude-code-fitness-analysis/out/*-review/
+episodes/53-style4-claude-code-fitness-analysis/out/qc-review/
+remotion-fx/public/audio/ep53-mix.wav

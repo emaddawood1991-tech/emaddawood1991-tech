@@ -1,0 +1,107 @@
+[
+ {
+  "id": "l1",
+  "who": "D",
+  "scene": "hook",
+  "say": "What if fifteen seconds of your workout could become a complete AI movement analysis?",
+  "show": "What if fifteen seconds of your workout could become a complete AI movement analysis?"
+ },
+ {
+  "id": "l2",
+  "who": "A",
+  "scene": "hook",
+  "say": "Wait, Dawoud! Is Claude actually measuring every movement?",
+  "show": "Wait, Dawoud! Is Claude actually measuring every movement?"
+ },
+ {
+  "id": "l3",
+  "who": "D",
+  "scene": "discover",
+  "say": "Not by itself. Claude Code can help you build a computer vision system that analyzes the footage frame by frame.",
+  "show": "Not by itself. Claude Code can help you build a computer vision system that analyzes the footage frame by frame."
+ },
+ {
+  "id": "l4",
+  "who": "D",
+  "scene": "how",
+  "say": "It uses Media Pipe to estimate thirty three body landmarks, Open C V to process the video, and Python to calculate the measurements.",
+  "show": "It uses MediaPipe to estimate 33 body landmarks, OpenCV to process the video, and Python to calculate the measurements."
+ },
+ {
+  "id": "l5",
+  "who": "A",
+  "scene": "how",
+  "say": "So video in, pose detection, movement numbers, then a report out.",
+  "show": "So video in, pose detection, movement numbers, then a report out."
+ },
+ {
+  "id": "l6",
+  "who": "A",
+  "scene": "analysis",
+  "say": "So it can compare every repetition?",
+  "show": "So it can compare every repetition?"
+ },
+ {
+  "id": "l7",
+  "who": "D",
+  "scene": "analysis",
+  "say": "Exactly. It can estimate joint angles, track timing, count repetitions and compare patterns across the whole set.",
+  "show": "Exactly. It can estimate joint angles, track timing, count repetitions and compare patterns across the whole set."
+ },
+ {
+  "id": "l8",
+  "who": "A",
+  "scene": "analysis",
+  "say": "And the speed of the bar?",
+  "show": "And the speed of the bar?"
+ },
+ {
+  "id": "l9",
+  "who": "D",
+  "scene": "analysis",
+  "say": "Only as an estimate. Without a measured scale, we use body heights per second, not meters.",
+  "show": "Only as an estimate. Without a measured scale, we use body heights per second, not meters."
+ },
+ {
+  "id": "l10",
+  "who": "D",
+  "scene": "build",
+  "say": "To start, create an isolated Python environment and install mediapipe, Open C V python and num pie. You'll also need F F mpeg and the pose model file.",
+  "show": "To start, create an isolated Python environment and install mediapipe, opencv-python and numpy. You'll also need FFmpeg and the pose model file."
+ },
+ {
+  "id": "l11",
+  "who": "D",
+  "scene": "build",
+  "say": "Then tell Claude Code what you want: track landmarks, find repetitions, estimate angles, export an annotated video and a report.",
+  "show": "Then tell Claude Code what you want: track landmarks, find repetitions, estimate angles, export an annotated video and a report."
+ },
+ {
+  "id": "l12",
+  "who": "A",
+  "scene": "biz",
+  "say": "Could coaches use this for online clients?",
+  "show": "Could coaches use this for online clients?"
+ },
+ {
+  "id": "l13",
+  "who": "D",
+  "scene": "biz",
+  "say": "Potentially, as a support tool. Thirty clients paying two hundred dollars is six thousand dollars a month gross, before costs. An illustration, not guaranteed income.",
+  "show": "Potentially, as a support tool. 30 clients paying $200 is $6,000 a month gross, before costs. An illustration, not guaranteed income."
+ },
+ {
+  "id": "l14",
+  "who": "D",
+  "scene": "end",
+  "say": "AI can help analyze movement, but it's not a replacement for qualified coaching or clinical assessment.",
+  "show": "AI can help analyze movement, but it's not a replacement for qualified coaching or clinical assessment."
+ },
+ {
+  "id": "l15",
+  "who": "A",
+  "scene": "end",
+  "say": "Save this workflow and follow Agentoon dot A I!",
+  "show": "Save this workflow and follow Agentoon.ai!"
+ }
+]
