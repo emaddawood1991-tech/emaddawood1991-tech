@@ -53,14 +53,13 @@
     "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice."
   ],
   "pronunciation": {
-    "status": "PROVISIONAL 2026-12-20: Ajen-toon spelling chosen from a recognizer test; owner confirms by ear (see CLAUDE.md). Ep53 said 'Agent toon' as two words (heard as 'agent tune').",
-    "applies_to": "every speaker, applied automatically by kit/py/agentoon_voice.py before generation; on-screen text keeps the correct spelling (use the 'show' field)",
+    "status": "CONFIRMED by the owner by ear, 2026-12-20: 'Agent toon dot A I' is the right way to say it (the robot sample 'Agent-toon'). Ep53 (spelled 'Agentoon dot A I') came out as 'Ahei' and is not regenerated.",
+    "applies_to": "every speaker, applied automatically by kit/py/agentoon_voice.py before generation; on-screen text keeps the correct spelling 'Agentoon.ai' (use the 'show' field)",
     "replace": {
-      "Agentoon dot A I": "Ajen-toon dot A I",
-      "Agentoon.ai": "Ajen-toon dot A I",
-      "@agentoon.ai": "at Ajen-toon dot A I",
-      "Agentoon": "Ajen-toon",
-      "Agent toon": "Ajen-toon"
+      "Agentoon dot A I": "Agent toon dot A I",
+      "Agentoon.ai": "Agent toon dot A I",
+      "@agentoon.ai": "at Agent toon dot A I",
+      "Agentoon": "Agent toon"
     }
   }
 }
