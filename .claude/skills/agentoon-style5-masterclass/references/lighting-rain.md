@@ -1,0 +1,3 @@
+# Lighting and rain
+- Warm interior: radial amber from the lamp side (22%, 68%) about 14% opacity. Cool exterior: blue radial from the window side (82%, 32%) about 10%. Screen illumination: cyan radial on the character, 7% idle and 16% during inserts. Vignette to 55%. Controlled depth of field: plate+window layer blurs 1.6-1.8 px on close-ups only (Dawoud and desk stay sharp).
+- Rain: `RainWindow unmasked` inside `DubaiSkyline`, masked to each plate's glass; droplets sliding on the glass; skyline clouds and traffic streaks move slowly. Nothing animates inside the room. Keep rain subtle behind text; no lightning flashes over captions.

@@ -1,0 +1,229 @@
+{
+ "source": {
+  "title": "Give Me 24 minutes, I'll Give You 1,000+ hours of Claude Knowledge",
+  "creator": "Iman Gadzhi",
+  "url": "https://youtu.be/LqCPwQ1IcA4",
+  "uploaded": "2026-10-21",
+  "length": "24:00",
+  "transcript_origin": "auto-generated captions as exposed on the video page (no word timestamps, no chapters); read via Firecrawl because www.youtube.com is blocked in this container",
+  "note": "Timestamps are ESTIMATED from the position of each passage in the transcript text (position/length x 24:00). Not YouTube timed text. Speech-to-text slips exist."
+ },
+ "rows": [
+  {
+   "approx_time": "\u22480:01",
+   "anchor": "Right now, your Claude subscription",
+   "concept": "Subscription as a tool vs an expensive burden ('expensive Google')",
+   "explanation": "Using Claude for one-off questions wastes a paid plan; value comes from workflow, not plan size.",
+   "practical_example": "Open, ask one question, close the tab.",
+   "verification": "Framing / opinion of the source creator; no check needed.",
+   "class": 1
+  },
+  {
+   "approx_time": "\u22480:30",
+   "anchor": "you're probably only using 2%",
+   "concept": "'You use 2% of Claude' estimate",
+   "explanation": "A rhetorical estimate.",
+   "practical_example": "-",
+   "verification": "UNVERIFIED: no source or method. OMITTED from the series.",
+   "class": 1
+  },
+  {
+   "approx_time": "\u22481:01",
+   "anchor": "running the best models for simple tasks",
+   "concept": "Burning credits by running top models on simple tasks",
+   "explanation": "Model choice affects how fast usage is consumed.",
+   "practical_example": "Heavy model for a short rewrite.",
+   "verification": "VERIFIED: support.claude.com 'Usage limit best practices' (modified 2026-12-09) lists model choice and effort level among usage factors. Class 4 expands.",
+   "class": 1
+  },
+  {
+   "approx_time": "\u22481:26",
+   "anchor": "four tiers of features",
+   "concept": "Four-tier map: beginner, novice, intermediate, pro",
+   "explanation": "From chatting, to memory/files/models, to apps/browser/computer, to building tools.",
+   "practical_example": "-",
+   "verification": "Structural device of the source, used as the series map (not a Claude feature).",
+   "class": 1
+  },
+  {
+   "approx_time": "\u22482:56",
+   "anchor": "I call it the 10 80 10 rule",
+   "concept": "10-80-10 rule",
+   "explanation": "You supply the first ~10% (context), Claude does ~80% (the work), you finish the last ~10% (check and refine). House-building analogy.",
+   "practical_example": "Brief, draft, human polish.",
+   "verification": "Source creator's framework (credited on screen). The percentages are a teaching device, not a measured split.",
+   "class": 1
+  },
+  {
+   "approx_time": "\u22483:38",
+   "anchor": "three ways to get things right",
+   "concept": "Three ways to improve the first 10%",
+   "explanation": "(1) a specific prompt with context, (2) show a document instead of describing it, (3) ask Claude to question you first.",
+   "practical_example": "'Five marketing ideas' vs the same with budget and business facts.",
+   "verification": "Technique; Class 2 verifies file upload in the official help centre.",
+   "class": 2
+  },
+  {
+   "approx_time": "\u22484:20",
+   "anchor": "you can upload a document, a screenshot",
+   "concept": "Upload files, screenshots, PDFs, photos",
+   "explanation": "Showing beats describing and avoids copy/paste.",
+   "practical_example": "Photo of a whiteboard, PDF of a contract.",
+   "verification": "TO VERIFY in Class 2 (official file-upload article).",
+   "class": 2
+  },
+  {
+   "approx_time": "\u22485:04",
+   "anchor": "ask you questions before you give answers",
+   "concept": "Ask Claude to ask questions first",
+   "explanation": "Claude lists what it still needs, you answer, then it works.",
+   "practical_example": "'Before you answer, ask me up to five questions.'",
+   "verification": "Technique; demonstrate for real in Class 2.",
+   "class": 2
+  },
+  {
+   "approx_time": "\u22485:28",
+   "anchor": "eight or nine iterations",
+   "concept": "'8-9 iterations become 2-3'",
+   "explanation": "Claimed reduction in retries.",
+   "practical_example": "-",
+   "verification": "UNVERIFIED personal estimate. OMITTED. Official help says planning reduces back-and-forth, without a number.",
+   "class": 2
+  },
+  {
+   "approx_time": "\u22486:00",
+   "anchor": "gift you a MacBook",
+   "concept": "MacBook giveaway promo",
+   "explanation": "Channel promotion.",
+   "practical_example": "-",
+   "verification": "OMITTED (promotion, not education).",
+   "class": null
+  },
+  {
+   "approx_time": "\u22487:12",
+   "anchor": "The first is memory",
+   "concept": "Memory across chats; two toggles",
+   "explanation": "Settings > memory: search and reference chats; generate memory from chats.",
+   "practical_example": "Ask Claude to find a chat from weeks ago.",
+   "verification": "Official memory article is linked from the usage best-practices page ('What is Claude's memory?'). Re-verify setting names in Class 3.",
+   "class": 3
+  },
+  {
+   "approx_time": "\u22488:26",
+   "anchor": "import it from other AI tools",
+   "concept": "Import memory from another AI",
+   "explanation": "Copy Claude's prompt into the old AI, paste its answer back.",
+   "practical_example": "Move context from another assistant.",
+   "verification": "TO VERIFY in Class 3 against the official import-memory page.",
+   "class": 3
+  },
+  {
+   "approx_time": "\u22489:16",
+   "anchor": "Claude can give you a working Excel file",
+   "concept": "Finished files, not text",
+   "explanation": "Excel with formulas, PowerPoint, Word, PDF.",
+   "practical_example": "'Give me the finished .xlsx.'",
+   "verification": "TO VERIFY in Class 5 (official create-files article).",
+   "class": 5
+  },
+  {
+   "approx_time": "\u22489:51",
+   "anchor": "You've reached your session limit",
+   "concept": "Session-limit message and the two ways around it",
+   "explanation": "Buy extra usage or pick the right model.",
+   "practical_example": "'Come back in a couple of hours.'",
+   "verification": "VERIFIED: paid plans have a five-hour session limit and weekly limits; usage credits can extend use (support.claude.com articles 11647753 and 12429409).",
+   "class": 4
+  },
+  {
+   "approx_time": "\u224810:19",
+   "anchor": "intern",
+   "concept": "Model team analogy: Haiku intern, daily driver, Opus C-suite, Fable top",
+   "explanation": "Match the model to the job.",
+   "practical_example": "Quick edit vs multi-step analysis.",
+   "verification": "PARTLY OUTDATED. Official guide (academy.claude.com): four models Fable, Opus, Sonnet, Haiku; Opus is the default and daily driver on Pro/Max/Ultra/Team; Sonnet is the efficient pick for simpler tasks; Haiku is not recommended as a default; Fable draws limits faster or runs on usage credits depending on plan.",
+   "class": 4
+  },
+  {
+   "approx_time": "\u224813:09",
+   "anchor": "under connectors in setting",
+   "concept": "Connectors: Gmail, Calendar, Slack, Drive, Notion",
+   "explanation": "Claude reads and acts inside apps you connect.",
+   "practical_example": "Catch up on Slack after time off; inbox triage.",
+   "verification": "TO VERIFY in Class 6 (official connectors docs and permissions).",
+   "class": 6
+  },
+  {
+   "approx_time": "\u224815:04",
+   "anchor": "Claude for Microsoft add-in",
+   "concept": "Claude inside Excel and PowerPoint",
+   "explanation": "Works on files you already have; writes formulas into cells.",
+   "practical_example": "Budget model with broken formulas.",
+   "verification": "TO VERIFY in Class 5/6 (official Microsoft add-in page).",
+   "class": 5
+  },
+  {
+   "approx_time": "\u224815:26",
+   "anchor": "Chrome extension",
+   "concept": "Claude in Chrome: work through open tabs",
+   "explanation": "Compare six quotes across tabs without copy/paste.",
+   "practical_example": "Six contractor quotes in six tabs.",
+   "verification": "TO VERIFY in Class 6 (official Claude in Chrome page).",
+   "class": 6
+  },
+  {
+   "approx_time": "\u224816:12",
+   "anchor": "Co-Work",
+   "concept": "Cowork: folder access on your computer",
+   "explanation": "You choose folders; Claude reads, edits and creates files after you approve a plan.",
+   "practical_example": "Sort a messy client-documents folder.",
+   "verification": "TO VERIFY in Class 6 (official Cowork article).",
+   "class": 6
+  },
+  {
+   "approx_time": "\u224817:22",
+   "anchor": "That is where skills come in",
+   "concept": "Skills: show once, run every time",
+   "explanation": "Save a repeatable procedure as a skill; rule of thumb: automate after 4-5 repeats.",
+   "practical_example": "Friday team update.",
+   "verification": "TO VERIFY in Class 7 (official Skills docs).",
+   "class": 7
+  },
+  {
+   "approx_time": "\u224817:44",
+   "anchor": "skills MP",
+   "concept": "Skills marketplace 'SkillsMP' (third party)",
+   "explanation": "Community skills you can adapt.",
+   "practical_example": "Grab one and adjust it.",
+   "verification": "THIRD-PARTY: licence and security review before recommending (Class 7).",
+   "class": 7
+  },
+  {
+   "approx_time": "\u224819:43",
+   "anchor": "Claude Design",
+   "concept": "Claude Design, then export to Claude Code",
+   "explanation": "Prototype a dashboard, approve the plan, hand off to Claude Code to build and test it.",
+   "practical_example": "Client-tracking dashboard.",
+   "verification": "TO VERIFY in Class 8 (official Claude Design page).",
+   "class": 8
+  },
+  {
+   "approx_time": "\u224822:27",
+   "anchor": "scheduled tasks",
+   "concept": "Scheduled tasks (e.g. Mondays 8am)",
+   "explanation": "Run a chain of skills on a schedule.",
+   "practical_example": "Weekly client updates drafted before you open the laptop.",
+   "verification": "TO VERIFY in Class 7 (official scheduled-tasks docs; the transcript says 'Coda', a speech-to-text slip).",
+   "class": 7
+  },
+  {
+   "approx_time": "\u224823:48",
+   "anchor": "Identify the tier you're in",
+   "concept": "Closing: identify your tier, pick one feature, set it up today",
+   "explanation": "Action over passive watching.",
+   "practical_example": "-",
+   "verification": "Used as the Class 8 close.",
+   "class": 8
+  }
+ ]
+}

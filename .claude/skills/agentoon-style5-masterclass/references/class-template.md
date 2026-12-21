@@ -1,0 +1,2 @@
+# Class storyboard template
+Title / class N of 8 / learning objective / source timestamps / verified facts + URLs / original narration (word count, wpm) / practical example / real demonstration plan + MUST RECORD / emotional map (phase, time, line) / camera choreography (cam, plate, move, line) / character acting (line, expression, gesture word) / lighting / motion graphics storyboard (component, line, label) / sound plan / takeaway / homework / next-class teaser / signature ending.

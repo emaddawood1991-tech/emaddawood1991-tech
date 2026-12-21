@@ -1,0 +1,474 @@
+{
+ "meta": {
+  "episode": "54-style5-claude-masterclass-class01",
+  "topic": "Claude Masterclass Class 01: stop wasting your money on Claude",
+  "style": "style5-dawoud-masterclass",
+  "duration_s": 103.9,
+  "promise": "The viewer learns what actually uses up a Claude usage limit, the 10-80-10 rule and one habit (three lines of context) that cuts avoidable retries; no guaranteed savings",
+  "note": "Creative hypothesis written alongside the render; NOT measured audience analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "Before you upgrade your Claude plan, see what is really using up your limit.",
+   "information": "A limit bar fills red: the problem is shown before it is explained",
+   "curiosity": "Is the plan really the problem?",
+   "visual": "A wide dolly-in on the rainy Dubai office; limit-bar card fills and turns red",
+   "changes": 3,
+   "motion": "bar fill, dolly-in, rain",
+   "camera": "A wide",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "low thump + power",
+   "transition": "starts on the problem",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "paid plans have a five-hour session limit",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11647753 (read 2026-12-21)"
+    },
+    {
+     "text": "limit card is an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "problem first",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 3.0,
+   "t1": 9.0,
+   "phase": "BOOST",
+   "narration": "Anthropic's own help page lists eight things that affect your usage:",
+   "information": "Preview: an official list of eight factors is coming",
+   "curiosity": "What are the eight things?",
+   "visual": "Headline 'WHAT USES IT UP?', Dawoud points to the monitor",
+   "changes": 3,
+   "motion": "headline pops, glance to screen",
+   "camera": "A wide dolly-in",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop",
+   "transition": "kinetic headline",
+   "risk": "low",
+   "claims": [],
+   "hook": "preview",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 9.0,
+   "t1": 14.9,
+   "phase": "REHOOK",
+   "narration": "message length, attachments, long chats, tools, model, effort, artifacts, and multi step tasks.",
+   "information": "The real official page: eight rows highlighted on their words",
+   "curiosity": "Is that really on the official page?",
+   "visual": "Insert on the monitor: real screenshot, rows highlight one by one",
+   "changes": 8,
+   "motion": "drawn-on highlights, insert expands",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "8 ticks",
+   "transition": "monitor expands into a full insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "the eight usage factors",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9797557 (modified 2026-12-09)"
+    }
+   ],
+   "hook": "real demonstration",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 15.1,
+   "t1": 19.5,
+   "phase": "REHOOK",
+   "narration": "Now think about a normal chat. One vague question. A so-so answer. Then: no, not like that, try again.",
+   "information": "The retry spiral builds bubble by bubble",
+   "curiosity": "Have I done this?",
+   "visual": "Close push on Dawoud with concerned brows; retry bubbles stack",
+   "changes": 4,
+   "motion": "bubbles build on words, push-in",
+   "camera": "C close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "push-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "retry spiral",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 19.5,
+   "t1": 23.1,
+   "phase": "REHOOK",
+   "narration": "And each retry uses more of your limit.",
+   "information": "Retries add messages and conversation length, which count toward usage",
+   "curiosity": "So how do I stop that?",
+   "visual": "Usage meter climbs with the last bubble",
+   "changes": 2,
+   "motion": "meter climbs",
+   "camera": "C close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "message count and conversation length affect usage",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9797557 (modified 2026-12-09)"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 23.3,
+   "t1": 28.5,
+   "phase": "REHOOK",
+   "narration": "There is a simple rule that fixes the start of that chat.",
+   "information": "A named rule that fixes the start of a chat",
+   "curiosity": "What is the rule?",
+   "visual": "Medium shot, big '10 · 80 · 10' headline",
+   "changes": 3,
+   "motion": "headline spring",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh",
+   "transition": "cut to medium",
+   "risk": "low",
+   "claims": [],
+   "hook": "technique",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 28.5,
+   "t1": 33.1,
+   "phase": "REHOOK",
+   "narration": "It is called ten, eighty, ten, a framing from Iman Gadzhi's Claude video.",
+   "information": "Credit to the source; the three numbers are about to be explained",
+   "curiosity": "What do the three numbers mean?",
+   "visual": "Credit line under the headline, Dawoud counts on his fingers",
+   "changes": 2,
+   "motion": "credit chip, finger count",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "none",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "10-80-10 framing",
+     "status": "reported",
+     "source": "Iman Gadzhi, youtu.be/LqCPwQ1IcA4 (credited on screen)"
+    }
+   ],
+   "hook": "new question",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 33.5,
+   "t1": 40.0,
+   "phase": "REHOOK",
+   "narration": "You bring the first ten percent: the context. Who it is for, what limits apply, and what good looks like.",
+   "information": "Dawoud walks in standing (legs visible); the first 10% segment builds",
+   "curiosity": "What exactly is context?",
+   "visual": "Cut to the three-quarter standing wide; 10% segment builds, then reads on the words",
+   "changes": 4,
+   "motion": "walk-in, bar segment",
+   "camera": "D three-quarter (plate C)",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "pop",
+   "transition": "cut to plate C",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "10/80/10 split",
+     "status": "illustrative",
+     "source": "labelled: a teaching device, not a measured split"
+    }
+   ],
+   "hook": "step change",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 40.0,
+   "t1": 45.0,
+   "phase": "REHOOK",
+   "narration": "Claude does the eighty percent: the drafting, the analysing, the heavy lifting.",
+   "information": "The 80% segment grows",
+   "curiosity": "What does Claude do for me?",
+   "visual": "80% segment springs in beside the 10%",
+   "changes": 3,
+   "motion": "segment spring, gesture",
+   "camera": "D three-quarter",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "pop",
+   "transition": "none",
+   "risk": "low",
+   "claims": [],
+   "hook": "step change",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 45.1,
+   "t1": 48.4,
+   "phase": "REHOOK",
+   "narration": "And you take the last ten: check it, correct it, and make it yours.",
+   "information": "The final 10% segment closes the bar",
+   "curiosity": "What is my part at the end?",
+   "visual": "Third segment completes the bar; thumbs-up",
+   "changes": 2,
+   "motion": "segment, gesture",
+   "camera": "D three-quarter",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "pop + soft chime",
+   "transition": "none",
+   "risk": "low",
+   "claims": [],
+   "hook": "step change",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 48.5,
+   "t1": 53.6,
+   "phase": "REHOOK",
+   "narration": "Here is the difference. The vague version: write a post about my new coffee machine.",
+   "information": "Vague prompt card appears on the monitor insert",
+   "curiosity": "What does vague look like?",
+   "visual": "Insert on the monitor: vague prompt card with five retry blocks",
+   "changes": 4,
+   "motion": "card pop, retry blocks",
+   "camera": "A insert + Dawoud picture-in-picture",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop",
+   "transition": "monitor insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "prompts are our own example",
+     "status": "recreated",
+     "source": "labelled RECREATED PROMPTS on screen"
+    }
+   ],
+   "hook": "before/after",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 53.8,
+   "t1": 60.3,
+   "phase": "VALUE",
+   "narration": "The ten percent version: a friendly LinkedIn post for small cafe owners, under one hundred words, ending with one question.",
+   "information": "The context-rich prompt appears next to the vague one",
+   "curiosity": "",
+   "visual": "Second card in emerald, one retry block instead of five (illustration only)",
+   "changes": 4,
+   "motion": "second card, blocks",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "retry blocks",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION ONLY, not a measurement"
+    }
+   ],
+   "hook": "comparison",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 60.5,
+   "t1": 68.1,
+   "phase": "PROOF",
+   "narration": "Anthropic's help page says planning your chat and giving background up front reduces the back and forth. It also says to batch related questions into one message.",
+   "information": "Official page crop: planning, background, batch",
+   "curiosity": "Does Anthropic really say that?",
+   "visual": "Insert on the monitor: official page highlights the three lines",
+   "changes": 6,
+   "motion": "zoom to detail, highlights",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick x3",
+   "transition": "monitor insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "planning reduces back-and-forth; background up front; combine related questions",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9797557 (modified 2026-12-09)"
+    }
+   ],
+   "hook": "real demonstration",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 68.3,
+   "t1": 76.1,
+   "phase": "PROOF",
+   "narration": "And if you reuse the same documents, put them in a project. Cached project content counts less against your limit when you reuse it, while the cache lasts.",
+   "information": "Second official tip: projects are cached",
+   "curiosity": "Is there another way to save usage?",
+   "visual": "Official page highlight on the caching bullet",
+   "changes": 4,
+   "motion": "crop pan, highlight",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "cached project content counts less when reused; caches expire",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9797557 (modified 2026-12-09)"
+    }
+   ],
+   "hook": "fact",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 76.3,
+   "t1": 83.4,
+   "phase": "REHOOK",
+   "narration": "Will this guarantee you never hit a limit? No. Your plan, the model, and heavy tasks still matter. But you stop paying for avoidable retries.",
+   "information": "The honest limit: no guarantee",
+   "curiosity": "Is this too good to be true?",
+   "visual": "Close push; 'NO GUARANTEES' headline; plan, model, heavy-task chips",
+   "changes": 3,
+   "motion": "push-in, headline",
+   "camera": "C close",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "soft thud",
+   "transition": "cut to close",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "limits depend on plan, model and task",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11647753 (read 2026-12-21)"
+    }
+   ],
+   "hook": "question",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 83.6,
+   "t1": 88.2,
+   "phase": "PAYOFF",
+   "narration": "Your action for today: before your next prompt, add three lines.",
+   "information": "The promised habit: three lines of context, the first line types on the laptop",
+   "curiosity": "",
+   "visual": "Laptop detail: three lines type on their words with check marks",
+   "changes": 3,
+   "motion": "typing, checks",
+   "camera": "F laptop detail",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "keyboard + chime",
+   "transition": "cut to laptop",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "three-line note",
+     "status": "recreated",
+     "source": "labelled RECREATED NOTE on screen"
+    }
+   ],
+   "delivers_promise": true,
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 88.2,
+   "t1": 92.2,
+   "phase": "VALUE",
+   "narration": "Who it is for. What limits apply. What a good answer looks like.",
+   "information": "Lines two and three type with check marks",
+   "curiosity": "",
+   "visual": "Laptop detail: three lines type on their words with check marks",
+   "changes": 3,
+   "motion": "typing, checks",
+   "camera": "F laptop detail",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "keyboard + chime",
+   "transition": "cut to laptop",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "three-line note",
+     "status": "recreated",
+     "source": "labelled RECREATED NOTE on screen"
+    }
+   ],
+   "hook": "step change",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 92.4,
+   "t1": 96.8,
+   "phase": "REHOOK",
+   "narration": "That was class one of eight. Next time: three ways to give Claude context.",
+   "information": "Next class is announced",
+   "curiosity": "What are the three ways?",
+   "visual": "Final standing wide shot (legs visible); next-class card",
+   "changes": 3,
+   "motion": "walk-in, card",
+   "camera": "G final wide (plate C)",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "whoosh",
+   "transition": "cut to wide",
+   "risk": "low",
+   "claims": [],
+   "hook": "preview",
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  },
+  {
+   "t0": 97.2,
+   "t1": 103.9,
+   "phase": "CTA",
+   "narration": "Save this, and follow Agentoon.ai.",
+   "information": "One call to action, signature ending",
+   "curiosity": "",
+   "visual": "Save and follow lines, signature line, series card",
+   "changes": 3,
+   "motion": "text builds",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "sparkle",
+   "transition": "none",
+   "risk": "low",
+   "claims": [],
+   "note": "Dawoud teaches; seated rows hide the legs behind the desk, standing rows (legs_visible true) show them"
+  }
+ ]
+}

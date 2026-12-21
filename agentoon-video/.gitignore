@@ -29,3 +29,10 @@ episodes/53-style4-claude-code-fitness-analysis/out/*.mp4
 episodes/53-style4-claude-code-fitness-analysis/out/*-review/
 episodes/53-style4-claude-code-fitness-analysis/out/qc-review/
 remotion-fx/public/audio/ep53-mix.wav
+# Episode 54 (Style 5 Class 01) large regenerable files
+episodes/54-style5-claude-masterclass-class01/audio/*.wav
+episodes/54-style5-claude-masterclass-class01/audio/dawoud/*.wav
+episodes/54-style5-claude-masterclass-class01/audio/dawoud/raw/
+episodes/54-style5-claude-masterclass-class01/out/*.mp4
+episodes/54-style5-claude-masterclass-class01/out/*-review/
+remotion-fx/public/audio/ep54-mix.wav

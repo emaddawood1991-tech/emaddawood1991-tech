@@ -1,0 +1,4 @@
+# Style 5 graphics (src/ep54/graphics54.tsx; palette `S5`)
+Midnight navy `#0A1124`, graphite `#1B2236`, warm amber `#FFB347`, ivory `#F6F1E7`, electric cyan `#3FD8FF`, emerald `#36D399` (verified efficiency), restrained red `#FF5D6C` (errors). Headings DejaVu Serif (editorial), body DejaVu Sans, commands DejaVu Sans Mono.
+Components: `Official` (real screenshot crop + drawn-on highlights), `ScrChatLimit`, `ScrPrompts`, `ScrThree` (recreated screens, labelled), `LimitCard`, `RetrySpiral`, `RuleBar` (10-80-10), `Big` (kinetic headline), `Glass`, `Tag`, `ClassRail` (CLASS 01/08 progress). Planned for later classes: token counter, context window fill, model cost ladder (qualitative), terminal and settings highlights, timeline, folder tree.
+Rules: graphics explain, never decorate; keep out of Dawoud's face; captions top band (y 192-382), graphics band y 430-880; recreated UI carries a visible label.

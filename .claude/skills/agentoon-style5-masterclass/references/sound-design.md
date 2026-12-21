@@ -1,0 +1,2 @@
+# Sound
+Voice dominant (-15 LUFS target, TP below -1 dBTP). Bed: soft rain (ducked 45% under key explanation lines), room tone, one low thump on the hook, music below voice with mood changes (kit `hook`, `demo`, `result`). SFX from the kit (tick on chips, pop on cards, type on typing, whoosh only on camera cuts, chime on completion, sparkle on the sign-off) synchronised to word times from `episode.json`. No loud whooshes, no long silent gaps. `make_epNN_audio.py` builds it.

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "l1",
+  "scene": "hook",
+  "who": "D",
+  "text": "Before you upgrade your Claude plan, see what is really using up your limit."
+ },
+ {
+  "id": "l2",
+  "scene": "boost",
+  "who": "D",
+  "text": "Anthropic's own help page lists eight things that affect your usage: message length, attachments, long chats, tools, model, effort, artifacts, and multi step tasks."
+ },
+ {
+  "id": "l3",
+  "scene": "problem",
+  "who": "D",
+  "text": "Now think about a normal chat. One vague question. A so-so answer. Then: no, not like that, try again. And each retry uses more of your limit."
+ },
+ {
+  "id": "l4",
+  "scene": "discovery",
+  "who": "D",
+  "text": "There is a simple rule that fixes the start of that chat. It is called ten, eighty, ten, a framing from Iman Gadzhi's Claude video."
+ },
+ {
+  "id": "l5",
+  "scene": "rule",
+  "who": "D",
+  "text": "You bring the first ten percent: the context. Who it is for, what limits apply, and what good looks like."
+ },
+ {
+  "id": "l6",
+  "scene": "rule",
+  "who": "D",
+  "text": "Claude does the eighty percent: the drafting, the analysing, the heavy lifting."
+ },
+ {
+  "id": "l7",
+  "scene": "rule",
+  "who": "D",
+  "text": "And you take the last ten: check it, correct it, and make it yours."
+ },
+ {
+  "id": "l8",
+  "scene": "demo",
+  "who": "D",
+  "text": "Here is the difference. The vague version: write a post about my new coffee machine."
+ },
+ {
+  "id": "l9",
+  "scene": "demo",
+  "who": "D",
+  "text": "The ten percent version: a friendly LinkedIn post for small cafe owners, under one hundred words, ending with one question."
+ },
+ {
+  "id": "l10",
+  "scene": "proof",
+  "who": "D",
+  "text": "Anthropic's help page says planning your chat and giving background up front reduces the back and forth. It also says to batch related questions into one message."
+ },
+ {
+  "id": "l11",
+  "scene": "proof",
+  "who": "D",
+  "text": "And if you reuse the same documents, put them in a project. Cached project content counts less against your limit when you reuse it, while the cache lasts."
+ },
+ {
+  "id": "l12",
+  "scene": "limits",
+  "who": "D",
+  "text": "Will this guarantee you never hit a limit? No. Your plan, the model, and heavy tasks still matter. But you stop paying for avoidable retries."
+ },
+ {
+  "id": "l13",
+  "scene": "action",
+  "who": "D",
+  "text": "Your action for today: before your next prompt, add three lines. Who it is for. What limits apply. What a good answer looks like."
+ },
+ {
+  "id": "l14",
+  "scene": "next",
+  "who": "D",
+  "text": "That was class one of eight. Next time: three ways to give Claude context."
+ },
+ {
+  "id": "l15",
+  "scene": "cta",
+  "who": "D",
+  "text": "Save this, and follow Agentoon.ai."
+ }
+]

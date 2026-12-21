@@ -1,0 +1,110 @@
+{
+ "total": 101.714,
+ "lines": [
+  {
+   "id": "l1",
+   "scene": "hook",
+   "text": "Before you upgrade your Claude plan, see what is really using up your limit.",
+   "start": 0.2,
+   "end": 4.096
+  },
+  {
+   "id": "l2",
+   "scene": "boost",
+   "text": "Anthropic's own help page lists eight things that affect your usage: message length, attachments, long chats, tools, model, effort, artifacts, and multi step tasks.",
+   "start": 4.296,
+   "end": 14.873
+  },
+  {
+   "id": "l3",
+   "scene": "problem",
+   "text": "Now think about a normal chat. One vague question. A so-so answer. Then: no, not like that, try again. And each retry uses more of your limit.",
+   "start": 15.073,
+   "end": 23.128
+  },
+  {
+   "id": "l4",
+   "scene": "discovery",
+   "text": "There is a simple rule that fixes the start of that chat. It is called ten, eighty, ten, a framing from Iman Gadzhi's Claude video.",
+   "start": 23.328,
+   "end": 33.07
+  },
+  {
+   "id": "l5",
+   "scene": "rule",
+   "text": "You bring the first ten percent: the context. Who it is for, what limits apply, and what good looks like.",
+   "start": 33.52,
+   "end": 39.856
+  },
+  {
+   "id": "l6",
+   "scene": "rule",
+   "text": "Claude does the eighty percent: the drafting, the analysing, the heavy lifting.",
+   "start": 40.056,
+   "end": 44.906
+  },
+  {
+   "id": "l7",
+   "scene": "rule",
+   "text": "And you take the last ten: check it, correct it, and make it yours.",
+   "start": 45.106,
+   "end": 48.35
+  },
+  {
+   "id": "l8",
+   "scene": "demo",
+   "text": "Here is the difference. The vague version: write a post about my new coffee machine.",
+   "start": 48.55,
+   "end": 53.392
+  },
+  {
+   "id": "l9",
+   "scene": "demo",
+   "text": "The ten percent version: a friendly LinkedIn post for small cafe owners, under one hundred words, ending with one question.",
+   "start": 53.842,
+   "end": 60.297
+  },
+  {
+   "id": "l10",
+   "scene": "proof",
+   "text": "Anthropic's help page says planning your chat and giving background up front reduces the back and forth. It also says to batch related questions into one message.",
+   "start": 60.497,
+   "end": 68.07
+  },
+  {
+   "id": "l11",
+   "scene": "proof",
+   "text": "And if you reuse the same documents, put them in a project. Cached project content counts less against your limit when you reuse it, while the cache lasts.",
+   "start": 68.27,
+   "end": 76.145
+  },
+  {
+   "id": "l12",
+   "scene": "limits",
+   "text": "Will this guarantee you never hit a limit? No. Your plan, the model, and heavy tasks still matter. But you stop paying for avoidable retries.",
+   "start": 76.345,
+   "end": 83.412
+  },
+  {
+   "id": "l13",
+   "scene": "action",
+   "text": "Your action for today: before your next prompt, add three lines. Who it is for. What limits apply. What a good answer looks like.",
+   "start": 83.612,
+   "end": 92.221
+  },
+  {
+   "id": "l14",
+   "scene": "next",
+   "text": "That was class one of eight. Next time: three ways to give Claude context.",
+   "start": 92.421,
+   "end": 96.771
+  },
+  {
+   "id": "l15",
+   "scene": "cta",
+   "text": "Save this, and follow Agentoon.ai.",
+   "start": 97.221,
+   "end": 100.914
+  }
+ ]
+}

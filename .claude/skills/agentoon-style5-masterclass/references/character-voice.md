@@ -1,0 +1,6 @@
+# Character and voice
+- **Dawoud** (instructor): `src/style4/dawoud/DawoudRig.tsx` + `dawoudPose.ts` + `visemes.ts`. Pose states talking/listening/thinking/smiling/walking; gestures openPalm, explain, pointUp, pinch, thumbsUp, countThree, presentChart anchored to narrated words (ASR word times). Mouth = text-derived visemes gated by the voice envelope. Blink and breathing come from `dawoudState`. Outline: automatic (`fx/outline.tsx`).
+- Performance targets: eye contact with the lens (look 0), glance at a screen when pointing (look -0.55), concern on problem lines, warm smile on the teaser, no static pose.
+- **Voice:** `python agentoon-video/kit/py/agentoon_voice.py dawoud lines.json outdir` (venv in setup header of `kit/py/dawoud_voice.py`; `OMP_NUM_THREADS=4`; about 5x real time). The registry applies the Studio chain (`kit/voices/voices.json` `dawoud.post_processing`) and the brand lexicon. Then `scripts/make_epNN_dialog.py` (level match only), `make_epNN_data.py`, `make_epNN_audio.py`.
+- 10-second sample first when anything about the voice changes; ASR-check the closing line with `kit/py/asr_check.py`.
+- **Robot (optional):** `Robot2` from `src/fx/RobotRig2.tsx`, legs visible, outline on; voice = registry robot voice.

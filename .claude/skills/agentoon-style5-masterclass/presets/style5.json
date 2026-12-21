@@ -1,0 +1,8 @@
+{"style":5,"name":"The Dawoud Masterclass","format":{"w":1080,"h":1920,"fps":30,"target_seconds":[90,110]},
+ "office":{"plates_dir":"remotion-fx/public/ep34/plates_fix","quads":"remotion-fx/public/data/ep31-quads.json","window":["DubaiSkyline","RainWindow(unmasked)"],"glass_params":{"A":{"scale":1.0,"box":[117,860,846,344]},"B":{"scale":1.47,"box":[0,767,1080,503]},"C":{"scale":1.03,"box":[610,572,470,404]},"M":{"scale":2.76,"box":[323,0,757,980]},"L":{"scale":2.94,"box":[0,0,1080,787]}}},
+ "dawoud":{"seat":{"A":{"cx":544,"top":1017,"px":0.53},"B":{"cx":476,"top":933,"px":0.95},"view":[0,20,400,500]},"stand":{"plate":"C","x":600,"feet":1585,"px":0.84,"view":[0,20,400,900]}},
+ "voice":{"dawoud":"kit/py/agentoon_voice.py dawoud","registry":"kit/voices/voices.json","studio_voice":"B","brand_tts":"Agent toon dot A I"},
+ "cameras":{"A":{"plate":"A","s":[1.0,1.42]},"B":{"plate":"B","s":[1.02,1.12]},"C":{"plate":"B","s":[1.5,1.75],"blur":1.7},"D":{"plate":"C","s":[1.0,1.1]},"E":{"plate":"M","s":[1.0,1.08],"insert":true},"F":{"plate":"L","s":[1.0,1.12]},"G":{"plate":"C","s":[1.0,1.06]}},
+ "lighting":{"warm":{"at":[22,68],"opacity":0.14},"cool":{"at":[82,32],"opacity":0.10},"screen":{"idle":0.07,"insert":0.16},"vignette":0.55},
+ "palette":{"navy":"#0A1124","graphite":"#1B2236","amber":"#FFB347","ivory":"#F6F1E7","cyan":"#3FD8FF","emerald":"#36D399","red":"#FF5D6C"},
+ "captions":{"top":192,"height":190,"size":58},"graphics_band":[430,880]}
