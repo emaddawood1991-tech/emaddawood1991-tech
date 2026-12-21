@@ -1,0 +1,86 @@
+[
+ {
+  "id": "l1",
+  "scene": "hook",
+  "who": "D",
+  "text": "Before you spend more on Claude, ask one question. Am I using the right model for this job?"
+ },
+ {
+  "id": "l2",
+  "scene": "analogy",
+  "who": "D",
+  "text": "Using the most powerful model for every small task is like driving a supercar to buy coffee. Impressive, but not always necessary."
+ },
+ {
+  "id": "l3",
+  "scene": "guide",
+  "who": "D",
+  "text": "Anthropic's own guide lists four models: Fable, Opus, Sonnet and Haiku. Let's meet the three you will use most."
+ },
+ {
+  "id": "l4",
+  "scene": "haiku",
+  "who": "D",
+  "text": "Haiku is the lightest and fastest. Think quick, simple, high volume jobs. But Anthropic says it is built mainly for developers, and it is not recommended as your default."
+ },
+ {
+  "id": "l5",
+  "scene": "sonnet",
+  "who": "D",
+  "text": "Sonnet is the efficient pick. For simpler, well scoped everyday work, like drafts, summaries and routine code, it can stretch your usage further."
+ },
+ {
+  "id": "l6",
+  "scene": "opus",
+  "who": "D",
+  "text": "Opus is where Anthropic says to start for most knowledge work. It handles ambiguity better, and on long tasks it often needs fewer turns."
+ },
+ {
+  "id": "l7",
+  "scene": "fable",
+  "who": "D",
+  "text": "There is also Fable, the heaviest tier. On some plans it runs on usage credits, so check yours."
+ },
+ {
+  "id": "l8",
+  "scene": "loop",
+  "who": "D",
+  "text": "So here is the loop. Start with the model that fits the task. Check the result. If it misses, sharpen your prompt, adjust the effort level, or move to a more capable model."
+ },
+ {
+  "id": "l8b",
+  "scene": "effort",
+  "who": "D",
+  "text": "Effort is your second dial. Low and medium stretch your usage on routine tasks. Higher effort goes deeper, but it uses more, so you reach your limits faster."
+ },
+ {
+  "id": "l9",
+  "scene": "how",
+  "who": "D",
+  "text": "In Claude, pick the model next to the send button. In Claude Code, type slash model. The change applies from the next reply."
+ },
+ {
+  "id": "l10",
+  "scene": "cheat",
+  "who": "D",
+  "text": "Remember: Haiku for quick, simple jobs. Sonnet for efficient everyday work. Opus for complex reasoning. Choose by the work, not the name."
+ },
+ {
+  "id": "l11",
+  "scene": "note",
+  "who": "D",
+  "text": "Models, plans and limits change, so always check Anthropic's pages. And your plan's usage limits are not the same thing as API pricing."
+ },
+ {
+  "id": "l12",
+  "scene": "teaser",
+  "who": "D",
+  "text": "The goal is not less intelligence. It is the right intelligence. Next class: how to brief Claude properly."
+ },
+ {
+  "id": "l13",
+  "scene": "cta",
+  "who": "D",
+  "text": "Save this, and follow Agentoon.ai."
+ }
+]

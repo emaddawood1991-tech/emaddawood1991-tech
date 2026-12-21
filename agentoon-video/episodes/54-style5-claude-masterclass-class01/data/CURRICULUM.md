@@ -2,16 +2,18 @@
 Style 5 · The Dawoud Masterclass · 8 connected classes · 90-110 s each · 9:16 · 30 fps.
 Built from `SOURCE-ANALYSIS.md` (Iman Gadzhi, credited on screen). Every class is original in script, example and visuals. Only Class 1 is produced now; Classes 2-8 wait for owner approval.
 
-Series arc (maps the source's four tiers): **Classes 1-2 beginner · 3-5 novice · 6-7 intermediate · 8 pro.**
+Series arc (maps the source's four tiers): **Classes 1-3 beginner · 4-5 novice · 6-7 intermediate · 8 pro.**
+
+> **Reorder (2026-12-21, owner brief for Class 02):** Models moved up to Class 02 (the owner's storyboard); briefing with context / 10-80-10 is now Class 03, memory Class 04. The Class 01 closing line still says "Next time: three ways to give Claude context"; it now points to Class 03, not Class 02. A Class 01 v2 with the teaser changed to "Next: choosing the right model" can be cut under a new filename if the owner wants it.
 
 Shared rules for all classes: Dawoud teaches; one real source on screen per class; illustrative visuals always labelled; no invented numbers; usage claims only from official pages read that week; the robot is optional (cameo for a beginner mistake); signature ending: "Follow @agentoon.ai" + "Real AI Tools • Skills • Automation"; series card "CLAUDE MASTERCLASS · CLASS 0N / 08 · AGENTOON.AI".
 
 | # | Title | Tier | Source ≈ | Verified before production |
 |---|---|---|---|---|
 | 01 | Stop Wasting Your Money on Claude | beginner | 0:00-4:00 | usage factors, 5-hour and weekly limits (read 2026-12-21) |
-| 02 | Brief Claude Properly: the 10-80-10 Rule | beginner | 3:00-6:30 | file upload, asking questions first |
-| 03 | Memory: Stop Starting From Zero | novice | 6:30-9:30 | memory settings and import, current names |
-| 04 | Choose the Right Model | novice | 9:30-12:30 | model menu, plan access, effort setting |
+| 02 | Pick the Right Model | beginner | 9:30-12:30 | model menu, plan access, effort setting (verified 2026-12-21; PRODUCED AS PREVIEW, repo episode 55) |
+| 03 | Brief Claude Properly: the 10-80-10 Rule | beginner | 3:00-6:30 | file upload, asking questions first |
+| 04 | Memory: Stop Starting From Zero | novice | 6:30-9:30 | memory settings and import, current names |
 | 05 | Finished Files, Not Walls of Text | novice | 9:00-11:30 and 15:30 | file creation, Excel and PowerPoint add-in |
 | 06 | Connectors, Chrome and Cowork | intermediate | 12:30-18:30 | each product's official page and permissions |
 | 07 | Skills and Scheduled Tasks | intermediate | 18:30-23:00 | Skills docs, scheduled tasks, third-party risk |
@@ -32,17 +34,17 @@ Shared rules for all classes: Dawoud teaches; one real source on screen per clas
 - **Homework:** add three lines (who it is for, what limits apply, what good looks like) to your next prompt.
 - **Teaser:** Class 2, three ways to give Claude context.
 
-## Class 02 · Brief Claude Properly: the 10-80-10 Rule
+## Class 03 · Brief Claude Properly: the 10-80-10 Rule
 - **Objective:** write a first message that needs one pass. **Source:** ≈3:00-6:30. **Example:** five marketing ideas, generic vs with budget and facts (own variant: a cafe loyalty card).
 - **Demo:** real Claude chat run by the owner: vague prompt, context prompt, upload a photo of a whiteboard, "ask me questions first". MUST RECORD.
 - **Emotion:** frustration at generic answers → relief when it fits. **Cameras:** B, C close on the contrast, E over-the-shoulder for the chat. **Acting:** counts three ways on fingers, leans in on "ask me questions".
 - **Graphics:** three-ways card stack, prompt before/after morph, upload drop-zone. **Sound:** keys, soft pop per way. **Takeaway:** context, files, questions. **Homework:** run the same task with and without questions-first. **Teaser:** memory.
 
-## Class 03 · Memory: Stop Starting From Zero
+## Class 04 · Memory: Stop Starting From Zero
 - **Objective:** switch on and use memory and chat search safely. **Source:** ≈6:30-9:30 (memory toggles, import from another AI).
 - **Demo:** real Settings > Memory screen (blur personal details), search an old chat, import steps. **Verify:** current setting names and plan availability on the official page. **Emotion:** annoyance at re-explaining → ease. **Cameras:** B, E, F. **Graphics:** memory cards accumulating, two-toggle callout, import arrow between two assistants. **Privacy note:** what not to store. **Homework:** write five lines Claude should always know. **Teaser:** models.
 
-## Class 04 · Choose the Right Model
+## Class 02 · Pick the Right Model (PRODUCED AS PREVIEW, repo episode 55)
 - **Objective:** pick a model per job and read the usage bar. **Source:** ≈9:30-12:30. **Correction of the source:** official guide says Opus is the default daily driver, Sonnet is efficient for simpler work, Haiku is not a default, Fable draws on limits faster or on credits by plan.
 - **Demo:** real model menu and Settings > Usage on the owner's plan. **Emotion:** confusion → clarity. **Graphics:** four-model cost ladder (qualitative, no invented numbers), session and weekly bars, effort slider. **Cameras:** A, B, E. **Homework:** run one task on two models and compare. **Teaser:** finished files.
 

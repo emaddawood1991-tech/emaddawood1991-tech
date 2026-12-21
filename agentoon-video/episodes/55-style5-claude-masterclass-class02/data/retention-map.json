@@ -1,0 +1,524 @@
+{
+ "meta": {
+  "episode": "55-style5-claude-masterclass-class02",
+  "topic": "Claude Masterclass Class 02: pick the right Claude model for the job",
+  "style": "style5-dawoud-masterclass",
+  "duration_s": 102.3,
+  "promise": "The viewer learns what Haiku, Sonnet and Opus are for according to Anthropic, where to start, the check-and-escalate loop, the effort dial and how to switch; no claim that one model is always best and no savings figures",
+  "note": "Creative hypothesis written alongside the render; NOT measured audience analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "Before you spend more on Claude, ask one question. Am I using the right model for this job?",
+   "information": "A usage bar drains while the question is asked: the cost of a wrong choice is shown before it is explained",
+   "curiosity": "Which model is right for me?",
+   "visual": "Close push on Dawoud, rainy Dubai window behind, USAGE LEFT card drains (ILLUSTRATION)",
+   "changes": 3,
+   "motion": "bar drain, push-in, rain",
+   "camera": "C close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "low thump + power",
+   "transition": "starts on the question",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "usage card is an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "question",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 3.0,
+   "t1": 10.0,
+   "phase": "BOOST",
+   "narration": "Three model cards appear; supercar to buy coffee: impressive, but not always necessary.",
+   "information": "Three model cards (Haiku, Sonnet, Opus) appear, then the supercar-to-coffee analogy makes overkill visible",
+   "curiosity": "Is the most powerful model overkill?",
+   "visual": "Cards fly in over RIGHT MODEL?, wide pull-back, supercar drives to a coffee cup",
+   "changes": 4,
+   "motion": "card spring, car drive, steam, pull-back",
+   "camera": "A wide pull-back",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops, car pass-by, chime",
+   "transition": "pull-back reveals the room",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "supercar and coffee are an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "unexpected comparison",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 10.0,
+   "t1": 17.2,
+   "phase": "REHOOK",
+   "narration": "Anthropic's own guide lists four models: Fable, Opus, Sonnet and Haiku.",
+   "information": "Real screenshot of Anthropic's model guide with the title and subtitle highlighted; four models named",
+   "curiosity": "What are the four models?",
+   "visual": "Monitor expands to a real page insert; FOUR MODELS tag; Dawoud picture-in-picture",
+   "changes": 3,
+   "motion": "monitor expand, highlight draw-on",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh + 2 ticks",
+   "transition": "monitor insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "guide lists four models: Fable, Opus, Sonnet, Haiku",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 17.2,
+   "t1": 22.0,
+   "phase": "VALUE",
+   "narration": "Haiku is the lightest and fastest. Quick, simple, high volume jobs.",
+   "information": "Haiku demo: an email becomes a one-line summary, then messages are sorted",
+   "curiosity": "So when is the small model right?",
+   "visual": "Medium shot, Haiku card: email to summary arrow, three category chips, caution tag",
+   "changes": 3,
+   "motion": "email-to-summary build, chips sort, tag",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops + tick",
+   "transition": "cut to card",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Haiku: lightest usage, built mainly for developers, not recommended as a default",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    },
+    {
+     "text": "email and categories are an example",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 22.0,
+   "t1": 26.8,
+   "phase": "REHOOK",
+   "narration": "But Anthropic says it is built mainly for developers, and it is not recommended as your default.",
+   "information": "The caution: the smallest model is not the default; the tag appears on the word developers",
+   "curiosity": "Should Haiku be my default?",
+   "visual": "Caution tag builds under the Haiku card",
+   "changes": 2,
+   "motion": "email-to-summary build, chips sort, tag",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops + tick",
+   "transition": "cut to card",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Haiku: lightest usage, built mainly for developers, not recommended as a default",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    },
+    {
+     "text": "email and categories are an example",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 26.8,
+   "t1": 34.4,
+   "phase": "PROOF",
+   "narration": "Sonnet is the efficient pick for simpler, well scoped everyday work like drafts, summaries and routine code.",
+   "information": "Real Claude Code docs table with the sonnet row highlighted and the quote enlarged; examples build on their words",
+   "curiosity": "Where does the middle model fit?",
+   "visual": "Insert of the real docs table, amber highlight, quote bar, drafts / summaries / routine code checklist",
+   "changes": 4,
+   "motion": "highlight draw-on, quote swap, checklist build",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh + 3 pops",
+   "transition": "insert to insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "sonnet suits lighter, well-scoped tasks (docs alias table)",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/model-config (read 2026-12-21)"
+    },
+    {
+     "text": "Sonnet: most efficient for simpler tasks (model menu text)",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    },
+    {
+     "text": "example checklist is an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "real demonstration",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 34.4,
+   "t1": 42.6,
+   "phase": "REHOOK",
+   "narration": "Opus is where Anthropic says to start for most knowledge work. It handles ambiguity better and often needs fewer turns.",
+   "information": "The surprise: the strongest everyday model is the recommended START, shown with three real highlights and a bug-fix graph",
+   "curiosity": "Why start with the biggest one?",
+   "visual": "Violet-lit monitor insert, three highlights, quote swaps, architecture graph with a bug turning green",
+   "changes": 5,
+   "motion": "violet grade, three highlights, graph fix",
+   "camera": "E monitor insert, violet light",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh + ticks + chime + distant thunder",
+   "transition": "grade shift",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "for most knowledge work, Anthropic recommends starting with Opus",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    },
+    {
+     "text": "a more capable model handles ambiguity better and often needs fewer turns",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    },
+    {
+     "text": "graph is an illustration; verify the result",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION on screen"
+    }
+   ],
+   "hook": "unexpected comparison",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 42.6,
+   "t1": 47.8,
+   "phase": "REHOOK",
+   "narration": "There is also Fable, the heaviest tier. On some plans it runs on usage credits, so check yours.",
+   "information": "Fable card: included in plan limits on Max and Ultra (up to 50% of weekly), usage credits on Pro and standard seats",
+   "curiosity": "Does my plan cover it?",
+   "visual": "Dawoud walks in standing (legs visible); Fable plan card builds on 'plans' and 'credits'",
+   "changes": 3,
+   "motion": "walk-in, card build",
+   "camera": "D three-quarter standing",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "4 steps + 2 pops",
+   "transition": "walk-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Max / Ultra / premium seats: Fable within plan limits, up to 50% of weekly",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/15424964 (modified 2026-11-09)"
+    },
+    {
+     "text": "Pro / standard seats: usage credits",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/15424964 (modified 2026-11-09)"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 47.8,
+   "t1": 52.5,
+   "phase": "REHOOK",
+   "narration": "So here is the loop. Start with the model that fits the task. Check the result.",
+   "information": "TASK, SELECT MODEL, EXECUTE and VERIFY chips build on their words",
+   "curiosity": "What is the loop?",
+   "visual": "Standing wide shot, workflow chips build one by one, three escalation chips",
+   "changes": 3,
+   "motion": "chip build on words, gestures",
+   "camera": "D three-quarter standing",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "pops + ticks",
+   "transition": "chip build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "when a result misses, adjust the prompt, effort or model",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    }
+   ],
+   "hook": "problem then solution",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 52.5,
+   "t1": 57.2,
+   "phase": "REHOOK",
+   "narration": "If it misses, sharpen your prompt, adjust the effort level, or move to a more capable model.",
+   "information": "ESCALATE IF NEEDED appears with three options: better prompt, effort level, stronger model",
+   "curiosity": "What do I try first?",
+   "visual": "Standing wide shot, workflow chips build one by one, three escalation chips",
+   "changes": 3,
+   "motion": "chip build on words, gestures",
+   "camera": "D three-quarter standing",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "pops + ticks",
+   "transition": "chip build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "when a result misses, adjust the prompt, effort or model",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    }
+   ],
+   "hook": "problem then solution",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 57.2,
+   "t1": 61.5,
+   "phase": "REHOOK",
+   "narration": "Effort is your second dial. Low and medium stretch your usage on routine tasks.",
+   "information": "Effort ladder Low to Max lights step by step; Low and Medium marked STRETCHES YOUR USAGE",
+   "curiosity": "What is the second dial?",
+   "visual": "Standing wide shot, effort ladder lights step by step, limits warning in red",
+   "changes": 3,
+   "motion": "ladder light-up, label swap",
+   "camera": "D three-quarter standing",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "3 pops + tick + chime",
+   "transition": "ladder build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "low and medium stretch usage; higher effort uses more tokens and reaches limits faster",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/8664678 (modified 2026-12-21)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 61.5,
+   "t1": 65.9,
+   "phase": "REHOOK",
+   "narration": "Higher effort goes deeper, but it uses more, so you reach your limits faster.",
+   "information": "High, X-high and Max marked DEEPER, USES MORE; red warning YOU REACH YOUR LIMITS FASTER",
+   "curiosity": "What does deeper cost?",
+   "visual": "Standing wide shot, effort ladder lights step by step, limits warning in red",
+   "changes": 2,
+   "motion": "ladder light-up, label swap",
+   "camera": "D three-quarter standing",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "3 pops + tick + chime",
+   "transition": "ladder build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "low and medium stretch usage; higher effort uses more tokens and reaches limits faster",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/8664678 (modified 2026-12-21)"
+    }
+   ],
+   "hook": "unexpected result",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 65.9,
+   "t1": 72.2,
+   "phase": "VALUE",
+   "narration": "In Claude, pick the model next to the send button. In Claude Code, type slash model. The change applies from the next reply.",
+   "information": "Laptop detail: /model typed on screen (not run), docs wording shown, SWITCH ANY TIME headline",
+   "curiosity": "How do I switch?",
+   "visual": "Laptop insert, command typed, two doc lines, headline",
+   "changes": 3,
+   "motion": "typing, line reveal, laptop zoom",
+   "camera": "F laptop detail",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "keyboard + tick",
+   "transition": "laptop push-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "/model <alias|name> switches immediately; /model opens the picker",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/model-config (read 2026-12-21)"
+    },
+    {
+     "text": "model menu next to the send button; change applies from the next response",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/8664678 (modified 2026-12-21)"
+    },
+    {
+     "text": "command is shown, not run",
+     "status": "illustrative",
+     "source": "labelled COMMAND SHOWN, NOT RUN HERE"
+    }
+   ],
+   "hook": "command",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 72.2,
+   "t1": 76.8,
+   "phase": "PAYOFF",
+   "narration": "Remember: Haiku for quick, simple jobs. Sonnet for efficient everyday work. Opus for complex reasoning.",
+   "information": "The promise paid: a three-row cheat sheet that answers the opening question",
+   "curiosity": "Can I remember this?",
+   "visual": "Medium shot, cheat sheet builds row by row in the three model colours",
+   "changes": 3,
+   "motion": "row slide-in, push-in",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "cut to card",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "cheat sheet summarises the three models",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "delivers_promise": true
+  },
+  {
+   "t0": 76.8,
+   "t1": 81.6,
+   "phase": "REHOOK",
+   "narration": "Choose by the work, not the name.",
+   "information": "The rule of thumb that ties the three rows together: match the model to the job",
+   "curiosity": "What is the one rule?",
+   "visual": "Cheat sheet holds while Dawoud closes the point; push-in",
+   "changes": 2,
+   "motion": "row slide-in, push-in",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "cut to card",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "cheat sheet summarises the three models",
+     "status": "verified",
+     "source": "academy.claude.com/tutorials/choosing-a-claude-model-for-work (read 2026-12-21)"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "technique"
+  },
+  {
+   "t0": 81.6,
+   "t1": 89.0,
+   "phase": "REHOOK",
+   "narration": "Models, plans and limits change, so always check Anthropic's pages. And your plan's usage limits are not the same thing as API pricing.",
+   "information": "Two honest limits: things change, and plan usage is separate from API billing",
+   "curiosity": "Is plan usage the same as API pricing?",
+   "visual": "Cheat sheet note lines appear on their words",
+   "changes": 2,
+   "motion": "note fade-ins",
+   "camera": "B medium push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick",
+   "transition": "hold with note",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "plan usage limits are separate from API pricing (API billed at API rates)",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/15424964 (modified 2026-11-09)"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 89.0,
+   "t1": 95.2,
+   "phase": "REHOOK",
+   "narration": "The goal is not less intelligence. It is the right intelligence. Next class: how to brief Claude properly.",
+   "information": "Takeaway line, then the Class 03 teaser card",
+   "curiosity": "What is the next class?",
+   "visual": "Slow close push, THE RIGHT INTELLIGENCE, then NEXT CLASS 03 card",
+   "changes": 3,
+   "motion": "push-in, text swap, card",
+   "camera": "C close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick",
+   "transition": "push-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "teaser maps to the revised curriculum (Class 03 is context)",
+     "status": "verified",
+     "source": "data/CURRICULUM.md"
+    }
+   ],
+   "hook": "preview",
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 95.2,
+   "t1": 102.3,
+   "phase": "CTA",
+   "narration": "Save this, and follow Agentoon.ai.",
+   "information": "Series card with 02 of 08, then SAVE THIS CLASS, FOLLOW @agentoon.ai and the signature line",
+   "curiosity": "Where do I follow?",
+   "visual": "Final wide shot, standing, legs visible, class card and signature",
+   "changes": 3,
+   "motion": "card, three text builds, pull-out",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "sparkle",
+   "transition": "pull-out",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "signature ending",
+     "status": "verified",
+     "source": "Agentoon.ai brand rules"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used (Class 02 is a single-instructor class). Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  }
+ ]
+}

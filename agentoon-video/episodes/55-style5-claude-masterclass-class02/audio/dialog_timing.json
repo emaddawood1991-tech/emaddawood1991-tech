@@ -1,0 +1,103 @@
+{
+ "total": 100.145,
+ "lines": [
+  {
+   "id": "l1",
+   "scene": "hook",
+   "text": "Before you spend more on Claude, ask one question. Am I using the right model for this job?",
+   "start": 0.2,
+   "end": 5.069
+  },
+  {
+   "id": "l2",
+   "scene": "analogy",
+   "text": "Using the most powerful model for every small task is like driving a supercar to buy coffee. Impressive, but not always necessary.",
+   "start": 5.269,
+   "end": 11.8
+  },
+  {
+   "id": "l3",
+   "scene": "guide",
+   "text": "Anthropic's own guide lists four models: Fable, Opus, Sonnet and Haiku. Let's meet the three you will use most.",
+   "start": 12.0,
+   "end": 17.079
+  },
+  {
+   "id": "l4",
+   "scene": "haiku",
+   "text": "Haiku is the lightest and fastest. Think quick, simple, high volume jobs. But Anthropic says it is built mainly for developers, and it is not recommended as your default.",
+   "start": 17.279,
+   "end": 26.564
+  },
+  {
+   "id": "l5",
+   "scene": "sonnet",
+   "text": "Sonnet is the efficient pick. For simpler, well scoped everyday work, like drafts, summaries and routine code, it can stretch your usage further.",
+   "start": 27.014,
+   "end": 34.221
+  },
+  {
+   "id": "l6",
+   "scene": "opus",
+   "text": "Opus is where Anthropic says to start for most knowledge work. It handles ambiguity better, and on long tasks it often needs fewer turns.",
+   "start": 34.421,
+   "end": 42.47
+  },
+  {
+   "id": "l7",
+   "scene": "fable",
+   "text": "There is also Fable, the heaviest tier. On some plans it runs on usage credits, so check yours.",
+   "start": 42.67,
+   "end": 47.554
+  },
+  {
+   "id": "l8",
+   "scene": "loop",
+   "text": "So here is the loop. Start with the model that fits the task. Check the result. If it misses, sharpen your prompt, adjust the effort level, or move to a more capable model.",
+   "start": 47.754,
+   "end": 57.046
+  },
+  {
+   "id": "l8b",
+   "scene": "effort",
+   "text": "Effort is your second dial. Low and medium stretch your usage on routine tasks. Higher effort goes deeper, but it uses more, so you reach your limits faster.",
+   "start": 57.496,
+   "end": 65.69
+  },
+  {
+   "id": "l9",
+   "scene": "how",
+   "text": "In Claude, pick the model next to the send button. In Claude Code, type slash model. The change applies from the next reply.",
+   "start": 65.89,
+   "end": 72.068
+  },
+  {
+   "id": "l10",
+   "scene": "cheat",
+   "text": "Remember: Haiku for quick, simple jobs. Sonnet for efficient everyday work. Opus for complex reasoning. Choose by the work, not the name.",
+   "start": 72.268,
+   "end": 81.478
+  },
+  {
+   "id": "l11",
+   "scene": "note",
+   "text": "Models, plans and limits change, so always check Anthropic's pages. And your plan's usage limits are not the same thing as API pricing.",
+   "start": 81.678,
+   "end": 88.772
+  },
+  {
+   "id": "l12",
+   "scene": "teaser",
+   "text": "The goal is not less intelligence. It is the right intelligence. Next class: how to brief Claude properly.",
+   "start": 88.972,
+   "end": 94.859
+  },
+  {
+   "id": "l13",
+   "scene": "cta",
+   "text": "Save this, and follow Agentoon.ai.",
+   "start": 95.309,
+   "end": 99.345
+  }
+ ]
+}
