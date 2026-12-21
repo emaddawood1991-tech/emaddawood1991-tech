@@ -1,0 +1,23 @@
+{
+  "slug": "hasbiyallah",
+  "style": "night-campfire",
+  "durationSeconds": 30,
+  "repetitions": 10,
+  "phraseLines": [
+    "حَسْبِيَ اللَّهُ",
+    "وَنِعْمَ الْوَكِيلُ"
+  ],
+  "sourceLabel": "صحيح البخاري ٤٥٦٤ · عن ابن عباس رضي الله عنهما",
+  "practiceLabel": "تدريبٌ اختياريّ · العدد ليس مقيَّدًا بنصّ",
+  "closingLine": "قالها إبراهيم عليه السلام حين أُلقي في النار",
+  "verification": {
+    "status": "verified",
+    "type": "hadith",
+    "reference": "Sahih al-Bukhari 4564 (Kitab al-Tafsir)",
+    "grade": "Sahih (in al-Bukhari)",
+    "arabic": "حَسْبِيَ اللَّهُ وَنِعْمَ الْوَكِيلُ",
+    "checkedAgainst": "fawazahmed0/hadith-api ara-bukhari & eng-bukhari",
+    "note": "A statement of Ibn Abbas about Ibrahim. Quran 3:173 has the plural حَسْبُنَا, so do not attribute this singular wording to the Quran. The count of 10 is optional practice, not a prescribed number.",
+    "checkedOn": "2026-12-21"
+  }
+}

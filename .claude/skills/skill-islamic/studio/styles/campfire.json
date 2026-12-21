@@ -1,0 +1,19 @@
+{
+  "sky": [
+    "#0b0604",
+    "#170c08",
+    "#2a140b",
+    "#3a1a0c"
+  ],
+  "nebula": "#a0441c",
+  "ridges": [
+    "#1a0d09",
+    "#0b0605"
+  ],
+  "stars": false,
+  "moon": false,
+  "fireScale": 1.05,
+  "sparks": 110,
+  "accent": "#3fe0d0",
+  "glow": "#57f5e6"
+}

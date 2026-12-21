@@ -1,0 +1,33 @@
+{
+  "file": "hasbiyallah.mp4",
+  "passed": true,
+  "fullDecode": "ok",
+  "durationSeconds": 30,
+  "sizeMB": 13.32,
+  "checks": {
+    "codec": [
+      "h264",
+      "h264"
+    ],
+    "pixelFormat": [
+      "yuv420p",
+      "yuv420p"
+    ],
+    "size": [
+      "1080x1920",
+      "1080x1920"
+    ],
+    "fps": [
+      "30/1",
+      "30/1"
+    ],
+    "frames": [
+      900,
+      900
+    ],
+    "audioTracks": [
+      0,
+      0
+    ]
+  }
+}
