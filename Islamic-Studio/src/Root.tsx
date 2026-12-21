@@ -23,7 +23,7 @@ export const Root = () => (
   <>
     <Composition id="dhikr" component={Dhikr} calculateMetadata={length} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
     <Composition id="dhikr-wide" component={Dhikr} calculateMetadata={length} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
-    <Composition id="motion-sheet" component={MotionSheet} width={1920} height={2000} fps={30} durationInFrames={120} />
+    <Composition id="motion-sheet" component={MotionSheet} width={1920} height={2200} fps={30} durationInFrames={120} />
     <Composition id="type-sheet" component={TypeSheet} width={1920} height={1920} fps={30} durationInFrames={60} />
     {Object.keys(environments).flatMap((name) =>
       ([["", 1080, 1920], ["-wide", 1920, 1080]] as const).map(([suffix, w, h]) => (
