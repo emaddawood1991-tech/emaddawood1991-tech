@@ -13,3 +13,4 @@ references/*/*.wav
 references/*/*.jpg
 references/*/*.png
 renders/ep01*
+__pycache__/
