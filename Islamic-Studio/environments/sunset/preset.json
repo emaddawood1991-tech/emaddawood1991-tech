@@ -1,0 +1,28 @@
+{
+  "id": "andalus-sunset",
+  "title": "Andalus Sunset",
+  "builder": "courtyard",
+  "lighting": "goldenHour",
+  "sky": {
+    "top": "#38406e",
+    "mid": "#c9687a",
+    "horizon": "#ffb45c",
+    "stars": 0,
+    "clouds": 0.45,
+    "cloudColor": "#ffc08a"
+  },
+  "moon": false,
+  "sun": [
+    -0.5,
+    0.16,
+    -0.85
+  ],
+  "fog": [
+    "#b0705c",
+    0.008
+  ],
+  "birds": true,
+  "camera": "reveal",
+  "particles": "motes",
+  "ambience": "wind+fountain"
+}

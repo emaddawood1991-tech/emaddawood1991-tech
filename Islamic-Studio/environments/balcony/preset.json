@@ -1,0 +1,23 @@
+{
+  "id": "andalus-balcony",
+  "title": "Andalus Balcony",
+  "builder": "balcony",
+  "lighting": "goldenHour",
+  "sky": {
+    "top": "#131b45",
+    "mid": "#53407a",
+    "horizon": "#ee8a62",
+    "stars": 0.45,
+    "clouds": 0.4,
+    "cloudColor": "#c98a90"
+  },
+  "moon": true,
+  "fog": [
+    "#5a3f66",
+    0.006
+  ],
+  "birds": true,
+  "camera": "pullBack",
+  "particles": "none",
+  "ambience": "wind"
+}

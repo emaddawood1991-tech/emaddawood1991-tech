@@ -1,0 +1,22 @@
+{
+  "id": "andalus-moonlight",
+  "title": "Andalus Moonlight",
+  "builder": "courtyard",
+  "lighting": "moonlight",
+  "sky": {
+    "top": "#040b1a",
+    "mid": "#0d2547",
+    "horizon": "#2b4a70",
+    "stars": 1,
+    "clouds": 0.18,
+    "cloudColor": "#3d557f"
+  },
+  "moon": true,
+  "fog": [
+    "#0f2140",
+    0.0085
+  ],
+  "camera": "pushIn",
+  "particles": "motes",
+  "ambience": "fountain+night"
+}

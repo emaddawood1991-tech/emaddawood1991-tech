@@ -1,0 +1,6 @@
+{
+  "claims": [
+    {"type": "hadith", "collection": "muslim", "number": 2137, "field": "phrase", "arabic": "سُبْحَانَ اللَّهِ", "claim": "Among the most beloved speech to Allah (four phrases, of which this is one)", "grade": "Sahih Muslim"}
+  ],
+  "notes": "The count of 5 is an optional practice count for the demo. No reward claim is made."
+}

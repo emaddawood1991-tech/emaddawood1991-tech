@@ -1,0 +1,22 @@
+{
+  "id": "cordoba-mosque",
+  "title": "Cordoba Mosque",
+  "builder": "cordoba",
+  "lighting": "candlelight",
+  "sky": {
+    "top": "#120c08",
+    "mid": "#1c120c",
+    "horizon": "#2a1a10",
+    "stars": 0,
+    "clouds": 0,
+    "cloudColor": "#8da0c8"
+  },
+  "moon": false,
+  "fog": [
+    "#2a1a10",
+    0.024
+  ],
+  "camera": "throughArches",
+  "particles": "dust",
+  "ambience": "room"
+}

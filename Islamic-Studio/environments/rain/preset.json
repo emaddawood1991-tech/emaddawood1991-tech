@@ -1,0 +1,23 @@
+{
+  "id": "andalus-rain",
+  "title": "Andalus Rain",
+  "builder": "courtyard",
+  "lighting": "rainyEvening",
+  "sky": {
+    "top": "#111c2b",
+    "mid": "#2a3b50",
+    "horizon": "#55687c",
+    "stars": 0,
+    "clouds": 0.95,
+    "cloudColor": "#7c8ca0"
+  },
+  "moon": false,
+  "fog": [
+    "#33445a",
+    0.014
+  ],
+  "rain": true,
+  "camera": "lateral",
+  "particles": "none",
+  "ambience": "rain+fountain"
+}

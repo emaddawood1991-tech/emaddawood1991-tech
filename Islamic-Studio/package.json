@@ -1,0 +1,10 @@
+{
+  "name": "islamic-studio-al-andalus",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "setup": "bash scripts/setup.sh", "check": "tsc", "test": "node tests/run.mjs" },
+  "dependencies": {
+    "@remotion/cli": "4.0.505", "react": "19.2.3", "react-dom": "19.2.3", "remotion": "4.0.505", "three": "0.180.0"
+  },
+  "devDependencies": { "@types/react": "19.2.7", "@types/three": "0.180.0", "typescript": "5.9.3" }
+}

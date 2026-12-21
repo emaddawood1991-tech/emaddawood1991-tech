@@ -1,0 +1,22 @@
+{
+  "id": "andalus-library",
+  "title": "Andalus Library",
+  "builder": "library",
+  "lighting": "candlelight",
+  "sky": {
+    "top": "#3b4f86",
+    "mid": "#b9758a",
+    "horizon": "#ffc47a",
+    "stars": 0,
+    "clouds": 0.3,
+    "cloudColor": "#ffd0a0"
+  },
+  "moon": false,
+  "fog": [
+    "#1a0f08",
+    0.012
+  ],
+  "camera": "pushIn",
+  "particles": "dust",
+  "ambience": "room+page"
+}

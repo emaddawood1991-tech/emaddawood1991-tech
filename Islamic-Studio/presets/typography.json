@@ -1,0 +1,11 @@
+{
+  "quran":     {"family":"Amiri Quran","weight":400,"size":84,"lineHeight":2.1,"color":"#FFF5DC"},
+  "hadith":    {"family":"Noto Naskh Arabic","weight":500,"size":64,"lineHeight":1.9,"color":"#FFF5DC"},
+  "dhikr":     {"family":"Amiri","weight":700,"size":128,"lineHeight":1.6,"color":"#FFF5DC"},
+  "dua":       {"family":"Amiri","weight":400,"size":72,"lineHeight":1.9,"color":"#FFF5DC"},
+  "lesson":    {"family":"Tajawal","weight":400,"size":52,"lineHeight":1.7,"color":"#F5EBDD"},
+  "title":     {"family":"Aref Ruqaa","weight":700,"size":104,"lineHeight":1.6,"color":"#D8B36A"},
+  "subtitle":  {"family":"Cairo","weight":600,"size":48,"lineHeight":1.6,"color":"#F5EBDD"},
+  "source":    {"family":"Noto Naskh Arabic","weight":400,"size":38,"lineHeight":1.7,"color":"#F5EBDD"},
+  "counter":   {"family":"Reem Kufi","weight":600,"size":150,"lineHeight":1.2,"color":"#FFF5DC"}
+}

@@ -1,0 +1,24 @@
+{
+  "id": "generalife-gardens",
+  "title": "Generalife Gardens",
+  "builder": "courtyard",
+  "lighting": "softInterior",
+  "sky": {
+    "top": "#3f7fc4",
+    "mid": "#86b4e0",
+    "horizon": "#e6ecf0",
+    "stars": 0,
+    "clouds": 0.4,
+    "cloudColor": "#ffffff"
+  },
+  "moon": false,
+  "fog": [
+    "#c4d4e0",
+    0.005
+  ],
+  "garden": true,
+  "birds": true,
+  "camera": "waterLevel",
+  "particles": "petals",
+  "ambience": "fountain+birds+wind"
+}

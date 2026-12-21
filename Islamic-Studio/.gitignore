@@ -1,0 +1,8 @@
+node_modules/
+components/typography/fonts.generated.ts
+public/user/
+.cache/
+renders/_tmp/
+.moon.log
+*.log
+assets/audio/voices/

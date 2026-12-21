@@ -1,0 +1,34 @@
+import { AbsoluteFill, Composition, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { environments } from "../environments";
+import { Environment3D } from "../environments/Environment3D";
+import { Dhikr, DhikrProps, MotionSheet, TypeSheet } from "./demos";
+import demo from "../episodes/tech-demo-subhanallah/episode.json";
+
+const EnvClip = ({ name }: { name: string }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = useVideoConfig();
+  const black = interpolate(f, [0, 20, d - 20, d - 1], [1, 0, 0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill>
+      <Environment3D name={name} />
+      <AbsoluteFill style={{ background: "#000", opacity: black }} />
+    </AbsoluteFill>
+  );
+};
+
+/** 10 s by default; narrated episodes stretch to fit the last spoken repetition. */
+const length = ({ props }: { props: DhikrProps }) => ({ durationInFrames: Math.max(300, (props.ticks?.at(-1) ?? 0) + 60) });
+
+export const Root = () => (
+  <>
+    <Composition id="dhikr" component={Dhikr} calculateMetadata={length} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
+    <Composition id="dhikr-wide" component={Dhikr} calculateMetadata={length} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
+    <Composition id="motion-sheet" component={MotionSheet} width={1920} height={2000} fps={30} durationInFrames={120} />
+    <Composition id="type-sheet" component={TypeSheet} width={1920} height={1920} fps={30} durationInFrames={60} />
+    {Object.keys(environments).flatMap((name) =>
+      ([["", 1080, 1920], ["-wide", 1920, 1080]] as const).map(([suffix, w, h]) => (
+        <Composition key={name + suffix} id={`env-${name}${suffix}`} component={EnvClip} width={w} height={h} fps={30} durationInFrames={450} defaultProps={{ name }} />
+      )),
+    )}
+  </>
+);

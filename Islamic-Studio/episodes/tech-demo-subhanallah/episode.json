@@ -1,0 +1,13 @@
+{
+  "slug": "tech-demo-subhanallah",
+  "composition": "dhikr",
+  "status": "preview-awaiting-review",
+  "props": {
+    "environment": "moonlight",
+    "phrase": "سُبْحَانَ اللَّهِ",
+    "source": "من أحب الكلام إلى الله · صحيح مسلم ٢١٣٧",
+    "practiceLabel": "عدد تدريبيّ اختياريّ",
+    "repetitions": 5,
+    "material": "turquoise"
+  }
+}
