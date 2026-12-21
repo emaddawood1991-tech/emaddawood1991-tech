@@ -21,13 +21,19 @@ const EnvClip = ({ name }: { name: string }) => {
 /** 10 s by default; narrated episodes stretch to fit the last spoken repetition. */
 const length = ({ props }: { props: DhikrProps }) => ({ durationInFrames: Math.max(300, (props.ticks?.at(-1) ?? 0) + 60) });
 
+/** Shows story frame frames[n] at frame n. Keeps the story's full length so scene progress is unchanged; render with --frames 0-(count-1). */
+const Patch = ({ frames, ...p }: StoryProps & { frames: number[] }) => {
+  const n = useCurrentFrame();
+  return <Freeze frame={frames[Math.min(n, frames.length - 1)]}><Story {...p} /></Freeze>;
+};
+
 export const Root = () => (
   <>
     <Composition id="dhikr" component={Dhikr} calculateMetadata={length} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
     <Composition id="dhikr-wide" component={Dhikr} calculateMetadata={length} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
     <Composition id="story" component={Story} width={1080} height={1920} fps={30} durationInFrames={1660} calculateMetadata={({ props }: { props: StoryProps }) => ({ durationInFrames: Math.round(props.duration * 30) })} defaultProps={ep01.props as never} />
     {/* re-render chosen frames of the story: props.frames lists them */}
-    <Composition id="story-patch" component={({ frames, ...p }: StoryProps & { frames: number[] }) => <Freeze frame={frames[useCurrentFrame()]}><Story {...p} /></Freeze>} width={1080} height={1920} fps={30} durationInFrames={1} calculateMetadata={({ props }) => ({ durationInFrames: (props as { frames: number[] }).frames.length })} defaultProps={{ ...ep01.props, frames: [0] } as never} />
+    <Composition id="story-patch" component={Patch} width={1080} height={1920} fps={30} durationInFrames={1660} defaultProps={{ ...ep01.props, frames: [0] } as never} />
     <Composition id="motion-sheet" component={MotionSheet} width={1920} height={2200} fps={30} durationInFrames={120} />
     <Composition id="type-sheet" component={TypeSheet} width={1920} height={1920} fps={30} durationInFrames={60} />
     {Object.keys(environments).flatMap((name) =>

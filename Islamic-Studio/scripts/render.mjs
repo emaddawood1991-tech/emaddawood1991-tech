@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Usage: node scripts/render.mjs <compositionId> [--out file] [--props file.json] [--still N]
+// Usage: node scripts/render.mjs <compositionId> [--out file] [--props file.json] [--still N] [--frames a-b]
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -15,7 +15,7 @@ const out = resolve(opt("--out") ?? join(root, still ? "previews" : "renders", `
 mkdirSync(dirname(out), { recursive: true });
 execFileSync("node", [join(root, "scripts/gen-fonts.mjs")], { stdio: "inherit" });
 const shell = [process.env.REMOTION_BROWSER, "/opt/pw-browsers/headless_shell_as_downloaded/chrome-headless-shell"].find((p) => p && existsSync(p));
-const flags = ["--gl=swangle", ...(shell ? [`--browser-executable=${shell}`] : []), ...(opt("--props") ? [`--props=${resolve(opt("--props"))}`] : [])];
+const flags = ["--gl=swangle", ...(opt("--frames") ? [`--frames=${opt("--frames")}`] : []), ...(shell ? [`--browser-executable=${shell}`] : []), ...(opt("--props") ? [`--props=${resolve(opt("--props"))}`] : [])];
 const cmd = still !== undefined
   ? ["still", "src/index.ts", id, out, `--frame=${still}`]
   : ["render", "src/index.ts", id, out, "--codec=h264", "--crf=18", "--pixel-format=yuv420p", "--color-space=bt709", "--muted", "--timeout=120000", "--concurrency=3"];
