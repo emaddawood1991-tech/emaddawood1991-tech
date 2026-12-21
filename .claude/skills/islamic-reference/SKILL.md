@@ -15,6 +15,9 @@ description: Analyse a reference video for an Islamic video (uploaded file, or I
 5. Listen claims: narration content can only be described from a transcript or the user; state when there is none.
 6. Hand over to `islamic-video-recreation`.
 
+## Speech to text
+`python3 scripts/transcribe.py <video> references/<name>` runs offline (no paid API). Cross-check the two outputs, keep the speaker's dialect, and mark unsure words for the user.
+
 ## Scripts
 - `scripts/analyze_reference.sh`
 

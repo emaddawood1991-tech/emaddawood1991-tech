@@ -17,7 +17,7 @@ ffmpeg -v error -y -i "$in" -vf "fps=16/$dur,scale=270:-2,tile=4x4" -frames:v 1 
 ffmpeg -v error -y -i "$in" -vf "fps=1,scale=160:-2,palettegen=max_colors=8:reserve_transparent=0" -frames:v 1 "$out/palette.png"
 if ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$in" | grep -q .; then
   ffmpeg -v error -y -i "$in" -vn -ac 1 -ar 16000 "$out/audio.wav"
-  ffmpeg -i "$in" -af silencedetect=n=-35dB:d=0.4,ebur128 -vn -f null - 2>&1 | grep -E 'silence_(start|end)|I:|LRA:' > "$out/audio-notes.txt" || true
+  ffmpeg -i "$in" -af silencedetect=n=-35dB:d=0.4,ebur128=framelog=verbose -vn -f null - 2>&1 | grep -E 'silence_(start|end)|I:|LRA:' > "$out/audio-notes.txt" || true
 fi
 { echo "# Reference: $2"; echo; echo "Duration: ${dur}s"; echo; echo "| Time (s) | What happens | Camera | Text / animation | Audio |"; echo "|---|---|---|---|---|"; echo "| 0 | | | | |"; while read -r t; do echo "| $t | | | | |"; done < "$out/scene-changes.txt"; echo; echo "## Technique to rebuild in Al Andalus identity"; } > "$out/breakdown.md"
 echo "Wrote $out/ (view contact-sheet.jpg and frames, then fill breakdown.md)"

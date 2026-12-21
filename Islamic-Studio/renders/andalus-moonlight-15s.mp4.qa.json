@@ -1,0 +1,21 @@
+{
+  "file": "andalus-moonlight-15s.mp4",
+  "passed": true,
+  "checks": {
+    "codec_h264": true,
+    "yuv420p": true,
+    "size": true,
+    "fps30": true,
+    "frames": true,
+    "decodes_cleanly": true,
+    "no_frozen_video": true,
+    "no_long_black": true,
+    "no_clipping": true
+  },
+  "frames": 450,
+  "duration": 15.0,
+  "sizeMB": 47.09,
+  "audioTracks": 1,
+  "lufs": -30.0,
+  "truePeak": -20.3
+}

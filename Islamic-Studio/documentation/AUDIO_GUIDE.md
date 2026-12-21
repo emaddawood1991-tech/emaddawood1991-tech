@@ -4,4 +4,4 @@
 - Narration: Dawoud voice, Chatterbox Multilingual `ar`. Needs `assets/audio/voices/dawoud.wav` (clean 10–30 s, one speaker, with the owner's consent; git-ignored) and `scripts/setup_voice.sh`.
 - Quran: authorised human recitation only.
 - Sync: `scripts/ticks.py` (one repetition per utterance). Cleanup and loudness in `scripts/mix.sh`.
-- Not available yet: automatic transcription and word-level timing.
+- Transcription and word timing: `scripts/transcribe.py` (offline), `scripts/align.py`. A person checks the captions.

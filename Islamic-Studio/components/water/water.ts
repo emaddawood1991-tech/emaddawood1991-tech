@@ -26,7 +26,9 @@ const shader = {
     }`,
 };
 
-export const makeWater = (w: number, d: number, tint = "#9fc6d8", res = 900) => {
+/** set <1 before building to render a cheaper reflection */
+export const waterQuality = { scale: 1 };
+export const makeWater = (w: number, d: number, tint = "#9fc6d8", res = 900 * waterQuality.scale) => {
   const water = new Reflector(new THREE.PlaneGeometry(w, d), { shader, color: new THREE.Color(tint), textureWidth: res, textureHeight: Math.round(res * 1.4), clipBias: 0.003 });
   water.rotation.x = -Math.PI / 2;
   const u = (water.material as THREE.ShaderMaterial).uniforms;

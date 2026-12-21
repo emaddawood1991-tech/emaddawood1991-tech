@@ -1,0 +1,11 @@
+{
+  "id": "09", "name": "ANDALUSIAN MORAL STORIES",
+  "composition": "story", "template": "episodes/ep01-akhlaq/episode.json",
+  "environments": "any of the eight; change scene every 4-7 s",
+  "figures": "faceless, modest robe and turban; never Prophets, companions or named people",
+  "vignettes": ["meet", "harsh", "separate", "offer", "receive", "patience", "flower", "light", "upright", "walkaway"],
+  "captions": {"font": "Amiri 700", "color": "#FFF5DC", "gold": "#E9C277", "sync": "word by word", "top": 270},
+  "audio": {"narration": "original speaker, unaltered", "ambience": "fountain+night far below speech", "music": "none"},
+  "religious": "verse cards only from verified text; speaker's reflections are never framed as scripture",
+  "pipeline": ["scripts/transcribe.py", "captions.txt (human checked)", "scripts/align.py", "episode.json", "scripts/verify.py", "render story", "mux original audio", "scripts/qa.py"]
+}

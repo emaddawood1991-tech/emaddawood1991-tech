@@ -5,14 +5,15 @@ import tokens from "../presets/tokens.json";
 import { builders, environments } from "./index";
 import { makeSky } from "../components/lighting/sky";
 import { loop, moves } from "../components/cameras/cameras";
+import { waterQuality } from "../components/water/water";
 import { birds, floaters, mist, rain } from "../components/particles/particles";
 
 type Engine = { render: (t: number, p: number) => void; dispose: () => void };
 
-const build = (el: HTMLCanvasElement, name: string, width: number, height: number, seamless: boolean, move?: string): Engine => {
+const build = (el: HTMLCanvasElement, name: string, width: number, height: number, seamless: boolean, move?: string, fast = false): Engine => {
   const spec = environments[name];
   const L = (tokens.lighting as any)[spec.lighting];
-  const renderer = new THREE.WebGLRenderer({ canvas: el, antialias: true, preserveDrawingBuffer: true });
+  const renderer = new THREE.WebGLRenderer({ canvas: el, antialias: !fast, preserveDrawingBuffer: true });
   renderer.setPixelRatio(1);
   renderer.setSize(width, height, false);
   renderer.shadowMap.enabled = true;
@@ -34,7 +35,10 @@ const build = (el: HTMLCanvasElement, name: string, width: number, height: numbe
   key.shadow.normalBias = 0.03;
   scene.add(key);
 
+  waterQuality.scale = fast ? 0.5 : 1;
   const env = builders[spec.builder](spec, L);
+  // fast mode: shadows baked once from a fixed pose, so every render tab gets identical ones
+  if (fast) { renderer.shadowMap.autoUpdate = false; env.update(0); renderer.shadowMap.needsUpdate = true; }
   scene.add(env.root);
   const extras: { obj: THREE.Object3D; set: (t: number) => void }[] = [];
   if (spec.particles !== "none") extras.push(floaters(spec.particles as "motes"));
@@ -59,23 +63,24 @@ const build = (el: HTMLCanvasElement, name: string, width: number, height: numbe
       camera.lookAt(s.look[0], s.look[1] - (portrait ? 0 : 1.1), s.look[2]);
       renderer.render(scene, camera);
     },
-    dispose: () => renderer.dispose(),
+    dispose: () => { renderer.dispose(); renderer.forceContextLoss(); },
   };
 };
 
-export const Environment3D = ({ name, seamless = false, move, at }: { name: string; seamless?: boolean; move?: string; at?: number }) => {
+export const Environment3D = ({ name, seamless = false, move, at, quality = 1 }: { name: string; seamless?: boolean; move?: string; at?: number; /** <1 renders the 3D plate smaller and upscales it */ quality?: number }) => {
   const frame = useCurrentFrame();
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const ref = useRef<HTMLCanvasElement>(null);
   const engine = useRef<Engine | null>(null);
+  const w = Math.round(width * quality), h = Math.round(height * quality);
   useLayoutEffect(() => {
-    engine.current ??= build(ref.current!, name, width, height, seamless, move);
+    engine.current ??= build(ref.current!, name, w, h, seamless, move, quality < 1);
     engine.current.render(frame / fps + 2, at ?? frame / Math.max(durationInFrames - 1, 1));
   }, [frame, name, width, height, seamless, move, at, fps, durationInFrames]);
   useEffect(() => () => { engine.current?.dispose(); engine.current = null; }, [name, width, height]);
   return (
     <AbsoluteFill style={{ background: "#081525" }}>
-      <canvas ref={ref} width={width} height={height} style={{ width, height }} />
+      <canvas ref={ref} width={w} height={h} style={{ width, height }} />
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 48%, transparent 58%, rgba(4,8,16,0.5))" }} />
     </AbsoluteFill>
   );

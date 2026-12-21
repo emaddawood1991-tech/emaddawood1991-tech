@@ -1,0 +1,100 @@
+// STYLE 09 — Andalusian Moral Stories: speaker's narration, word-synced captions, symbolic scenes.
+import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } from "remotion";
+import { Environment3D } from "../environments/Environment3D";
+import { Vignette, VignetteName } from "../components/story/Vignettes";
+import { Fonts } from "../components/typography/text";
+
+export type Word = { w: string; t: number; gold?: boolean };
+export type Line = { words: Word[]; end: number };
+export type Scene = { start: number; end: number; environment: string; move?: string; vignette: VignetteName; shade?: number };
+export type StoryProps = {
+  title: string; duration: number; scenes: Scene[]; lines: Line[];
+  verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number;
+};
+
+const X = 18; // crossfade frames
+const c = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+
+const SceneView = ({ scene, first }: { scene: Scene; first: boolean }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ opacity: first ? 1 : c(f, 0, X) }}>
+      <AbsoluteFill style={{ transform: `scale(${1.02 + f * 0.00012})` }}>
+        <Environment3D name={scene.environment} move={scene.move} quality={0.6} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "#040a16", opacity: scene.shade ?? 0.2 }} />
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(3,8,18,0.82), rgba(3,8,18,0.62) 24%, transparent 40%, transparent 74%, rgba(3,8,18,0.6))" }} />
+      <Vignette name={scene.vignette} />
+    </AbsoluteFill>
+  );
+};
+
+const Caption = ({ line, start }: { line: Line; start: number }) => {
+  const f = useCurrentFrame() + start;
+  const { fps } = useVideoConfig();
+  const fade = Math.min(c(f, line.words[0].t * fps - 6, line.words[0].t * fps + 4), 1 - c(f, line.end * fps - 6, line.end * fps));
+  return (
+    <div style={{ position: "absolute", top: 270, left: 70, right: 70, direction: "rtl", textAlign: "center", fontFamily: "'Amiri'", fontWeight: 700, fontSize: 90, lineHeight: 1.75, opacity: fade }}>
+      {line.words.map((w, i) => {
+        const on = c(f, w.t * fps - 2, w.t * fps + 5);
+        const next = line.words[i + 1]?.t ?? line.end;
+        const now = f >= w.t * fps - 2 && f < next * fps - 2;
+        return (
+          <span key={i}>
+            <span style={{ display: "inline-block", opacity: 0.42 + 0.58 * on, color: w.gold && on > 0.4 ? "#e9c277" : "#fff5dc", transform: `translateY(${(1 - on) * 6}px)`, textShadow: `0 3px 8px rgba(2,6,14,0.95), 0 0 30px rgba(2,6,14,0.9)${now ? ", 0 0 24px rgba(216,179,106,0.9)" : ""}` }}>{w.w}</span>
+            {i < line.words.length - 1 ? " " : null}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Verse card: text comes only from the verified dataset (see sources.json). */
+const Verse = ({ text, reference }: { text: string; reference: string }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = useVideoConfig();
+  return (
+    <div style={{ position: "absolute", top: 900, left: 60, right: 60, padding: "34px 30px 30px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.88)", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) * (1 - c(f, d - 14, d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
+      <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#4fb8ad" }}>قال الله تعالى</div>
+      <div style={{ fontFamily: "'Amiri Quran'", fontSize: 68, lineHeight: 2.05, color: "#fff5dc", margin: "8px 0" }}>﴿{text}﴾</div>
+      <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#d8b36a" }}>{reference}</div>
+    </div>
+  );
+};
+
+const Card = ({ title, sub }: { title: string; sub?: string }) => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", direction: "rtl", textAlign: "center", opacity: c(f, 0, 18), background: "rgba(3,8,18,0.55)" }}>
+      <div style={{ width: 320, height: 2, background: "#d8b36a", marginBottom: 46 }} />
+      <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 78, lineHeight: 1.7, color: "#fff5dc", padding: "0 80px" }}>{title}</div>
+      <div style={{ width: 320, height: 2, background: "#d8b36a", marginTop: 46 }} />
+      {sub && <div style={{ fontFamily: "'Cairo'", fontSize: 32, color: "#cdbf9c", marginTop: 60, padding: "0 60px" }}>{sub}</div>}
+    </AbsoluteFill>
+  );
+};
+
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration }: StoryProps) => {
+  const { fps } = useVideoConfig();
+  const at = (s: number) => Math.round(s * fps);
+  const total = at(duration);
+  return (
+    <AbsoluteFill style={{ background: "#081525" }}>
+      <Fonts />
+      {scenes.map((s, i) => (
+        <Sequence key={i} from={at(s.start)} durationInFrames={Math.min(at(s.end) + X, total) - at(s.start)}>
+          <SceneView scene={s} first={i === 0} />
+        </Sequence>
+      ))}
+      {lines.map((l, i) => {
+        const from = Math.max(at(l.words[0].t) - 8, 0);
+        return <Sequence key={i} from={from} durationInFrames={at(l.end) - from}><Caption line={l} start={from} /></Sequence>;
+      })}
+      {verse && verseRef && verseAt && (
+        <Sequence from={at(verseAt[0])} durationInFrames={at(verseAt[1]) - at(verseAt[0])}><Verse text={verse} reference={verseRef} /></Sequence>
+      )}
+      <Sequence from={at(endAt)}><Card title={title} sub={credit} /></Sequence>
+    </AbsoluteFill>
+  );
+};

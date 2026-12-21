@@ -6,3 +6,10 @@ renders/_tmp/
 .moon.log
 *.log
 assets/audio/voices/
+# third-party source media: never publish from this repo
+episodes/*/source/
+references/*/frames/
+references/*/*.wav
+references/*/*.jpg
+references/*/*.png
+renders/ep01*

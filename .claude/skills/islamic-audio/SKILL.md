@@ -34,4 +34,4 @@ description: Arabic narration (authorised Dawoud voice via Chatterbox), authoris
 ## Error recovery
 - Chatterbox download refused: the hosts huggingface.co, download.pytorch.org and cas-bridge.xethub.hf.co must be allowed.
 - CPU synthesis is slow: keep lines short.
-- Word-level transcription is not installed; time words by hand or add a transcription model.
+- Words and timing: `scripts/transcribe.py`, then `scripts/align.py`; check captions by ear.

@@ -14,6 +14,9 @@ description: Symbolic visual storytelling for Islamic lessons: seed to tree, lig
 4. Label personal reflection as `تأمّل` so it is never read as Quran or Hadith.
 5. No depiction of Allah, Prophets, Messengers or companions.
 
+## Style 09
+Scene vignettes live in `components/story/Vignettes.tsx`; compose them in `episode.json` and render the `story` composition.
+
 ## Scripts
 - `node scripts/episode.mjs new <slug>` (storyboard template)
 

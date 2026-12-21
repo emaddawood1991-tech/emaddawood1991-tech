@@ -1,9 +1,62 @@
 {
-  "entries": [
-    {"id": "identity-al-andalus", "status": "pending-review", "date": "2026-12-21", "files": ["presets/tokens.json", "presets/typography.json"], "note": "Colours, lighting, type"},
-    {"id": "env-moonlight", "status": "pending-review", "date": "2026-12-21", "files": ["environments/moonlight/preset.json", "environments/courtyard.ts"], "note": "Signature courtyard"},
-    {"id": "env-other-seven", "status": "pending-review", "date": "2026-12-21", "files": ["environments/"], "note": "Concepts"},
-    {"id": "tasbih-turquoise", "status": "pending-review", "date": "2026-12-21", "files": ["components/tasbih/Tasbih.tsx"], "note": "Demo material"},
-    {"id": "voice-dawoud", "status": "awaiting-recording", "date": "2026-12-21", "files": ["scripts/narrate.py"], "note": "Chatterbox Arabic"}
-  ]
+ "entries": [
+  {
+   "id": "identity-al-andalus",
+   "status": "pending-review",
+   "date": "2026-12-21",
+   "files": [
+    "presets/tokens.json",
+    "presets/typography.json"
+   ],
+   "note": "Colours, lighting, type"
+  },
+  {
+   "id": "env-moonlight",
+   "status": "pending-review",
+   "date": "2026-12-21",
+   "files": [
+    "environments/moonlight/preset.json",
+    "environments/courtyard.ts"
+   ],
+   "note": "Signature courtyard"
+  },
+  {
+   "id": "env-other-seven",
+   "status": "pending-review",
+   "date": "2026-12-21",
+   "files": [
+    "environments/"
+   ],
+   "note": "Concepts"
+  },
+  {
+   "id": "tasbih-turquoise",
+   "status": "pending-review",
+   "date": "2026-12-21",
+   "files": [
+    "components/tasbih/Tasbih.tsx"
+   ],
+   "note": "Demo material"
+  },
+  {
+   "id": "voice-dawoud",
+   "status": "reference-available",
+   "date": "2026-12-21",
+   "files": [
+    "scripts/narrate.py"
+   ],
+   "note": "Copied from agentoon-video (owner's voice) to git-ignored assets/audio/voices/dawoud.wav; Chatterbox not yet installed"
+  },
+  {
+   "id": "style-09-andalusian-moral-stories",
+   "status": "registered-look-pending-review",
+   "date": "2026-12-21",
+   "files": [
+    "presets/styles/09-andalusian-moral-stories.json",
+    "src/story.tsx",
+    "components/story/"
+   ],
+   "note": "STYLE 09, first used in EP01"
+  }
+ ]
 }

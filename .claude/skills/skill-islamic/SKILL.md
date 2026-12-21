@@ -17,6 +17,9 @@ description: Use for ANY Islamic video request (dhikr, dua, tasbih, Quran or Had
 7. Render a preview, look at real frames, fix, then render the final only when the user authorises it (`islamic-render`).
 8. Record approved choices with `islamic-style-registry`.
 
+## Moral stories from a talk (Style 09)
+Follow `presets/styles/09-andalusian-moral-stories.json`. Keep the speaker's audio and wording, have captions checked by a person, credit the source, and keep third-party audio out of the public repository.
+
 ## Scripts
 - `node scripts/episode.mjs new|render <slug> [--narration voice.wav]`
 
@@ -31,7 +34,7 @@ description: Use for ANY Islamic video request (dhikr, dua, tasbih, Quran or Had
 ## Output requirements
 - 1080x1920, 30 FPS, H.264 MP4 (16:9 on request)
 - `episodes/<slug>/` with episode.json, sources.json, verification.json, storyboard.md
-- No music by default; no people, no depiction of Allah, Prophets or Messengers
+- No music by default; never depict Allah, Prophets, Messengers or companions. Faceless modest silhouettes only, for moral stories
 
 ## Quality control checklist
 - [ ] Verification passed
