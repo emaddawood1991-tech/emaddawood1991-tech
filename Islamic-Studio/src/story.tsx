@@ -32,7 +32,8 @@ const SceneView = ({ scene, first }: { scene: Scene; first: boolean }) => {
 const Caption = ({ line, start }: { line: Line; start: number }) => {
   const f = useCurrentFrame() + start;
   const { fps } = useVideoConfig();
-  const fade = Math.min(c(f, line.words[0].t * fps - 6, line.words[0].t * fps + 4), 1 - c(f, line.end * fps - 6, line.end * fps));
+  // in after the previous line is gone, out before the next one starts: lines never overlap
+  const fade = Math.min(c(f, line.words[0].t * fps - 1, line.words[0].t * fps + 4), 1 - c(f, line.end * fps - 5, line.end * fps - 1));
   return (
     <div style={{ position: "absolute", top: 270, left: 70, right: 70, direction: "rtl", textAlign: "center", fontFamily: "'Amiri'", fontWeight: 700, fontSize: 90, lineHeight: 1.75, opacity: fade }}>
       {line.words.map((w, i) => {

@@ -9,7 +9,7 @@ audio = [s for s in info["streams"] if s["codec_type"] == "audio"]
 want = (1920, 1080) if "--wide" in sys.argv else (1080, 1920)
 checks = {"codec_h264": v["codec_name"] == "h264", "yuv420p": v["pix_fmt"] == "yuv420p", "size": (v["width"], v["height"]) == want, "fps30": v["r_frame_rate"] == "30/1"}
 if "--seconds" in sys.argv:
-    checks["frames"] = int(v["nb_read_frames"]) == int(float(sys.argv[sys.argv.index("--seconds") + 1]) * 30)
+    checks["frames"] = int(v["nb_read_frames"]) == round(float(sys.argv[sys.argv.index("--seconds") + 1]) * 30)
 dec = run("ffmpeg", "-v", "error", "-i", path, "-f", "null", "-")
 checks["decodes_cleanly"] = dec.returncode == 0 and not dec.stderr.strip()
 log = run("ffmpeg", "-i", path, "-vf", "freezedetect=n=-60dB:d=1,blackdetect=d=1.5:pix_th=0.05", "-an", "-f", "null", "-").stderr
