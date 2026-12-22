@@ -99,7 +99,7 @@ const DawoudStanding: React.FC<{ walkFrom: number }> = ({ walkFrom }) => {
 /* ============ screens: modes + inserts ============ */
 type MM = "idle" | "access" | "note" | "runs" | "usage" | "steer";
 const monMode = (f: number): MM => f >= cue("l6b", "stop") - 6 && f < LN("l7").sf - 4 ? "steer" : f >= LN("l6b").sf - 4 && f < LN("l7").sf - 4 ? "usage"
-  : f >= LN("l5").sf - 4 && f < LN("l5b").sf - 4 ? "runs" : f >= cue("l3", "select") - 6 && f < LN("l4").sf - 4 ? "note" : f >= AC && f < LN("l4").sf - 4 ? "access" : "idle";
+  : f >= LN("l5").sf - 4 && f < LN("l5b").sf - 4 ? "runs" : "idle";
 const SH = "support.claude.com";
 const MonInner: React.FC<{ f: number; m: MM }> = ({ f, m }) => {
   const art = (src: string, nw: number, nh: number, y0: number, hl: any[], l2: string) => <OfficialY f={f} src={A58(src)} ox={0} oy={0} cw={nw} ch={nh} view={[0, y0, nw]} hl={hl.map((h) => ({ x: 0, w: nw, ...h }))} l1={"REAL SCREENSHOT · " + SH} l2={l2} />;
@@ -114,7 +114,7 @@ const INSQ: P2[] = [[30, 470], [1050, 470], [1050, 1044], [30, 1044]];
 const INSL: P2[] = [[90, 700], [990, 700], [990, 1266], [90, 1266]];
 const insAt = (f: number, pk: PK) => {
   const win = (a: number, b: number) => pr(f, a, a + 16) * (1 - pr(f, b - 14, b));
-  if (pk === "A") return Math.max(win(AC, LN("l4").sf - 4), win(LN("l5").sf - 4, LN("l5b").sf - 4), win(LN("l6b").sf - 4, LN("l7").sf - 4));
+  if (pk === "A") return Math.max(win(LN("l5").sf - 4, LN("l5b").sf - 4), win(LN("l6b").sf - 4, LN("l7").sf - 4));
   return 0;
 };
 const TP = LN("l4b").sf - 4 + 6;
@@ -171,8 +171,8 @@ const Over: React.FC = () => {
     <Banner f={f} a={cue("l2", "deliverables") - 10} out={L("l2b").sf - 2} text="FROM ADVICE TO FINISHED FILES" c={P5.hub} y={796} />
     <ChatVsCowork f={f} cues={[cue("l2b", "chat"), cue("l2b", "answer"), cue("l2b", "cowork"), cue("l2b", "goal"), cue("l2b", "plan"), cue("l2b", "work", 1), cue("l2b", "delivers")]} out={L("l3").sf - 2} />
     <AccessChips f={f} cues={[cue("l3", "open"), cue("l3", "desktop")]} out={AC + 4} />
-    <Banner f={f} a={cue("l3", "paid") - 4} out={cue("l3", "select") - 4} text="COWORK NEEDS A PAID PLAN" c={S5.amber} y={1056} />
-    <Banner f={f} a={cue("l3", "select") - 2} out={L("l4").sf - 2} text="SELECT COWORK · OR JUST DESCRIBE THE TASK" c={P5.ok} y={1056} />
+    <RealPanel f={f} src="art-avail.png" nw={570} nh={400} clip={140} hl={[{ y: 34, h: 38, a: cue("l3", "paid") - 4, c: S5.amber, x: 0, w: 570 }, { y: 82, h: 50, a: cue("l3", "paid") + 16, c: P5.violet, x: 0, w: 570 }]} label="Get started with Claude Cowork · read this week" a={AC} out={cue("l3", "select") - 4} />
+    <RealPanel f={f} src="art-note.png" nw={570} nh={155} hl={[{ y: 34, h: 116, a: cue("l3", "select") - 2, c: P5.ok, x: 0, w: 570 }]} label="Get started with Claude Cowork · read this week" a={cue("l3", "select") - 4} out={L("l4").sf - 2} />
     <DemoFiles f={f} cues={[cue("l4", "assignment"), cue("l4", "tasks"), cue("l4", "meeting"), cue("l4", "brief"), cue("l4", "two"), cue("l4", "files", 1)]} out={L("l4b").sf - 2} />
     <PromptChips f={f} cues={[cue("l4b", "plan"), cue("l4b", "missing"), cue("l4b", "modifies")]} out={L("l5").sf - 2} />
     <PathBar f={f} a={L("l5").sf + 2} out={L("l5b").sf - 2} parts={["TASK", "PLAN", "STEPS", "FILES"]} c={P5.flow} />
@@ -221,7 +221,7 @@ export const Ep58Cover: React.FC = () => (
     <div style={{ position: "absolute", left: 40, top: 80, fontFamily: sans, fontWeight: 900, fontSize: 34, color: S5.ivory, letterSpacing: 3, zIndex: 70 }}>AGENTOON<span style={{ color: S5.cyan }}>.AI</span></div>
     <div style={{ position: "absolute", left: 40, right: 40, top: 140, textAlign: "center", zIndex: 70 }}>
       <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 44, color: S5.amber, letterSpacing: 8 }}>CLAUDE MASTERCLASS · 05</div>
-      <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 82, lineHeight: 1.04, whiteSpace: "nowrap", color: S5.ivory, textShadow: "0 8px 0 rgba(0,0,0,.55)", marginTop: 14 }}>STOP CHATTING<br />WITH CLAUDE.<br /><span style={{ color: P5.sun, fontSize: 104 }}>START GIVING IT</span><br /><span style={{ color: P5.hub, fontSize: 132 }}>REAL WORK</span></div></div>
-    <div style={{ position: "absolute", inset: 0, zIndex: 70, transform: "translateY(190px)" }}><HookFiles f={400} cues={[0, 0, 0, 0, 0, 0]} out={1e9} /></div>
+      <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 80, lineHeight: 1.04, whiteSpace: "nowrap", color: S5.ivory, textShadow: "0 8px 0 rgba(0,0,0,.55)", marginTop: 14 }}>STOP CHATTING<br />WITH CLAUDE.<br /><span style={{ color: P5.sun, fontSize: 90 }}>START GIVING IT</span><br /><span style={{ color: P5.hub, fontSize: 128 }}>REAL WORK</span></div></div>
+    <div style={{ position: "absolute", inset: 0, zIndex: 70, transform: "translateY(250px)" }}><HookFiles f={400} cues={[0, 0, 0, 0, 0, 0]} out={1e9} /></div>
     <div style={{ position: "absolute", left: 30, right: 30, bottom: 46, textAlign: "center", fontFamily: sans, fontWeight: 700, fontSize: 18, color: "rgba(246,241,231,.7)", zIndex: 70 }}>The Dawoud Masterclass · 8 classes · Facts: official Claude help pages, 2026-12-22 · Example files built locally · Not an official Anthropic production</div>
   </AbsoluteFill>);

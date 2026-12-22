@@ -150,10 +150,10 @@ export const FlowStrip: React.FC<{ f: number; cues: number[]; out: number }> = (
 };
 
 /** real-source panel on the overlay band: a cropped official article image with drawn-on highlights. */
-export const RealPanel: React.FC<{ f: number; src: string; nw: number; nh: number; x?: number; y?: number; w?: number; hl: { y: number; h: number; a: number; c: string; x?: number; w?: number }[]; label: string; a: number; out: number }> = ({ f, src, nw, nh, x = 40, y = 430, w = 1000, hl, label, a, out }) => {
+export const RealPanel: React.FC<{ f: number; src: string; nw: number; nh: number; x?: number; y?: number; w?: number; hl: { y: number; h: number; a: number; c: string; x?: number; w?: number }[]; label: string; a: number; out: number; clip?: number }> = ({ f, src, nw, nh, x = 40, y = 430, w = 1000, hl, label, a, out, clip }) => {
   const s = w / nw; const o = pr(f, a, a + 10) * (1 - pr(f, out - 10, out));
   return (<div style={{ position: "absolute", left: x, top: y, width: w, zIndex: 66, opacity: o, transform: `translateY(${(1 - o) * 20}px)`, borderRadius: 20, overflow: "hidden", border: `3px solid ${S5.amber}`, boxShadow: "0 18px 44px rgba(0,0,0,.55)", background: "#F6F1E7" }}>
-    <div style={{ position: "relative", width: w, height: nh * s }}>
+    <div style={{ position: "relative", width: w, height: (clip ?? nh) * s, overflow: "hidden" }}>
       <Img src={staticFile(A58(src))} style={{ width: w, height: nh * s, display: "block" }} />
       {hl.map((r, i) => { const p = pr(f, r.a, r.a + 10); return <div key={i} style={{ position: "absolute", left: ((r.x ?? 0) * s) - 4, top: r.y * s - 4, width: (r.w ?? nw) * s * p + 8, height: r.h * s + 8, borderRadius: 8, background: `${r.c}30`, border: `4px solid ${r.c}`, opacity: p, boxShadow: `0 0 20px ${r.c}66` }} />; })}</div>
     <div style={{ height: 44, background: "rgba(10,17,36,.95)", display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 20px", fontFamily: sans, fontWeight: 800, fontSize: 21 }}><span style={{ color: S5.emerald }}>REAL SCREENSHOT · support.claude.com</span><span style={{ color: S5.dim }}>{label}</span></div></div>);
