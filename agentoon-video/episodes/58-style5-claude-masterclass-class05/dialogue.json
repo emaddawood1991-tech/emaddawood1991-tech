@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "scene": "hook",
+  "who": "D",
+  "text": "You're still asking Claude questions? What if it could finish the entire job for you instead?"
+ },
+ {
+  "id": "l2",
+  "scene": "recap",
+  "who": "D",
+  "text": "In Class Four, we connected Claude to your apps. Now we go further. Cowork lets Claude plan multi-step tasks, work with your files, and hand back finished deliverables."
+ },
+ {
+  "id": "l2b",
+  "scene": "compare",
+  "who": "D",
+  "text": "A chat gives you an answer. Cowork takes a goal, makes a plan, does the work, and delivers files."
+ },
+ {
+  "id": "l3",
+  "scene": "access",
+  "who": "D",
+  "text": "Open Claude on the web, or use the desktop app if you want it to reach folders on your computer. Cowork needs a paid plan. If your message box shows Cowork, select it. Otherwise, just describe the task."
+ },
+ {
+  "id": "l4",
+  "scene": "task",
+  "who": "D",
+  "text": "Let's give Claude a real assignment. I prepared three demonstration files: tasks, meeting notes, and a project brief. We ask for two finished files."
+ },
+ {
+  "id": "l4b",
+  "scene": "prompt",
+  "who": "D",
+  "text": "Notice the prompt. It asks for a plan first, flags missing information instead of inventing it, and never modifies the originals."
+ },
+ {
+  "id": "l5",
+  "scene": "watch",
+  "who": "D",
+  "text": "Claude breaks the assignment into steps, reads the documents, organizes the information, and builds the files. You can follow its plan and steer it before the work continues."
+ },
+ {
+  "id": "l5b",
+  "scene": "brief",
+  "who": "D",
+  "text": "The clearer your goal, format and inputs, the better the result. Say what you want, how it should look, and which files to use."
+ },
+ {
+  "id": "l6",
+  "scene": "result",
+  "who": "D",
+  "text": "When it finishes, open the Excel tracker and Word report. Check every date, owner and status against your source files, and fix anything before you use them."
+ },
+ {
+  "id": "l6b",
+  "scene": "usage",
+  "who": "D",
+  "text": "Tasks like this use more of your plan than a quick question. Claude asks before permanently deleting files, and you can stop or redirect it anytime."
+ },
+ {
+  "id": "l7",
+  "scene": "close",
+  "who": "D",
+  "text": "That's the difference between asking AI a question and delegating a task. In Class Six, we'll turn your best methods into reusable skills. Follow Agentoon.ai."
+ }
+]

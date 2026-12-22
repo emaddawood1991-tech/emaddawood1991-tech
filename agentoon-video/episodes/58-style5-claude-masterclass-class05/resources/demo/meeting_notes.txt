@@ -1,0 +1,14 @@
+HARBOR LANE WEBSITE RELAUNCH - WEEKLY MEETING
+Date: 2026-12-18
+Attendees: Layla, Omar, Sara, Youssef, Ahmed (project sponsor)
+
+Decisions
+- Site structure (T-01) is approved and closed.
+- Homepage copy (T-02) stays on track for 2027-01-05.
+- Contact form (T-04) moves to 2027-01-14 because the payment-provider question is still open.
+- New task: legal review of the privacy page. Owner: Ahmed. Due before 2027-01-20. Priority: Medium.
+
+Open items
+- Product photography has no owner yet. Sara will ask the studio and report back.
+- Layla will propose an analytics set-up date at the next meeting.
+- The total budget figure still has to be confirmed by Ahmed.

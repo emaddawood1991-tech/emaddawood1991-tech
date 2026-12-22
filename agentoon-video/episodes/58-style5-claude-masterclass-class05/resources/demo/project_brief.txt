@@ -1,0 +1,18 @@
+HARBOR LANE WEBSITE RELAUNCH - PROJECT BRIEF
+(Fictional demonstration project for the Agentoon.ai Claude Masterclass.)
+
+Objective
+Replace the current Harbor Lane Bakery website with a faster, mobile-friendly site that lets customers browse the menu and send an order enquiry.
+
+Scope
+Homepage, menu pages, contact form, privacy page, basic analytics.
+
+Key dates
+- Project start: 2026-12-14
+- Launch (go live): 2027-01-30
+
+Team
+Project sponsor: Ahmed. Project lead: Layla. Copy: Omar. Design and testing: Sara. Forms and launch: Youssef.
+
+Budget
+Not stated in this brief.

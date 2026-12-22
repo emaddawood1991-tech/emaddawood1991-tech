@@ -23,7 +23,8 @@ const StreakLayer: React.FC<{ s: Streak[]; p: RainPlate; f: number; blur: number
   </g>);
 
 /** unmasked: the caller already clips this layer with the same glass mask (e.g. DubaiSkyline children), so skip the per-layer mask (faster). Default false = unchanged behaviour. */
-export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean; unmasked?: boolean }> = ({ plate, enabled = true, unmasked = false }) => {
+/** intensity (0..1, default 1): fraction of the streaks drawn; wet (0..1, default 1): fraction of glass beads / sliding drops (both used by the Class 05 weather change; defaults leave older episodes unchanged). */
+export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean; unmasked?: boolean; intensity?: number; wet?: number }> = ({ plate, enabled = true, unmasked = false, intensity = 1, wet = 1 }) => {
   const f = useCurrentFrame(); const [ready, setReady] = useState(false); const [h] = useState(() => delayRender("rain-mask"));
   useEffect(() => { const im = new Image(); im.onload = () => { setReady(true); continueRender(h); }; im.onerror = () => continueRender(h); im.src = staticFile(plate.mask); }, [plate.mask, h]);
   const model = React.useMemo(() => {
@@ -35,8 +36,8 @@ export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean; unmaske
     const slide = Array.from({ length: 8 }, () => ({ x: plate.box.x + 0.06 * plate.box.w + r() * 0.88 * plate.box.w, per: 520 + r() * 520, off: r() * 1000, rx: (3.6 + r() * 2.6) * plate.scale, wob: r() * 6.28 }));
     return { far, mid, near, beads, slide };
   }, [plate]);
-  if (!enabled || !ready) return null;
-  const { box, scale: S } = plate; const url = `url(${staticFile(plate.mask)})`;
+  if (!enabled || !ready || (intensity <= 0.001 && wet <= 0.001)) return null;
+  const { box, scale: S } = plate; const sl = <T,>(a: T[], k: number) => a.slice(0, Math.ceil(a.length * Math.max(0, Math.min(1, k)))); const rk = Math.min(1, intensity * 1.35); const url = `url(${staticFile(plate.mask)})`;
   return (
     <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, pointerEvents: "none", ...(unmasked ? {} : { WebkitMaskImage: url, maskImage: url, WebkitMaskSize: "1080px 1920px", maskSize: "1080px 1920px", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat" }) }}>
       {/* soft reflection of the existing exterior (orange sky / window light) on the glass: very subtle, never darkens or recolours the scene */}
@@ -47,16 +48,16 @@ export const RainWindow: React.FC<{ plate: RainPlate; enabled?: boolean; unmaske
           <linearGradient id="trail" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#ffe9d2" stopOpacity={0} /><stop offset="100%" stopColor="#ffe9d2" stopOpacity={0.34} /></linearGradient>
         </defs>
         {/* depth: far rain (small, soft, slow) -> mid -> near streaks (longer, faster, motion-blurred) */}
-        <StreakLayer s={model.far} p={plate} f={f} blur={0.7} slant={0.1} col="#dfe8ff" />
-        <StreakLayer s={model.mid} p={plate} f={f} blur={0.35} slant={0.12} col="#eef2ff" />
-        <StreakLayer s={model.near} p={plate} f={f} blur={0.9} slant={0.14} col="#fff4ea" />
+        <g opacity={rk}><StreakLayer s={sl(model.far, intensity)} p={plate} f={f} blur={0.7} slant={0.1} col="#dfe8ff" /></g>
+        <g opacity={rk}><StreakLayer s={sl(model.mid, intensity)} p={plate} f={f} blur={0.35} slant={0.12} col="#eef2ff" /></g>
+        <g opacity={rk}><StreakLayer s={sl(model.near, intensity)} p={plate} f={f} blur={0.9} slant={0.14} col="#fff4ea" /></g>
         {/* beads of water on the exterior glass: tiny lens-like droplets with a bright top-left glint and a warm bottom reflection */}
-        {model.beads.map((b, i) => (<g key={i} opacity={b.a}>
+        {sl(model.beads, wet).map((b, i) => (<g key={i} opacity={b.a * Math.min(1, wet * 2)}>
           <ellipse cx={b.x} cy={b.y} rx={b.rx} ry={b.rx * b.k} fill="url(#bead)" stroke="rgba(255,232,205,.45)" strokeWidth={0.55 * S} />
           <circle cx={b.x - b.rx * 0.32} cy={b.y - b.rx * b.k * 0.38} r={b.rx * 0.26} fill="#fff" opacity={0.85} />
           <ellipse cx={b.x + b.rx * 0.1} cy={b.y + b.rx * b.k * 0.5} rx={b.rx * 0.5} ry={b.rx * 0.16} fill="#ffb27a" opacity={0.38} /></g>))}
         {/* occasional drops slowly sliding down the glass, leaving a thin wet trail */}
-        {model.slide.map((d, i) => { const p = mod((f + d.off) / d.per, 1); const vis = Math.min(1, p * 9) * Math.min(1, (1 - p) * 9); const y = box.y + 0.04 * box.h + 0.9 * box.h * Math.pow(p, 1.35); const x = d.x + Math.sin(p * 22 + d.wob) * 1.1 * S; const tl = Math.min(y - box.y, 130 * S * (0.5 + p));
+        {sl(model.slide, wet).map((d, i) => { const p = mod((f + d.off) / d.per, 1); const vis = Math.min(1, p * 9) * Math.min(1, (1 - p) * 9); const y = box.y + 0.04 * box.h + 0.9 * box.h * Math.pow(p, 1.35); const x = d.x + Math.sin(p * 22 + d.wob) * 1.1 * S; const tl = Math.min(y - box.y, 130 * S * (0.5 + p));
           return (<g key={i} opacity={vis * 0.95}>
             <rect x={x - 0.7 * S} y={y - tl} width={1.4 * S} height={tl} fill="url(#trail)" />
             <ellipse cx={x} cy={y} rx={d.rx} ry={d.rx * 1.45} fill="url(#bead)" stroke="rgba(255,232,205,.55)" strokeWidth={0.6 * S} />

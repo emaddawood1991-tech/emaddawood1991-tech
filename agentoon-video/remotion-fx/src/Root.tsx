@@ -42,6 +42,7 @@ import { Ep54, EP54_FRAMES, Ep54Cover, Ep54QC } from "./ep54/Ep54";
 import { Ep55, EP55_FRAMES, Ep55Cover, Ep55QC } from "./ep55/Ep55";
 import { Ep56, EP56_FRAMES, Ep56Cover, Ep56QC } from "./ep56/Ep56";
 import { Ep57, EP57_FRAMES, Ep57Cover, Ep57QC } from "./ep57/Ep57";
+import { Ep58, EP58_FRAMES, Ep58Cover, Ep58QC } from "./ep58/Ep58";
 import { OutlineTest } from "./outlinetest/OutlineTest";
 import { Ep52, EP52_FRAMES, Ep52Cover } from "./ep52/Ep52";
 import { Ep50, EP50_FRAMES } from "./ep50/Ep50";
@@ -130,6 +131,10 @@ export const Root: React.FC = () => (
     <Composition id="Ep57" component={Ep57} durationInFrames={EP57_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep57QC" component={Ep57QC} durationInFrames={EP57_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep57Cover" component={Ep57Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Ep58" component={Ep58} durationInFrames={EP58_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep58QC" component={Ep58QC} durationInFrames={EP58_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep58QCA" component={Ep58QC} durationInFrames={EP58_FRAMES} fps={FPS} width={W} height={H} defaultProps={{ pk: "A", s: 1, ox: 540, oy: 1280 }} />
+    <Composition id="Ep58Cover" component={Ep58Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Ep52" component={Ep52} durationInFrames={EP52_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep52Cover" component={Ep52Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="OutlineTest" component={OutlineTest} durationInFrames={1} fps={FPS} width={W} height={H} />

@@ -1,0 +1,11 @@
+Task ID,Task,Owner,Due date,Priority,Status
+T-01,Define site structure,Layla,2026-12-28,High,Done
+T-02,Write homepage copy,Omar,2027-01-05,High,In progress
+T-03,Design homepage mockup,Sara,2027-01-08,High,In progress
+T-04,Build contact form,Youssef,2027-01-12,Medium,Not started
+T-05,Product photography,,2027-01-10,Medium,Not started
+T-06,Set up analytics,Layla,,Low,Not started
+T-07,Content review,Omar,2027-01-18,High,Not started
+T-08,Mobile testing,Sara,2027-01-22,High,Not started
+T-09,Launch checklist,Youssef,2027-01-26,Medium,Not started
+T-10,Go live,Layla,2027-01-30,High,Not started
