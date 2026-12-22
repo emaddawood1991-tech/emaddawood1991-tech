@@ -1,0 +1,62 @@
+[
+ {
+  "id": "l1",
+  "scene": "hook",
+  "who": "D",
+  "text": "If you're explaining the same things to Claude every single day, you're wasting time. Let me show you a better way."
+ },
+ {
+  "id": "l2",
+  "scene": "recap",
+  "who": "D",
+  "text": "In Class Two, we learned how to choose the right model. Today, three features turn Claude into a more useful working partner: memory, projects, and instructions."
+ },
+ {
+  "id": "l3",
+  "scene": "memory",
+  "who": "D",
+  "text": "First, memory. Open Claude, go to Settings, then Your Claude, and turn on Generate memory from chats. Claude saves useful context and can carry it into future conversations."
+ },
+ {
+  "id": "l3b",
+  "scene": "control",
+  "who": "D",
+  "text": "You stay in control. You can review what it saved, pause memory, reset it, or turn it off for a single chat. It is not perfect recall, so check what Claude kept."
+ },
+ {
+  "id": "l4",
+  "scene": "projects",
+  "who": "D",
+  "text": "Next, open Projects and create a dedicated workspace. Keep each business, client, or personal project separate. Add the documents Claude needs to the project knowledge, instead of uploading them again in every conversation."
+ },
+ {
+  "id": "l5",
+  "scene": "instructions",
+  "who": "D",
+  "text": "Now give your project its own instructions. Tell Claude who your audience is, how you want it to communicate, and which rules to follow. Claude uses them for all the chats inside that project."
+ },
+ {
+  "id": "l5b",
+  "scene": "catch",
+  "who": "D",
+  "text": "One catch. Context is not shared between chats in a project unless it is in the project knowledge. So put anything important there."
+ },
+ {
+  "id": "l6",
+  "scene": "difference",
+  "who": "D",
+  "text": "Here is the difference. Open a new chat inside the project and ask Claude to create a tutorial. It can use the saved instructions and your documents, without you repeating the whole brief. Always review the result before you use it."
+ },
+ {
+  "id": "l6b",
+  "scene": "check",
+  "who": "D",
+  "text": "Check it against your rules: your audience, your tone, and no invented features."
+ },
+ {
+  "id": "l7",
+  "scene": "cta",
+  "who": "D",
+  "text": "Memory keeps useful context. Projects organize your work. Instructions guide the results. In the next class, we take Claude beyond the chat. Follow Agentoon.ai for Class Four."
+ }
+]

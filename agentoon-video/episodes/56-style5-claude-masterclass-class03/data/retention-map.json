@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "episode": "56-style5-claude-masterclass-class03",
+  "topic": "Claude Masterclass Class 03: memory, projects and instructions",
+  "style": "style5-dawoud-masterclass",
+  "duration_s": 96.0,
+  "promise": "The viewer learns where Claude's memory settings are and what they control, how to create a project with its own knowledge and instructions, the one catch (context is not shared between chats unless in project knowledge), and how to review the result; no perfect-recall or savings claims",
+  "note": "Creative hypothesis written alongside the render; NOT measured audience analytics. Timestamps are provisional and re-fitted to the final voice timing."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "If you're explaining the same things to Claude every single day, you're wasting time.",
+   "information": "Repeated briefing bubbles pile up while Dawoud looks frustrated: the daily cost of re-explaining is shown first",
+   "curiosity": "Is that me?",
+   "visual": "Close push on Dawoud, five repeated messages stack (audience, tone, rules)",
+   "changes": 3,
+   "motion": "bubble stack, push-in, rain",
+   "camera": "C close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "low thump + pops",
+   "transition": "starts on the problem",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "message pile is an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 3.0,
+   "t1": 8.5,
+   "phase": "BOOST",
+   "narration": "Let me show you a better way. STOP REPEATING YOURSELF.",
+   "information": "The pile collapses into one organised project with instructions, knowledge and memory ticked",
+   "curiosity": "What is the better way?",
+   "visual": "Bubbles fly into a project card; STOP REPEATING YOURSELF headline",
+   "changes": 3,
+   "motion": "collapse to folder, headline spring",
+   "camera": "C close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "chime",
+   "transition": "collapse transition",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "project card is an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "hook": "before/after",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 8.5,
+   "t1": 15.5,
+   "phase": "REHOOK",
+   "narration": "In Class Two we chose the right model. Today three features: memory, projects, and instructions.",
+   "information": "Three connected 3D feature cards appear on their words, tied to the Class 02 recap",
+   "curiosity": "What are the three features?",
+   "visual": "Wide pull-back, class-recap bar, three tilted cards with connectors",
+   "changes": 4,
+   "motion": "card spring, connector draw, pull-back",
+   "camera": "A wide pull-back",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "pull-back reveal",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "series order Class 02 then 03",
+     "status": "verified",
+     "source": "data/CURRICULUM.md"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 15.5,
+   "t1": 21.5,
+   "phase": "REHOOK",
+   "narration": "First, memory. Open Claude, go to Settings, then Your Claude, and turn on Generate memory from chats.",
+   "information": "Real help-page crop: the exact settings path and toggle name, with a path bar",
+   "curiosity": "Where is the switch?",
+   "visual": "Monitor expands to the real memory article crop; path bar Settings > Your Claude > Generate memory from chats",
+   "changes": 3,
+   "motion": "monitor expand, highlight draw-on",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh + ticks",
+   "transition": "monitor insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Settings > Your Claude (older layout: Settings > Memory); toggle Generate memory from chats",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11817273 (modified 2026-12-21)"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "new information"
+  },
+  {
+   "t0": 21.5,
+   "t1": 27.5,
+   "phase": "REHOOK",
+   "narration": "Claude saves useful context and can carry it into future conversations.",
+   "information": "Memory notes build beside the screenshot (illustration): topics saved, next chat already knows",
+   "curiosity": "What does it actually keep?",
+   "visual": "Memory-notes panel builds three topics; MEMORY banner",
+   "changes": 3,
+   "motion": "notes slide-in, banner",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "hold with build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Claude saves memory as topics and uses relevant memory in new chats",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11817273 (modified 2026-12-21)"
+    },
+    {
+     "text": "topics shown are examples",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 27.5,
+   "t1": 35.5,
+   "phase": "REHOOK",
+   "narration": "You stay in control. Review, pause, reset, or turn it off for a single chat. It is not perfect recall.",
+   "information": "Real crop of Pause memory / Reset memory, then the single-chat steps; honesty tag NOT PERFECT RECALL",
+   "curiosity": "Can I switch it off?",
+   "visual": "Insert switches crops; four control chips build; honest warning tag",
+   "changes": 4,
+   "motion": "crop swap, chips, red tag",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops + tick",
+   "transition": "crop change",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "pause/reset options; single-chat off via + menu",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11817273 (modified 2026-12-21)"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 35.5,
+   "t1": 41.0,
+   "phase": "REHOOK",
+   "narration": "Next, open Projects and create a dedicated workspace.",
+   "information": "Real crop of the create-project steps: + New Project, name and description (Claude cannot see them)",
+   "curiosity": "How do I start a project?",
+   "visual": "Monitor insert with the create-project steps; path bar claude.ai/projects > + New Project",
+   "changes": 3,
+   "motion": "insert, highlights",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick + whoosh",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Projects > + New Project; Claude has no access to name and description",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9519177 (modified 2026-12-19)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 41.0,
+   "t1": 45.5,
+   "phase": "REHOOK",
+   "narration": "Keep each business, client, or personal project separate.",
+   "information": "Three 3D folders (Agentoon Tutorial Demo, Client Work, Personal) build on their words",
+   "curiosity": "Why separate them?",
+   "visual": "Medium shot, three tilted folders with documents",
+   "changes": 3,
+   "motion": "folder spring, tilt",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "cut to folders",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "separate workspaces per project",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9519177 (modified 2026-12-19)"
+    },
+    {
+     "text": "folders are an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "new information"
+  },
+  {
+   "t0": 45.5,
+   "t1": 50.0,
+   "phase": "REHOOK",
+   "narration": "Add the documents Claude needs to the project knowledge, instead of uploading them again in every conversation.",
+   "information": "Real crop of the project knowledge area and the + button; a fictional brand-guidelines file moves into the project",
+   "curiosity": "Do I upload the file every time?",
+   "visual": "Insert: knowledge crop with highlights; knowledge panel; ONE PROJECT. ONE WORKSPACE. banner",
+   "changes": 4,
+   "motion": "insert, file slides in, banner",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop + chime",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "anything uploaded to project knowledge is used across all chats in the project",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9519177 (modified 2026-12-19)"
+    },
+    {
+     "text": "brand-guidelines.pdf is a fictional sample",
+     "status": "illustrative",
+     "source": "labelled FICTIONAL SAMPLE DOCUMENT"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 50.0,
+   "t1": 54.0,
+   "phase": "PROOF",
+   "narration": "Add the documents Claude needs to the project knowledge, instead of uploading them again in every conversation.",
+   "information": "The fictional brand-guidelines file lands in the project knowledge",
+   "curiosity": "Do I upload the file every time?",
+   "visual": "Insert: knowledge crop with highlights; knowledge panel; ONE PROJECT. ONE WORKSPACE. banner",
+   "changes": 4,
+   "motion": "insert, file slides in, banner",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop + chime",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 54.0,
+   "t1": 62.0,
+   "phase": "REHOOK",
+   "narration": "Now give your project its own instructions: audience, how to communicate, which rules. Claude uses them for all the chats inside that project.",
+   "information": "Real crop of Set project instructions > Save instructions; five demo lines become rule chips linked to every chat",
+   "curiosity": "What do I write in them?",
+   "visual": "Insert on the instructions steps; rules panel builds five readable lines and a link to the project",
+   "changes": 5,
+   "motion": "insert, five lines, link",
+   "camera": "E monitor insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "5 pops + chime",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Set project instructions; used for all chats within the project",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9519177 (modified 2026-12-19)"
+    },
+    {
+     "text": "instruction lines are demo text",
+     "status": "illustrative",
+     "source": "labelled DEMO TEXT"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 62.0,
+   "t1": 68.0,
+   "phase": "REHOOK",
+   "narration": "One catch. Context is not shared between chats in a project unless it is in the project knowledge.",
+   "information": "Official note turned into a card: Chat A, Chat B not shared; put it in the project knowledge",
+   "curiosity": "What is the catch?",
+   "visual": "Standing shot (legs visible), catch card builds red then green",
+   "changes": 3,
+   "motion": "walk-in, card build",
+   "camera": "D three-quarter standing",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "4 steps + tick + chime",
+   "transition": "walk-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "context is not shared across chats within a project unless added to project knowledge",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9519177 (modified 2026-12-19)"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 68.0,
+   "t1": 72.0,
+   "phase": "PAYOFF",
+   "narration": "Here is the difference. Open a new chat inside the project; it can use the saved instructions and your documents without repeating the brief.",
+   "information": "The promise paid: ordinary chat (paste everything) versus project chat (ready before you type), with the demo prompt typed on the laptop",
+   "curiosity": "What changes in practice?",
+   "visual": "Laptop insert, prompt types, two compare cards",
+   "changes": 4,
+   "motion": "typing, compare cards",
+   "camera": "F laptop detail",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "keyboard + 2 pops",
+   "transition": "laptop push-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "a project chat can use saved instructions and project knowledge",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/9519177 (modified 2026-12-19)"
+    },
+    {
+     "text": "response not shown",
+     "status": "illustrative",
+     "source": "labelled YOUR PROJECT, YOUR RESPONSE, NOT SHOWN HERE"
+    }
+   ],
+   "delivers_promise": true,
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 72.0,
+   "t1": 76.0,
+   "phase": "REHOOK",
+   "narration": "Here is the difference. Open a new chat inside the project; it can use the saved instructions and your documents without repeating the brief.",
+   "information": "The two chats side by side: paste everything vs ready before you type",
+   "curiosity": "What changes in practice?",
+   "visual": "Laptop insert, prompt types, two compare cards",
+   "changes": 4,
+   "motion": "typing, compare cards",
+   "camera": "F laptop detail",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "keyboard + 2 pops",
+   "transition": "laptop push-in",
+   "risk": "low",
+   "claims": [],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "comparison"
+  },
+  {
+   "t0": 76.0,
+   "t1": 81.0,
+   "phase": "REHOOK",
+   "narration": "Always review the result. Check your audience, your tone, and no invented features.",
+   "information": "A review checklist ticks on its three items",
+   "curiosity": "How do I check it?",
+   "visual": "Medium shot, checklist builds",
+   "changes": 2,
+   "motion": "tick-off",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "cut to checklist",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "checklist is advice, not a result",
+     "status": "illustrative",
+     "source": "labelled REVIEW THE RESULT"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "command"
+  },
+  {
+   "t0": 81.0,
+   "t1": 84.5,
+   "phase": "REHOOK",
+   "narration": "Memory keeps useful context. Projects organize your work. Instructions guide the results.",
+   "information": "The three components connect into one organised workflow",
+   "curiosity": "What do I do next?",
+   "visual": "Standing final wide (legs visible), components connect, class card and CTA",
+   "changes": 4,
+   "motion": "assemble, connectors, card, text builds",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "3 pops + chime + sparkle",
+   "transition": "pull-out",
+   "risk": "low",
+   "claims": [],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them.",
+   "hook": "technique"
+  },
+  {
+   "t0": 84.5,
+   "t1": 88.0,
+   "phase": "VALUE",
+   "narration": "Memory keeps useful context. Projects organize your work. Instructions guide the results.",
+   "information": "The three parts read as one organised workflow",
+   "curiosity": "What do I do next?",
+   "visual": "Standing final wide (legs visible), components connect, class card and CTA",
+   "changes": 4,
+   "motion": "assemble, connectors, card, text builds",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "3 pops + chime + sparkle",
+   "transition": "pull-out",
+   "risk": "low",
+   "claims": [],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  },
+  {
+   "t0": 88.0,
+   "t1": 96.0,
+   "phase": "CTA",
+   "narration": "Next class we go beyond the chat. Follow Agentoon.ai for Class Four.",
+   "information": "Class card, next-class teaser, follow CTA and signature",
+   "curiosity": "What is Class 04?",
+   "visual": "Standing final wide (legs visible), components connect, class card and CTA",
+   "changes": 4,
+   "motion": "assemble, connectors, card, text builds",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "3 pops + chime + sparkle",
+   "transition": "pull-out",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "series order",
+     "status": "verified",
+     "source": "data/CURRICULUM.md"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; standing rows (legs_visible true) show them."
+  }
+ ]
+}

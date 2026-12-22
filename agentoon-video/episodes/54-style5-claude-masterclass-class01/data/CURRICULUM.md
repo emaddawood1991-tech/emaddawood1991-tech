@@ -4,7 +4,9 @@ Built from `SOURCE-ANALYSIS.md` (Iman Gadzhi, credited on screen). Every class i
 
 Series arc (maps the source's four tiers): **Classes 1-3 beginner · 4-5 novice · 6-7 intermediate · 8 pro.**
 
-> **Reorder (2026-12-21, owner brief for Class 02):** Models moved up to Class 02 (the owner's storyboard); briefing with context / 10-80-10 is now Class 03, memory Class 04. The Class 01 closing line still says "Next time: three ways to give Claude context"; it now points to Class 03, not Class 02. A Class 01 v2 with the teaser changed to "Next: choosing the right model" can be cut under a new filename if the owner wants it.
+> **Reorder (2026-12-22, owner brief for Class 03; supersedes the 2026-12-21 note below):** 03 memory + projects + instructions (the owner's brief, produced), 04 beyond the chat (connectors, Chrome, Cowork: the owner's Class 03 teaser), 05 briefing/10-80-10, 06 finished files, 07 skills + scheduled tasks, 08 build your own tool. Class 02's closing line ("Next class: how to brief Claude properly") and Class 01's ("three ways to give Claude context") now point at Class 05; either can be re-cut as a v2 under a new filename.
+>
+> **Earlier reorder (2026-12-21, owner brief for Class 02):** Models moved up to Class 02 (the owner's storyboard); briefing with context / 10-80-10 is now Class 03, memory Class 04. The Class 01 closing line still says "Next time: three ways to give Claude context"; it now points to Class 03, not Class 02. A Class 01 v2 with the teaser changed to "Next: choosing the right model" can be cut under a new filename if the owner wants it.
 
 Shared rules for all classes: Dawoud teaches; one real source on screen per class; illustrative visuals always labelled; no invented numbers; usage claims only from official pages read that week; the robot is optional (cameo for a beginner mistake); signature ending: "Follow @agentoon.ai" + "Real AI Tools • Skills • Automation"; series card "CLAUDE MASTERCLASS · CLASS 0N / 08 · AGENTOON.AI".
 
@@ -12,10 +14,10 @@ Shared rules for all classes: Dawoud teaches; one real source on screen per clas
 |---|---|---|---|---|
 | 01 | Stop Wasting Your Money on Claude | beginner | 0:00-4:00 | usage factors, 5-hour and weekly limits (read 2026-12-21) |
 | 02 | Pick the Right Model | beginner | 9:30-12:30 | model menu, plan access, effort setting (verified 2026-12-21; PRODUCED AS PREVIEW, repo episode 55) |
-| 03 | Brief Claude Properly: the 10-80-10 Rule | beginner | 3:00-6:30 | file upload, asking questions first |
-| 04 | Memory: Stop Starting From Zero | novice | 6:30-9:30 | memory settings and import, current names |
-| 05 | Finished Files, Not Walls of Text | novice | 9:00-11:30 and 15:30 | file creation, Excel and PowerPoint add-in |
-| 06 | Connectors, Chrome and Cowork | intermediate | 12:30-18:30 | each product's official page and permissions |
+| 03 | Memory, Projects and Instructions: Stop Explaining Yourself | beginner | 6:30-9:30 | memory settings, projects, project instructions (verified 2026-12-22; PRODUCED AS PREVIEW, repo episode 56) |
+| 04 | Beyond the Chat: Connectors, Chrome and Cowork | novice | 12:30-18:30 | each product's official page and permissions |
+| 05 | Brief Claude Properly: the 10-80-10 Rule | beginner | 3:00-6:30 | file upload, asking questions first |
+| 06 | Finished Files, Not Walls of Text | novice | 9:00-11:30 and 15:30 | file creation, Excel and PowerPoint add-in |
 | 07 | Skills and Scheduled Tasks | intermediate | 18:30-23:00 | Skills docs, scheduled tasks, third-party risk |
 | 08 | Build Your Own Tool, then the Full Masterclass | pro | 20:00-24:00 | Claude Design, Claude Code hand-off |
 
@@ -34,13 +36,13 @@ Shared rules for all classes: Dawoud teaches; one real source on screen per clas
 - **Homework:** add three lines (who it is for, what limits apply, what good looks like) to your next prompt.
 - **Teaser:** Class 2, three ways to give Claude context.
 
-## Class 03 · Brief Claude Properly: the 10-80-10 Rule
+## Class 05 · Brief Claude Properly: the 10-80-10 Rule
 - **Objective:** write a first message that needs one pass. **Source:** ≈3:00-6:30. **Example:** five marketing ideas, generic vs with budget and facts (own variant: a cafe loyalty card).
 - **Demo:** real Claude chat run by the owner: vague prompt, context prompt, upload a photo of a whiteboard, "ask me questions first". MUST RECORD.
 - **Emotion:** frustration at generic answers → relief when it fits. **Cameras:** B, C close on the contrast, E over-the-shoulder for the chat. **Acting:** counts three ways on fingers, leans in on "ask me questions".
 - **Graphics:** three-ways card stack, prompt before/after morph, upload drop-zone. **Sound:** keys, soft pop per way. **Takeaway:** context, files, questions. **Homework:** run the same task with and without questions-first. **Teaser:** memory.
 
-## Class 04 · Memory: Stop Starting From Zero
+## Class 03 · Memory, Projects and Instructions (PRODUCED AS PREVIEW, repo episode 56)
 - **Objective:** switch on and use memory and chat search safely. **Source:** ≈6:30-9:30 (memory toggles, import from another AI).
 - **Demo:** real Settings > Memory screen (blur personal details), search an old chat, import steps. **Verify:** current setting names and plan availability on the official page. **Emotion:** annoyance at re-explaining → ease. **Cameras:** B, E, F. **Graphics:** memory cards accumulating, two-toggle callout, import arrow between two assistants. **Privacy note:** what not to store. **Homework:** write five lines Claude should always know. **Teaser:** models.
 
@@ -48,11 +50,11 @@ Shared rules for all classes: Dawoud teaches; one real source on screen per clas
 - **Objective:** pick a model per job and read the usage bar. **Source:** ≈9:30-12:30. **Correction of the source:** official guide says Opus is the default daily driver, Sonnet is efficient for simpler work, Haiku is not a default, Fable draws on limits faster or on credits by plan.
 - **Demo:** real model menu and Settings > Usage on the owner's plan. **Emotion:** confusion → clarity. **Graphics:** four-model cost ladder (qualitative, no invented numbers), session and weekly bars, effort slider. **Cameras:** A, B, E. **Homework:** run one task on two models and compare. **Teaser:** finished files.
 
-## Class 05 · Finished Files, Not Walls of Text
+## Class 06 · Finished Files, Not Walls of Text
 - **Objective:** ask for a usable .xlsx, .pptx, .docx or PDF and work inside existing Office files. **Source:** ≈9:00-11:30 and ≈15:30 (Microsoft add-in).
 - **Demo:** real file creation and the Office add-in (verify availability). **Graphics:** text wall dissolving into a spreadsheet, formula highlight. **Homework:** turn one weekly report into a file request. **Teaser:** connectors.
 
-## Class 06 · Connectors, Chrome and Cowork
+## Class 04 · Beyond the Chat: Connectors, Chrome and Cowork
 - **Objective:** know the three places Claude can work (apps, browser, computer) and what each is allowed to touch. **Source:** ≈12:30-18:30.
 - **Demo:** real connector list, Chrome extension on six demo tabs (no personal data), Cowork on a demo folder. **Emphasis:** permissions, approval before action. **Graphics:** island-to-network map, permission switchboard. **Teaser:** skills.
 
