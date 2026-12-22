@@ -2,6 +2,8 @@
 """Arabic narration in the authorised Dawoud voice with Chatterbox Multilingual.
 Usage: narrate.py --text "..." --out out.wav [--voice assets/audio/voices/dawoud.wav]
 Only for hadith/lessons/dhikr narration. Never for Quran recitation."""
+import os
+os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 import argparse, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent

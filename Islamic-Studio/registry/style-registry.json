@@ -40,7 +40,7 @@
   },
   {
    "id": "voice-dawoud",
-   "status": "reference-available",
+   "status": "tested-pending-user-approval",
    "date": "2026-12-21",
    "files": [
     "scripts/narrate.py"
