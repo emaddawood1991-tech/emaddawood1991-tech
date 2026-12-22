@@ -72,7 +72,7 @@ export const MsgPile: React.FC<{ f: number; cues: number[]; collapse: number; fo
       const x = 60 + (i % 2) * 70; const y = 436 + i * 56; const tx = 540 - (x + 300); const ty = 520 - y;
       return (<div key={i} style={{ position: "absolute", left: x, top: y, width: 600, height: 48, borderRadius: 24, background: i % 2 ? "rgba(63,216,255,.16)" : "rgba(27,34,54,.96)", border: `2px solid ${i % 2 ? S5.cyan : S5.dim}`, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 22px", opacity: on * (1 - col), transform: `translate(${tx * col}px, ${ty * col}px) scale(${(0.85 + 0.15 * p) * (1 - 0.6 * col)})` }}>
         <span style={{ fontFamily: sans, fontWeight: 800, fontSize: 27, color: S5.ivory }}>{t}</span><span style={{ fontFamily: sans, fontWeight: 900, fontSize: 20, letterSpacing: 2, color: S5.red }}>{d}</span></div>); })}
-    <div style={{ position: "absolute", left: 40, top: 722, fontFamily: sans, fontWeight: 900, fontSize: 24, letterSpacing: 3, color: S5.red, opacity: pr(f, cues[4], cues[4] + 8) * (1 - col) }}>THE SAME BRIEF, AGAIN AND AGAIN</div>
+    <div style={{ position: "absolute", left: 40, top: 716, fontFamily: sans, fontWeight: 900, fontSize: 24, letterSpacing: 3, color: S5.red, opacity: pr(f, cues[4], cues[4] + 8) * (1 - col) }}>THE SAME BRIEF, AGAIN AND AGAIN</div>
     <div style={{ position: "absolute", left: 50, top: 436, width: 980, height: 250, opacity: fo, transform: `scale(${0.85 + 0.15 * fo})` }}>
       <Glass x={0} y={0} w={980} h={250} o={fo} c={S5.amber}><div style={{ padding: "22px 36px" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><span style={{ fontFamily: serif, fontWeight: 700, fontSize: 50, color: S5.amber }}>▣ ONE PROJECT</span><Tag text="ILLUSTRATION" c={S5.amber} size={20} /></div>
@@ -94,7 +94,7 @@ export const ThreeCore: React.FC<{ f: number; cues: number[]; out: number; y?: n
     {D.map(([n, d, c, rot], i) => { const p = spring({ frame: f - cues[i], fps: 30, config: { damping: 13, stiffness: 150, mass: 0.8 } }); const on = clamp((f - cues[i]) / 6);
       return (<div key={n} style={{ position: "absolute", left: 40 + i * 345, top: 8 + Math.sin((f + i * 24) / 20) * 6, width: 305, height: 332, borderRadius: 30, background: "linear-gradient(160deg, rgba(24,36,68,.95), rgba(10,17,36,.94))", border: `3px solid ${c}`, boxShadow: `0 26px 60px rgba(0,0,0,.55), 0 0 36px ${c}55`, opacity: on, transform: `rotateY(${rot * (1 - 0.35 * p)}deg) translateY(${(1 - p) * 50}px) scale(${0.88 + 0.12 * p})`, padding: "14px 16px", textAlign: "center" }}>
         <div style={{ display: "flex", justifyContent: "center" }}>{i === 0 ? <IconMem c={c} f={f} /> : i === 1 ? <IconFolder c={c} /> : <IconDoc c={c} />}</div>
-        <div style={{ fontFamily: serif, fontWeight: 700, fontSize: n.length > 8 ? 40 : 48, color: c, marginTop: 4 }}>{n}</div>
+        <div style={{ fontFamily: serif, fontWeight: 700, fontSize: n.length > 9 ? 31 : n.length > 8 ? 38 : 48, color: c, marginTop: 4, whiteSpace: "nowrap" }}>{n}</div>
         <div style={{ marginTop: 6, fontFamily: sans, fontWeight: 800, fontSize: 27, lineHeight: 1.15, color: S5.ivory }}>{d}</div></div>); })}
   </div>);
 };
@@ -113,7 +113,7 @@ export const MemoryPanel: React.FC<{ f: number; cues: number[]; out: number }> =
 export const ControlsPanel: React.FC<{ f: number; cues: number[]; out: number }> = ({ f, cues, out }) => {
   const o = pr(f, cues[0] - 10, cues[0]) * (1 - pr(f, out - 8, out)); const C: [string, string][] = [["REVIEW", S5.cyan], ["PAUSE", S5.amber], ["RESET", S5.red], ["THIS CHAT: OFF", P3.ins]];
   return (<div style={{ position: "absolute", left: 392, top: 1150, width: 650, height: 330, borderRadius: 28, background: "linear-gradient(160deg, rgba(20,30,58,.94), rgba(10,17,36,.92))", border: `3px solid ${S5.amber}`, zIndex: 70, opacity: o, padding: "16px 22px", transform: `translateY(${(1 - o) * 24}px)` }}>
-    <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>{C.map(([t, c], i) => { const p = pr(f, cues[i], cues[i] + 8); return <div key={t} style={{ width: 296, textAlign: "center", padding: "22px 0", borderRadius: 18, border: `3px solid ${c}`, background: `${c}22`, fontFamily: sans, fontWeight: 900, fontSize: t.length > 8 ? 29 : 36, letterSpacing: 1.5, color: S5.ivory, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }}>{t}</div>; })}</div>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>{C.map(([t, c], i) => { const p = pr(f, cues[i], cues[i] + 8); return <div key={t} style={{ width: 292, boxSizing: "border-box", textAlign: "center", padding: "22px 0", borderRadius: 18, border: `3px solid ${c}`, background: `${c}22`, fontFamily: sans, fontWeight: 900, fontSize: t.length > 8 ? 29 : 36, letterSpacing: 1.5, color: S5.ivory, opacity: p, transform: `scale(${0.9 + 0.1 * p})` }}>{t}</div>; })}</div>
     <div style={{ marginTop: 14, textAlign: "center", fontFamily: sans, fontWeight: 900, fontSize: 30, color: S5.red, letterSpacing: 1.5, opacity: pr(f, cues[4], cues[4] + 10) }}>NOT PERFECT RECALL · CHECK IT</div>
   </div>);
 };
@@ -147,7 +147,7 @@ export const KnowledgePanel: React.FC<{ f: number; cues: number[]; out: number }
   const o = pr(f, cues[0] - 10, cues[0]) * (1 - pr(f, out - 8, out)); const d = pr(f, cues[0], cues[1]); const k = pr(f, cues[1], cues[1] + 10);
   return (<div style={{ position: "absolute", left: 392, top: 1150, width: 650, height: 330, borderRadius: 28, background: "linear-gradient(160deg, rgba(20,30,58,.94), rgba(10,17,36,.92))", border: `3px solid ${P3.proj}`, zIndex: 70, opacity: o, boxShadow: `0 0 40px ${P3.proj}44`, padding: "16px 26px" }}>
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}><span style={{ fontFamily: serif, fontWeight: 700, fontSize: 40, color: P3.proj }}>PROJECT KNOWLEDGE</span><Tag text="ILLUSTRATION" c={S5.amber} size={20} /></div>
-    <div style={{ position: "absolute", left: 26, top: 96 + (1 - d) * -10, width: 290, padding: "14px 16px", borderRadius: 16, background: "#F6F1E7", color: "#1a1204", fontFamily: sans, fontWeight: 900, fontSize: 24, transform: `translateX(${d * 210}px)`, opacity: 1 - 0.0 * d }}>brand-guidelines.pdf<div style={{ fontSize: 18, fontWeight: 700, color: "#6b6350" }}>FICTIONAL SAMPLE DOCUMENT</div></div>
+    <div style={{ position: "absolute", left: 26, top: 96 + (1 - d) * -10, width: 230, padding: "12px 14px", borderRadius: 16, background: "#F6F1E7", color: "#1a1204", fontFamily: sans, fontWeight: 900, fontSize: 22, transform: `translateX(${d * 358}px)`, opacity: 1 - k }}>brand-guidelines.pdf<div style={{ fontSize: 18, fontWeight: 700, color: "#6b6350" }}>FICTIONAL SAMPLE DOCUMENT</div></div>
     <div style={{ position: "absolute", right: 26, top: 90, width: 250, height: 170, borderRadius: 18, border: `3px dashed ${P3.proj}`, background: `${P3.proj}1A`, textAlign: "center", fontFamily: sans, fontWeight: 900, fontSize: 28, color: S5.ivory, paddingTop: 50 }}>{k > 0.5 ? <><span style={{ color: P3.ins, fontSize: 44 }}>✓</span><br />IN THE PROJECT</> : "DROP FILES"}</div>
     <div style={{ position: "absolute", left: 26, right: 26, bottom: 14, fontFamily: sans, fontWeight: 800, fontSize: 24, color: S5.dim }}>USED ACROSS ALL CHATS IN THE PROJECT</div>
   </div>);
@@ -191,7 +191,7 @@ export const CheckCard: React.FC<{ f: number; cues: number[]; head: number; out:
 
 /** Finale: the three components assemble into one organised workflow. */
 export const Assemble: React.FC<{ f: number; cues: number[]; out: number }> = ({ f, cues, out }) => {
-  const o = 1 - pr(f, out - 10, out); const D: [string, string][] = [["MEMORY", P3.mem], ["PROJECTS", P3.proj], ["INSTRUCTIONS", P3.ins]]; const w = pr(f, cues[3], cues[3] + 14);
+  const o = 1 - pr(f, out - 5, out); const D: [string, string][] = [["MEMORY", P3.mem], ["PROJECTS", P3.proj], ["INSTRUCTIONS", P3.ins]]; const w = pr(f, cues[3], cues[3] + 14);
   return (<div style={{ position: "absolute", inset: 0, opacity: o, zIndex: 66 }}>
     <svg viewBox="0 0 1080 400" style={{ position: "absolute", left: 0, top: 430, width: 1080, height: 400 }}>{D.map(([, c], i) => { const x = 190 + i * 350; return <path key={i} d={`M${x} 110 C ${x} 190 540 150 540 230`} fill="none" stroke={c} strokeWidth="6" strokeDasharray="14 10" strokeDashoffset={-f * 2.2} opacity={pr(f, cues[i] + 6, cues[i] + 18)} />; })}</svg>
     {D.map(([n, c], i) => { const p = spring({ frame: f - cues[i], fps: 30, config: { damping: 13, stiffness: 150, mass: 0.8 } }); const on = clamp((f - cues[i]) / 6);

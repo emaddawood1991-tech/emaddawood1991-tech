@@ -163,9 +163,9 @@ const Over: React.FC = () => {
   const f = useCurrentFrame(); const L = (id: string) => LN(id); const l7 = L("l7"); const beyond = cue("l7", "beyond");
   return (<>
     <MsgPile f={f} cues={[cue("l1", "explaining"), cue("l1", "same"), cue("l1", "every"), cue("l1", "single"), cue("l1", "day")]} collapse={cue("l1", "better") - 6} folder={cue("l1", "better") + 4} out={L("l2").sf + 6} />
-    <Big f={f} a={cue("l1", "wasting")} out={L("l2").sf + 6} text="STOP REPEATING YOURSELF" y={716} size={66} c={S5.amber} />
-    <PathBar f={f} a={cue("l2", "today")} out={L("l3").sf - 2} parts={["CLASS 02: RIGHT MODEL ✓", "CLASS 03: MEMORY · PROJECTS · INSTRUCTIONS"]} c={S5.ivory} />
-    <ThreeCore f={f} cues={[cue("l2", "memory"), cue("l2", "projects"), cue("l2", "instructions")]} out={L("l3").sf - 2} />
+    <Big f={f} a={cue("l1", "wasting")} out={L("l2").sf + 6} text="STOP REPEATING YOURSELF" y={758} size={56} c={S5.amber} />
+    <PathBar f={f} a={cue("l2", "today")} out={L("l3").sf - 2} parts={["CLASS 02 ✓", "TODAY: MEMORY · PROJECTS · INSTRUCTIONS"]} c={S5.ivory} />
+    <ThreeCore f={f} cues={[cue("l2", "memory"), cue("l2", "projects"), cue("l2", "instructions")]} out={L("l3").sf - 2} y={490} scale={0.92} />
     <PathBar f={f} a={L("l3").sf + 2} out={L("l3b").sf - 2} parts={["Settings", "Your Claude", "Generate memory from chats"]} c={P3.mem} />
     <MemoryPanel f={f} cues={[cue("l3", "saves"), cue("l3", "useful"), cue("l3", "future"), cue("l3", "future") + 16]} out={L("l3b").sf - 2} />
     <Banner f={f} a={cue("l3", "first")} out={L("l3b").sf - 2} text="MEMORY — REMEMBER YOUR CONTEXT" c={P3.mem} />
@@ -223,7 +223,7 @@ export const Ep56Cover: React.FC = () => (
     <div style={{ position: "absolute", left: 40, right: 40, top: 140, textAlign: "center", zIndex: 70 }}>
       <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 44, color: S5.amber, letterSpacing: 8 }}>CLAUDE MASTERCLASS · 03</div>
       <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 128, lineHeight: 1.0, color: S5.ivory, textShadow: "0 8px 0 rgba(0,0,0,.55)", marginTop: 14 }}>STOP<br />EXPLAINING<br /><span style={{ color: P3.mem }}>YOURSELF</span></div></div>
-    <div style={{ position: "absolute", inset: 0, zIndex: 70 }}><ThreeCore f={100} cues={[0, 0, 0]} out={1e9} y={660} scale={0.78} /></div>
+    <div style={{ position: "absolute", inset: 0, zIndex: 70 }}><ThreeCore f={100} cues={[0, 0, 0]} out={1e9} y={618} scale={0.72} /></div>
     <div style={{ position: "absolute", left: 0, right: 0, bottom: 100, textAlign: "center", fontFamily: sans, fontWeight: 900, fontSize: 40, color: S5.ivory, letterSpacing: 4, zIndex: 70 }}>MEMORY · PROJECTS · INSTRUCTIONS</div>
     <div style={{ position: "absolute", left: 30, right: 30, bottom: 46, textAlign: "center", fontFamily: sans, fontWeight: 700, fontSize: 18, color: "rgba(246,241,231,.7)", zIndex: 70 }}>The Dawoud Masterclass · 8 classes · Facts: official Claude help pages, 2026-12-22 · Not an official Anthropic production</div>
   </AbsoluteFill>);
