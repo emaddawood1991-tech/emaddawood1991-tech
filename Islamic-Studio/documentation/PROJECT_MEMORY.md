@@ -10,3 +10,6 @@
 ## Voice preference (user correction, 2026-12-22)
 - Do not add the user's voice to videos. No Chatterbox/Dawoud narration unless the user asks for it in that request.
 - Keep the original audio of a supplied clip; otherwise ambience only, no music.
+
+## Official Dhikr template (user request)
+- Use `presets/styles/dhikr-andalus.json` for every Dhikr episode: change only the dhikr and its verified supporting text. Same fountain-only audio, no voice.

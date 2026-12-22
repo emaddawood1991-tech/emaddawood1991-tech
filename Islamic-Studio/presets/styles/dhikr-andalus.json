@@ -1,0 +1,8 @@
+{
+  "id": "dhikr-andalus", "name": "OFFICIAL DHIKR TEMPLATE",
+  "composition": "dhikr", "template": "episodes/ep02-istighfar/episode.json", "master": "episodes/tech-demo-subhanallah/episode.json",
+  "change_per_episode": ["phrase", "source (verified supporting text)"],
+  "keep": {"environment": "moonlight", "material": "turquoise", "repetitions": 5, "seconds": 10, "size": "1080x1920", "fps": 30},
+  "audio": {"file": "assets/audio/ambience/fountain-dhikr-10s.wav", "rule": "fountain only, -30 LUFS, loopable; no voice, narration, music or bead clicks"},
+  "render": ["scripts/verify.py <episode>", "scripts/render.mjs dhikr --props <props>", "mux the audio file above", "scripts/qa.py <mp4> --seconds 10"]
+}

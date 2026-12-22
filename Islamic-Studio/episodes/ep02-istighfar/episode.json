@@ -1,0 +1,13 @@
+{
+  "slug": "ep02-istighfar",
+  "composition": "dhikr",
+  "status": "draft-awaiting-review",
+  "props": {
+    "environment": "moonlight",
+    "phrase": "أَسْتَغْفِرُ اللَّهَ",
+    "source": "قال ﷺ: «وَاللَّهِ إِنِّي لأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً» · صحيح البخاري ٦٣٠٧",
+    "practiceLabel": "عدد تدريبيّ اختياريّ",
+    "repetitions": 5,
+    "material": "turquoise"
+  }
+}

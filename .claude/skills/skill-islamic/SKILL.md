@@ -46,3 +46,6 @@ Follow `presets/styles/09-andalusian-moral-stories.json`. Keep the speaker's aud
 - Verification fails: fix the text or drop the claim; never bypass.
 - Render fails: `npx tsc`, then render one still with `scripts/render.mjs <comp> --still 60`.
 - Missing dependency: `bash scripts/setup.sh`.
+
+## Dhikr episodes
+Follow `presets/styles/dhikr-andalus.json` (official template): only the dhikr and its verified text change; fountain sound only.

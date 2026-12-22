@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "type": "hadith",
+      "collection": "bukhari",
+      "number": 6307,
+      "field": "phrase",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ",
+      "grade": "Sahih al-Bukhari"
+    },
+    {
+      "type": "hadith",
+      "collection": "bukhari",
+      "number": 6307,
+      "arabic": "وَاللَّهِ إِنِّي لأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً",
+      "grade": "Sahih al-Bukhari",
+      "claim": "Shown as the supporting line, narrated by Abu Hurayrah"
+    }
+  ],
+  "notes": "The count of 5 is an optional practice count, unrelated to the 'more than seventy' in the hadith. No reward claim."
+}
