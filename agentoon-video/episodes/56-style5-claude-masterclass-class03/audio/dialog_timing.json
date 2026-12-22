@@ -1,0 +1,75 @@
+{
+ "total": 93.176,
+ "lines": [
+  {
+   "id": "l1",
+   "scene": "hook",
+   "text": "If you're explaining the same things to Claude every single day, you're wasting time. Let me show you a better way.",
+   "start": 0.2,
+   "end": 6.479
+  },
+  {
+   "id": "l2",
+   "scene": "recap",
+   "text": "In Class Two, we learned how to choose the right model. Today, three features turn Claude into a more useful working partner: memory, projects, and instructions.",
+   "start": 6.679,
+   "end": 15.768
+  },
+  {
+   "id": "l3",
+   "scene": "memory",
+   "text": "First, memory. Open Claude, go to Settings, then Your Claude, and turn on Generate memory from chats. Claude saves useful context and can carry it into future conversations.",
+   "start": 15.968,
+   "end": 25.584
+  },
+  {
+   "id": "l3b",
+   "scene": "control",
+   "text": "You stay in control. You can review what it saved, pause memory, reset it, or turn it off for a single chat. It is not perfect recall, so check what Claude kept.",
+   "start": 26.034,
+   "end": 35.631
+  },
+  {
+   "id": "l4",
+   "scene": "projects",
+   "text": "Next, open Projects and create a dedicated workspace. Keep each business, client, or personal project separate. Add the documents Claude needs to the project knowledge, instead of uploading them again in every conversation.",
+   "start": 35.831,
+   "end": 48.126
+  },
+  {
+   "id": "l5",
+   "scene": "instructions",
+   "text": "Now give your project its own instructions. Tell Claude who your audience is, how you want it to communicate, and which rules to follow. Claude uses them for all the chats inside that project.",
+   "start": 48.576,
+   "end": 57.458
+  },
+  {
+   "id": "l5b",
+   "scene": "catch",
+   "text": "One catch. Context is not shared between chats in a project unless it is in the project knowledge. So put anything important there.",
+   "start": 57.658,
+   "end": 63.467
+  },
+  {
+   "id": "l6",
+   "scene": "difference",
+   "text": "Here is the difference. Open a new chat inside the project and ask Claude to create a tutorial. It can use the saved instructions and your documents, without you repeating the whole brief. Always review the result before you use it.",
+   "start": 63.667,
+   "end": 75.804
+  },
+  {
+   "id": "l6b",
+   "scene": "check",
+   "text": "Check it against your rules: your audience, your tone, and no invented features.",
+   "start": 76.254,
+   "end": 82.111
+  },
+  {
+   "id": "l7",
+   "scene": "cta",
+   "text": "Memory keeps useful context. Projects organize your work. Instructions guide the results. In the next class, we take Claude beyond the chat. Follow Agentoon.ai for Class Four.",
+   "start": 82.311,
+   "end": 92.126
+  }
+ ]
+}
