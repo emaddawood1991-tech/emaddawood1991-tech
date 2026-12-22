@@ -97,8 +97,8 @@ const DawoudStanding: React.FC<{ walkFrom: number }> = ({ walkFrom }) => {
 };
 
 /* ============ screens: modes + inserts ============ */
-type MM = "idle" | "access" | "note" | "runs" | "usage" | "del" | "steer";
-const monMode = (f: number): MM => f >= cue("l6b", "stop") - 6 && f < LN("l7").sf - 4 ? "steer" : f >= cue("l6b", "asks") - 6 && f < LN("l7").sf - 4 ? "del" : f >= LN("l6b").sf - 4 && f < LN("l7").sf - 4 ? "usage"
+type MM = "idle" | "access" | "note" | "runs" | "usage" | "steer";
+const monMode = (f: number): MM => f >= cue("l6b", "stop") - 6 && f < LN("l7").sf - 4 ? "steer" : f >= LN("l6b").sf - 4 && f < LN("l7").sf - 4 ? "usage"
   : f >= LN("l5").sf - 4 && f < LN("l5b").sf - 4 ? "runs" : f >= cue("l3", "select") - 6 && f < LN("l4").sf - 4 ? "note" : f >= AC && f < LN("l4").sf - 4 ? "access" : "idle";
 const SH = "support.claude.com";
 const MonInner: React.FC<{ f: number; m: MM }> = ({ f, m }) => {
@@ -106,8 +106,7 @@ const MonInner: React.FC<{ f: number; m: MM }> = ({ f, m }) => {
   if (m === "access") return art("art-avail.png", 570, 400, 0, [{ y: 36, h: 36, a: cue("l3", "paid") - 4, c: S5.amber }, { y: 84, h: 52, a: cue("l3", "paid") + 14, c: P5.violet }], "Get started with Claude Cowork · read this week");
   if (m === "note") return art("art-note.png", 570, 155, 0, [{ y: 36, h: 114, a: cue("l3", "select") - 2, c: P5.ok }], "Get started with Claude Cowork · read this week");
   if (m === "runs") return art("art-runs.png", 570, 510, 215, [{ y: 246, h: 28, a: cue("l5", "steps") - 6, c: S5.amber }, { y: 278, h: 28, a: cue("l5", "steps") + 6, c: P5.flow }, { y: 310, h: 48, a: cue("l5", "reads") - 4, c: P5.violet }, { y: 364, h: 28, a: cue("l5", "organizes") - 4, c: P5.hub }, { y: 396, h: 48, a: cue("l5", "builds") - 4, c: P5.ok }, { y: 458, h: 50, a: cue("l5", "steer") - 4, c: P5.flow }], "How Claude Cowork runs your tasks");
-  if (m === "usage") return art("art-usage.png", 570, 205, 0, [{ y: 56, h: 60, a: LN("l6b").sf + 8, c: S5.amber }], "Claude Cowork and chat are one Claude · read this week");
-  if (m === "del") return art("art-del.png", 570, 135, 0, [{ y: 40, h: 50, a: cue("l6b", "deleting") - 6, c: P5.flow }], "Claude Cowork and chat are one Claude · read this week");
+  if (m === "usage") return art("art-usage2.png", 570, 250, 0, [{ y: 54, h: 64, a: LN("l6b").sf + 8, c: S5.amber }, { y: 186, h: 56, a: cue("l6b", "deleting") - 6, c: P5.flow }], "Claude Cowork and chat are one Claude · read this week");
   if (m === "steer") return art("art-steer.png", 570, 365, 150, [{ y: 268, h: 92, a: cue("l6b", "stop") - 4, c: P5.ok }], "Claude Cowork and chat are one Claude · read this week");
   return art("art-download.png", 540, 617, 120, [{ y: 180, h: 142, a: 12, c: P5.flow }], "claude.com/download · read this week");
 };

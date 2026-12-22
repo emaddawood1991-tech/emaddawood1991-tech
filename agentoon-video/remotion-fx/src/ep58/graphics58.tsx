@@ -4,6 +4,7 @@ import { clamp } from "../fx/math";
 import { pr } from "../ep31/screens";
 import { S5, serif, sans, mono, Glass, Tag, Big } from "../ep54/graphics54";
 import { OfficialY, PathBar, Banner } from "../ep56/graphics56";
+import TRKJ from "../../public/data/ep58-trk.json";
 export { S5, serif, sans, Glass, Tag, Big, OfficialY, PathBar, Banner };
 
 /** STYLE 5 · CLASS 05 "STOP CHATTING WITH CLAUDE. START GIVING IT REAL WORK." (repo episode 58) motion-graphics package.
@@ -12,7 +13,7 @@ export { S5, serif, sans, Glass, Tag, Big, OfficialY, PathBar, Banner };
 export const P5 = { hub: "#D97757", flow: "#3FD8FF", ok: "#36D399", warn: "#FF5D6C", amber: "#FFB347", xlsx: "#2E9D5B", docx: "#4C8DF6", sun: "#FFC857", violet: "#A78BFA" };
 export const A58 = (n: string) => `ep58/src/${n}`;
 const MARK = "ep58/logos/claude-mark.png";
-export const TRK = { w: 1090, h: 620, cols: [12, 104, 416, 520, 659, 763, 902, 1076], head: [10, 59], row0: 59, rowH: 50 };   // tracker.png geometry (native px)
+export const TRK = { w: TRKJ.w, h: TRKJ.h, cols: TRKJ.cols, head: TRKJ.head, row0: TRKJ.row0, rowH: TRKJ.rowH };   // tracker.png geometry (native px), detected from the LibreOffice render by scripts/make_ep58_assets.py
 
 export const Hub58: React.FC<{ w?: number; label?: boolean }> = ({ w = 170, label = true }) => (
   <div style={{ width: w, borderRadius: 22, background: "linear-gradient(160deg, rgba(34,48,86,.97), rgba(12,20,42,.96))", border: `3px solid ${P5.hub}`, boxShadow: `0 0 34px ${P5.hub}66, 0 14px 36px rgba(0,0,0,.5)`, padding: "12px 0 10px", display: "flex", flexDirection: "column", alignItems: "center" }}>
@@ -41,7 +42,7 @@ export const HookFiles: React.FC<{ f: number; cues: number[]; out: number }> = (
     <div style={{ position: "absolute", left: 650, top: 440, width: 394, opacity: outs, transform: `translateX(${(1 - outs) * -60}px)` }}>
       <div style={{ borderRadius: 16, border: `3px solid ${P5.xlsx}`, background: "#FAFAF8", boxShadow: "0 10px 28px rgba(0,0,0,.5)", overflow: "hidden" }}>
         <div style={{ height: 32, background: P5.xlsx, display: "flex", alignItems: "center", padding: "0 12px", fontFamily: sans, fontWeight: 900, fontSize: 20, color: "#fff" }}>Project_Tracker.xlsx</div>
-        <Img src={staticFile(A58("tracker.png"))} style={{ width: 394, height: 394 * 620 / 1090, display: "block" }} /></div></div>
+        <Img src={staticFile(A58("tracker.png"))} style={{ width: 394, height: 394 * TRK.h / TRK.w, display: "block" }} /></div></div>
     <div style={{ position: "absolute", left: 650, top: 640, width: 394, opacity: pr(f, cues[3] + 8, cues[3] + 24), transform: `translateX(${(1 - pr(f, cues[3] + 8, cues[3] + 24)) * -60}px)` }}>
       <div style={{ borderRadius: 16, border: `3px solid ${P5.docx}`, background: "#FAFAF8", boxShadow: "0 10px 28px rgba(0,0,0,.5)", overflow: "hidden" }}>
         <div style={{ height: 32, background: P5.docx, display: "flex", alignItems: "center", padding: "0 12px", fontFamily: sans, fontWeight: 900, fontSize: 20, color: "#fff" }}>Progress_Report.docx</div>
@@ -160,10 +161,10 @@ export const RealPanel: React.FC<{ f: number; src: string; nw: number; nh: numbe
 
 /** l6: the two example files (built locally from the demo data): Excel, then Word, then the Excel check. cues: excel, word, date, owner, status, fix. */
 export const FilesViewer: React.FC<{ f: number; cues: number[]; out: number; facts: { tasks: number; done: number; in_progress: number; not_started: number } }> = ({ f, cues, out, facts }) => {
-  const o = pr(f, cues[0] - 8, cues[0]) * (1 - pr(f, out - 10, out)); const W = 1000, s = W / TRK.w; const stage = f < cues[1] ? 0 : f < cues[2] - 8 ? 1 : 2;
+  const o = pr(f, cues[0] - 8, cues[0]) * (1 - pr(f, out - 10, out)); const W = 960, s = W / TRK.w; const stage = f < cues[1] ? 0 : f < cues[2] - 8 ? 1 : 2;
   const colBox = (c0: number, c1: number) => ({ x: TRK.cols[c0] * s, w: (TRK.cols[c1] - TRK.cols[c0]) * s });
   const rows = (i: number) => (TRK.row0 + TRK.rowH * i) * s;
-  const Excel = (<div style={{ position: "absolute", left: 40, top: 436, width: W, opacity: pr(f, cues[0], cues[0] + 8) * (stage === 1 ? 0 : 1) }}>
+  const Excel = (<div style={{ position: "absolute", left: 60, top: 432, width: W, opacity: pr(f, cues[0], cues[0] + 8) * (stage === 1 ? 0 : 1) }}>
     <div style={{ borderRadius: 16, border: `4px solid ${P5.xlsx}`, background: "#FAFAF8", overflow: "hidden", boxShadow: "0 16px 40px rgba(0,0,0,.55)" }}>
       <div style={{ height: 40, background: P5.xlsx, display: "flex", alignItems: "center", padding: "0 16px", fontFamily: sans, fontWeight: 900, fontSize: 24, color: "#fff" }}>Project_Tracker.xlsx</div>
       <div style={{ position: "relative", width: W, height: TRK.h * s }}>
@@ -172,11 +173,11 @@ export const FilesViewer: React.FC<{ f: number; cues: number[]; out: number; fac
           return <div key={i} style={{ position: "absolute", left: b.x, top: (TRK.head[0]) * s, width: b.w, height: (TRK.row0 + TRK.rowH * 11 - TRK.head[0]) * s * p, background: `${c}22`, border: `4px solid ${c}`, borderRadius: 8, boxShadow: `0 0 18px ${c}66` }} />; }) : null}
         {stage === 2 ? [4, 5].map((i) => <div key={i} style={{ position: "absolute", left: 0, top: rows(i), width: W, height: TRK.rowH * s, background: `${P5.warn}30`, border: `4px solid ${P5.warn}`, borderRadius: 6, opacity: pr(f, cues[5], cues[5] + 9) }} />) : null}
       </div></div></div>);
-  const Word = (<div style={{ position: "absolute", left: 40, top: 436, width: W, opacity: stage === 1 ? pr(f, cues[1], cues[1] + 8) : 0 }}>
+  const Word = (<div style={{ position: "absolute", left: 60, top: 432, width: W, opacity: stage === 1 ? pr(f, cues[1], cues[1] + 8) : 0 }}>
     <div style={{ display: "flex", gap: 22 }}>
-      <div style={{ width: 456, borderRadius: 16, border: `4px solid ${P5.docx}`, background: "#FAFAF8", overflow: "hidden", boxShadow: "0 16px 40px rgba(0,0,0,.55)" }}>
+      <div style={{ width: 440, borderRadius: 16, border: `4px solid ${P5.docx}`, background: "#FAFAF8", overflow: "hidden", boxShadow: "0 16px 40px rgba(0,0,0,.55)" }}>
         <div style={{ height: 40, background: P5.docx, display: "flex", alignItems: "center", padding: "0 16px", fontFamily: sans, fontWeight: 900, fontSize: 24, color: "#fff" }}>Progress_Report.docx</div>
-        <div style={{ height: 470, overflow: "hidden" }}><Img src={staticFile(A58("report.png"))} style={{ width: 456, height: 456 * 1070 / 970, display: "block" }} /></div></div>
+        <div style={{ height: 470, overflow: "hidden" }}><Img src={staticFile(A58("report.png"))} style={{ width: 440, height: 440 * 1070 / 970, display: "block" }} /></div></div>
       <div style={{ flex: 1, borderRadius: 16, border: `3px solid ${S5.line}`, background: "rgba(10,17,36,.94)", padding: "20px 24px", fontFamily: sans, color: S5.ivory }}>
         <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 32, color: S5.amber }}>WHAT IT SAYS</div>
         {[[`${facts.tasks} tasks`, S5.ivory], [`${facts.done} done`, P5.ok], [`${facts.in_progress} in progress`, S5.amber], [`${facts.not_started} not started`, S5.dim]].map(([t, c], i) => <div key={i} style={{ marginTop: 12, fontWeight: 900, fontSize: 36, color: c as string, opacity: pr(f, cues[1] + 6 + i * 6, cues[1] + 14 + i * 6) }}>{t}</div>)}
@@ -185,8 +186,8 @@ export const FilesViewer: React.FC<{ f: number; cues: number[]; out: number; fac
   return (<div style={{ position: "absolute", inset: 0, zIndex: 66, opacity: o }}>
     <div style={{ position: "absolute", left: 40, top: 398, fontFamily: sans, fontWeight: 900, fontSize: 21, letterSpacing: 2, color: S5.amber }}>EXAMPLE FILES · BUILT LOCALLY FROM THE DEMO DATA · NOT CLAUDE'S OUTPUT</div>
     {Excel}{Word}
-    {stage === 2 ? <>{chips.map(([t, a, c], i) => { const p = pr(f, a, a + 9); return <div key={t} style={{ position: "absolute", left: 40 + i * 340, top: 836, width: 320, height: 66, borderRadius: 16, border: `4px solid ${c}`, background: `${c}26`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: sans, fontWeight: 900, fontSize: 34, color: S5.ivory, opacity: p, transform: `scale(${0.85 + 0.15 * p})` }}>{t}</div>; })}
-      <div style={{ position: "absolute", left: 40, top: 916, width: 1000, height: 70, borderRadius: 16, border: `4px solid ${P5.warn}`, background: `${P5.warn}26`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: sans, fontWeight: 900, fontSize: 30, color: S5.ivory, opacity: pr(f, cues[5], cues[5] + 9) }}>FIX THE GAPS: T-05 OWNER · T-06 DATE · BUDGET</div></> : null}
+    {stage === 2 ? <>{chips.map(([t, a, c], i) => { const p = pr(f, a, a + 9) * (1 - pr(f, cues[5] - 2, cues[5] + 4)); return <div key={t} style={{ position: "absolute", left: 60 + i * 330, top: 980, width: 300, height: 50, borderRadius: 16, border: `4px solid ${c}`, background: `${c}26`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: sans, fontWeight: 900, fontSize: 28, color: S5.ivory, opacity: p, transform: `scale(${0.85 + 0.15 * p})` }}>{t}</div>; })}
+      <div style={{ position: "absolute", left: 60, top: 980, width: 960, height: 50, borderRadius: 16, border: `4px solid ${P5.warn}`, background: `${P5.warn}26`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: sans, fontWeight: 900, fontSize: 26, color: S5.ivory, opacity: pr(f, cues[5], cues[5] + 9) }}>FIX THE GAPS: T-05 OWNER · T-06 DATE · BUDGET</div></> : null}
   </div>);
 };
 

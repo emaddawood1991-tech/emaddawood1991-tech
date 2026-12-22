@@ -1,0 +1,506 @@
+{
+ "meta": {
+  "episode": "58-style5-claude-masterclass-class05",
+  "topic": "Claude Masterclass Class 05: Cowork, from conversations to completed workflows",
+  "style": "style5-dawoud-masterclass",
+  "duration_s": 97.6,
+  "promise": "The viewer learns what Cowork is, what it needs (paid plan, desktop app for local folders), how to brief it (outcome, format, inputs), what a safe prompt contains, what happens during a task, what to check in the finished files, and that big tasks use more of the plan; no performance claims",
+  "note": "Creative hypothesis written alongside the render; NOT measured analytics. Timestamps are provisional and re-fitted to the final voice timing."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3,
+   "phase": "HOOK",
+   "narration": "You're still asking Claude questions? What if it could finish the entire job for you instead?",
+   "information": "Three loose files fly into Claude and two finished files come out",
+   "curiosity": "Is that possible, and is it real?",
+   "visual": "Close push on Dawoud, three demo files, two example files, STOP ASKING. START DELEGATING.",
+   "changes": 3,
+   "motion": "files fly into hub, outputs slide in",
+   "camera": "B close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "low thump + pops + chime",
+   "transition": "starts on the result",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "the two output files are EXAMPLES built locally from the demo data",
+     "status": "illustrative",
+     "source": "resources/demo/build_demo_deliverables.py"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 3,
+   "t1": 10,
+   "phase": "BOOST",
+   "narration": "In Class Four, we connected Claude to your apps. Now we go further. Cowork lets Claude plan multi-step tasks, work with your files, and hand back finished deliverables.",
+   "information": "Cowork = plan, work with files, deliver",
+   "curiosity": "What changes compared with connectors?",
+   "visual": "Wide pull-back, CLASS 04 > TODAY: COWORK, FROM ADVICE TO FINISHED FILES",
+   "changes": 3,
+   "motion": "path bar, banner",
+   "camera": "A wide pull-back",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "camera pull-back",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Cowork plans multi-step tasks, works with files, produces finished deliverables",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    }
+   ],
+   "hook": "before/after",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 10,
+   "t1": 16,
+   "phase": "REHOOK",
+   "narration": "(l2 end) ... hand back finished deliverables.",
+   "information": "Advice vs finished files",
+   "curiosity": "What exactly is the difference?",
+   "visual": "Banner FROM ADVICE TO FINISHED FILES",
+   "changes": 2,
+   "motion": "banner build",
+   "camera": "A wide",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "chime",
+   "transition": "slow push",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "same as above",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 15.8,
+   "t1": 21,
+   "phase": "REHOOK",
+   "narration": "A chat gives you an answer. Cowork takes a goal, makes a plan, does the work, and delivers files.",
+   "information": "Chat: question to answer; Cowork: goal, plan, work, deliver",
+   "curiosity": "Show me the difference",
+   "visual": "Chat vs Cowork diagram builds on the words; the weather starts to change at 20 s",
+   "changes": 5,
+   "motion": "nodes build on words, rain starts to thin",
+   "camera": "A wide",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "diagram build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Cowork takes a task through plan, steps and finished outputs",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    },
+    {
+     "text": "weather change is a stylised environment effect",
+     "status": "illustrative",
+     "source": "src/fx/weather.ts"
+    }
+   ],
+   "hook": "comparison",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 21,
+   "t1": 27,
+   "phase": "REHOOK",
+   "narration": "Open Claude on the web, or use the desktop app if you want it to reach folders on your computer.",
+   "information": "Web and desktop app; desktop needed for local folders",
+   "curiosity": "Do I need to install anything?",
+   "visual": "Web and desktop chips; the sky brightens",
+   "changes": 5,
+   "motion": "chips slide in; rain thins; clouds in time-lapse",
+   "camera": "A wide",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "chips",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Claude Desktop needed for local file access",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 27,
+   "t1": 33,
+   "phase": "REHOOK",
+   "narration": "Cowork needs a paid plan. If your message box shows Cowork, select it. Otherwise, just describe the task.",
+   "information": "Paid plan; select Cowork if shown, otherwise describe the task",
+   "curiosity": "Will I even see Cowork?",
+   "visual": "Monitor insert: real Availability crop (paid plans), then the real note about the new experience",
+   "changes": 4,
+   "motion": "insert opens, highlights",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick + sparkle",
+   "transition": "insert open",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Cowork available on paid plans (Pro, Max, Ultra, Team, Enterprise)",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    },
+    {
+     "text": "no separate Cowork mode in the new experience; rollout is staged",
+     "status": "verified",
+     "source": "support.claude.com Claude Cowork and chat are one Claude (read 2026-12-22)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 33,
+   "t1": 38,
+   "phase": "REHOOK",
+   "narration": "Let's give Claude a real assignment. I prepared three demonstration files: tasks, meeting notes, and a project brief.",
+   "information": "Three fictional demo files",
+   "curiosity": "What will we ask for?",
+   "visual": "Sunny medium shot, three file cards into the Claude hub, two REQUESTED output cards",
+   "changes": 6,
+   "motion": "cards slide in, paths draw",
+   "camera": "B medium push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops + chime",
+   "transition": "camera push",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "demo files are fictional",
+     "status": "illustrative",
+     "source": "resources/demo"
+    }
+   ],
+   "hook": "command",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 38,
+   "t1": 42,
+   "phase": "REHOOK",
+   "narration": "We ask for two finished files.",
+   "information": "Two requested outputs: an Excel tracker and a Word report",
+   "curiosity": "What exactly should the two files contain?",
+   "visual": "Two REQUESTED output cards (XLSX tracker, DOCX report) appear on the right of the Claude hub",
+   "changes": 6,
+   "motion": "cards slide in, paths draw",
+   "camera": "B medium push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops + chime",
+   "transition": "camera push",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "demo files are fictional",
+     "status": "illustrative",
+     "source": "resources/demo"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 42.5,
+   "t1": 50,
+   "phase": "PROOF",
+   "narration": "Notice the prompt. It asks for a plan first, flags missing information instead of inventing it, and never modifies the originals.",
+   "information": "The three safety clauses of the prompt",
+   "curiosity": "What makes this prompt safe?",
+   "visual": "Laptop insert: the exact prompt is typed; clauses highlight on the words; three chips",
+   "changes": 5,
+   "motion": "typing, highlights, chips",
+   "camera": "F laptop detail",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "typing + pops",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "prompt is shown, NOT run in this video",
+     "status": "illustrative",
+     "source": "recreated screen"
+    },
+    {
+     "text": "briefing: outcome, format, inputs",
+     "status": "verified",
+     "source": "support.claude.com Claude Cowork and chat are one Claude (read 2026-12-22)"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 50,
+   "t1": 56,
+   "phase": "REHOOK",
+   "narration": "Claude breaks the assignment into steps, reads the documents, organizes the information, and builds the files.",
+   "information": "Official five steps of a Cowork task",
+   "curiosity": "What happens while it works?",
+   "visual": "Monitor insert: the real official list of five steps, highlighted in order; illustration strip below",
+   "changes": 5,
+   "motion": "highlights, strip builds",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "ticks + pop",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Claude analyzes the request, creates a plan, breaks work into subtasks, runs code in an isolated environment, delivers outputs",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    },
+    {
+     "text": "the strip is an illustration",
+     "status": "illustrative",
+     "source": "labelled in video"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 56,
+   "t1": 60,
+   "phase": "REHOOK",
+   "narration": "You can follow its plan and steer it before the work continues.",
+   "information": "You keep visibility and can steer",
+   "curiosity": "Am I in control?",
+   "visual": "Official 'you maintain visibility' line highlighted; YOU CAN STEER chip",
+   "changes": 2,
+   "motion": "highlight",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "sparkle",
+   "transition": "same insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "you can steer or let Claude run independently",
+     "status": "verified",
+     "source": "support.claude.com Get started with Claude Cowork (read 2026-12-22)"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 60,
+   "t1": 66,
+   "phase": "REHOOK",
+   "narration": "The clearer your goal, format and inputs, the better the result. Say what you want, how it should look, and which files to use.",
+   "information": "Outcome, format, inputs",
+   "curiosity": "How do I brief it?",
+   "visual": "Real Get started crop, three bullets highlighted in order",
+   "changes": 4,
+   "motion": "highlights",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "push",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "outcome, format and inputs improve results",
+     "status": "verified",
+     "source": "support.claude.com Claude Cowork and chat are one Claude (read 2026-12-22)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 66,
+   "t1": 72,
+   "phase": "PAYOFF",
+   "narration": "When it finishes, open the Excel tracker and Word report.",
+   "information": "What finished files look like (examples)",
+   "curiosity": "Show me the files",
+   "visual": "Sunny wide shot, the example Excel tracker, then the example Word report; label says built locally, not Claude's output",
+   "changes": 4,
+   "motion": "panel swaps",
+   "camera": "A wide (sunny)",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "panel swap",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "files are EXAMPLES built by a script from the demo data",
+     "status": "illustrative",
+     "source": "resources/demo"
+    }
+   ],
+   "hook": "before/after",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs.",
+   "delivers_promise": true
+  },
+  {
+   "t0": 72,
+   "t1": 77,
+   "phase": "REHOOK",
+   "narration": "Check every date, owner and status against your source files, and fix anything before you use them.",
+   "information": "What to verify",
+   "curiosity": "What should I check?",
+   "visual": "Columns highlight on the words; DATES, OWNERS, STATUS checks; two flagged gaps; FIX THE GAPS",
+   "changes": 5,
+   "motion": "highlights, chips",
+   "camera": "A wide",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "ticks + chime",
+   "transition": "same panel",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "tracker values trace to the three source files; missing items are flagged, not invented",
+     "status": "verified",
+     "source": "resources/demo/*"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 77,
+   "t1": 82,
+   "phase": "REHOOK",
+   "narration": "Tasks like this use more of your plan than a quick question.",
+   "information": "Usage counts toward limits",
+   "curiosity": "Does it cost more?",
+   "visual": "Monitor insert: real 'How usage works' crop",
+   "changes": 3,
+   "motion": "highlight",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "longer agentic tasks generally use more of your plan",
+     "status": "verified",
+     "source": "support.claude.com Claude Cowork and chat are one Claude (read 2026-12-22)"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 82,
+   "t1": 86,
+   "phase": "REHOOK",
+   "narration": "Claude asks before permanently deleting files, and you can stop or redirect it anytime.",
+   "information": "Deletion protection and control",
+   "curiosity": "Is it safe?",
+   "visual": "Real crops about deleting and about stopping or redirecting; SafeChips",
+   "changes": 4,
+   "motion": "highlights",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "by default Claude asks before permanently deleting files in folders you connected (not computer use or its own task files)",
+     "status": "verified",
+     "source": "support.claude.com Claude Cowork and chat are one Claude (read 2026-12-22)"
+    },
+    {
+     "text": "you can stop or redirect Claude while it works",
+     "status": "verified",
+     "source": "support.claude.com Claude Cowork and chat are one Claude (read 2026-12-22)"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 86,
+   "t1": 90,
+   "phase": "VALUE",
+   "narration": "That's the difference between asking AI a question and delegating a task.",
+   "information": "Takeaway",
+   "curiosity": "What now?",
+   "visual": "Standing wide shot, sunny office, full legs, class card",
+   "changes": 3,
+   "motion": "walk-in",
+   "camera": "G final wide (legs)",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "steps + chime",
+   "transition": "walk in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Class Six = reusable skills",
+     "status": "reported",
+     "source": "curriculum registry"
+    }
+   ],
+   "hook": "before/after",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 90,
+   "t1": 97.6,
+   "phase": "CTA",
+   "narration": "In Class Six, we'll turn your best methods into reusable skills. Follow Agentoon.ai.",
+   "information": "Next class + follow",
+   "curiosity": "Class Six",
+   "visual": "Class card, SAVE THIS CLASS, FOLLOW @agentoon.ai, signature line",
+   "changes": 4,
+   "motion": "text builds",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "chime + sparkle",
+   "transition": "none",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "call to action only, no factual claim",
+     "status": "verified",
+     "source": "n/a"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  }
+ ]
+}

@@ -37,7 +37,7 @@ for row in ws.iter_rows(min_row=2):
     for c in row: c.border = Border(top=th, bottom=th, left=th, right=th)
     row[5].fill = PatternFill("solid", fgColor=fills[row[5].value])
     if row[6].value: row[6].font = Font(bold=True, color="C00000")
-for col, w in zip("ABCDEFG", [8, 27, 9, 12, 9, 12, 15]): ws.column_dimensions[col].width = w
+for col, w in zip("ABCDEFG", [8, 31, 9, 12, 9, 12, 19]): ws.column_dimensions[col].width = w
 for row in ws.iter_rows():
     for c in row: c.font = Font(name="Calibri", size=14, bold=c.font.bold, color=c.font.color)
 for r_ in range(1, ws.max_row + 1): ws.row_dimensions[r_].height = 24

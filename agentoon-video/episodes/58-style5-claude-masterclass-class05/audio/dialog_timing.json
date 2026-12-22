@@ -1,0 +1,82 @@
+{
+ "total": 95.38,
+ "lines": [
+  {
+   "id": "l1",
+   "scene": "hook",
+   "text": "You're still asking Claude questions? What if it could finish the entire job for you instead?",
+   "start": 0.2,
+   "end": 4.17
+  },
+  {
+   "id": "l2",
+   "scene": "recap",
+   "text": "In Class Four, we connected Claude to your apps. Now we go further. Cowork lets Claude plan multi-step tasks, work with your files, and hand back finished deliverables.",
+   "start": 4.37,
+   "end": 15.379
+  },
+  {
+   "id": "l2b",
+   "scene": "compare",
+   "text": "A chat gives you an answer. Cowork takes a goal, makes a plan, does the work, and delivers files.",
+   "start": 15.829,
+   "end": 21.121
+  },
+  {
+   "id": "l3",
+   "scene": "access",
+   "text": "Open Claude on the web, or use the desktop app if you want it to reach folders on your computer. Cowork needs a paid plan. If your message box shows Cowork, select it. Otherwise, just describe the task.",
+   "start": 21.321,
+   "end": 32.537
+  },
+  {
+   "id": "l4",
+   "scene": "task",
+   "text": "Let's give Claude a real assignment. I prepared three demonstration files: tasks, meeting notes, and a project brief. We ask for two finished files.",
+   "start": 32.987,
+   "end": 42.218
+  },
+  {
+   "id": "l4b",
+   "scene": "prompt",
+   "text": "Notice the prompt. It asks for a plan first, flags missing information instead of inventing it, and never modifies the originals.",
+   "start": 42.668,
+   "end": 49.959
+  },
+  {
+   "id": "l5",
+   "scene": "watch",
+   "text": "Claude breaks the assignment into steps, reads the documents, organizes the information, and builds the files. You can follow its plan and steer it before the work continues.",
+   "start": 50.159,
+   "end": 59.61
+  },
+  {
+   "id": "l5b",
+   "scene": "brief",
+   "text": "The clearer your goal, format and inputs, the better the result. Say what you want, how it should look, and which files to use.",
+   "start": 59.81,
+   "end": 66.294
+  },
+  {
+   "id": "l6",
+   "scene": "result",
+   "text": "When it finishes, open the Excel tracker and Word report. Check every date, owner and status against your source files, and fix anything before you use them.",
+   "start": 66.494,
+   "end": 76.865
+  },
+  {
+   "id": "l6b",
+   "scene": "usage",
+   "text": "Tasks like this use more of your plan than a quick question. Claude asks before permanently deleting files, and you can stop or redirect it anytime.",
+   "start": 77.315,
+   "end": 86.045
+  },
+  {
+   "id": "l7",
+   "scene": "close",
+   "text": "That's the difference between asking AI a question and delegating a task. In Class Six, we'll turn your best methods into reusable skills. Follow Agentoon.ai.",
+   "start": 86.245,
+   "end": 94.33
+  }
+ ]
+}
