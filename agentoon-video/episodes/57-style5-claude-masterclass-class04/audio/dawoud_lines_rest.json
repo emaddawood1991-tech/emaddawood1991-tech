@@ -1,0 +1,18 @@
+[
+ {
+  "id": "l6",
+  "text": "Not listed? Custom connectors use MCP, an open standard for connecting AI to tools. Open the connectors page, choose Add, then Custom and Web, enter the server's official remote address, and complete its sign-in."
+ },
+ {
+  "id": "l6b",
+  "text": "Custom connectors run from Anthropic's cloud, so the server needs a public address. Some need an account or an API key, and free plans get one custom connector."
+ },
+ {
+  "id": "l7",
+  "text": "Remember: connectors work with your permissions in each app. By default, Claude asks before it sends or changes anything. Review those permissions, only add servers you trust, and always check the results."
+ },
+ {
+  "id": "l8",
+  "text": "That's Class Four. In Class Five, we turn conversations into complete workflows. Follow Agentoon.ai."
+ }
+]
