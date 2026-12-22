@@ -1,0 +1,502 @@
+{
+ "meta": {
+  "episode": "57-style5-claude-masterclass-class04",
+  "topic": "Claude Masterclass Class 04: connectors",
+  "style": "style5-dawoud-masterclass",
+  "duration_s": 99.0,
+  "promise": "The viewer learns how to find and connect an app connector, switch it on per chat, ask a Drive question with a safety clause and check the cited source, what the Drive connector may change, other examples, custom MCP connectors and the safety habits; no performance claims",
+  "note": "Creative hypothesis written alongside the render; NOT measured analytics. Timestamps are provisional and re-fitted to the final voice timing."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3,
+   "phase": "HOOK",
+   "narration": "Still copying emails and documents into Claude? There's a smarter way.",
+   "information": "Five real connector cards (Drive, Gmail, Calendar, Slack, Notion) lie scattered like loose documents",
+   "curiosity": "Is that me?",
+   "visual": "Close push on Dawoud, scattered real directory cards, STOP COPYING AND PASTING",
+   "changes": 3,
+   "motion": "scatter, headline",
+   "camera": "B close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "low thump + pops",
+   "transition": "starts on the problem",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "cards are real crops of claude.ai/directory",
+     "status": "verified",
+     "source": "claude.ai/directory (public pages, read 2026-12-22)"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 3,
+   "t1": 8,
+   "phase": "BOOST",
+   "narration": "Connect your applications directly.",
+   "information": "The cards snap into a column and connect to Claude with flowing paths",
+   "curiosity": "How do they connect?",
+   "visual": "Cards snap + dashed paths to the Claude hub",
+   "changes": 3,
+   "motion": "magnetic snap, path draw",
+   "camera": "B close push",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "chime",
+   "transition": "snap transition",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "illustration of the idea",
+     "status": "illustrative",
+     "source": "labelled by headline"
+    }
+   ],
+   "hook": "before/after",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 8,
+   "t1": 14,
+   "phase": "REHOOK",
+   "narration": "In Class Three we organized memory and projects. Now connectors let Claude reach your apps.",
+   "information": "Class recap, then Claude appears at the centre of a network",
+   "curiosity": "What can it reach?",
+   "visual": "Wide pull-back, recap bar, hub appears",
+   "changes": 3,
+   "motion": "pull-back, hub spring",
+   "camera": "A wide pull-back",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pop + chime",
+   "transition": "pull-back reveal",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "series order",
+     "status": "verified",
+     "source": "data/CURRICULUM.md"
+    }
+   ],
+   "hook": "new information",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 14,
+   "t1": 20,
+   "phase": "REHOOK",
+   "narration": "Google Drive, Gmail, Calendar, Slack and Notion, using the permissions you grant.",
+   "information": "Five real logo tiles connect one by one; YOUR PERMISSIONS tag",
+   "curiosity": "Which apps, and who decides?",
+   "visual": "Logo tiles + dashed paths on each word, permissions chip",
+   "changes": 5,
+   "motion": "tile springs, path draw",
+   "camera": "A wide",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "5 pops + tick",
+   "transition": "held wide",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Drive, Gmail, Calendar by Google; Slack by Slack; Notion by Notion are listed in the Claude directory",
+     "status": "verified",
+     "source": "claude.ai/directory (public pages, read 2026-12-22)"
+    },
+    {
+     "text": "Claude inherits each person's permissions from the connected service",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11176164 (Use connectors to extend Claude's capabilities, read 2026-12-22)"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 20,
+   "t1": 25,
+   "phase": "REHOOK",
+   "narration": "Open Claude, click the plus button, hover over Connectors, and choose Manage connectors.",
+   "information": "Real help-article steps highlight in order: plus, Connectors, Manage connectors",
+   "curiosity": "Where do I click?",
+   "visual": "Monitor expands to the real article crop with drawn highlights",
+   "changes": 4,
+   "motion": "insert, highlights, path bar",
+   "camera": "E monitor",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh + ticks",
+   "transition": "monitor insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "From a chat: + > Connectors > Manage connectors",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11176164 (Use connectors to extend Claude's capabilities, read 2026-12-22)"
+    }
+   ],
+   "hook": "real demonstration",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 25,
+   "t1": 31,
+   "phase": "REHOOK",
+   "narration": "Click the plus next to Connectors, pick Google Drive, press Connect, and follow the authorization steps.",
+   "information": "The steps list moves on to Connect and the authentication prompts; the real Google Drive directory page appears",
+   "curiosity": "What does the connector page look like?",
+   "visual": "Article crop moves to the directory steps, real claude.ai/directory page panel, CONNECT > AUTHORIZE > USE progress",
+   "changes": 4,
+   "motion": "crop move, panel, progress",
+   "camera": "E monitor",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick + pop + chime",
+   "transition": "crop change",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Click Connect/Install, follow authentication prompts",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11176164 (Use connectors to extend Claude's capabilities, read 2026-12-22)"
+    },
+    {
+     "text": "directory page: Made by Google, Sign-in required",
+     "status": "verified",
+     "source": "claude.ai/directory (public pages, read 2026-12-22)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 31,
+   "t1": 37,
+   "phase": "REHOOK",
+   "narration": "Then, in any chat, open the plus menu, hover over Connectors, and switch Drive on for that conversation.",
+   "information": "The per-chat switch steps",
+   "curiosity": "How do I use it?",
+   "visual": "Insert on the use-connected-services steps, Drive: ON path bar",
+   "changes": 3,
+   "motion": "insert, highlights",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "ticks + sparkle",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Enable the services you want for that conversation by toggling them on",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11176164 (Use connectors to extend Claude's capabilities, read 2026-12-22)"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs.",
+   "hook": "technique"
+  },
+  {
+   "t0": 37,
+   "t1": 43,
+   "phase": "REHOOK",
+   "narration": "Now ask for what you need. Tell Claude to find your project brief in Google Drive, summarize the objectives, deadlines and deliverables, and link the original.",
+   "information": "The exact demo prompt types on the laptop; a document travels from Drive to Claude",
+   "curiosity": "What do I actually type?",
+   "visual": "Laptop detail, prompt types, Drive card to Claude, three slots appear",
+   "changes": 5,
+   "motion": "typing, travelling document, slots",
+   "camera": "F laptop",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "keyboard + 3 pops",
+   "transition": "laptop push-in",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "prompt text is the owner's demo prompt, not a result",
+     "status": "illustrative",
+     "source": "labelled PROMPT ONLY"
+    },
+    {
+     "text": "the three slots are an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "hook": "command",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 43,
+   "t1": 49,
+   "phase": "REHOOK",
+   "narration": "Say do not modify any files, then check the cited source.",
+   "information": "Safety clause in the prompt, then the source link slot; official note: Claude's responses cite sources with links",
+   "curiosity": "How do I know it is right?",
+   "visual": "Link slot highlights, CHECK THE CITED SOURCE banner",
+   "changes": 3,
+   "motion": "slot highlight, banner",
+   "camera": "F laptop",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "chime + tick",
+   "transition": "hold with build",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Responses include citations with links to the originals when available",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/10166901 (Use Google Workspace connectors, read 2026-12-22)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 49,
+   "t1": 56,
+   "phase": "PAYOFF",
+   "narration": "Claude can search and read your files, but it can only change files it created. Anything else, you change in Drive yourself.",
+   "information": "The promised smarter way is complete: connect, ask, check; and what the Drive connector may change",
+   "curiosity": "Is my data safe from edits?",
+   "visual": "Real article bullet highlighted, three permission chips",
+   "changes": 3,
+   "motion": "insert, chips",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Claude can change only files it created; sharing, moving, trashing others fails",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/10166901 (Use Google Workspace connectors, read 2026-12-22)"
+    }
+   ],
+   "delivers_promise": true,
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 56,
+   "t1": 61,
+   "phase": "REHOOK",
+   "narration": "The same idea works for Gmail, Calendar and Slack. Summarize unread project emails, review tomorrow's meetings, or catch up on a channel.",
+   "information": "Three example prompts with their real logos",
+   "curiosity": "What else can it do?",
+   "visual": "Three prompt cards slide in on the app names",
+   "changes": 3,
+   "motion": "card slides, icon wobble",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "3 pops",
+   "transition": "cut to cards",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "example prompts, not runs",
+     "status": "illustrative",
+     "source": "labelled EXAMPLE PROMPT \u00b7 NOT RUN"
+    },
+    {
+     "text": "Gmail/Calendar/Drive tools exist",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/10166901 (Use Google Workspace connectors, read 2026-12-22)"
+    }
+   ],
+   "hook": "comparison",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 61,
+   "t1": 66,
+   "phase": "REHOOK",
+   "narration": "Start with the apps you really use, not everything.",
+   "information": "Advice banner; tool access note",
+   "curiosity": "How many should I connect?",
+   "visual": "START WITH THE APPS YOU USE banner",
+   "changes": 2,
+   "motion": "banner",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "tick",
+   "transition": "hold",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "advice",
+     "status": "illustrative",
+     "source": "labelled as advice"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 66,
+   "t1": 72,
+   "phase": "PROOF",
+   "narration": "Not listed? Custom connectors use MCP, an open standard for connecting AI to tools. Open the connectors page, choose Add, then Custom and Web, enter the server's official remote address.",
+   "information": "Real article steps for custom connectors highlight: Add, Custom, Web, server URL, sign-in",
+   "curiosity": "What if my app is missing?",
+   "visual": "Monitor insert with the real custom connector steps",
+   "changes": 4,
+   "motion": "insert, highlights",
+   "camera": "E monitor",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "whoosh + ticks",
+   "transition": "monitor insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Add > Custom > Web > name > remote MCP server URL > authentication",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11176164 (Use connectors to extend Claude's capabilities, read 2026-12-22)"
+    },
+    {
+     "text": "MCP is an open standard created by Anthropic",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11175166 (custom connectors, remote MCP, read 2026-12-22)"
+    }
+   ],
+   "hook": "real demonstration",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 72,
+   "t1": 78,
+   "phase": "REHOOK",
+   "narration": "Custom connectors run from Anthropic's cloud, so the server needs a public address. Some need an account or an API key, and free plans get one custom connector.",
+   "information": "Claude, MCP and your app as a three-card diagram with three requirements",
+   "curiosity": "What are the catches?",
+   "visual": "Three tilted cards, connector paths, three requirement chips",
+   "changes": 5,
+   "motion": "card springs, chips",
+   "camera": "B medium",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "5 pops",
+   "transition": "cut to diagram",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Server must be reachable from the public internet on port 443; free users limited to one custom connector",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11175166 (custom connectors, remote MCP, read 2026-12-22)"
+    },
+    {
+     "text": "diagram is an illustration",
+     "status": "illustrative",
+     "source": "labelled ILLUSTRATION"
+    }
+   ],
+   "hook": "surprising feature",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 78,
+   "t1": 84,
+   "phase": "REHOOK",
+   "narration": "Remember: connectors work with your permissions in each app. By default, Claude asks before it sends or changes anything.",
+   "information": "Real article excerpt on approvals; shield with the safety habits",
+   "curiosity": "Who stays in control?",
+   "visual": "Insert with the real approval paragraph, shield panel builds",
+   "changes": 4,
+   "motion": "insert, shield",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops + tick",
+   "transition": "insert",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "By default, outside Auto mode, each action requires your explicit approval",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/10166901 (Use Google Workspace connectors, read 2026-12-22)"
+    }
+   ],
+   "hook": "common mistake",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 84,
+   "t1": 89,
+   "phase": "REHOOK",
+   "narration": "Review those permissions, only add servers you trust, and always check the results.",
+   "information": "Real MCP security guidance: trusted servers, review permissions, prompt-injection warning",
+   "curiosity": "What should I watch for?",
+   "visual": "Crop moves to the remote MCP security list with highlights",
+   "changes": 3,
+   "motion": "crop move, highlights",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "pops",
+   "transition": "crop change",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "Only connect to trusted servers; review requested permissions; be aware of prompt injections",
+     "status": "verified",
+     "source": "support.claude.com/en/articles/11175166 (custom connectors, remote MCP, read 2026-12-22)"
+    }
+   ],
+   "hook": "technique",
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 89,
+   "t1": 92,
+   "phase": "VALUE",
+   "narration": "Always check the results.",
+   "information": "The three habits close the loop",
+   "curiosity": "Anything else?",
+   "visual": "Shield checks complete",
+   "changes": 2,
+   "motion": "checks",
+   "camera": "A insert",
+   "robot": "none",
+   "legs_visible": false,
+   "sfx": "chime",
+   "transition": "hold",
+   "risk": "low",
+   "claims": [],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  },
+  {
+   "t0": 92,
+   "t1": 99,
+   "phase": "CTA",
+   "narration": "That's Class Four. In Class Five, we turn conversations into complete workflows. Follow Agentoon.ai.",
+   "information": "Final standing wide shot, class card, next class, follow CTA, signature",
+   "curiosity": "What is Class Five?",
+   "visual": "Dawoud walks in (full legs), class card CLASS 04/08, SAVE THIS CLASS, FOLLOW @agentoon.ai",
+   "changes": 4,
+   "motion": "walk-in, text builds",
+   "camera": "G final wide",
+   "robot": "none",
+   "legs_visible": true,
+   "sfx": "steps + chime + sparkle",
+   "transition": "pull-out",
+   "risk": "low",
+   "claims": [
+    {
+     "text": "series order per the owner's brief",
+     "status": "verified",
+     "source": "data/CURRICULUM.md"
+    }
+   ],
+   "note": "Dawoud teaches; robot not used. Seated rows hide the legs behind the desk; the closing row stands with full legs."
+  }
+ ]
+}

@@ -50,3 +50,10 @@ episodes/56-style5-claude-masterclass-class03/audio/*.wav
 episodes/56-style5-claude-masterclass-class03/audio/dawoud/
 episodes/56-style5-claude-masterclass-class03/out/*.mp4
 episodes/56-style5-claude-masterclass-class03/review/
+
+# Episode 57 (Style 5 Class 04) large regenerable files
+remotion-fx/public/audio/ep57-mix.wav
+episodes/57-style5-claude-masterclass-class04/audio/*.wav
+episodes/57-style5-claude-masterclass-class04/audio/dawoud/
+episodes/57-style5-claude-masterclass-class04/out/*.mp4
+episodes/57-style5-claude-masterclass-class04/review/

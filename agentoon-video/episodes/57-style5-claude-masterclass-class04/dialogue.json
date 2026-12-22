@@ -1,0 +1,68 @@
+[
+ {
+  "id": "l1",
+  "scene": "hook",
+  "who": "D",
+  "text": "Still copying emails and documents into Claude? There's a smarter way. Connect your applications directly."
+ },
+ {
+  "id": "l2",
+  "scene": "recap",
+  "who": "D",
+  "text": "In Class Three, we organized Claude's memory and projects. Now connectors let Claude reach apps like Google Drive, Gmail, Calendar, Slack and Notion, using the permissions you grant."
+ },
+ {
+  "id": "l3",
+  "scene": "connect",
+  "who": "D",
+  "text": "Open Claude, click the plus button, hover over Connectors, and choose Manage connectors. Click the plus next to Connectors, pick Google Drive, press Connect, and follow the authorization steps."
+ },
+ {
+  "id": "l3b",
+  "scene": "use",
+  "who": "D",
+  "text": "Then, in any chat, open the plus menu, hover over Connectors, and switch Drive on for that conversation."
+ },
+ {
+  "id": "l4",
+  "scene": "demo",
+  "who": "D",
+  "text": "Now ask for what you need. Tell Claude to find your project brief in Google Drive, summarize the objectives, deadlines and deliverables, and link the original. Say do not modify any files, then check the cited source."
+ },
+ {
+  "id": "l4b",
+  "scene": "drive",
+  "who": "D",
+  "text": "Claude can search and read your files, but it can only change files it created. Anything else, you change in Drive yourself."
+ },
+ {
+  "id": "l5",
+  "scene": "others",
+  "who": "D",
+  "text": "The same idea works for Gmail, Calendar and Slack. Summarize unread project emails, review tomorrow's meetings, or catch up on a channel. Start with the apps you really use, not everything."
+ },
+ {
+  "id": "l6",
+  "scene": "custom",
+  "who": "D",
+  "text": "Not listed? Custom connectors use MCP, an open standard for connecting AI to tools. Open the connectors page, choose Add, then Custom and Web, enter the server's official remote address, and complete its sign-in."
+ },
+ {
+  "id": "l6b",
+  "scene": "mcp",
+  "who": "D",
+  "text": "Custom connectors run from Anthropic's cloud, so the server needs a public address. Some need an account or an API key, and free plans get one custom connector."
+ },
+ {
+  "id": "l7",
+  "scene": "security",
+  "who": "D",
+  "text": "Remember: connectors work with your permissions in each app. By default, Claude asks before it sends or changes anything. Review those permissions, only add servers you trust, and always check the results."
+ },
+ {
+  "id": "l8",
+  "scene": "cta",
+  "who": "D",
+  "text": "That's Class Four. In Class Five, we turn conversations into complete workflows. Follow Agentoon.ai."
+ }
+]
