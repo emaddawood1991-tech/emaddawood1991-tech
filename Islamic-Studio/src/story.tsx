@@ -3,13 +3,14 @@ import { AbsoluteFill, interpolate, Sequence, useCurrentFrame, useVideoConfig } 
 import { Environment3D } from "../environments/Environment3D";
 import { Vignette, VignetteName } from "../components/story/Vignettes";
 import { Fonts } from "../components/typography/text";
+import { BrandEnding, CompassMark } from "../components/story/Compass";
 
 export type Word = { w: string; t: number; gold?: boolean };
 export type Line = { words: Word[]; end: number };
 export type Scene = { start: number; end: number; environment: string; move?: string; vignette: VignetteName; shade?: number };
 export type StoryProps = {
   title: string; duration: number; scenes: Scene[]; lines: Line[];
-  verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number;
+  verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number; brand?: string;
 };
 
 const X = 18; // crossfade frames
@@ -76,7 +77,7 @@ const Card = ({ title, sub }: { title: string; sub?: string }) => {
   );
 };
 
-export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration }: StoryProps) => {
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand }: StoryProps) => {
   const { fps } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   const total = at(duration);
@@ -95,7 +96,14 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
       {verse && verseRef && verseAt && (
         <Sequence from={at(verseAt[0])} durationInFrames={at(verseAt[1]) - at(verseAt[0])}><Verse text={verse} reference={verseRef} /></Sequence>
       )}
-      <Sequence from={at(endAt)}><Card title={title} sub={credit} /></Sequence>
+      {brand && (
+        <Sequence durationInFrames={at(endAt)}>
+          <div style={{ position: "absolute", top: 92, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center", opacity: 0.62, fontFamily: "'Amiri'", fontSize: 34, color: "#e9c277", direction: "rtl", textShadow: "0 2px 6px #000" }}>
+            <CompassMark size={70} />{brand}
+          </div>
+        </Sequence>
+      )}
+      <Sequence from={at(endAt)}>{brand ? <BrandEnding name={brand} credit={credit} /> : <Card title={title} sub={credit} />}</Sequence>
     </AbsoluteFill>
   );
 };

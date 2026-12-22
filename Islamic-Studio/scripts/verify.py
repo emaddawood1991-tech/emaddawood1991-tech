@@ -42,8 +42,11 @@ def source_text(c):
 def main(ep):
     ep = Path(ep)
     episode = json.loads((ep / "episode.json").read_text(encoding="utf-8"))
-    claims = json.loads((ep / "sources.json").read_text(encoding="utf-8")).get("claims", [])
-    results, ok = [], bool(claims)
+    sources = json.loads((ep / "sources.json").read_text(encoding="utf-8"))
+    claims = sources.get("claims", [])
+    # a talk that quotes nothing must say so explicitly, and may not show a verse card
+    none = not claims and sources.get("no_quotations") is True and not episode["props"].get("verse")
+    results, ok = [], bool(claims) or none
     for c in claims:
         src = source_text(c)
         match = bool(src) and skeleton(c["arabic"]) in skeleton(src)
@@ -55,7 +58,9 @@ def main(ep):
         ok &= match
         ref = f"Quran {c.get('surah')}:{c.get('ayah')}" if c["type"] == "quran" else f"{c.get('collection')} {c.get('number')}"
         results.append({"reference": ref, "matched": match, "sourceExcerpt": (src or "")[-400:]})
-    if not claims:
+    if none:
+        results.append({"reference": "no Quran or hadith quoted or displayed", "matched": True})
+    elif not claims:
         results.append({"error": "no claims listed: add every religious text to sources.json"})
     (ep / "verification.json").write_text(json.dumps({"passed": ok, "results": results}, ensure_ascii=False, indent=2), encoding="utf-8")
     for r in results:

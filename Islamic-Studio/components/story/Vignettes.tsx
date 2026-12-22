@@ -3,6 +3,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { Figure } from "./Figure";
 import { Motion } from "../motion/library";
+import * as G from "./Guidance";
 
 const GROUND = 1600;
 const c = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -177,7 +178,7 @@ const WalkAway = ({ f, d }: { f: number; d: number }) => {
   );
 };
 
-export const vignettes = { meet: Meet, harsh: Harsh, separate: Separate, offer: Offer, receive: Receive, patience: Patience, flower: Flower, light: LightDoor, upright: Upright, walkaway: WalkAway, none: () => null } as const;
+export const vignettes = { meet: Meet, harsh: Harsh, separate: Separate, offer: Offer, receive: Receive, patience: Patience, flower: Flower, light: LightDoor, upright: Upright, walkaway: WalkAway, book: G.OpenBook, lanterns: G.Lanterns, compass: G.Compass, gap: G.Gap, pages: G.Pages, bridge: G.Bridge, roots: G.Roots, mist: G.Mist, path: G.Path, method: G.Method, none: () => null } as const;
 export type VignetteName = keyof typeof vignettes;
 
 export const Vignette = ({ name }: { name: VignetteName }) => {

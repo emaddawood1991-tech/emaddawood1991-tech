@@ -1,0 +1,6 @@
+size=       0kB time=00:00:00.00 bitrate=N/A speed=   0x    [silencedetect @ 0x55f2a31dca40] silence_start: 75.5457
+[silencedetect @ 0x55f2a31dca40] silence_end: 76.0316 | silence_duration: 0.485941
+[silencedetect @ 0x55f2a31dca40] silence_start: 77.1984
+[silencedetect @ 0x55f2a31dca40] silence_end: 79.5849 | silence_duration: 2.38651
+    I:         -18.1 LUFS
+    LRA:         2.5 LU

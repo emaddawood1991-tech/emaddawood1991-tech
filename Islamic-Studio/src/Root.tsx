@@ -3,7 +3,6 @@ import { environments } from "../environments";
 import { Environment3D } from "../environments/Environment3D";
 import { Dhikr, DhikrProps, MotionSheet, TypeSheet } from "./demos";
 import { Story, StoryProps } from "./story";
-import ep01 from "../episodes/ep01-akhlaq/episode.json";
 import demo from "../episodes/tech-demo-subhanallah/episode.json";
 
 const EnvClip = ({ name }: { name: string }) => {
@@ -27,13 +26,16 @@ const Patch = ({ frames, ...p }: StoryProps & { frames: number[] }) => {
   return <Freeze frame={frames[Math.min(n, frames.length - 1)]}><Story {...p} /></Freeze>;
 };
 
+// No episode content as default: input props are merged over these, so anything here would leak into other videos.
+const EMPTY: StoryProps = { title: "", duration: 2, scenes: [], lines: [], credit: "", endAt: 2 };
+
 export const Root = () => (
   <>
     <Composition id="dhikr" component={Dhikr} calculateMetadata={length} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
     <Composition id="dhikr-wide" component={Dhikr} calculateMetadata={length} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
-    <Composition id="story" component={Story} width={1080} height={1920} fps={30} durationInFrames={1660} calculateMetadata={({ props }: { props: StoryProps }) => ({ durationInFrames: Math.round(props.duration * 30) })} defaultProps={ep01.props as never} />
+    <Composition id="story" component={Story} width={1080} height={1920} fps={30} durationInFrames={1660} calculateMetadata={({ props }: { props: StoryProps }) => ({ durationInFrames: Math.round(props.duration * 30) })} defaultProps={EMPTY} />
     {/* re-render chosen frames of the story: props.frames lists them */}
-    <Composition id="story-patch" component={Patch} width={1080} height={1920} fps={30} durationInFrames={1660} defaultProps={{ ...ep01.props, frames: [0] } as never} />
+    <Composition id="story-patch" component={Patch} width={1080} height={1920} fps={30} durationInFrames={1660} defaultProps={{ ...EMPTY, frames: [0] } as never} />
     <Composition id="motion-sheet" component={MotionSheet} width={1920} height={2200} fps={30} durationInFrames={120} />
     <Composition id="type-sheet" component={TypeSheet} width={1920} height={1920} fps={30} durationInFrames={60} />
     {Object.keys(environments).flatMap((name) =>
