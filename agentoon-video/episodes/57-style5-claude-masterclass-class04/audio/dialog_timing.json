@@ -1,0 +1,82 @@
+{
+ "total": 98.915,
+ "lines": [
+  {
+   "id": "l1",
+   "scene": "hook",
+   "text": "Still copying emails and documents into Claude? There's a smarter way. Connect your applications directly.",
+   "start": 0.2,
+   "end": 6.714
+  },
+  {
+   "id": "l2",
+   "scene": "recap",
+   "text": "In Class Three, we organized Claude's memory and projects. Now connectors let Claude reach apps like Google Drive, Gmail, Calendar, Slack and Notion, using the permissions you grant.",
+   "start": 6.914,
+   "end": 15.47
+  },
+  {
+   "id": "l3",
+   "scene": "connect",
+   "text": "Open Claude, click the plus button, hover over Connectors, and choose Manage connectors. Click the plus next to Connectors, pick Google Drive, press Connect, and follow the authorization steps.",
+   "start": 15.67,
+   "end": 25.457
+  },
+  {
+   "id": "l3b",
+   "scene": "use",
+   "text": "Then, in any chat, open the plus menu, hover over Connectors, and switch Drive on for that conversation.",
+   "start": 25.907,
+   "end": 31.366
+  },
+  {
+   "id": "l4",
+   "scene": "demo",
+   "text": "Now ask for what you need. Tell Claude to find your project brief in Google Drive, summarize the objectives, deadlines and deliverables, and link the original. Say do not modify any files, then check the cited source.",
+   "start": 31.566,
+   "end": 44.481
+  },
+  {
+   "id": "l4b",
+   "scene": "drive",
+   "text": "Claude can search and read your files, but it can only change files it created. Anything else, you change in Drive yourself.",
+   "start": 44.931,
+   "end": 51.605
+  },
+  {
+   "id": "l5",
+   "scene": "others",
+   "text": "The same idea works for Gmail, Calendar and Slack. Summarize unread project emails, review tomorrow's meetings, or catch up on a channel. Start with the apps you really use, not everything.",
+   "start": 51.805,
+   "end": 61.208
+  },
+  {
+   "id": "l6",
+   "scene": "custom",
+   "text": "Not listed? Custom connectors use MCP, an open standard for connecting AI to tools. Open the connectors page, choose Add, then Custom and Web, enter the server's official remote address, and complete its sign-in.",
+   "start": 61.408,
+   "end": 71.803
+  },
+  {
+   "id": "l6b",
+   "scene": "mcp",
+   "text": "Custom connectors run from Anthropic's cloud, so the server needs a public address. Some need an account or an API key, and free plans get one custom connector.",
+   "start": 72.253,
+   "end": 80.444
+  },
+  {
+   "id": "l7",
+   "scene": "security",
+   "text": "Remember: connectors work with your permissions in each app. By default, Claude asks before it sends or changes anything. Review those permissions, only add servers you trust, and always check the results.",
+   "start": 80.644,
+   "end": 91.169
+  },
+  {
+   "id": "l8",
+   "scene": "cta",
+   "text": "That's Class Four. In Class Five, we turn conversations into complete workflows. Follow Agentoon.ai.",
+   "start": 91.619,
+   "end": 97.865
+  }
+ ]
+}

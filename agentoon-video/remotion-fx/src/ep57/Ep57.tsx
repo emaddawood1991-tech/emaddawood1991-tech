@@ -164,7 +164,7 @@ const Over: React.FC = () => {
   const f = useCurrentFrame(); const L = (id: string) => LN(id); const l8 = L("l8"); const cl = cue("l8", "class");
   return (<>
     <Pile f={f} cues={[cue("l1", "emails"), cue("l1", "documents"), cue("l1", "claude"), cue("l1", "smarter"), cue("l1", "connect")]} snap={cue("l1", "connect") - 2} out={L("l2").sf + 6} />
-    <Big f={f} a={cue("l1", "copying")} out={L("l2").sf + 6} text="STOP COPYING AND PASTING" y={758} size={52} c={S5.amber} />
+    <Big f={f} a={cue("l1", "copying")} out={L("l2").sf + 6} text="STOP COPYING AND PASTING" y={772} size={50} c={S5.amber} />
     <PathBar f={f} a={cue("l2", "connectors") - 8} out={L("l3").sf - 2} parts={["CLASS 03 ✓", "TODAY: CONNECTORS"]} c={S5.ivory} />
     <Network f={f} cues={[cue("l2", "drive"), cue("l2", "gmail"), cue("l2", "calendar"), cue("l2", "slack"), cue("l2", "notion")]} hub={cue("l2", "connectors")} perm={cue("l2", "permissions")} out={L("l3").sf - 2} />
     <PathBar f={f} a={L("l3").sf + 2} out={SW} parts={["+", "Connectors", "Manage connectors"]} c={P4.flow} />
@@ -223,7 +223,7 @@ export const Ep57Cover: React.FC = () => (
     <div style={{ position: "absolute", left: 40, top: 80, fontFamily: sans, fontWeight: 900, fontSize: 34, color: S5.ivory, letterSpacing: 3, zIndex: 70 }}>AGENTOON<span style={{ color: S5.cyan }}>.AI</span></div>
     <div style={{ position: "absolute", left: 40, right: 40, top: 140, textAlign: "center", zIndex: 70 }}>
       <div style={{ fontFamily: sans, fontWeight: 900, fontSize: 44, color: S5.amber, letterSpacing: 8 }}>CLAUDE MASTERCLASS · 04</div>
-      <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 124, lineHeight: 1.0, color: S5.ivory, textShadow: "0 8px 0 rgba(0,0,0,.55)", marginTop: 14 }}>STOP USING<br />CLAUDE<br /><span style={{ color: P4.flow }}>WITHOUT</span><br /><span style={{ color: P4.hub }}>CONNECTORS</span></div></div>
-    <div style={{ position: "absolute", inset: 0, zIndex: 70, transform: "translateY(112px)" }}><Network f={200} cues={[0, 0, 0, 0, 0]} hub={0} perm={9999} out={1e9} /></div>
+      <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 74, lineHeight: 1.04, whiteSpace: "nowrap", color: S5.ivory, textShadow: "0 8px 0 rgba(0,0,0,.55)", marginTop: 14 }}>STOP USING CLAUDE<br /><span style={{ color: P4.flow, fontSize: 130 }}>WITHOUT</span><br /><span style={{ color: P4.hub, fontSize: 112 }}>CONNECTORS</span></div></div>
+    <div style={{ position: "absolute", inset: 0, zIndex: 70, transform: "translateY(96px)" }}><Network f={200} cues={[0, 0, 0, 0, 0]} hub={0} perm={9999} out={1e9} /></div>
     <div style={{ position: "absolute", left: 30, right: 30, bottom: 46, textAlign: "center", fontFamily: sans, fontWeight: 700, fontSize: 18, color: "rgba(246,241,231,.7)", zIndex: 70 }}>The Dawoud Masterclass · 8 classes · Facts: official Claude help pages, 2026-12-22 · Not an official Anthropic production</div>
   </AbsoluteFill>);

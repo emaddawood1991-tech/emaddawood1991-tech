@@ -4,6 +4,8 @@ Built from `SOURCE-ANALYSIS.md` (Iman Gadzhi, credited on screen). Every class i
 
 Series arc (maps the source's four tiers): **Classes 1-3 beginner · 4-5 novice · 6-7 intermediate · 8 pro.**
 
+> **Update (2026-12-22, owner brief for Class 04):** Class 04 = connectors (produced, repo episode 57); the owner's Class 04 teaser names Class 05 as "turn conversations into complete workflows", so Class 05 carries that title and absorbs briefing/10-80-10; Chrome and Cowork move to a later class. Class 03's closing line ("beyond the chat") now points at this connectors class.
+>
 > **Reorder (2026-12-22, owner brief for Class 03; supersedes the 2026-12-21 note below):** 03 memory + projects + instructions (the owner's brief, produced), 04 beyond the chat (connectors, Chrome, Cowork: the owner's Class 03 teaser), 05 briefing/10-80-10, 06 finished files, 07 skills + scheduled tasks, 08 build your own tool. Class 02's closing line ("Next class: how to brief Claude properly") and Class 01's ("three ways to give Claude context") now point at Class 05; either can be re-cut as a v2 under a new filename.
 >
 > **Earlier reorder (2026-12-21, owner brief for Class 02):** Models moved up to Class 02 (the owner's storyboard); briefing with context / 10-80-10 is now Class 03, memory Class 04. The Class 01 closing line still says "Next time: three ways to give Claude context"; it now points to Class 03, not Class 02. A Class 01 v2 with the teaser changed to "Next: choosing the right model" can be cut under a new filename if the owner wants it.
@@ -15,8 +17,8 @@ Shared rules for all classes: Dawoud teaches; one real source on screen per clas
 | 01 | Stop Wasting Your Money on Claude | beginner | 0:00-4:00 | usage factors, 5-hour and weekly limits (read 2026-12-21) |
 | 02 | Pick the Right Model | beginner | 9:30-12:30 | model menu, plan access, effort setting (verified 2026-12-21; PRODUCED AS PREVIEW, repo episode 55) |
 | 03 | Memory, Projects and Instructions: Stop Explaining Yourself | beginner | 6:30-9:30 | memory settings, projects, project instructions (verified 2026-12-22; PRODUCED AS PREVIEW, repo episode 56) |
-| 04 | Beyond the Chat: Connectors, Chrome and Cowork | novice | 12:30-18:30 | each product's official page and permissions |
-| 05 | Brief Claude Properly: the 10-80-10 Rule | beginner | 3:00-6:30 | file upload, asking questions first |
+| 04 | Stop Using Claude Without Connectors (connectors, custom MCP, safety) | novice | 12:30-18:30 | connectors help articles + claude.ai/directory (verified 2026-12-22; PRODUCED AS PREVIEW, repo episode 57). Chrome and Cowork were NOT covered; they move to a later class |
+| 05 | Conversations into Complete Workflows (owner's Class 04 teaser; includes briefing / 10-80-10 and asking questions first) | beginner | 3:00-6:30 | file upload, asking questions first |
 | 06 | Finished Files, Not Walls of Text | novice | 9:00-11:30 and 15:30 | file creation, Excel and PowerPoint add-in |
 | 07 | Skills and Scheduled Tasks | intermediate | 18:30-23:00 | Skills docs, scheduled tasks, third-party risk |
 | 08 | Build Your Own Tool, then the Full Masterclass | pro | 20:00-24:00 | Claude Design, Claude Code hand-off |

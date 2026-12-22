@@ -32,11 +32,11 @@ const HubTile: React.FC<{ w?: number; label?: boolean }> = ({ w = 220, label = t
 export const Pile: React.FC<{ f: number; cues: number[]; snap: number; out: number }> = ({ f, cues, snap, out }) => {
   const o = 1 - pr(f, out - 10, out); const k = pr(f, snap, snap + 18); const E = k * k * (3 - 2 * k);
   const scat: [number, number, number][] = [[40, 470, -7], [610, 452, 5], [70, 610, 4], [600, 600, -5], [330, 540, -2]];
-  const W = 380;
+  const W = 340;
   return (<div style={{ position: "absolute", inset: 0, zIndex: 66, opacity: o }}>
-    <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }}>{APPS.map((a, i) => { const y = 452 + i * 64 + 26; const d = `M ${50 + W} ${y} C ${640} ${y} ${660} 590 ${700} 590`; return <path key={a.id} d={d} fill="none" stroke={P4.flow} strokeWidth={5} strokeDasharray="12 9" strokeDashoffset={-f * 2.4} opacity={k * pr(f, snap + 8 + i * 3, snap + 20 + i * 3)} />; })}</svg>
+    <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }}>{APPS.map((a, i) => { const y = 452 + i * 58 + 22; const d = `M ${50 + W} ${y} C ${640} ${y} ${660} 590 ${700} 590`; return <path key={a.id} d={d} fill="none" stroke={P4.flow} strokeWidth={5} strokeDasharray="12 9" strokeDashoffset={-f * 2.4} opacity={k * pr(f, snap + 8 + i * 3, snap + 20 + i * 3)} />; })}</svg>
     {APPS.map((a, i) => {
-      const on = clamp((f - cues[i]) / 6); const s = scat[i]; const tx = 50, ty = 452 + i * 64;
+      const on = clamp((f - cues[i]) / 6); const s = scat[i]; const tx = 50, ty = 452 + i * 58;
       const x = s[0] + (tx - s[0]) * E, y = s[1] + (ty - s[1]) * E + Math.sin((f + i * 19) / 14) * 4 * (1 - E), r = s[2] * (1 - E);
       return <div key={a.id} style={{ position: "absolute", left: x, top: y, opacity: on, transform: `rotate(${r}deg) scale(${0.9 + 0.1 * on})` }}><CardImg id={a.id} w={W} /></div>; })}
     <div style={{ position: "absolute", left: 700, top: 500, opacity: k, transform: `scale(${0.85 + 0.15 * E})` }}><HubTile w={250} /></div>
@@ -46,8 +46,8 @@ export const Pile: React.FC<{ f: number; cues: number[]; snap: number; out: numb
 
 /** l2: Claude at the centre, five real logo tiles around it, connection paths drawn on the words. */
 export const Network: React.FC<{ f: number; cues: number[]; hub: number; perm: number; out: number }> = ({ f, cues, hub, perm, out }) => {
-  const o = 1 - pr(f, out - 10, out); const cx = 540, cy = 650;
-  const pts: [number, number][] = [[200, 560], [540, 470], [880, 560], [790, 765], [290, 765]];
+  const o = 1 - pr(f, out - 10, out); const cx = 540, cy = 700;
+  const pts: [number, number][] = [[200, 620], [540, 540], [880, 620], [790, 810], [290, 810]];
   const hp = spring({ frame: f - hub, fps: 30, config: { damping: 13, stiffness: 150, mass: 0.8 } });
   return (<div style={{ position: "absolute", inset: 0, zIndex: 66, opacity: o }}>
     <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }}>
@@ -59,7 +59,7 @@ export const Network: React.FC<{ f: number; cues: number[]; hub: number; perm: n
           <Img src={staticFile(LG(APPS[i].id))} style={{ width: 96, height: 96 }} /></div>
         <div style={{ marginTop: 6, fontFamily: sans, fontWeight: 900, fontSize: 24, color: S5.ivory, textShadow: "0 3px 0 rgba(0,0,0,.7)", whiteSpace: "nowrap", marginLeft: -20, marginRight: -20 }}>{APPS[i].name}</div></div>); })}
     <div style={{ position: "absolute", left: 140, right: 140, top: 398 + 0, textAlign: "center", opacity: 0 }} />
-    <div style={{ position: "absolute", left: 120, right: 120, top: 826, textAlign: "center", opacity: pr(f, perm, perm + 10) }}>
+    <div style={{ position: "absolute", left: 120, right: 120, top: 902, textAlign: "center", opacity: pr(f, perm, perm + 10) }}>
       <span style={{ display: "inline-block", padding: "10px 24px", borderRadius: 18, border: `3px solid ${P4.perm}`, background: "rgba(8,13,28,.92)", fontFamily: sans, fontWeight: 900, fontSize: 30, letterSpacing: 2, color: S5.ivory }}>USING <span style={{ color: P4.perm }}>YOUR</span> PERMISSIONS</span></div>
   </div>);
 };
@@ -100,8 +100,8 @@ export const DemoFlow: React.FC<{ f: number; find: number; slots: number[]; src:
 export const PermPanel: React.FC<{ f: number; cues: number[]; out: number }> = ({ f, cues, out }) => {
   const o = pr(f, cues[0] - 10, cues[0]) * (1 - pr(f, out - 8, out)); const R: [string, string][] = [["SEARCH + READ  ✓", P4.ok], ["CHANGE: ONLY FILES CLAUDE CREATED", P4.perm], ["OTHER FILES: YOU CHANGE THEM IN DRIVE", P4.warn]];
   return (<div style={{ position: "absolute", left: 392, top: 1150, width: 650, height: 330, borderRadius: 24, background: "linear-gradient(160deg, rgba(20,30,58,.95), rgba(10,17,36,.93))", border: `3px solid ${P4.perm}`, zIndex: 70, opacity: o, padding: "16px 22px", transform: `translateY(${(1 - o) * 24}px)` }}>
-    <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 38, color: P4.perm, marginBottom: 6 }}>GOOGLE DRIVE CONNECTOR</div>
-    {R.map(([t, c], i) => { const p = pr(f, cues[i], cues[i] + 9); return <div key={t} style={{ marginTop: 12, padding: "14px 16px", borderRadius: 14, border: `3px solid ${c}`, background: `${c}22`, fontFamily: sans, fontWeight: 900, fontSize: 27, color: S5.ivory, opacity: p, transform: `translateX(${(1 - p) * 50}px)` }}>{t}</div>; })}</div>);
+    <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 32, color: P4.perm, marginBottom: 2, whiteSpace: "nowrap" }}>GOOGLE DRIVE CONNECTOR</div>
+    {R.map(([t, c], i) => { const p = pr(f, cues[i], cues[i] + 9); return <div key={t} style={{ marginTop: 10, padding: "12px 14px", borderRadius: 14, border: `3px solid ${c}`, background: `${c}22`, fontFamily: sans, fontWeight: 900, fontSize: 25, color: S5.ivory, opacity: p, transform: `translateX(${(1 - p) * 50}px)` }}>{t}</div>; })}</div>);
 };
 
 /** l5: three example prompts, each with its real logo. They are examples, not runs. */
@@ -126,8 +126,8 @@ export const Mcp3D: React.FC<{ f: number; cues: number[]; out: number }> = ({ f,
     {N.map(([t, sub, c, rot], i) => { const p = spring({ frame: f - cues[i], fps: 30, config: { damping: 13, stiffness: 150, mass: 0.8 } }); const on = clamp((f - cues[i]) / 6);
       return (<div key={t} style={{ position: "absolute", left: 40 + i * 345, top: 440 + Math.sin((f + i * 24) / 20) * 5, width: 300, height: 232, borderRadius: 28, background: "linear-gradient(160deg, rgba(24,36,68,.96), rgba(10,17,36,.94))", border: `3px solid ${c}`, boxShadow: `0 22px 50px rgba(0,0,0,.55), 0 0 32px ${c}55`, opacity: on, transform: `rotateY(${rot * (1 - 0.35 * p)}deg) translateY(${(1 - p) * 44}px)`, textAlign: "center", padding: "20px 12px" }}>
         {i === 0 ? <Img src={staticFile(LG("claude-mark"))} style={{ width: 92, height: 92 }} /> : i === 1 ? <svg viewBox="0 0 100 100" width="92" height="92"><g stroke={c} strokeWidth="7" fill="none" strokeLinecap="round"><path d="M32 18v20M68 18v20M22 38h56v14a28 28 0 0 1-56 0z" /><path d="M50 80v12" /></g></svg> : <svg viewBox="0 0 100 100" width="92" height="92"><g stroke={c} strokeWidth="7" fill="none" strokeLinejoin="round"><rect x="14" y="20" width="72" height="60" rx="10" /><path d="M14 40h72M36 40v40" /></g></svg>}
-        <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 46, color: c, marginTop: 6 }}>{t}</div>
-        <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 24, color: S5.ivory, marginTop: 2 }}>{sub}</div></div>); })}
+        <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 38, color: c, marginTop: 6, whiteSpace: "nowrap" }}>{t}</div>
+        <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 21, color: S5.ivory, marginTop: 2, whiteSpace: "nowrap" }}>{sub}</div></div>); })}
     {chips.map(([t, c], i) => { const p = pr(f, cues[3 + i], cues[3 + i] + 9); return <div key={t} style={{ position: "absolute", left: 40 + i * 345, top: 706, width: 318, height: 78, borderRadius: 16, border: `3px solid ${c}`, background: `${c}20`, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", padding: "0 10px", fontFamily: sans, fontWeight: 900, fontSize: 23, lineHeight: 1.1, color: S5.ivory, opacity: p, transform: `translateY(${(1 - p) * 20}px)` }}>{t}</div>; })}
     <div style={{ position: "absolute", left: 40, top: 792, opacity: pr(f, cues[0], cues[0] + 8) }}><Tag text="ILLUSTRATION" c={S5.amber} size={19} /></div>
   </div>);
@@ -136,10 +136,10 @@ export const Mcp3D: React.FC<{ f: number; cues: number[]; out: number }> = ({ f,
 /** l7: shield with the four safety habits (official guidance: permissions, approvals, trusted servers, verify). */
 export const Shield: React.FC<{ f: number; cues: number[]; out: number }> = ({ f, cues, out }) => {
   const o = pr(f, cues[0] - 12, cues[0]) * (1 - pr(f, out - 10, out)); const R: [string, string][] = [["REVIEW THE PERMISSIONS", P4.perm], ["APPROVE SENDS + CHANGES", P4.flow], ["TRUSTED SERVERS ONLY", P4.violet], ["VERIFY THE RESULT", P4.ok]];
-  return (<div style={{ position: "absolute", left: 40, top: 436, width: 1000, height: 330, borderRadius: 26, background: "linear-gradient(160deg, rgba(24,36,68,.96), rgba(10,17,36,.94))", border: `3px solid ${P4.warn}`, zIndex: 66, opacity: o, boxShadow: `0 0 36px ${P4.warn}44`, padding: "18px 24px", transform: `translateY(${(1 - o) * 26}px)` }}>
-    <svg viewBox="0 0 120 140" width="190" height="222" style={{ position: "absolute", left: 24, top: 52 }}><path d="M60 8 L108 26 V70 C108 100 86 120 60 132 C34 120 12 100 12 70 V26 Z" fill={`${P4.warn}22`} stroke={P4.warn} strokeWidth="6" strokeLinejoin="round" /><path d="M38 70 L54 86 L84 52" fill="none" stroke={S5.ivory} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" opacity={pr(f, cues[0] + 6, cues[0] + 22)} /></svg>
-    <div style={{ position: "absolute", left: 250, top: 16, fontFamily: serif, fontWeight: 700, fontSize: 40, color: P4.warn }}>CONNECTED ≠ UNSUPERVISED</div>
-    {R.map(([t, c], i) => { const p = pr(f, cues[i], cues[i] + 9); return <div key={t} style={{ position: "absolute", left: 250, top: 74 + i * 62, width: 724, height: 52, borderRadius: 13, border: `3px solid ${c}`, background: `${c}20`, display: "flex", alignItems: "center", padding: "0 18px", fontFamily: sans, fontWeight: 900, fontSize: 28, color: S5.ivory, opacity: p, transform: `translateX(${(1 - p) * 60}px)` }}><span style={{ color: c, marginRight: 12 }}>✓</span>{t}</div>; })}</div>);
+  return (<div style={{ position: "absolute", left: 392, top: 1150, width: 650, height: 330, borderRadius: 24, background: "linear-gradient(160deg, rgba(24,36,68,.96), rgba(10,17,36,.94))", border: `3px solid ${P4.warn}`, zIndex: 70, opacity: o, boxShadow: `0 0 36px ${P4.warn}44`, transform: `translateY(${(1 - o) * 24}px)` }}>
+    <svg viewBox="0 0 120 140" width="120" height="140" style={{ position: "absolute", left: 14, top: 60 }}><path d="M60 8 L108 26 V70 C108 100 86 120 60 132 C34 120 12 100 12 70 V26 Z" fill={`${P4.warn}22`} stroke={P4.warn} strokeWidth="6" strokeLinejoin="round" /><path d="M38 70 L54 86 L84 52" fill="none" stroke={S5.ivory} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" opacity={pr(f, cues[0] + 6, cues[0] + 22)} /></svg>
+    <div style={{ position: "absolute", left: 22, top: 12, fontFamily: serif, fontWeight: 700, fontSize: 31, color: P4.warn, whiteSpace: "nowrap" }}>CONNECTED ≠ UNSUPERVISED</div>
+    {R.map(([t, c], i) => { const p = pr(f, cues[i], cues[i] + 9); return <div key={t} style={{ position: "absolute", left: 150, top: 62 + i * 65, width: 484, height: 54, borderRadius: 13, border: `3px solid ${c}`, background: `${c}20`, display: "flex", alignItems: "center", padding: "0 12px", fontFamily: sans, fontWeight: 900, fontSize: 23, color: S5.ivory, opacity: p, transform: `translateX(${(1 - p) * 50}px)`, whiteSpace: "nowrap" }}><span style={{ color: c, marginRight: 8 }}>✓</span>{t}</div>; })}</div>);
 };
 
 /** recreated screens (labelled) for the office laptop. */
