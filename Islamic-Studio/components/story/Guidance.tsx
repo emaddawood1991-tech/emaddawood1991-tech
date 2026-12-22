@@ -176,9 +176,10 @@ export const Mist = ({ f, d }: P) => {
       <Glow x={540} y={1200} r={440} o={0.2 + 0.6 * k} />
       <Book x={540} y={1330} s={1.25} />
       <Svg>
+        <defs><radialGradient id="veil"><stop offset="0%" stopColor="#8b95b4" stopOpacity={0.62} /><stop offset="60%" stopColor="#67708e" stopOpacity={0.32} /><stop offset="100%" stopColor="#57607a" stopOpacity={0} /></radialGradient></defs>
         {[-1, 1].map((side) => (
-          <g key={side} transform={`translate(${540 + side * (90 + 620 * k) + Math.sin(f / 25 + side) * 16} ${1110})`} opacity={c(f, 0, 14) * (1 - 0.6 * k)} style={{ filter: "blur(10px)" }}>
-            {[[0, 0, 150], [-140, 50, 110], [140, 46, 120], [-40, -90, 100], [80, -60, 96], [0, 120, 130]].map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r} fill="#57607a" opacity={0.9} />)}
+          <g key={side} transform={`translate(${540 + side * (110 + 560 * k)} 1140)`} opacity={c(f, 0, 14) * (1 - 0.6 * k)}>
+            {[[0, 0, 210, 80], [-90, 85, 180, 60], [70, -70, 160, 58], [110, 60, 190, 66], [-60, -130, 130, 46]].map(([x, y, rx, ry], i) => <ellipse key={i} cx={x + Math.sin(f / (24 + i * 5) + i + side) * 22} cy={y} rx={rx} ry={ry} fill="url(#veil)" />)}
           </g>
         ))}
       </Svg>
