@@ -10,5 +10,8 @@
 | generalife-gardens | Generalife Gardens | courtyard | softInterior | waterLevel | fountain+birds+wind |
 | andalus-library | Andalus Library | library | candlelight | pushIn | room+page |
 | andalus-balcony | Andalus Balcony | balcony | goldenHour | pullBack | wind |
+| andalus-market | سوق الأندلس, The Market of Knowledge | market | goldenHour | souqPush (also souqDrift, souqBack) | room+birds |
 
 Compositions use the folder name: `env-moonlight`, `env-moonlight-wide` (16:9), 15 s.
+
+Market story scenes (merchant stall, balance, books, storyteller) are in `components/story/Souq.tsx`.

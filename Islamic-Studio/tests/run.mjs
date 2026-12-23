@@ -19,7 +19,7 @@ for (const n of names) {
   const s = readFileSync(join(skills, n, "SKILL.md"), "utf8");
   check(`skill ${n}`, s.startsWith(`---\nname: ${n}\ndescription: `) && s.includes("\n---\n"));
 }
-for (const e of ["moonlight", "rain", "fajr", "sunset", "cordoba", "gardens", "library", "balcony"]) check(`preset ${e}`, json(`environments/${e}/preset.json`).id === ({ cordoba: "cordoba-mosque", gardens: "generalife-gardens" }[e] ?? `andalus-${e}`));
+for (const e of ["moonlight", "rain", "fajr", "sunset", "cordoba", "gardens", "library", "balcony", "market"]) check(`preset ${e}`, json(`environments/${e}/preset.json`).id === ({ cordoba: "cordoba-mosque", gardens: "generalife-gardens" }[e] ?? `andalus-${e}`));
 check("registry", json("registry/style-registry.json").entries.length > 0);
 
 const verify = (dir) => spawnSync("python3", ["scripts/verify.py", dir], { cwd: root }).status;

@@ -25,3 +25,8 @@
 8. Set duration from comfortable recitation speed.
 9. Never cut repetitions to fit a short video.
 10. Fountain ambience only unless explicitly told otherwise.
+
+## Episodes
+- EP01 akhlaq (55 s), EP02 Quran guidance (81 s), EP02 Istighfar (10 s, 5 optional reps).
+- EP03 A مثقف السوق (72.5 s, market environment). Check by ear: "آدم وحواء" at ~49 s.
+- EP03 B Istighfar x3 (29 s), count verified in Sahih al-Targhib 1623 (shamela.ws/book/171/901; dorar.net blocks automation).
