@@ -1,0 +1,27 @@
+{
+ "slug": "ep03-istighfar",
+ "composition": "dhikr",
+ "status": "blocked-until-reference-verified",
+ "props": {
+  "environment": "moonlight",
+  "phrase": "أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+  "lines": [
+   "أَسْتَغْفِرُ اللَّهَ",
+   "الَّذِي لَا إِلَهَ إِلَّا هُوَ",
+   "الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ"
+  ],
+  "source": "صحيح الترغيب والترهيب ١٦٢٣ · عن عبد الله بن مسعود رضي الله عنه",
+  "practiceLabel": "رددها ثلاث مرات",
+  "repetitions": 3,
+  "material": "turquoise",
+  "ticks": [
+   300,
+   540,
+   780
+  ],
+  "cycleStart": 60,
+  "closing": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+  "closingAt": 786,
+  "durationFrames": 870
+ }
+}

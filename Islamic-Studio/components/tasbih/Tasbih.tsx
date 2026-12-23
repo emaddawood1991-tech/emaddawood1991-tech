@@ -20,10 +20,10 @@ export const tickState = (frame: number, ticks: number[], lead = 40) => {
   return { count, inRep, since, done: count >= ticks.length };
 };
 
-export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel }: { ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
+export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40 }: { /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
   const frame = useCurrentFrame();
   const total = ticks.length;
-  const { count, inRep, since, done } = tickState(frame, ticks);
+  const { count, inRep, since, done } = tickState(frame, ticks, lead);
   const slide = count ? interpolate(since, [0, 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 0;
   const pos = count ? count - 1 + slide : 0; // bead index at the centre
   const [hi, body, edge, glow] = MAT[material];

@@ -5,10 +5,42 @@ import { evenTicks, Material, Tasbih } from "../components/tasbih/Tasbih";
 import { Motion, motion } from "../components/motion/library";
 import { Dip } from "../components/transitions/transitions";
 
-export type DhikrProps = { environment: string; phrase: string; source: string; practiceLabel: string; repetitions: number; material: Material; ticks?: number[] };
+export type DhikrProps = { environment: string; phrase: string; source: string; practiceLabel: string; repetitions: number; material: Material; ticks?: number[];
+  /** long dhikr: lines shown together, words lit in reading order once per repetition (ticks = end of each) */
+  lines?: string[]; cycleStart?: number; closing?: string; closingAt?: number; durationFrames?: number };
+
+const LongDhikr = ({ lines, starts, ends }: { lines: string[]; starts: number[]; ends: number[] }) => {
+  const frame = useCurrentFrame();
+  const words = lines.map((l) => l.split(" "));
+  // time per word follows its length in letters, so long words get longer
+  const weight = words.flat().map((w) => w.replace(/[\u064B-\u0652\u0670]/g, "").length + 1);
+  const total = weight.reduce((a, b) => a + b, 0);
+  const i = Math.max(starts.filter((s) => frame >= s).length - 1, 0);
+  const span = ends[i] - starts[i] - 20; // a breath before the next repetition
+  let n = 0, done = 0;
+  return (
+    <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 96, lineHeight: 1.75, direction: "rtl", textAlign: "center", opacity: interpolate(frame, [4, 36], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
+      {words.map((line, l) => (
+        <div key={l} style={{ whiteSpace: "nowrap" }}>
+          {line.map((w, k) => {
+            const at = starts[i] + (done / total) * span;
+            done += weight[n++];
+            const on = interpolate(frame, [at - 3, at + 9, ends[i] - 8, ends[i] + 2], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+            return (
+              <span key={k}>
+                <span style={{ display: "inline-block", color: on > 0.45 ? "#ffd98a" : "#fff5dc", textShadow: `0 3px 10px #000, 0 0 26px rgba(3,8,18,0.9), 0 0 ${34 * on}px rgba(216,179,106,${0.95 * on})` }}>{w}</span>
+                {k < line.length - 1 ? " " : null}
+              </span>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+  );
+};
 
 /** Text over environment: the reusable dhikr layout (9:16). */
-export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions, material, ticks }: DhikrProps) => {
+export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions, material, ticks, lines, cycleStart = 60, closing, closingAt }: DhikrProps) => {
   const frame = useCurrentFrame();
   const { durationInFrames: d, width, height } = useVideoConfig();
   const beats = ticks ?? evenTicks(repetitions, 60, d - 45);
@@ -19,13 +51,19 @@ export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions,
       <Fonts />
       <Environment3D name={environment} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,10,22,0.35), rgba(4,10,22,0.62) 25%, rgba(4,10,22,0.25) 45%, rgba(4,10,22,0.55) 75%, rgba(4,10,22,0.4))" }} />
-      <div style={{ position: "absolute", top: wide ? 60 : 250, width: "100%" }}>
-        <ArabicText text={phrase} preset="dhikr" anim="highlight" from={10} dur={30} size={wide ? 120 : 168} style={{ textShadow: `0 3px 10px #000, 0 0 ${30 + 40 * pulse}px rgba(216,179,106,${0.55 + 0.4 * pulse})` }} />
-        <ArabicText text={source} preset="source" anim="opacity" from={35} />
+      <div style={{ position: "absolute", top: wide ? 60 : lines ? 165 : 250, width: "100%" }}>
+        {lines ? <LongDhikr lines={lines} starts={[cycleStart, ...beats.slice(0, -1)]} ends={beats} /> :
+          <ArabicText text={phrase} preset="dhikr" anim="highlight" from={10} dur={30} size={wide ? 120 : 168} style={{ textShadow: `0 3px 10px #000, 0 0 ${30 + 40 * pulse}px rgba(216,179,106,${0.55 + 0.4 * pulse})` }} />}
+        <ArabicText text={source} preset="source" anim="opacity" from={lines ? 15 : 35} />
       </div>
       <div style={{ position: "absolute", top: wide ? 420 : 800, left: (width - 1080) / 2, opacity: interpolate(frame, [15, 45], [0, 1], { extrapolateRight: "clamp" }) }}>
-        <Tasbih ticks={beats} material={material} practiceLabel={practiceLabel} />
+        <Tasbih ticks={beats} material={material} practiceLabel={practiceLabel} lead={lines ? beats[0] - cycleStart : undefined} />
       </div>
+      {closing && closingAt !== undefined && (
+        <div style={{ position: "absolute", top: 1520, width: "100%", opacity: interpolate(frame, [closingAt, closingAt + 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
+          <ArabicText text={closing} preset="dua" anim="opacity" from={-40} dur={1} size={66} />
+        </div>
+      )}
       <Dip frame={frame} total={d} frames={14} />
     </AbsoluteFill>
   );

@@ -18,7 +18,7 @@ const EnvClip = ({ name }: { name: string }) => {
 };
 
 /** 10 s by default; narrated episodes stretch to fit the last spoken repetition. */
-const length = ({ props }: { props: DhikrProps }) => ({ durationInFrames: Math.max(300, (props.ticks?.at(-1) ?? 0) + 60) });
+const length = ({ props }: { props: DhikrProps }) => ({ durationInFrames: props.durationFrames ?? Math.max(300, (props.ticks?.at(-1) ?? 0) + 60) });
 
 /** Shows story frame frames[n] at frame n. Keeps the story's full length so scene progress is unchanged; render with --frames 0-(count-1). */
 const Patch = ({ frames, ...p }: StoryProps & { frames: number[] }) => {

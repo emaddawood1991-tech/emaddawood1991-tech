@@ -13,3 +13,15 @@
 
 ## Official Dhikr template (user request)
 - Use `presets/styles/dhikr-andalus.json` for every Dhikr episode: change only the dhikr and its verified supporting text. Same fountain-only audio, no voice.
+
+## Dhikr rules (permanent, user request)
+1. Verify exact Arabic wording.
+2. Verify the authentic source.
+3. Verify whether a specific count is established.
+4. Respect the original religious context.
+5. Never default to five.
+6. If the chosen narration gives a count, complete it.
+7. If no count is established, never present an editorial count as Sunnah.
+8. Set duration from comfortable recitation speed.
+9. Never cut repetitions to fit a short video.
+10. Fountain ambience only unless explicitly told otherwise.
