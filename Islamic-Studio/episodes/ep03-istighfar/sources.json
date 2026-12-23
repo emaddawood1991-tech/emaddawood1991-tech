@@ -1,0 +1,20 @@
+{
+ "claims": [
+  {
+   "type": "hadith",
+   "collection": "abudawud",
+   "number": 1517,
+   "field": "phrase",
+   "arabic": "أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
+   "grade": "Sahih (al-Albani)"
+  }
+ ],
+ "count": {
+  "value": 3,
+  "checkedOn": "2026-12-23",
+  "source": "https://shamela.ws/book/171/901",
+  "quote": "١٦٢٣ [صحيح] ورواه الحاكم من حديث ابن مسعود وقال: «صحيح على شرطهما»؛ إلا أنه قال: «يقولها ثلاثا».",
+  "wording": "١٦٢٢ [صحيح لغيره]: أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه"
+ },
+ "notes": "dorar.net blocked automated access, so the count was checked on al-Maktaba al-Shamela. The count is from the narration and is not presented as obligatory."
+}
