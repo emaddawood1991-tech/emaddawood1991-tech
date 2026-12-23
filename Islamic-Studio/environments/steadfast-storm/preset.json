@@ -1,0 +1,25 @@
+{
+ "id": "steadfast-storm",
+ "title": "Path of Steadfastness — Storm",
+ "builder": "market",
+ "lighting": "rainyEvening",
+ "sky": {
+  "top": "#070d18",
+  "mid": "#1a2740",
+  "horizon": "#3a4a66",
+  "stars": 0,
+  "clouds": 0.9,
+  "cloudColor": "#5a6b86"
+ },
+ "moon": false,
+ "fog": [
+  "#22304a",
+  0.026
+ ],
+ "birds": false,
+ "camera": "souqPush",
+ "particles": "none",
+ "ambience": "room",
+ "people": false,
+ "rain": true
+}

@@ -1,4 +1,4 @@
-import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, Loop, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Environment3D } from "../environments/Environment3D";
 import { ArabicText, Fonts } from "../components/typography/text";
 import { evenTicks, Material, Tasbih } from "../components/tasbih/Tasbih";
@@ -7,9 +7,10 @@ import { Dip } from "../components/transitions/transitions";
 
 export type DhikrProps = { environment: string; phrase: string; source: string; practiceLabel: string; repetitions: number; material: Material; ticks?: number[];
   /** long dhikr: lines shown together, words lit in reading order once per repetition (ticks = end of each) */
-  lines?: string[]; cycleStart?: number; closing?: string; closingAt?: number; durationFrames?: number };
+  lines?: string[]; cycleStart?: number; closing?: string; closingAt?: number; durationFrames?: number;
+  /** pre-rendered seamless environment loop under public/, used for long counts instead of live 3D */ plate?: string; plateFrames?: number; lineSize?: number; holdEnd?: boolean };
 
-const LongDhikr = ({ lines, starts, ends }: { lines: string[]; starts: number[]; ends: number[] }) => {
+const LongDhikr = ({ lines, starts, ends, size = 96 }: { lines: string[]; starts: number[]; ends: number[]; size?: number }) => {
   const frame = useCurrentFrame();
   const words = lines.map((l) => l.split(" "));
   // time per word follows its length in letters, so long words get longer
@@ -19,7 +20,7 @@ const LongDhikr = ({ lines, starts, ends }: { lines: string[]; starts: number[];
   const span = ends[i] - starts[i] - 20; // a breath before the next repetition
   let n = 0, done = 0;
   return (
-    <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 96, lineHeight: 1.75, direction: "rtl", textAlign: "center", opacity: interpolate(frame, [4, 36], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
+    <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: size, lineHeight: size > 120 ? 1.6 : 1.75, direction: "rtl", textAlign: "center", opacity: interpolate(frame, [4, 36], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
       {words.map((line, l) => (
         <div key={l} style={{ whiteSpace: "nowrap" }}>
           {line.map((w, k) => {
@@ -40,7 +41,7 @@ const LongDhikr = ({ lines, starts, ends }: { lines: string[]; starts: number[];
 };
 
 /** Text over environment: the reusable dhikr layout (9:16). */
-export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions, material, ticks, lines, cycleStart = 60, closing, closingAt }: DhikrProps) => {
+export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions, material, ticks, lines, cycleStart = 60, closing, closingAt, plate, plateFrames = 600, lineSize, holdEnd }: DhikrProps) => {
   const frame = useCurrentFrame();
   const { durationInFrames: d, width, height } = useVideoConfig();
   const beats = ticks ?? evenTicks(repetitions, 60, d - 45);
@@ -49,10 +50,10 @@ export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions,
   return (
     <AbsoluteFill>
       <Fonts />
-      <Environment3D name={environment} />
+      {plate ? <Loop durationInFrames={plateFrames}><OffthreadVideo src={staticFile(plate)} muted /></Loop> : <Environment3D name={environment} />}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,10,22,0.35), rgba(4,10,22,0.62) 25%, rgba(4,10,22,0.25) 45%, rgba(4,10,22,0.55) 75%, rgba(4,10,22,0.4))" }} />
       <div style={{ position: "absolute", top: wide ? 60 : lines ? 165 : 250, width: "100%" }}>
-        {lines ? <LongDhikr lines={lines} starts={[cycleStart, ...beats.slice(0, -1)]} ends={beats} /> :
+        {lines ? <LongDhikr lines={lines} starts={[cycleStart, ...beats.slice(0, -1)]} ends={beats} size={lineSize} /> :
           <ArabicText text={phrase} preset="dhikr" anim="highlight" from={10} dur={30} size={wide ? 120 : 168} style={{ textShadow: `0 3px 10px #000, 0 0 ${30 + 40 * pulse}px rgba(216,179,106,${0.55 + 0.4 * pulse})` }} />}
         <ArabicText text={source} preset="source" anim="opacity" from={lines ? 15 : 35} />
       </div>
@@ -64,7 +65,7 @@ export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions,
           <ArabicText text={closing} preset="dua" anim="opacity" from={-40} dur={1} size={66} />
         </div>
       )}
-      <Dip frame={frame} total={d} frames={14} />
+      <Dip frame={frame} total={holdEnd ? d * 2 : d} frames={14} />
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,24 @@
+{
+ "id": "steadfast-dawn",
+ "title": "Path of Steadfastness — Sunrise Courtyard",
+ "builder": "courtyard",
+ "lighting": "goldenHour",
+ "sky": {
+  "top": "#27356b",
+  "mid": "#7d7ab8",
+  "horizon": "#f2b9a6",
+  "stars": 0.25,
+  "clouds": 0.3,
+  "cloudColor": "#f0c4c8"
+ },
+ "moon": true,
+ "fog": [
+  "#9d90b4",
+  0.015
+ ],
+ "mist": true,
+ "birds": true,
+ "camera": "pushIn",
+ "particles": "none",
+ "ambience": "birds+fountain"
+}

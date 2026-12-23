@@ -26,6 +26,12 @@ const Patch = ({ frames, ...p }: StoryProps & { frames: number[] }) => {
   return <Freeze frame={frames[Math.min(n, frames.length - 1)]}><Story {...p} /></Freeze>;
 };
 
+/** Seamless camera loop (there and back) of an environment; scripts/make-plate.sh closes the seam. */
+const Plate = ({ name, period }: { name: string; period: number }) => {
+  const f = useCurrentFrame();
+  return <Environment3D name={name} at={0.5 - 0.5 * Math.cos((2 * Math.PI * f) / period)} />;
+};
+
 // No episode content as default: input props are merged over these, so anything here would leak into other videos.
 const EMPTY: StoryProps = { title: "", duration: 2, scenes: [], lines: [], credit: "", endAt: 2 };
 
@@ -36,6 +42,7 @@ export const Root = () => (
     <Composition id="story" component={Story} width={1080} height={1920} fps={30} durationInFrames={1660} calculateMetadata={({ props }: { props: StoryProps }) => ({ durationInFrames: Math.round(props.duration * 30) })} defaultProps={EMPTY} />
     {/* re-render chosen frames of the story: props.frames lists them */}
     <Composition id="story-patch" component={Patch} width={1080} height={1920} fps={30} durationInFrames={1660} defaultProps={{ ...EMPTY, frames: [0] } as never} />
+    <Composition id="plate" component={Plate} width={1080} height={1920} fps={30} durationInFrames={630} defaultProps={{ name: "moonlight", period: 600 }} />
     <Composition id="motion-sheet" component={MotionSheet} width={1920} height={2200} fps={30} durationInFrames={120} />
     <Composition id="type-sheet" component={TypeSheet} width={1920} height={1920} fps={30} durationInFrames={60} />
     {Object.keys(environments).flatMap((name) =>

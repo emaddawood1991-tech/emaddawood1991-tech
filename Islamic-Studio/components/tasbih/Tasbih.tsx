@@ -1,5 +1,6 @@
 // Digital misbaha: curved strand, beads slide through a central illuminated position.
 import { interpolate, random, useCurrentFrame, Easing } from "remotion";
+import { DhikrPulse, pulseScale } from "./DhikrPulse";
 
 export type Material = "pearl" | "turquoise" | "gold" | "amber" | "olivewood";
 const MAT: Record<Material, [string, string, string, string]> = { // highlight, body, edge, glow
@@ -20,11 +21,11 @@ export const tickState = (frame: number, ticks: number[], lead = 40) => {
   return { count, inRep, since, done: count >= ticks.length };
 };
 
-export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40 }: { /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
+export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40, pulse = true }: { pulse?: boolean; /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
   const frame = useCurrentFrame();
   const total = ticks.length;
   const { count, inRep, since, done } = tickState(frame, ticks, lead);
-  const slide = count ? interpolate(since, [0, 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 0;
+  const slide = count ? interpolate(since, [0, pulse ? 9 : 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 0;
   const pos = count ? count - 1 + slide : 0; // bead index at the centre
   const [hi, body, edge, glow] = MAT[material];
   const H = 620, cx = width / 2, arcY = (dx: number) => 500 - (dx * dx) / 1500;
@@ -34,7 +35,7 @@ export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLa
     const d = i - pos, dx = d * 108 + Math.sign(d) * Math.min(Math.abs(d), 1) * 30;
     if (Math.abs(dx) > width / 2 + 60) continue;
     const near = Math.max(0, 1 - Math.abs(d));
-    const r = 46 + 24 * near;
+    const r = (46 + 24 * near) * (pulse && count && i === count ? pulseScale(since) : 1);
     const x = cx + dx, y = arcY(dx) + Math.sin(frame / 24 + i) * 2;
     beads.push(
       <g key={i} style={{ filter: Math.abs(d) > 2.5 ? `blur(${Math.min((Math.abs(d) - 2.5) * 2, 6)}px)` : undefined }}>
@@ -60,7 +61,14 @@ export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLa
       <text x={cx} y={222} textAnchor="middle" fontFamily="Reem Kufi" fontWeight={600} fontSize={150} fill="#FFF5DC">{arabicDigits(count)}</text>
       <text x={cx} y={285} textAnchor="middle" direction="rtl" fontFamily="Noto Naskh Arabic" fontSize={36} fill="#D8B36A">{`من ${arabicDigits(total)}`}</text>
       <path d={`M-40 ${arcY(-cx - 40)} Q${cx} ${2 * arcY(0) - arcY(cx + 40)} ${width + 40} ${arcY(cx + 40)}`} stroke="#D8B36A" strokeWidth={5} fill="none" opacity={0.85} />
+      {pulse && count > 0 && <DhikrPulse cx={cx} cy={arcY(0)} r={70} since={since} />}
       {beads}
+      {total >= 50 && Array.from({ length: Math.floor(total / 10) }, (_, k) => {
+        const a = ((k + 1) * 10 * 2 * Math.PI) / total - Math.PI / 2;
+        const at = ticks[(k + 1) * 10 - 1], lit = interpolate(frame, [at, at + 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const x = cx + (RING + 30) * Math.cos(a), y = 185 + (RING + 30) * Math.sin(a);
+        return <g key={"m" + k}><circle cx={x} cy={y} r={5} fill="#081525" stroke="#D8B36A" strokeWidth={2} /><circle cx={x} cy={y} r={7 + 3 * lit} fill="#ffe3a8" opacity={lit} /></g>;
+      })}
       {practiceLabel ? <text x={cx} y={H + 10} textAnchor="middle" direction="rtl" fontFamily="Noto Naskh Arabic" fontSize={36} fill="#F5EBDD" style={{ filter: "drop-shadow(0 2px 6px #000)" }}>{practiceLabel}</text> : null}
     </svg>
   );

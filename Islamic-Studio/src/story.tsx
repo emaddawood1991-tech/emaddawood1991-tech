@@ -13,6 +13,7 @@ export type StoryProps = {
   verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number; brand?: string;
   /** editorial question, clearly not a quotation */ reflection?: string; reflectionAt?: [number, number];
   note?: string; noteAt?: [number, number];
+  /** verified hadith card, shown apart from the speaker's own words */ hadith?: string; hadithRef?: string; hadithAt?: [number, number];
 };
 
 const X = 18; // crossfade frames
@@ -67,6 +68,18 @@ const Verse = ({ text, reference }: { text: string; reference: string }) => {
   );
 };
 
+const Hadith = ({ text, reference }: { text: string; reference: string }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = useVideoConfig();
+  return (
+    <div style={{ position: "absolute", top: 1330, left: 56, right: 56, padding: "24px 26px 22px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.9)", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) * (1 - c(f, d - 14, d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
+      <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#4fb8ad" }}>قال رسول الله ﷺ</div>
+      <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 58, lineHeight: 1.75, color: "#fff5dc", margin: "6px 0", textShadow: `0 0 ${26 * c(f, 10, 45)}px rgba(216,179,106,0.8)` }}>«{text}»</div>
+      <div style={{ fontFamily: "'Cairo'", fontSize: 32, color: "#d8b36a" }}>{reference}</div>
+    </div>
+  );
+};
+
 const Reflection = ({ text }: { text: string }) => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
@@ -99,7 +112,7 @@ const Card = ({ title, sub }: { title: string; sub?: string }) => {
   );
 };
 
-export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt }: StoryProps) => {
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt, hadith, hadithRef, hadithAt }: StoryProps) => {
   const { fps } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   const total = at(duration);
@@ -117,6 +130,9 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
       })}
       {verse && verseRef && verseAt && (
         <Sequence from={at(verseAt[0])} durationInFrames={at(verseAt[1]) - at(verseAt[0])}><Verse text={verse} reference={verseRef} /></Sequence>
+      )}
+      {hadith && hadithRef && hadithAt && (
+        <Sequence from={at(hadithAt[0])} durationInFrames={at(hadithAt[1]) - at(hadithAt[0])}><Hadith text={hadith} reference={hadithRef} /></Sequence>
       )}
       {reflection && reflectionAt && (
         <Sequence from={at(reflectionAt[0])} durationInFrames={at(reflectionAt[1]) - at(reflectionAt[0])}><Reflection text={reflection} /></Sequence>

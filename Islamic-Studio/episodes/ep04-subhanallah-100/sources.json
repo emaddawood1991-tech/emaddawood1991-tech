@@ -1,0 +1,17 @@
+{
+ "claims": [
+  {
+   "type": "hadith",
+   "collection": "bukhari",
+   "number": 6405,
+   "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+   "grade": "Sahih (al-Bukhari)",
+   "field": "phrase"
+  }
+ ],
+ "count": {
+  "value": 100,
+  "period": "in a day",
+  "quote": "من قال سبحان الله وبحمده في يوم مائة مرة حطت خطاياه وإن كانت مثل زبد البحر"
+ }
+}

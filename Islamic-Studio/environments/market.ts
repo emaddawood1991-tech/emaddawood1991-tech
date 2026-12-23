@@ -85,7 +85,7 @@ export const market = (spec: EnvSpec, L: Lighting): Built => {
   for (const z of [4, -9, -22]) { const b = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 13), beamMat); b.rotation.z = -0.55; add(b, -1.2, 4.2, z); }
 
   // townspeople strolling in the distance
-  const folk = Array.from({ length: 9 }, (_, i) => {
+  const folk = Array.from({ length: spec.people === false ? 0 : 9 }, (_, i) => {
     const p = add(person(["#2f4a44", "#6b3a2c", "#3a4466", "#7a6238", "#4a3550"][i % 5]), 0, 0, 0);
     return { p, x: (i % 2 ? 1 : -1) * (1.3 + random("px" + i) * 1.8), z: -7 - random("pz" + i) * 22, v: (random("pv" + i) > 0.5 ? 1 : -1) * (0.45 + random("ps" + i) * 0.35) };
   });

@@ -17,3 +17,6 @@ __pycache__/
 previews/voice/
 references/ep02/*.mp4
 renders/EP03_A*
+public/plates/
+assets/audio/ambience/fountain-dhikr-255s.wav
+renders/EP04_A*

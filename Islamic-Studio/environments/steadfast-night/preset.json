@@ -1,0 +1,24 @@
+{
+ "id": "steadfast-night",
+ "title": "Path of Steadfastness — Night Street",
+ "builder": "market",
+ "lighting": "moonlight",
+ "sky": {
+  "top": "#040b1a",
+  "mid": "#0d2547",
+  "horizon": "#2b4a70",
+  "stars": 1,
+  "clouds": 0.3,
+  "cloudColor": "#3d557f"
+ },
+ "moon": true,
+ "fog": [
+  "#0f2140",
+  0.02
+ ],
+ "birds": false,
+ "camera": "souqDrift",
+ "particles": "motes",
+ "ambience": "room",
+ "people": false
+}
