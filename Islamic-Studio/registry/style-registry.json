@@ -77,6 +77,27 @@
     "presets/styles/dhikr-andalus.json"
    ],
    "note": "Count follows the verified narration; see Dhikr rules"
+  },
+  {
+   "id": "env-path-of-steadfastness",
+   "status": "pending-review",
+   "date": "2026-12-23",
+   "files": [
+    "environments/steadfast-night/preset.json",
+    "environments/steadfast-storm/preset.json",
+    "environments/steadfast-dawn/preset.json",
+    "components/story/Thabat.tsx"
+   ],
+   "note": "الأندلس — طريق الثبات. AndalusStorm, GoldenEmber, AnimatedHourglass, CompassGuidance, StormToSunrise, AndalusCrossroads"
+  },
+  {
+   "id": "dhikr-pulse",
+   "status": "required-in-every-dhikr",
+   "date": "2026-12-23",
+   "files": [
+    "components/tasbih/DhikrPulse.tsx"
+   ],
+   "note": "Once per completed repetition, silent"
   }
  ]
 }

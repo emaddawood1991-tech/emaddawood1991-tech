@@ -15,3 +15,7 @@
 Compositions use the folder name: `env-moonlight`, `env-moonlight-wide` (16:9), 15 s.
 
 Market story scenes (merchant stall, balance, books, storyteller) are in `components/story/Souq.tsx`.
+
+| steadfast-night / steadfast-storm / steadfast-dawn | الأندلس — طريق الثبات | market, market, courtyard | moonlight, rainyEvening, goldenHour |
+
+Path of Steadfastness scenes and components: `components/story/Thabat.tsx`.

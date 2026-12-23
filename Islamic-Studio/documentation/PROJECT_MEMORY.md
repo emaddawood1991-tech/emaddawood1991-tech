@@ -30,3 +30,21 @@
 - EP01 akhlaq (55 s), EP02 Quran guidance (81 s), EP02 Istighfar (10 s, 5 optional reps).
 - EP03 A مثقف السوق (72.5 s, market environment). Check by ear: "آدم وحواء" at ~49 s.
 - EP03 B Istighfar x3 (29 s), count verified in Sahih al-Targhib 1623 (shamela.ws/book/171/901; dorar.net blocks automation).
+
+## بوصلة الحياة production rules (permanent, user request)
+1. Every episode produces two separate videos in one continuous production session.
+2. Video A always uses the original speaker audio.
+3. Video B always uses fountain ambience only.
+4. Always verify religious wording and repetition counts before production.
+5. Never default to five repetitions.
+6. Always complete the selected verified count.
+7. Always include the DhikrPulse animation once per completed repetition.
+8. Preserve the approved Andalusian identity.
+9. Choose a different appropriate Dhikr for each new episode.
+10. Never reduce religious repetition counts to fit short social media durations.
+
+Dhikr already used: سبحان الله (demo), أستغفر الله, أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه, سبحان الله وبحمده.
+Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `scripts/check_dhikr.py` on the MP4.
+
+- EP04 A الثبات في زمن الفتن (83.7 s, speaker audio 75.6 s; source clip shows no speaker name).
+- EP04 B سبحان الله وبحمده x100 (255 s, Bukhari 6405).

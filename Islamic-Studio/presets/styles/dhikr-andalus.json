@@ -36,5 +36,16 @@
   "Set duration from comfortable recitation speed",
   "Never cut repetitions to fit a short video",
   "Fountain ambience only unless explicitly told otherwise"
- ]
+ ],
+ "pulse": {
+  "component": "components/tasbih/DhikrPulse.tsx",
+  "scale": [
+   1,
+   1.12,
+   1
+  ],
+  "ms": 433,
+  "required": true
+ },
+ "secondsPerRepetition": "about 2.5 for short phrases; set from comfortable recitation"
 }
