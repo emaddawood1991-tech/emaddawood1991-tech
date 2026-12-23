@@ -8,7 +8,7 @@ video, ep = sys.argv[1], json.load(open(sys.argv[2]))
 ticks = ep["props"]["ticks"]
 
 def crop(x, y, w, h):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", f"crop={w}:{h}:{x}:{y},format=rgb24", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", f"format=rgb24,crop={w}:{h}:{x}:{y}", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3).astype(np.float32)
 
 # counter digits: bright pixels inside the dark disc
