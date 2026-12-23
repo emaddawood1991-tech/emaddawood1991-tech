@@ -1,0 +1,14 @@
+{
+  "id": "andalus-market",
+  "title": "Andalus — The Market of Knowledge (سوق الأندلس)",
+  "builder": "market",
+  "lighting": "goldenHour",
+  "sky": { "top": "#3f5c8c", "mid": "#d99a6c", "horizon": "#ffd08a", "stars": 0, "clouds": 0.3, "cloudColor": "#ffdcae" },
+  "moon": false,
+  "sun": [-0.35, 0.3, -0.85],
+  "fog": ["#b98a62", 0.012],
+  "birds": true,
+  "camera": "souqPush",
+  "particles": "motes",
+  "ambience": "room"
+}

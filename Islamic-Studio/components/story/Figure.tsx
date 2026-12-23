@@ -13,14 +13,18 @@ export type FigureProps = {
   lean?: number; /** degrees, positive leans forward */
   sit?: boolean;
   robe?: string; cloak?: string; rim?: string; opacity?: number;
+  turn?: number; /** -1..1 head turned away from / towards the facing side */
+  arm2?: number; /** back arm raised, 0..1 */
+  swing?: boolean; /** arms swing with the stride */
 };
 
-export const Figure = ({ x, y, h, frame, face = 1, walk = 0, arm = 0, bow = 0, lean = 0, sit = false, robe = "#1b2f4a", cloak = "#0d1a2e", rim = "#e9bd74", opacity = 1 }: FigureProps) => {
+export const Figure = ({ x, y, h, frame, face = 1, walk = 0, arm = 0, bow = 0, lean = 0, sit = false, robe = "#1b2f4a", cloak = "#0d1a2e", rim = "#e9bd74", opacity = 1, turn = 0, arm2 = 0, swing = false }: FigureProps) => {
   const s = h / 400;
   const phase = frame / 6.5;
   const bob = walk * Math.abs(Math.sin(phase)) * 5 + Math.sin(frame / 34 + x) * 1.2;
   const sway = walk * Math.sin(phase) * 7;
-  const armDeg = -arm * 78; // shoulder rotation, negative lifts towards the facing side
+  const sw = swing ? walk * Math.sin(phase) * 22 : 0;
+  const armDeg = -arm * 78 + sw; // shoulder rotation, negative lifts towards the facing side
   const edge = { stroke: rim, strokeWidth: 2.2, strokeOpacity: 0.75, strokeLinejoin: "round" as const };
   const hem = sit ? 318 : 392;
   return (
@@ -37,14 +41,17 @@ export const Figure = ({ x, y, h, frame, face = 1, walk = 0, arm = 0, bow = 0, l
         {/* cloak behind the shoulders */}
         <path d={`M-30 90 C-78 120 -76 250 ${-86 - sway * 1.4} ${hem - 30} Q-58 ${hem - 6} -34 ${hem - 28} C-30 230 -26 150 -8 100 Z`} fill={cloak} {...edge} strokeOpacity={0.5} />
         {/* back arm */}
-        <path d="M-22 110 C-44 150 -46 200 -38 236 L-20 232 C-20 196 -14 160 -4 130 Z" fill={cloak} />
+        <g transform={`rotate(${-arm2 * 70 - sw} -18 114)`}>
+          <path d="M-22 110 C-44 150 -46 200 -38 236 L-20 232 C-20 196 -14 160 -4 130 Z" fill={cloak} />
+          {arm2 > 0.05 && <path d="M-36 232 C-36 250 -30 260 -24 259 C-17 258 -17 244 -21 232 Z" fill="#c99a72" />}
+        </g>
         {/* front arm: sleeve plus hand */}
         <g transform={`rotate(${armDeg} 14 116)`}>
           <path d="M2 108 C24 130 40 178 42 232 L10 236 C10 200 0 160 -8 130 Z" fill={robe} {...edge} />
           <path d="M16 232 C18 250 24 262 32 262 C40 262 42 248 38 232 Z" fill="#c99a72" />
         </g>
         {/* head and turban, no facial features */}
-        <g transform={`rotate(${bow * 24} 0 92)`}>
+        <g transform={`translate(${turn * 7} 0) rotate(${bow * 24 + turn * 7} 0 92) translate(2 0) scale(${1 - Math.abs(turn) * 0.14} 1) translate(-2 0)`}>
           <ellipse cx={2} cy={60} rx={27} ry={32} fill="#10192a" {...edge} />
           <path d="M-32 52 C-36 12 36 4 36 44 C38 54 26 56 14 50 C0 44 -16 48 -32 52 Z" fill="#efe3c6" {...edge} strokeOpacity={0.4} />
           <path d="M-30 50 C-44 70 -44 110 -32 130 L-18 118 C-28 96 -26 72 -18 54 Z" fill="#e4d5b3" />

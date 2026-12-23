@@ -11,6 +11,8 @@ export type Scene = { start: number; end: number; environment: string; move?: st
 export type StoryProps = {
   title: string; duration: number; scenes: Scene[]; lines: Line[];
   verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number; brand?: string;
+  /** editorial question, clearly not a quotation */ reflection?: string; reflectionAt?: [number, number];
+  note?: string; noteAt?: [number, number];
 };
 
 const X = 18; // crossfade frames
@@ -65,6 +67,26 @@ const Verse = ({ text, reference }: { text: string; reference: string }) => {
   );
 };
 
+const Reflection = ({ text }: { text: string }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = useVideoConfig();
+  return (
+    <div style={{ position: "absolute", top: 1020, left: 80, right: 80, direction: "rtl", textAlign: "center", opacity: c(f, 8, 30) * (1 - c(f, d - 10, d)) }}>
+      <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#7fe0d4", marginBottom: 18, textShadow: "0 2px 6px #000, 0 0 14px #000" }}>وقفة للتأمل</div>
+      <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 88, lineHeight: 1.7, color: "#fff5dc", textShadow: "0 3px 10px #000, 0 0 30px #000", whiteSpace: "pre-line" }}>{text}</div>
+    </div>
+  );
+};
+
+/** Small editor's note, visibly separate from the speaker's words. */
+const Note = ({ text }: { text: string }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = useVideoConfig();
+  return (
+    <div style={{ position: "absolute", bottom: 130, left: 90, right: 90, padding: "12px 24px", borderRadius: 18, background: "rgba(5,12,24,0.78)", border: "1px solid rgba(216,179,106,0.6)", direction: "rtl", textAlign: "center", fontFamily: "'Cairo'", fontSize: 30, lineHeight: 1.6, color: "#e8dcc0", opacity: c(f, 0, 15) * (1 - c(f, d - 10, d)) }}>{text}</div>
+  );
+};
+
 const Card = ({ title, sub }: { title: string; sub?: string }) => {
   const f = useCurrentFrame();
   return (
@@ -77,7 +99,7 @@ const Card = ({ title, sub }: { title: string; sub?: string }) => {
   );
 };
 
-export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand }: StoryProps) => {
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt }: StoryProps) => {
   const { fps } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   const total = at(duration);
@@ -95,6 +117,12 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
       })}
       {verse && verseRef && verseAt && (
         <Sequence from={at(verseAt[0])} durationInFrames={at(verseAt[1]) - at(verseAt[0])}><Verse text={verse} reference={verseRef} /></Sequence>
+      )}
+      {reflection && reflectionAt && (
+        <Sequence from={at(reflectionAt[0])} durationInFrames={at(reflectionAt[1]) - at(reflectionAt[0])}><Reflection text={reflection} /></Sequence>
+      )}
+      {note && noteAt && (
+        <Sequence from={at(noteAt[0])} durationInFrames={at(noteAt[1]) - at(noteAt[0])}><Note text={note} /></Sequence>
       )}
       {brand && (
         <Sequence durationInFrames={at(endAt)}>
