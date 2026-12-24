@@ -43,13 +43,11 @@ export const AnimatedManuscript = ({ f, x = 540, y = 1420, s = 1.6, open = 1, tu
 export const Question = ({ f, d }: P) => (
   <>
   <Txt y={450} size={62} color="#e9c277" o={c(f, 40, 62)}>٩٥٠ سنة من الصبر</Txt>
-  <div style={{ position: "absolute", inset: 0, transform: `scale(${1 + 0.14 * ease(c(f, 0, d))})`, transformOrigin: "540px 1100px" }}>
-    <Svg><path d="M720 160 L900 160 L560 1500 L260 1500 Z" fill="#ffe3a8" opacity={0.12 + 0.05 * Math.sin(f / 19)} /></Svg>
+      <Svg><path d="M720 160 L900 160 L560 1500 L260 1500 Z" fill="#ffe3a8" opacity={0.12 + 0.05 * Math.sin(f / 19)} /></Svg>
     <Glow x={540} y={1250} r={480} o={0.55} />
-    <AnimatedManuscript f={f} open={ease(c(f, 0, 30))} />
+    <AnimatedManuscript f={f} y={1420 + 45 * ease(c(f, 0, d))} s={1.6 + 0.22 * ease(c(f, 0, d))} open={ease(c(f, 0, 30))} />
     <Dust f={f} x={180} y={500} w={720} h={800} />
     <Txt y={620} size={84} color="#ffd98a" o={c(f, 10, 34)}>{"ماذا تعرف عن\nنوح عليه السلام؟"}</Txt>
-  </div>
   </>
 );
 
