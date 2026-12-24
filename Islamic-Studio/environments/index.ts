@@ -10,6 +10,8 @@ import marketP from "./market/preset.json";
 import sNight from "./steadfast-night/preset.json";
 import sStorm from "./steadfast-storm/preset.json";
 import sDawn from "./steadfast-dawn/preset.json";
+import tGarden from "./time-garden/preset.json";
+import tDawn from "./time-dawn/preset.json";
 import { courtyard } from "./courtyard";
 import { market } from "./market";
 import { cordoba } from "./cordoba";
@@ -17,5 +19,5 @@ import { library } from "./library";
 import { balcony } from "./balcony";
 import type { Built, EnvSpec, Lighting } from "./types";
 
-export const environments = { moonlight, rain, fajr, sunset, cordoba: cordobaP, gardens, library: libraryP, balcony: balconyP, market: marketP, "steadfast-night": sNight, "steadfast-storm": sStorm, "steadfast-dawn": sDawn } as unknown as Record<string, EnvSpec>;
+export const environments = { moonlight, rain, fajr, sunset, cordoba: cordobaP, gardens, library: libraryP, balcony: balconyP, market: marketP, "steadfast-night": sNight, "steadfast-storm": sStorm, "steadfast-dawn": sDawn, "time-garden": tGarden, "time-dawn": tDawn } as unknown as Record<string, EnvSpec>;
 export const builders: Record<string, (s: EnvSpec, l: Lighting) => Built> = { courtyard, cordoba, library, balcony, market };

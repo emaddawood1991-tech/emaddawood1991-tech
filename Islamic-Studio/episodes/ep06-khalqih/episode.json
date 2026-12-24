@@ -1,0 +1,30 @@
+{
+ "slug": "ep06-khalqih",
+ "composition": "dhikr",
+ "status": "draft-awaiting-review",
+ "props": {
+  "environment": "moonlight",
+  "phrase": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+  "lines": [
+   "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+   "عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ",
+   "وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ"
+  ],
+  "source": "صحيح مسلم ٢٧٢٦ · عن جويرية رضي الله عنها",
+  "practiceLabel": "ثلاث مرات",
+  "repetitions": 3,
+  "material": "turquoise",
+  "ticks": [
+   300,
+   540,
+   780
+  ],
+  "cycleStart": 60,
+  "closing": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+  "closingAt": 786,
+  "durationFrames": 870,
+  "holdEnd": true,
+  "plate": "plates/moonlight.mp4",
+  "plateFrames": 600
+ }
+}

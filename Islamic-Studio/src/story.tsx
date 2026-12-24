@@ -13,6 +13,7 @@ export type StoryProps = {
   verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number; brand?: string;
   /** editorial question, clearly not a quotation */ reflection?: string; reflectionAt?: [number, number];
   note?: string; noteAt?: [number, number];
+  /** several verified verse cards */ verses?: { text: string; reference: string; at: [number, number]; top?: number }[];
   /** verified hadith card, shown apart from the speaker's own words */ hadith?: string; hadithRef?: string; hadithAt?: [number, number];
 };
 
@@ -56,11 +57,11 @@ const Caption = ({ line, start }: { line: Line; start: number }) => {
 };
 
 /** Verse card: text comes only from the verified dataset (see sources.json). */
-const Verse = ({ text, reference }: { text: string; reference: string }) => {
+const Verse = ({ text, reference, top = 900 }: { text: string; reference: string; top?: number }) => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
   return (
-    <div style={{ position: "absolute", top: 900, left: 60, right: 60, padding: "34px 30px 30px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.88)", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) * (1 - c(f, d - 14, d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
+    <div style={{ position: "absolute", top, left: 60, right: 60, padding: "34px 30px 30px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.88)", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) * (1 - c(f, d - 14, d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
       <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#4fb8ad" }}>قال الله تعالى</div>
       <div style={{ fontFamily: "'Amiri Quran'", fontSize: 68, lineHeight: 2.05, color: "#fff5dc", margin: "8px 0" }}>﴿{text}﴾</div>
       <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#d8b36a" }}>{reference}</div>
@@ -112,7 +113,7 @@ const Card = ({ title, sub }: { title: string; sub?: string }) => {
   );
 };
 
-export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt, hadith, hadithRef, hadithAt }: StoryProps) => {
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt, hadith, hadithRef, hadithAt, verses }: StoryProps) => {
   const { fps } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   const total = at(duration);
@@ -134,6 +135,9 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
       {hadith && hadithRef && hadithAt && (
         <Sequence from={at(hadithAt[0])} durationInFrames={at(hadithAt[1]) - at(hadithAt[0])}><Hadith text={hadith} reference={hadithRef} /></Sequence>
       )}
+      {verses?.map((v, i) => (
+        <Sequence key={"v" + i} from={at(v.at[0])} durationInFrames={at(v.at[1]) - at(v.at[0])}><Verse text={v.text} reference={v.reference} top={v.top} /></Sequence>
+      ))}
       {reflection && reflectionAt && (
         <Sequence from={at(reflectionAt[0])} durationInFrames={at(reflectionAt[1]) - at(reflectionAt[0])}><Reflection text={reflection} /></Sequence>
       )}

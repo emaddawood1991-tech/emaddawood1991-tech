@@ -22,7 +22,8 @@ def fetch(url, name):
 def skeleton(s):
     """Letters only: drops tashkeel/Quran marks and unifies spelling variants between editions."""
     s = s.replace("\u0670", "")
-    s = re.sub(r"[\u0610-\u061a\u064b-\u065f\u06d6-\u06ed\u0640\u200c-\u200f]", "", s)
+    s = re.sub(r"[\u0610-\u061a\u064b-\u065f\u06d6-\u06ed\u08d3-\u08ff\u0640\u200c-\u200f]", "", s)
+    s = s.replace("\u0621\u064e\u0627", "\u0627").replace("\u0621\u0627", "\u0627")  # Uthmani "hamza + alef" = آ
     s = s.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ی": "ي", "ى": "ي", "ک": "ك"}))
     return " ".join(re.sub(r"[^\u0621-\u064a ]", " ", s).split())
 

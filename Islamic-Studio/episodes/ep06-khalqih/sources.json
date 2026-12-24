@@ -1,0 +1,17 @@
+{
+ "claims": [
+  {
+   "type": "hadith",
+   "collection": "muslim",
+   "number": 2726,
+   "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
+   "grade": "Sahih (Muslim)",
+   "field": "phrase"
+  }
+ ],
+ "count": {
+  "value": 3,
+  "quote": "لقد قلت بعدك أربع كلمات ثلاث مرات"
+ },
+ "notes": "Full wording of the narration; not cut after عدد خلقه. Narrated about saying it in the morning; no reward calculation shown."
+}

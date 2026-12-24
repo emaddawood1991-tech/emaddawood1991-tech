@@ -1,0 +1,21 @@
+{
+  "file": "EP06_B_SubhanAllah_Adada_Khalqih_3.mp4",
+  "passed": true,
+  "checks": {
+    "codec_h264": true,
+    "yuv420p": true,
+    "size": true,
+    "fps30": true,
+    "frames": true,
+    "decodes_cleanly": true,
+    "no_frozen_video": true,
+    "no_long_black": true,
+    "no_clipping": true
+  },
+  "frames": 870,
+  "duration": 29.0,
+  "sizeMB": 65.71,
+  "audioTracks": 1,
+  "lufs": -30.3,
+  "truePeak": -20.2
+}
