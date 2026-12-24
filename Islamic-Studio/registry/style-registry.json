@@ -98,6 +98,17 @@
     "components/tasbih/DhikrPulse.tsx"
    ],
    "note": "Once per completed repetition, silent"
+  },
+  {
+   "id": "env-passage-of-time",
+   "status": "pending-review",
+   "date": "2026-12-24",
+   "files": [
+    "environments/time-garden/preset.json",
+    "environments/time-dawn/preset.json",
+    "components/story/Time.tsx"
+   ],
+   "note": "الأندلس — رحلة الزمن: PassageOfTime, GoldenYearCounter, HistoricalTimeline, GrowingOliveTree, AnimatedRoots, FourSeasonsTransition, DayNightCycle, AntiqueAstronomicalClock, GoldenHourglass, RainToSunlight, GrowingSeed, AnimatedManuscript"
   }
  ]
 }

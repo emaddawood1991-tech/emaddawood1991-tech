@@ -48,3 +48,6 @@ Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `script
 
 - EP04 A الثبات في زمن الفتن (83.7 s, speaker audio 75.6 s; source clip shows no speaker name).
 - EP04 B سبحان الله وبحمده x100 (255 s, Bukhari 6405).
+
+- EP06 A ٩٥٠ سنة من الصبر (87.4 s; speaker audio; source handle @boslat.alhaya). Check by ear: الحقبة المكية (~27 s), ولم ييأس نوح (~54 s).
+- EP06 B سبحان الله وبحمده عدد خلقه... x3 (Muslim 2726, full wording). Dhikr now used.

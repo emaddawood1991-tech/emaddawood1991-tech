@@ -19,3 +19,7 @@ Market story scenes (merchant stall, balance, books, storyteller) are in `compon
 | steadfast-night / steadfast-storm / steadfast-dawn | الأندلس — طريق الثبات | market, market, courtyard | moonlight, rainyEvening, goldenHour |
 
 Path of Steadfastness scenes and components: `components/story/Thabat.tsx`.
+
+| time-garden / time-dawn | الأندلس — رحلة الزمن | courtyard | softInterior, goldenHour |
+
+Passage of Time components: `components/story/Time.tsx`.
