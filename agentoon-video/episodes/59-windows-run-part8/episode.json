@@ -1,0 +1,492 @@
+{
+ "total": 85.533,
+ "music": [
+  {
+   "t0": 0,
+   "t1": 6.13,
+   "mood": "hook"
+  },
+  {
+   "t0": 6.13,
+   "t1": 48.43,
+   "mood": "demo"
+  },
+  {
+   "t0": 48.43,
+   "t1": 75.2,
+   "mood": "disc"
+  },
+  {
+   "t0": 75.2,
+   "t1": 85.53,
+   "mood": "result"
+  }
+ ],
+ "sfx": [
+  {
+   "name": "power",
+   "t": 0.067,
+   "gain": 0.32
+  },
+  {
+   "name": "tick",
+   "t": 0.333,
+   "gain": 0.3
+  },
+  {
+   "name": "tick",
+   "t": 0.733,
+   "gain": 0.3
+  },
+  {
+   "name": "whoosh",
+   "t": 1.533,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 1.867,
+   "gain": 0.3
+  },
+  {
+   "name": "click",
+   "t": 2.467,
+   "gain": 0.35
+  },
+  {
+   "name": "click",
+   "t": 3.067,
+   "gain": 0.35
+  },
+  {
+   "name": "chime",
+   "t": 3.533,
+   "gain": 0.2
+  },
+  {
+   "name": "whoosh",
+   "t": 6.2,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 6.4,
+   "gain": 0.38
+  },
+  {
+   "name": "pop",
+   "t": 6.467,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 6.633,
+   "gain": 0.38
+  },
+  {
+   "name": "chime",
+   "t": 7.067,
+   "gain": 0.16
+  },
+  {
+   "name": "type",
+   "t": 7.267,
+   "dur": 2.2,
+   "cps": 13.6,
+   "gain": 0.26
+  },
+  {
+   "name": "pop",
+   "t": 9.467,
+   "gain": 0.26
+  },
+  {
+   "name": "click",
+   "t": 9.733,
+   "gain": 0.4
+  },
+  {
+   "name": "pop",
+   "t": 9.933,
+   "gain": 0.3
+  },
+  {
+   "name": "sparkle",
+   "t": 10.133,
+   "gain": 0.2
+  },
+  {
+   "name": "tick",
+   "t": 14.433,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 15.333,
+   "gain": 0.34
+  },
+  {
+   "name": "pop",
+   "t": 15.567,
+   "gain": 0.28
+  },
+  {
+   "name": "tick",
+   "t": 18.633,
+   "gain": 0.34
+  },
+  {
+   "name": "sparkle",
+   "t": 19.233,
+   "gain": 0.24
+  },
+  {
+   "name": "whoosh",
+   "t": 21.1,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 21.3,
+   "gain": 0.38
+  },
+  {
+   "name": "pop",
+   "t": 21.367,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 21.533,
+   "gain": 0.38
+  },
+  {
+   "name": "chime",
+   "t": 21.967,
+   "gain": 0.16
+  },
+  {
+   "name": "type",
+   "t": 22.167,
+   "dur": 1.47,
+   "cps": 13.6,
+   "gain": 0.26
+  },
+  {
+   "name": "click",
+   "t": 23.767,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 23.867,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 23.967,
+   "gain": 0.4
+  },
+  {
+   "name": "pop",
+   "t": 24.1,
+   "gain": 0.3
+  },
+  {
+   "name": "chime",
+   "t": 24.3,
+   "gain": 0.18
+  },
+  {
+   "name": "sparkle",
+   "t": 24.3,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 24.367,
+   "gain": 0.26
+  },
+  {
+   "name": "tick",
+   "t": 28.1,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 29.067,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 30.5,
+   "gain": 0.34
+  },
+  {
+   "name": "whoosh",
+   "t": 35.533,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 35.733,
+   "gain": 0.38
+  },
+  {
+   "name": "pop",
+   "t": 35.8,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 35.967,
+   "gain": 0.38
+  },
+  {
+   "name": "chime",
+   "t": 36.4,
+   "gain": 0.16
+  },
+  {
+   "name": "type",
+   "t": 36.6,
+   "dur": 1.54,
+   "cps": 13.6,
+   "gain": 0.26
+  },
+  {
+   "name": "click",
+   "t": 38.433,
+   "gain": 0.4
+  },
+  {
+   "name": "pop",
+   "t": 38.633,
+   "gain": 0.3
+  },
+  {
+   "name": "pop",
+   "t": 38.8,
+   "gain": 0.26
+  },
+  {
+   "name": "sparkle",
+   "t": 38.833,
+   "gain": 0.2
+  },
+  {
+   "name": "tick",
+   "t": 41.1,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 42.5,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 43.9,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 43.967,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 44.167,
+   "gain": 0.34
+  },
+  {
+   "name": "paper",
+   "t": 44.433,
+   "gain": 0.2
+  },
+  {
+   "name": "whoosh",
+   "t": 46.5,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 46.7,
+   "gain": 0.38
+  },
+  {
+   "name": "pop",
+   "t": 46.767,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 46.933,
+   "gain": 0.38
+  },
+  {
+   "name": "chime",
+   "t": 47.367,
+   "gain": 0.16
+  },
+  {
+   "name": "type",
+   "t": 47.567,
+   "dur": 0.29,
+   "cps": 13.6,
+   "gain": 0.26
+  },
+  {
+   "name": "click",
+   "t": 48.133,
+   "gain": 0.4
+  },
+  {
+   "name": "pop",
+   "t": 48.333,
+   "gain": 0.3
+  },
+  {
+   "name": "sparkle",
+   "t": 48.533,
+   "gain": 0.2
+  },
+  {
+   "name": "pop",
+   "t": 49.767,
+   "gain": 0.26
+  },
+  {
+   "name": "tick",
+   "t": 50.967,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 51.867,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 56.567,
+   "gain": 0.34
+  },
+  {
+   "name": "chime",
+   "t": 57.1,
+   "gain": 0.2
+  },
+  {
+   "name": "whoosh",
+   "t": 58.967,
+   "gain": 0.2
+  },
+  {
+   "name": "click",
+   "t": 59.167,
+   "gain": 0.38
+  },
+  {
+   "name": "pop",
+   "t": 59.233,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 59.4,
+   "gain": 0.38
+  },
+  {
+   "name": "chime",
+   "t": 59.833,
+   "gain": 0.16
+  },
+  {
+   "name": "type",
+   "t": 60.033,
+   "dur": 1.76,
+   "cps": 13.6,
+   "gain": 0.26
+  },
+  {
+   "name": "click",
+   "t": 62.067,
+   "gain": 0.4
+  },
+  {
+   "name": "pop",
+   "t": 62.233,
+   "gain": 0.26
+  },
+  {
+   "name": "pop",
+   "t": 62.267,
+   "gain": 0.3
+  },
+  {
+   "name": "sparkle",
+   "t": 62.467,
+   "gain": 0.2
+  },
+  {
+   "name": "tick",
+   "t": 62.633,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 67.1,
+   "gain": 0.34
+  },
+  {
+   "name": "tick",
+   "t": 72.533,
+   "gain": 0.34
+  },
+  {
+   "name": "click",
+   "t": 72.6,
+   "gain": 0.3
+  },
+  {
+   "name": "pop",
+   "t": 75.533,
+   "gain": 0.28
+  },
+  {
+   "name": "pop",
+   "t": 76.0,
+   "gain": 0.28
+  },
+  {
+   "name": "pop",
+   "t": 76.467,
+   "gain": 0.28
+  },
+  {
+   "name": "pop",
+   "t": 76.933,
+   "gain": 0.28
+  },
+  {
+   "name": "sparkle",
+   "t": 77.3,
+   "gain": 0.28
+  },
+  {
+   "name": "pop",
+   "t": 77.4,
+   "gain": 0.28
+  },
+  {
+   "name": "chime",
+   "t": 80.433,
+   "gain": 0.22
+  },
+  {
+   "name": "sparkle",
+   "t": 82.8,
+   "gain": 0.3
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# PLAN · Windows + R Part 8 (repo ep59) · Style 2 Windows+R series, engine Remotion only
+Who it is for: everyday Windows users. Problem: they never see battery wear, network activity, clipboard history, display colour or installed software. Hook (0-3 s): a battery report with Design Capacity and Full Charge Capacity (EXAMPLE values, labelled) zooms, then Win+R. Takeaway: five short commands, each opening a real Windows tool; the video teaches how to read what each shows and what not to conclude.
+Reused from Part 7 (ep45, `nine/WinRun7.tsx`): robot rig and walk/point/lip-sync, CSS-3D keyboard with fingers, Run-dialog illustration, kinetic captions, transitions. New: five window illustrations, battery/network/clipboard/colour/apps identity cards, Ctrl+Shift+Enter admin demo, 56-60 recap.
+Voice: Dawoud's approved Chatterbox clone with Studio Voice (permanent voice system; supersedes the brief's ElevenLabs Adam/Alan). The robot has no spoken lines in this brief and acts only.
+Skills used (installed, verified): agentoon-director, -motion, -kinetic-type, -camera, -ui, -transitions, -robot, -audio, -qc, agentoon-retention-storytelling. Not used: Blender (no laptop asset in the repo), HyperFrames, 3D-motion beyond CSS perspective.
+Blockers: no Windows PC (no real recordings, no tests of the five commands), no 3D laptop model, ElevenLabs not used by rule.
+Three hook candidates: (1) battery report zoom (chosen: concrete, personal, paid off by 56); (2) "Your laptop battery is lying to you" (misleading); (3) keyboard Win+R only (slower).
