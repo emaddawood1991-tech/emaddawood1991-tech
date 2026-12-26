@@ -1,0 +1,21 @@
+{
+ "speaker": "dawoud",
+ "label": "Dawoud (the owner's own voice)",
+ "engine": "chatterbox",
+ "reference": "assets/style4/voices/dawoud-chatterbox-reference.wav",
+ "reference_sha256": "a24726e793b83a81fde10974a7e0af4125d9f2518936a9da514958689693bc4f",
+ "post_processing": "Dawoud Studio Voice (version B)",
+ "studio_chain_applied": true,
+ "lock": "voice-lock-2026-12-26",
+ "lines": [
+  "hook",
+  "c56",
+  "c57",
+  "c58",
+  "c59",
+  "c60",
+  "close"
+ ],
+ "recorded_retroactively": true,
+ "source": "written 2026-12-26 from the 2026-12-25 generation log (agentoon_voice.py dawoud, every line printed '(studio)'; raw takes in raw/)"
+}

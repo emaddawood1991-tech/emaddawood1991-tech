@@ -6,6 +6,8 @@ argument-hint: <episode number + framework (cube labels and tower layout)>
 allowed-tools: Read Edit Write Grep Glob Bash
 ---
 
+> **VOICE LOCK (permanent, 2026-12-26).** DAWOUD (the owner also writes "Dawood") = his own existing personal voice, Chatterbox clone + the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it "Michelle"; registry key `robot`). ALAN is deprecated for the robot. Never substitute a voice automatically; a change needs the owner's explicit approval and a 10 s sample. Generate only with `agentoon-video/kit/py/agentoon_voice.py <robot|dawoud>` (writes `voice_manifest.json`) and run `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before EVERY render (or render through `remotion-fx/scripts/render_guarded.sh`). If a check fails, replace only the affected speaker's lines and re-time the animation.
+
 # /agentoon-style-3  ·  CREATOR GROWTH ACADEMY
 
 Style 1 (Blender office + robot + orange Claude) and Style 2 (tech-tutorial universe) are NOT modified. Style 3 reuses the **approved Style 1 office and the original robot only** (never Claude, never a second character or a human presenter). Series line: BUILD YOUR CONTENT. BUILD YOUR AUTHORITY. BUILD YOUR AUDIENCE. ONE BLOCK AT A TIME.
@@ -39,11 +41,11 @@ front medium (s 1.2-1.45) · hands close-up (s 1.9, on the active tower) · macr
 Cubes are solid: gripped between two hands (never floating), placed exactly on the slot, stacked on the cube below, contact shadow, no cube below the desk edge except in the bin (clipped at y 1445), hands never pass through cubes (hands overlay is drawn on top), tower positions never change between shots.
 ## Honest limits (rev 2 rig)
 Robot2's body is a 2D character (only the upper body is visible when seated). Arms/hands are the articulated overlay rig (arms.tsx): real shoulder/elbow/wrist/finger joints, reach clamped to bone length. It is a 2D equivalent of a Blender IK rig (no Blender robot asset exists); fingers curl in-plane, so a grip is shown as palm plate + finger pads on the cube edge. Single-hand placement is used for the outer towers (the far arm cannot reach); both hands pinch the centre tower.
-## Voice (mandatory once approved)
-ElevenLabs premade Adam (`pNInz6obpgDQGcFmaJgB`): 10 s sample first, approval, then the full narration as ONE generation (word timestamps come with the result), `make_ep38r_data.py --words words.json --audio narration.wav`, `make_ep38r_audio.py`. Requires `elevenlabsusercontent.com` reachable or an uploaded mp3.
+## Voice (SUPERSEDED: see VOICE LOCK above; the robot narrator is the Chatterbox robot voice, Adam/Alan are deprecated)
+(History) ElevenLabs premade Adam (`pNInz6obpgDQGcFmaJgB`): 10 s sample first, approval, then the full narration as ONE generation (word timestamps come with the result), `make_ep38r_data.py --words words.json --audio narration.wav`, `make_ep38r_audio.py`. Requires `elevenlabsusercontent.com` reachable or an uploaded mp3.
 
 ## Episode procedure
-1. `/agentoon-director` plan (audience, hooks, cube labels, towers). 2. Edit `CUBES` in `make_labels.py` and `SLOTS` in `build_style3_assets.py`, run both with `/tmp/bpyenv/bin/python` (full run ≈ 15 min CPU; `--quick` for a check; `--extra` renders the wide towers plate + overhead/wide label anchors). 3. Narration via `kit/py/build_dialog.py` (am_adam, 155-170 wpm, 10 s sample first). 4. `make_ep*_data.py`, then compose. 5. `make_ep*_audio.py` + `style3_audio.py`. 6. Render, validate (`validate-render.sh`, `motion-profile.sh`), watch, `/agentoon-qc`.
+1. `/agentoon-director` plan (audience, hooks, cube labels, towers). 2. Edit `CUBES` in `make_labels.py` and `SLOTS` in `build_style3_assets.py`, run both with `/tmp/bpyenv/bin/python` (full run ≈ 15 min CPU; `--quick` for a check; `--extra` renders the wide towers plate + overhead/wide label anchors). 3. Narration via `kit/py/agentoon_voice.py robot` (155-170 wpm, 10 s sample first; not Kokoro am_adam). 4. `make_ep*_data.py`, then compose. 5. `make_ep*_audio.py` + `style3_audio.py`. 6. Render, validate (`validate-render.sh`, `motion-profile.sh`), watch, `/agentoon-qc`.
 Details: `references/reference-analysis.md`, `references/episode-plan.md`.
 
 ## Character outline (permanent, 2026-12-19)

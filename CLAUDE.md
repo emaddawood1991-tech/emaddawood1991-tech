@@ -165,3 +165,12 @@ Fifth production style. Styles 1-4 are untouched and never mixed in unless asked
 
 ## Windows + R series registry (added 2026-12-25)
 `agentoon-video/docs/WINDOWS-COMMAND-REGISTRY.md` lists every command used so far (Part 8 = repo episode 59 = commands 56-60). Check it before writing a new part so no command repeats. Source code: `remotion-fx/src/nine/WinRun8.tsx` (copy of WinRun7 pattern; scripts `make_win8_dialog.py`, `make_win8_timeline.py`, `make_win8_audio.py`). Windows screens stay labelled illustrations until real recordings exist (`episodes/59-windows-run-part8/data/MUST-RECORD.md`).
+
+## VOICE LOCK (permanent; owner instruction 2026-12-26; ALL styles, every future video incl. the Windows + R series)
+- **DAWOUD** (the owner also writes "Dawood") = his own existing personal voice (Chatterbox clone) with the approved Studio Voice, applied automatically by `kit/py/agentoon_voice.py dawoud`.
+- **ROBOT** = the Chatterbox robot voice made in this project (registry key `robot`, reference `assets/style4/voices/robot-chatterbox-reference.wav`). The owner calls it **"Michelle"** (clarified 2026-12-26: "from chatterbox what we made"); it is NOT one of the ElevenLabs "Michelle" voices.
+- **ALAN is deprecated for the robot.** Adam, Grant, ElevenLabs generation and Kokoro are not used for Dawoud or the robot either (Kokoro only for the Claude mascot or a flagged legacy rebuild).
+- **Never substitute a voice automatically.** A different voice needs the owner's explicit approval and a 10 s sample first.
+- **Verify before every render:** `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` (checks `voice_manifest.json` reference hashes against `kit/voices/voices.json`, the Dawoud Studio chain, and forbidden voice ids in the episode JSON); or render through `agentoon-video/remotion-fx/scripts/render_guarded.sh <episode dir> <CompId> <out.mp4>`. `build_audio.py tts` (Kokoro) is refused without `"kokoro_ok"` in `episode.json`; `new-episode.sh` prints the lock. If a check fails, replace only the affected speaker's lines and re-time the animation.
+- Windows + R Part 8 (repo ep59) was verified on 2026-12-26: Dawoud lines = his voice + Studio Voice; the robot has no spoken lines (no Alan audio exists); nothing replaced.
+- This section overrides the older voice notes in the Style 3, Style 4 and Style 5 sections and the "Permanent voice system" wording that names Michael/Alan (history only).

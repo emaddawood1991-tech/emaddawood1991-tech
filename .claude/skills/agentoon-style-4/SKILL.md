@@ -2,6 +2,8 @@
 name: agentoon-style-4
 description: Agentoon.ai Style 4 HUMAN & AI - The Investment Series. Use for any Style 4 episode (Dawoud + the original Agentoon robot discussing real estate, markets, investing in a Dubai investment-intelligence studio). Holds the rules, asset registry and episode plan.
 ---
+
+> **VOICE LOCK (permanent, 2026-12-26).** DAWOUD (the owner also writes "Dawood") = his own existing personal voice, Chatterbox clone + the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it "Michelle"; registry key `robot`). ALAN is deprecated for the robot. Never substitute a voice automatically; a change needs the owner's explicit approval and a 10 s sample. Generate only with `agentoon-video/kit/py/agentoon_voice.py <robot|dawoud>` (writes `voice_manifest.json`) and run `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before EVERY render (or render through `remotion-fx/scripts/render_guarded.sh`). If a check fails, replace only the affected speaker's lines and re-time the animation.
 # /agentoon-style-4 · HUMAN & AI — THE INVESTMENT SERIES
 Registered 2026-12-10. Styles 1-3 are not modified. Read `CLAUDE.md` (Style 4 section) first.
 ## Presenters

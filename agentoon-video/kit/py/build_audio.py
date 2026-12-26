@@ -32,6 +32,8 @@ def trim(x, thr=0.01, pad=0.02):
 def tts(ep_path):
     from kokoro_onnx import Kokoro
     ep = json.load(open(ep_path)); d = ep_dir(ep_path); os.makedirs(d + "/audio", exist_ok=True)
+    if not ep.get("kokoro_ok"):
+        sys.exit("VOICE LOCK: build_audio.py tts uses Kokoro. Dawoud and the robot must come from kit/py/agentoon_voice.py (kit/voices/voices.json). Set \"kokoro_ok\": \"claude-mascot\" (or \"legacy\") in episode.json only for the Claude mascot or a legacy rebuild.")
     k = Kokoro(os.environ.get("KOKORO_MODEL", "/tmp/kokoro/kokoro-v1.0.onnx"), os.environ.get("KOKORO_VOICES", "/tmp/kokoro/voices-v1.0.bin"))
     voice = ep.get("voice", "am_michael"); speed = ep.get("speed", 1.1)
     for attempt in range(4):

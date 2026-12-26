@@ -4,6 +4,8 @@ description: Produce a new Agentoon.ai 9:16 (1080x1920) educational video about 
 argument-hint: <tool or topic>
 ---
 
+> **VOICE LOCK (permanent, 2026-12-26).** DAWOUD (the owner also writes "Dawood") = his own existing personal voice, Chatterbox clone + the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it "Michelle"; registry key `robot`). ALAN is deprecated for the robot. Never substitute a voice automatically; a change needs the owner's explicit approval and a 10 s sample. Generate only with `agentoon-video/kit/py/agentoon_voice.py <robot|dawoud>` (writes `voice_manifest.json`) and run `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before EVERY render (or render through `remotion-fx/scripts/render_guarded.sh`). If a check fails, replace only the affected speaker's lines and re-time the animation.
+
 # Agentoon.ai Video Producer
 
 **SAME BRAND. DIFFERENT VISUAL EXPERIENCE. EVERY VIDEO.**

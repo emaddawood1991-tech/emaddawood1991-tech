@@ -1,65 +1,83 @@
 {
-  "_doc": "Permanent Agentoon.ai voice registry (2026-12-19). All four styles. Local, free, open-source Chatterbox (MIT) zero-shot clones; NO ElevenLabs generation after the one-off reference takes. Retrieve with kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir.",
-  "engine": "chatterbox-tts (CPU, Python 3.11 venv, setuptools<81, torch from PyPI)",
-  "voices": {
-    "robot": {
-      "label": "Agentoon.ai robot",
-      "reference": "assets/style4/voices/robot-chatterbox-reference.wav",
-      "reference_origin": "one 13 s take of the ElevenLabs premade 'Michael - Genuine and Approachable' (ljX1ZrXuDIIRVcmiVSyR), generated once on 2026-12-19",
-      "sample": "assets/style4/voices/robot-chatterbox-sample-michael.mp3",
-      "exaggeration": 0.45,
-      "cfg_weight": 0.4
-    },
-    "dawoud": {
-      "label": "Dawoud (the owner's own voice)",
-      "reference": "assets/style4/voices/dawoud-chatterbox-reference.wav",
-      "reference_origin": "12 s cut of the owner's own 48 s recording (dawoud-owner-voice-full.m4a)",
-      "sample": "assets/style4/voices/dawoud-chatterbox-approved-sample-A.mp3",
-      "exaggeration": 0.45,
-      "cfg_weight": 0.4,
-      "post_processing": {
-        "name": "Dawoud Studio Voice (version B)",
-        "approved": "2026-12-19 by the owner (chosen over A original and C broadcast)",
-        "applied_by": "kit/py/agentoon_voice.py, automatically for 'dawoud' only (robot unchanged); raw takes are kept in outdir/raw/",
-        "sample": "assets/style4/voices/dawoud-studio-approved-sample-B.mp3",
-        "mix_target_lufs": "none per line; the episode mix normalises (about -15 LUFS). Samples were compared at -18 LUFS.",
-        "ffmpeg_chain": [
-          "adeclip",
-          "highpass=f=70:poles=2",
-          "afftdn=nr=6:nf=-50:tn=0",
-          "equalizer=f=300:t=q:w=1.0:g=-2.5",
-          "equalizer=f=3000:t=q:w=0.9:g=3",
-          "deesser=i=0.3:m=0.5:f=0.5",
-          "acompressor=threshold=0.1:ratio=2:attack=20:release=250:makeup=1.5",
-          "alimiter=limit=0.84:level=disabled:attack=5:release=60"
-        ],
-        "never": "no pitch shift, no time stretch, no formant change; do not stack extra effects on top",
-        "alternative_not_default": "C broadcast (warmer, denser) remains in kit/py/dawoud_studio.py for documentary-style episodes only if the owner asks"
-      }
-    }
+ "_doc": "Permanent Agentoon.ai voice registry (2026-12-19). All four styles. Local, free, open-source Chatterbox (MIT) zero-shot clones; NO ElevenLabs generation after the one-off reference takes. Retrieve with kit/py/agentoon_voice.py <robot|dawoud> lines.json outdir.",
+ "engine": "chatterbox-tts (CPU, Python 3.11 venv, setuptools<81, torch from PyPI)",
+ "voices": {
+  "robot": {
+   "label": "Agentoon.ai robot",
+   "reference": "assets/style4/voices/robot-chatterbox-reference.wav",
+   "reference_origin": "one 13 s take of the ElevenLabs premade 'Michael - Genuine and Approachable' (ljX1ZrXuDIIRVcmiVSyR), generated once on 2026-12-19",
+   "sample": "assets/style4/voices/robot-chatterbox-sample-michael.mp3",
+   "exaggeration": 0.45,
+   "cfg_weight": 0.4,
+   "owner_name": "Michelle",
+   "aliases": [
+    "Michelle (owner's name for this voice)"
+   ]
   },
-  "superseded_not_to_use": [
-    "ElevenLabs Adam pNInz6obpgDQGcFmaJgB",
-    "ElevenLabs Alan nia4v8gpciXL8QXq9Q3K",
-    "ElevenLabs Michael ljX1ZrXuDIIRVcmiVSyR (as live generation)",
-    "ElevenLabs Grant uul2KsESjcZ9vnXYlxbZ",
-    "Kokoro am_adam / am_michael for the robot and Dawoud"
-  ],
-  "unchanged": "The Claude Code mascot voice (Style 1, Kokoro am_michael) is not part of this change.",
-  "rules": [
-    "Never regenerate or alter previous videos.",
-    "Short 10 s sample for any new/changed reference before use.",
-    "Lip-sync from the actual generated audio envelope.",
-    "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice."
-  ],
-  "pronunciation": {
-    "status": "CONFIRMED by the owner by ear, 2026-12-20: 'Agent toon dot A I' is the right way to say it (the robot sample 'Agent-toon'). Ep53 (spelled 'Agentoon dot A I') came out as 'Ahei' and is not regenerated.",
-    "applies_to": "every speaker, applied automatically by kit/py/agentoon_voice.py before generation; on-screen text keeps the correct spelling 'Agentoon.ai' (use the 'show' field)",
-    "replace": {
-      "Agentoon dot A I": "Agent toon dot A I",
-      "Agentoon.ai": "Agent toon dot A I",
-      "@agentoon.ai": "at Agent toon dot A I",
-      "Agentoon": "Agent toon"
-    }
+  "dawoud": {
+   "label": "Dawoud (the owner's own voice)",
+   "reference": "assets/style4/voices/dawoud-chatterbox-reference.wav",
+   "reference_origin": "12 s cut of the owner's own 48 s recording (dawoud-owner-voice-full.m4a)",
+   "sample": "assets/style4/voices/dawoud-chatterbox-approved-sample-A.mp3",
+   "exaggeration": 0.45,
+   "cfg_weight": 0.4,
+   "post_processing": {
+    "name": "Dawoud Studio Voice (version B)",
+    "approved": "2026-12-19 by the owner (chosen over A original and C broadcast)",
+    "applied_by": "kit/py/agentoon_voice.py, automatically for 'dawoud' only (robot unchanged); raw takes are kept in outdir/raw/",
+    "sample": "assets/style4/voices/dawoud-studio-approved-sample-B.mp3",
+    "mix_target_lufs": "none per line; the episode mix normalises (about -15 LUFS). Samples were compared at -18 LUFS.",
+    "ffmpeg_chain": [
+     "adeclip",
+     "highpass=f=70:poles=2",
+     "afftdn=nr=6:nf=-50:tn=0",
+     "equalizer=f=300:t=q:w=1.0:g=-2.5",
+     "equalizer=f=3000:t=q:w=0.9:g=3",
+     "deesser=i=0.3:m=0.5:f=0.5",
+     "acompressor=threshold=0.1:ratio=2:attack=20:release=250:makeup=1.5",
+     "alimiter=limit=0.84:level=disabled:attack=5:release=60"
+    ],
+    "never": "no pitch shift, no time stretch, no formant change; do not stack extra effects on top",
+    "alternative_not_default": "C broadcast (warmer, denser) remains in kit/py/dawoud_studio.py for documentary-style episodes only if the owner asks"
+   },
+   "aliases": [
+    "Dawood (owner's spelling)"
+   ]
   }
+ },
+ "superseded_not_to_use": [
+  "ElevenLabs Adam pNInz6obpgDQGcFmaJgB",
+  "ElevenLabs Alan nia4v8gpciXL8QXq9Q3K",
+  "ElevenLabs Michael ljX1ZrXuDIIRVcmiVSyR (as live generation)",
+  "ElevenLabs Grant uul2KsESjcZ9vnXYlxbZ",
+  "Kokoro am_adam / am_michael for the robot and Dawoud"
+ ],
+ "unchanged": "The Claude Code mascot voice (Style 1, Kokoro am_michael) is not part of this change.",
+ "rules": [
+  "Never regenerate or alter previous videos.",
+  "Short 10 s sample for any new/changed reference before use.",
+  "Lip-sync from the actual generated audio envelope.",
+  "Characters keep distinct identities: robot = Michael-reference clone, Dawoud = owner's own voice.",
+  "VOICE LOCK 2026-12-26: Dawoud = own voice + Studio Voice; robot = the Chatterbox robot voice ('Michelle'); Alan deprecated for the robot; never substitute automatically; run kit/py/verify_voices.py before every render."
+ ],
+ "pronunciation": {
+  "status": "CONFIRMED by the owner by ear, 2026-12-20: 'Agent toon dot A I' is the right way to say it (the robot sample 'Agent-toon'). Ep53 (spelled 'Agentoon dot A I') came out as 'Ahei' and is not regenerated.",
+  "applies_to": "every speaker, applied automatically by kit/py/agentoon_voice.py before generation; on-screen text keeps the correct spelling 'Agentoon.ai' (use the 'show' field)",
+  "replace": {
+   "Agentoon dot A I": "Agent toon dot A I",
+   "Agentoon.ai": "Agent toon dot A I",
+   "@agentoon.ai": "at Agent toon dot A I",
+   "Agentoon": "Agent toon"
+  }
+ },
+ "lock": {
+  "id": "voice-lock-2026-12-26",
+  "set_by": "owner instruction 2026-12-26",
+  "text": "DAWOUD (the owner also writes Dawood) = his own existing personal voice (Chatterbox clone) with the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it 'Michelle'; registry key 'robot'; clarified by the owner on 2026-12-26: 'from chatterbox what we made'). ALAN is deprecated for the robot. No voice is ever substituted automatically: a change needs the owner's explicit approval and a 10 s sample.",
+  "applies_to": "every future Agentoon.ai video, all styles, including the Windows + R series",
+  "verify_before_every_render": "python3 agentoon-video/kit/py/verify_voices.py <episode dir>   (or remotion-fx/scripts/render_guarded.sh)"
+ },
+ "deprecated_for_robot": [
+  "ElevenLabs Alan nia4v8gpciXL8QXq9Q3K (deprecated by the owner 2026-12-26)"
+ ]
 }

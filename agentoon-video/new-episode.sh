@@ -9,11 +9,12 @@ mkdir -p "$DEST/kit" "$DEST/audio" "$DEST/out"
 cp "$HERE/hyperframes.json" "$DEST/"
 printf '{"id":"agentoon-%s","name":"%s"}\n' "$NAME" "$NAME" > "$DEST/meta.json"
 cat > "$DEST/episode.json" <<JSON
-{ "title": "TODO", "voice": "am_michael", "speed": 1.1, "total": 75.0,
+{ "title": "TODO", "voice_lock": "Dawoud = own voice + Studio Voice; robot = Chatterbox robot voice (Michelle); Alan deprecated; see kit/voices/voices.json", "kokoro_ok": false, "speed": 1.1, "total": 75.0,
   "phrases": [ {"id": "p0", "speak": "TODO hook line.", "show": "TODO hook line."} ],
   "music": [ {"t0": 0, "t1": 75, "mood": "hook"} ], "sfx": [] }
 JSON
 echo "Created $DEST"
+echo "VOICE LOCK: narrate with kit/py/agentoon_voice.py <robot|dawoud> (never Alan/Adam/Kokoro); before EVERY render run: python3 kit/py/verify_voices.py $DEST"
 echo "Next: pick a NEW look (see .claude/skills/agentoon-video-producer/references/creative-direction.md), write episode.json,"
 echo "  python kit/py/build_audio.py tts $DEST/episode.json   # narration + timeline.js"
 echo "  author $DEST/index.html (copy 00-quality-test/index.html as a starting point, do not reuse its look)"

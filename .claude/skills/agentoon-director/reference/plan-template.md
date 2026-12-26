@@ -21,3 +21,5 @@ Audio direction (voice, music mood arc, SFX list):
 MUST RECORD / blockers:
 Variety check vs ledger (what changed from the last episode):
 ```
+
+**Voices (locked, 2026-12-26):** Dawoud = own voice + Studio Voice; robot = Chatterbox robot voice ("Michelle"); Alan deprecated. Verify with `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before every render.

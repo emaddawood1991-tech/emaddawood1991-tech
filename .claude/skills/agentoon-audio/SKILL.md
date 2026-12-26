@@ -6,12 +6,14 @@ argument-hint: <script or episode folder>
 allowed-tools: Read Edit Write Grep Glob Bash
 ---
 
+> **VOICE LOCK (permanent, 2026-12-26).** DAWOUD (the owner also writes "Dawood") = his own existing personal voice, Chatterbox clone + the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it "Michelle"; registry key `robot`). ALAN is deprecated for the robot. Never substitute a voice automatically; a change needs the owner's explicit approval and a 10 s sample. Generate only with `agentoon-video/kit/py/agentoon_voice.py <robot|dawoud>` (writes `voice_manifest.json`) and run `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before EVERY render (or render through `remotion-fx/scripts/render_guarded.sh`). If a check fails, replace only the affected speaker's lines and re-time the animation.
+
 # /agentoon-audio
 
 Voice first, always. Sound effects are punctuation, not decoration.
 
 ## Voice
-- Local, free TTS only (Kokoro `am_michael`, speed about 1.1; `kit/py/build_audio.py tts episode.json`, or an episode's `tts_seq.py` that places scene groups sequentially). Setup per `agentoon-video/kit/README.md` (model in `/tmp/kokoro`). No paid TTS without approval.
+- Local, free TTS only. Dawoud and the robot: `kit/py/agentoon_voice.py` (Chatterbox, voice lock above). Kokoro `build_audio.py tts` is refused unless `episode.json` sets `"kokoro_ok": "claude-mascot"` (the Claude mascot) or `"legacy"`. No paid TTS without approval.
 - Pace 155-170 wpm **while speaking**; measure with `validate-render.sh <mp4> <word_count>` (it reports whole-video pace too). If a line does not fit its slot, **shorten the script; do not speed the voice up.**
 - No silence gap over about 1 s (`validate-render.sh` fails it). Use `"pad"` seconds between phrases (0.3-0.6 s) and scene pads of 0.35-0.45 s.
 - Pronunciation: spell brand terms for TTS ("Agentoon dot A I", "M I T", "cleanyour dot T V") and keep the on-screen text correct (`show` vs `speak` fields).

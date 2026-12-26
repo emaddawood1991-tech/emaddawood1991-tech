@@ -6,6 +6,8 @@ argument-hint: <scene list or acting notes>
 allowed-tools: Read Edit Write Grep Glob Bash
 ---
 
+> **VOICE LOCK (permanent, 2026-12-26).** DAWOUD (the owner also writes "Dawood") = his own existing personal voice, Chatterbox clone + the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it "Michelle"; registry key `robot`). ALAN is deprecated for the robot. Never substitute a voice automatically; a change needs the owner's explicit approval and a 10 s sample. Generate only with `agentoon-video/kit/py/agentoon_voice.py <robot|dawoud>` (writes `voice_manifest.json`) and run `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before EVERY render (or render through `remotion-fx/scripts/render_guarded.sh`). If a check fails, replace only the affected speaker's lines and re-time the animation.
+
 # /agentoon-robot
 
 **Same character in every video.** Teal body, light-grey head, red antenna bulb, navy eyes, chest light, black outlines; never Clawd, never a new mascot. Source of truth: `agentoon-video/kit/robot.js` (2D SVG + GSAP) and `.claude/skills/agentoon-video-producer/references/{brand-guide,robot-acting}.md`. **Blender rig status:** none exists in the repo; the approved robot is the 2D kit. A Blender robot is created only if the owner supplies or approves a design; say so in the plan.

@@ -3,6 +3,8 @@ name: agentoon-style5-masterclass
 description: Agentoon.ai Style 5, The Dawoud Masterclass. Use for any Style 5 episode (Dawoud teaching in the approved Style 1 office with rain and the Downtown Dubai window; first series CLAUDE MASTERCLASS, eight classes). Loads the office, character, voice, camera, lighting, rain, graphics, sound and verification rules automatically.
 argument-hint: "<class number or topic>"
 ---
+
+> **VOICE LOCK (permanent, 2026-12-26).** DAWOUD (the owner also writes "Dawood") = his own existing personal voice, Chatterbox clone + the approved Studio Voice. ROBOT = the Chatterbox robot voice made in this project (the owner calls it "Michelle"; registry key `robot`). ALAN is deprecated for the robot. Never substitute a voice automatically; a change needs the owner's explicit approval and a 10 s sample. Generate only with `agentoon-video/kit/py/agentoon_voice.py <robot|dawoud>` (writes `voice_manifest.json`) and run `python3 agentoon-video/kit/py/verify_voices.py <episode dir>` before EVERY render (or render through `remotion-fx/scripts/render_guarded.sh`). If a check fails, replace only the affected speaker's lines and re-time the animation.
 # /agentoon-style5-masterclass · THE DAWOUD MASTERCLASS
 Registered 2026-12-21. Styles 1-4 are untouched; Style 5 is an additional option. Read repo `CLAUDE.md` (Style 5 section) first, then `/agentoon-retention-storytelling` and `/agentoon-director`. Works with `agentoon-video-producer`.
 
