@@ -23,3 +23,5 @@ renders/EP04_A*
 renders/EP04_B*.mp4
 renders/EP06_A*
 renders/EP07_A*
+# Episode 07 Video B is over GitHub's 100 MB limit
+renders/EP07_B_*.mp4
