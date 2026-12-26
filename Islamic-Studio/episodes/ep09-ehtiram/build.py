@@ -6,7 +6,9 @@ OFF = {1: 0.0, 2: CUT1 + GAP}
 END = OFF[2] + CUT2                          # end of speech
 ref = {v["verse"]: v["text"] for v in json.load(open('.cache/quran-simple.json'))["quran"] if v["chapter"] == 112}
 ref[1] = " ".join(ref[1].split()[4:])        # the dataset prefixes the basmala to verse 1
-tr = {v["verse"]: v["text"].replace("[who is] ", "") for v in json.load(open('.cache/quran-en.json'))["quran"] if v["chapter"] == 112}
+tr = {v["verse"]: v["text"] for v in json.load(open('.cache/quran-en.json'))["quran"] if v["chapter"] == 112}
+# Saheeh International punctuation (the dataset drops the closing marks)
+for k, end in {1: ",", 2: ".", 3: ",", 4: '."'}.items(): tr[k] = tr[k].rstrip(' ,."') + end
 rows = [l.split("|") for l in open(f'{E}/captions.tsv', encoding='utf-8').read().splitlines()]
 
 # CTC timing where it agrees with the hand-checked cue window, else proportional to letters

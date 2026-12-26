@@ -67,7 +67,7 @@ const Verse = ({ text, reference, top = 900, en }: { text: string; reference: st
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
   return (
-    <div style={{ position: "absolute", top, left: 60, right: 60, padding: "34px 30px 30px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.88)", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) * (1 - c(f, d - 14, d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
+    <div style={{ position: "absolute", top, left: 60, right: 60, padding: "34px 30px 30px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.88)", direction: "rtl", textAlign: "center", opacity: c(f, 0, Math.min(20, d * 0.15)) * (1 - c(f, d - Math.min(14, d * 0.1), d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
       <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#4fb8ad" }}>قال الله تعالى</div>
       <div style={{ fontFamily: "'Amiri Quran'", fontSize: 68, lineHeight: 2.05, color: "#fff5dc", margin: "8px 0" }}>﴿{text}﴾</div>
       {en && <English text={en} size={48} style={{ margin: "0 0 14px" }} />}
