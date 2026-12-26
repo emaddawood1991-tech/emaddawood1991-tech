@@ -156,7 +156,6 @@ export const Opening = ({ f, d }: P) => {
     <>
       <RamadanLantern f={f} x={150} y={760} s={1.1} chain={900} />
       <RamadanLantern f={f} x={930} y={840} chain={900} />
-      <AnimatedCrescent f={f} x={820} y={640} r={52} />
       <Layer style={{ transform: `scale(${2.5 - 1.5 * k})`, transformOrigin: "540px 1370px" }}>
         <Table y={1500} w={760} />
         <WaterGlass f={f} x={540} y={1522} s={1.15} />
@@ -333,7 +332,6 @@ export const Iftar = ({ f, d }: P) => {
     <>
       <RamadanLantern f={f} x={140} y={760} chain={900} />
       <RamadanLantern f={f} x={940} y={820} s={1.1} chain={900} />
-      <AnimatedCrescent f={f} x={800} y={880} r={56} />
       <Figure x={520} y={1500} h={660} frame={f} sit arm={0.5 * reach + 0.55 * lift} bow={0.2 * (1 - lift)} {...HERO} />
       <Spread f={f} y={1500} />
       <Glow x={540} y={1500} r={520} o={0.4} />
