@@ -1,0 +1,20 @@
+{
+ "speaker": "robot",
+ "label": "Agentoon.ai robot",
+ "engine": "chatterbox",
+ "reference": "assets/style4/voices/robot-chatterbox-reference.wav",
+ "reference_sha256": "46bfdd1377de3910a45f38d11cf1cc2574596dc2232bd049c4b1945161e81a81",
+ "post_processing": null,
+ "studio_chain_applied": false,
+ "lock": "voice-lock-2026-12-26",
+ "lines": [
+  "hook",
+  "c56",
+  "c57",
+  "c58",
+  "c59",
+  "c60",
+  "close"
+ ],
+ "generated_utc": "2026-12-26T07:57:50Z"
+}

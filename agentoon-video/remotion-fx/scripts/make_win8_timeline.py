@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Windows+R Part 8 timeline: per-line frames, ASR-aligned word times (faster-whisper in the scratch venv), lip envelope from narration.wav. Output: public/data/win8-timeline.json (WinRun7 format)."""
 import json, wave, re, subprocess, difflib, numpy as np, os
-E = "../episodes/59-windows-run-part8/"; FPS = 30; TAIL = 3.0
+E = "../episodes/59-windows-run-part8/"; FPS = 30; TAIL = 2.0
 d = json.load(open(E + "audio/dialog_timing.json")); END = max(l["end"] for l in d["lines"]) + TAIL
 VENV = "/tmp/claude-0/s/737012913194/scratchpad/ep53/venv/bin/python"
 asr_src = '''
