@@ -10,7 +10,7 @@ export type DhikrProps = { environment: string; phrase: string; source: string; 
   lines?: string[]; cycleStart?: number; closing?: string; closingAt?: number; durationFrames?: number;
   /** pre-rendered seamless environment loop under public/, used for long counts instead of live 3D */ plate?: string; plateFrames?: number; lineSize?: number; holdEnd?: boolean };
 
-const LongDhikr = ({ lines, starts, ends, size = 96 }: { lines: string[]; starts: number[]; ends: number[]; size?: number }) => {
+export const LongDhikr = ({ lines, starts, ends, size = 96, fadeIn = [4, 36] }: { lines: string[]; starts: number[]; ends: number[]; size?: number; fadeIn?: number[] }) => {
   const frame = useCurrentFrame();
   const words = lines.map((l) => l.split(" "));
   // time per word follows its length in letters, so long words get longer
@@ -20,7 +20,7 @@ const LongDhikr = ({ lines, starts, ends, size = 96 }: { lines: string[]; starts
   const span = ends[i] - starts[i] - 20; // a breath before the next repetition
   let n = 0, done = 0;
   return (
-    <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: size, lineHeight: size > 120 ? 1.6 : 1.75, direction: "rtl", textAlign: "center", opacity: interpolate(frame, [4, 36], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
+    <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: size, lineHeight: size > 120 ? 1.6 : 1.75, direction: "rtl", textAlign: "center", opacity: interpolate(frame, fadeIn, [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
       {words.map((line, l) => (
         <div key={l} style={{ whiteSpace: "nowrap" }}>
           {line.map((w, k) => {

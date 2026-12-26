@@ -3,6 +3,7 @@ import { environments } from "../environments";
 import { Environment3D } from "../environments/Environment3D";
 import { Dhikr, DhikrProps, MotionSheet, TypeSheet } from "./demos";
 import { Story, StoryProps } from "./story";
+import { Adhkar, AdhkarProps } from "./adhkar";
 import demo from "../episodes/tech-demo-subhanallah/episode.json";
 
 const EnvClip = ({ name }: { name: string }) => {
@@ -39,6 +40,7 @@ export const Root = () => (
   <>
     <Composition id="dhikr" component={Dhikr} calculateMetadata={length} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
     <Composition id="dhikr-wide" component={Dhikr} calculateMetadata={length} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
+    <Composition id="adhkar" component={Adhkar} width={1080} height={1920} fps={30} durationInFrames={300} calculateMetadata={({ props }: { props: AdhkarProps }) => ({ durationInFrames: props.durationFrames })} defaultProps={{ title: "", items: [], introFrames: 60, endStart: 200, durationFrames: 300, plate: "plates/moonlight.mp4", plateFrames: 600 }} />
     <Composition id="story" component={Story} width={1080} height={1920} fps={30} durationInFrames={1660} calculateMetadata={({ props }: { props: StoryProps }) => ({ durationInFrames: Math.round(props.duration * 30) })} defaultProps={EMPTY} />
     {/* re-render chosen frames of the story: props.frames lists them */}
     <Composition id="story-patch" component={Patch} width={1080} height={1920} fps={30} durationInFrames={1660} defaultProps={{ ...EMPTY, frames: [0] } as never} />

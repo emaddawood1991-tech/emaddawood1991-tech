@@ -27,11 +27,14 @@ def skeleton(s):
     s = s.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ی": "ي", "ى": "ي", "ک": "ك"}))
     return " ".join(re.sub(r"[^\u0621-\u064a ]", " ", s).split())
 
+SIMPLE = f"{BASE}/quran-api/1/editions/ara-quransimple.min.json"  # everyday spelling, as shown on screen
+
 def source_text(c):
     if c["type"] == "quran":
-        for v in fetch(QURAN, "quran.json")["quran"]:
-            if v["chapter"] == c["surah"] and v["verse"] == c["ayah"]:
-                return v["text"]
+        for url, name in ((QURAN, "quran.json"), (SIMPLE, "quran-simple.json")):
+            for v in fetch(url, name)["quran"]:
+                if v["chapter"] == c["surah"] and v["verse"] == c["ayah"] and skeleton(c["arabic"]) in skeleton(v["text"]):
+                    return v["text"]
     elif c["type"] == "hadith":
         col = c["collection"]
         for h in fetch(f"{BASE}/hadith-api/1/editions/ara-{col}.min.json", f"{col}.json")["hadiths"]:
