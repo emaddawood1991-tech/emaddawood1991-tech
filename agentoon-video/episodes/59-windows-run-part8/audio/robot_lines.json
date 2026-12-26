@@ -1,0 +1,30 @@
+[
+ {
+  "id": "hook",
+  "text": "Want to check your laptop's battery health, inspect network connections and unlock hidden Windows tools? Try these five commands."
+ },
+ {
+  "id": "c56",
+  "text": "Number fifty-six. Want to know how healthy your laptop battery really is? This command generates a detailed battery report showing its original capacity and current full charge capacity. Divide one by the other to estimate its health."
+ },
+ {
+  "id": "c57",
+  "text": "Number fifty-seven. Want to see which programs are communicating over your network? This command displays network connections, process I Ds and associated applications. An unfamiliar name isn't automatically a threat. Look it up first."
+ },
+ {
+  "id": "c58",
+  "text": "Number fifty-eight. Stop losing things you've copied. Open Clipboard settings, enable Clipboard History, and use Windows plus V to access previously copied items."
+ },
+ {
+  "id": "c59",
+  "text": "Number fifty-nine. Does your laptop screen look too dark or have inaccurate colors? This command opens the built-in Windows display calibration wizard. You can cancel at any time to keep your current settings."
+ },
+ {
+  "id": "c60",
+  "text": "Number sixty. Want to review the software installed on your computer? This command takes you directly to Installed Apps, where you can investigate unfamiliar programs and manage unwanted software. Unfamiliar doesn't mean dangerous, so check before you remove anything."
+ },
+ {
+  "id": "close",
+  "text": "That's sixty Windows commands unlocked! Save this video, share it with someone who uses Windows, and follow Agentoon.ai for more."
+ }
+]

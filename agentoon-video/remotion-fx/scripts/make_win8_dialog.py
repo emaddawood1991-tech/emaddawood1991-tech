@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Windows+R Part 8 (repo ep59) dialogue: sequence Dawoud's lines (local Chatterbox + approved Studio chain) with the Part 7 scene pads.
+"""Windows+R Part 8 (repo ep59) dialogue: sequence the robot's lines (local Chatterbox robot voice) with the Part 7 scene pads.
 Writes audio/narration.wav + audio/dialog_timing.json. Level matching only (no other processing)."""
 import json, subprocess, numpy as np, soundfile as sf
 E = "../episodes/59-windows-run-part8/"; SR = 24000; GAP = 0.2
 PAD = {"hook": 0.8, "c56": 1.6, "c57": 1.6, "c58": 1.6, "c59": 1.6, "c60": 1.6, "close": 0.0}
 dlg = json.load(open(E + "dialogue.json"))
 def load(l):
-    src = E + f"audio/dawoud/{l['id']}.wav"; x, sr = sf.read(src, dtype="float32")
+    src = E + f"audio/robot/{l['id']}.wav"; x, sr = sf.read(src, dtype="float32")
     if x.ndim > 1: x = x.mean(1)
     if sr != SR: subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ar", str(SR), "-ac", "1", "/tmp/_d59.wav"], check=True); x, sr = sf.read("/tmp/_d59.wav", dtype="float32")
     nz = np.where(np.abs(x) > 0.008)[0]; x = x[max(0, nz[0] - int(.03 * SR)): nz[-1] + int(.05 * SR)]

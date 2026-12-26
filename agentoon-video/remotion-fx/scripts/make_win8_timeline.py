@@ -16,7 +16,7 @@ print(json.dumps(out))
 '''
 os.makedirs("/tmp/a59", exist_ok=True); paths = []
 for l in d["lines"]:
-    p = f"/tmp/a59/{l['id']}.wav"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", E + f"audio/dawoud/{l['id']}.wav", "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le", p], check=True); paths.append(p)
+    p = f"/tmp/a59/{l['id']}.wav"; subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", E + f"audio/robot/{l['id']}.wav", "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le", p], check=True); paths.append(p)
 r = subprocess.run([VENV, "-c", asr_src] + paths, capture_output=True, text=True); asr = json.loads(r.stdout.strip().splitlines()[-1])
 norm = lambda s: re.sub(r"[^a-z0-9']", "", s.lower())
 words = []; lines = []

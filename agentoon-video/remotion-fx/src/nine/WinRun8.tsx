@@ -49,7 +49,7 @@ const GESTS: Gest2[] = (() => {
 })();
 const LIPA = TL.lip as { fps: number; a: number[] };
 const RobotLayer: React.FC = () => {
-  const f = useCurrentFrame(); const x = robotX(f); const speaking: [number, number][] = []; /* Dawoud voices the narration; the robot has no spoken lines in this brief, so its mouth stays closed (gestures only) */
+  const f = useCurrentFrame(); const x = robotX(f); const speaking: [number, number][] = LINES.map((l) => [l.sf, l.ef + 4]); /* the robot narrates in its own Chatterbox voice (voice lock 2026-12-26) */
   const p = pose2(f, { lip: LIPA, speaking, gestures: GESTS, walks: WSEGS.map((s) => s.w), seed: 7 });
   return (<>
     <div style={{ position: "absolute", left: x - 40, top: FLOORY - 56, width: RW + 80, height: 110, borderRadius: "50%", background: "radial-gradient(ellipse at center, rgba(56,214,245,.28) 0%, rgba(56,214,245,0) 70%)", zIndex: 58 }} />
