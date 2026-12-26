@@ -22,6 +22,7 @@ export const moves: Record<string, Move> = {
   souqDrift: mix({ pos: [-1.7, 2.7, 8], look: [0.6, 3.4, -14] }, { pos: [1.7, 2.7, 7], look: [-0.6, 3.4, -14] }),
   souqBack: mix({ pos: [0, 2.4, 3], look: [0, 3.2, -16] }, { pos: [0.4, 3.2, 9.5], look: [0, 3.6, -16] }),
   throughArches: mix({ pos: [0, 2.3, 12], look: [0, 3.2, -8] }, { pos: [0, 2.3, 4.5], look: [0, 3.3, -16] }),
+  hallWide: mix({ pos: [-2.6, 4.2, 20.5], look: [0, 3.9, -12] }, { pos: [1.4, 3.6, 16.5], look: [0, 4.0, -12] }),
 };
 
 /** Seamless loop variant of any move (there and back). */

@@ -6,3 +6,5 @@
 - Transitions: ArchWipe, Dip.
 - 3D: water ripples and reflections, fountain, lantern flicker, clouds, leaves, rain, mist, birds, particles.
 - Beads: `components/tasbih`. Text animations: `components/typography`.
+
+Hall of Dialogue (`components/story/Hall.tsx`): AnimatedScholarConversation, NaturalHandGestures, GoldenBalanceScale, GiftBoxTransition, ManuscriptPageTurn, BilingualQuestionReveal, AnimatedMagnifyingGlass, CinematicLibraryTransition, GoldenCompassReflection. The dialogue hall itself (AndalusianDialogueHall) is `environments/hall.ts`.

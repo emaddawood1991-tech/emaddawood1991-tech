@@ -27,3 +27,5 @@ renders/EP07_A*
 renders/EP07_B_*.mp4
 # Episode 08 main video carries third-party audio
 renders/EP08_A_*.mp4
+# Episode 09 carries third-party audio
+renders/EP09_*.mp4

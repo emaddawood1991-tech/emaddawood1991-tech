@@ -1,0 +1,1268 @@
+{
+ "slug": "ep09-ehtiram",
+ "composition": "story",
+ "style": "09-andalusian-moral-stories",
+ "status": "draft-awaiting-review",
+ "props": {
+  "title": "بين احترام الآخرين والثبات على العقيدة",
+  "duration": 74.55,
+  "scenes": [
+   {
+    "start": 0,
+    "end": 2.75,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallOpening",
+    "shade": 0.15,
+    "move": "throughArches"
+   },
+   {
+    "start": 2.75,
+    "end": 8.05,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallQuran",
+    "shade": 0.35,
+    "move": "pushIn"
+   },
+   {
+    "start": 8.05,
+    "end": 11.9,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallAsk",
+    "shade": 0.18,
+    "move": "hallWide"
+   },
+   {
+    "start": 11.9,
+    "end": 17.45,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallAnswer",
+    "shade": 0.18,
+    "move": "lateral"
+   },
+   {
+    "start": 17.45,
+    "end": 19.0,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallPurchase",
+    "shade": 0.18,
+    "move": "pullBack"
+   },
+   {
+    "start": 19.0,
+    "end": 20.65,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallCongratulate",
+    "shade": 0.18,
+    "move": "reveal"
+   },
+   {
+    "start": 20.65,
+    "end": 23.25,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallWedding",
+    "shade": 0.18,
+    "move": "hallWide"
+   },
+   {
+    "start": 23.25,
+    "end": 26.5,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallMedicine",
+    "shade": 0.18,
+    "move": "lateral"
+   },
+   {
+    "start": 26.5,
+    "end": 30.05,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallEngineering",
+    "shade": 0.18,
+    "move": "pullBack"
+   },
+   {
+    "start": 30.05,
+    "end": 34.45,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallGift",
+    "shade": 0.18,
+    "move": "hallWide"
+   },
+   {
+    "start": 34.45,
+    "end": 36.85,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallNeighbours",
+    "shade": 0.18,
+    "move": "reveal"
+   },
+   {
+    "start": 36.85,
+    "end": 40.0,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallBalance",
+    "shade": 0.35,
+    "move": "pushIn"
+   },
+   {
+    "start": 40.0,
+    "end": 42.2,
+    "environment": "library",
+    "vignette": "hallLibrary",
+    "shade": 0.2
+   },
+   {
+    "start": 42.2,
+    "end": 45.7,
+    "environment": "library",
+    "vignette": "hallStudyBoth",
+    "shade": 0.3
+   },
+   {
+    "start": 45.7,
+    "end": 49.15,
+    "environment": "library",
+    "vignette": "hallStudyOpen",
+    "shade": 0.3,
+    "move": "pushIn"
+   },
+   {
+    "start": 49.15,
+    "end": 53.8,
+    "environment": "library",
+    "vignette": "hallStudyPoint",
+    "shade": 0.3
+   },
+   {
+    "start": 53.8,
+    "end": 55.7,
+    "environment": "library",
+    "vignette": "hallSearch",
+    "shade": 0.35,
+    "move": "pushIn"
+   },
+   {
+    "start": 55.7,
+    "end": 59.55,
+    "environment": "library",
+    "vignette": "hallStudyReply",
+    "shade": 0.3,
+    "move": "lateral"
+   },
+   {
+    "start": 59.55,
+    "end": 62.25,
+    "environment": "library",
+    "vignette": "hallEvidence",
+    "shade": 0.35
+   },
+   {
+    "start": 62.25,
+    "end": 64.85,
+    "environment": "library",
+    "vignette": "hallStudyBoth",
+    "shade": 0.3,
+    "move": "pullBack"
+   },
+   {
+    "start": 64.85,
+    "end": 67.35,
+    "environment": "library",
+    "vignette": "hallEvidence",
+    "shade": 0.35,
+    "move": "pushIn"
+   },
+   {
+    "start": 67.35,
+    "end": 68.55,
+    "environment": "library",
+    "vignette": "hallCompass",
+    "shade": 0.3
+   },
+   {
+    "start": 68.55,
+    "end": 71.15,
+    "environment": "hall-of-dialogue",
+    "vignette": "hallEnding",
+    "shade": 0.1,
+    "move": "waterLevel"
+   },
+   {
+    "start": 71.15,
+    "end": 74.55,
+    "environment": "hall-of-dialogue",
+    "vignette": "none",
+    "shade": 0.4,
+    "move": "waterLevel"
+   }
+  ],
+  "lines": [
+   {
+    "words": [
+     {
+      "w": "أنا",
+      "t": 0.4
+     },
+     {
+      "w": "مسلم",
+      "t": 0.58,
+      "gold": true
+     }
+    ],
+    "end": 1.8,
+    "en": "I am a Muslim."
+   },
+   {
+    "words": [
+     {
+      "w": "أنا",
+      "t": 1.9
+     },
+     {
+      "w": "أقرأ",
+      "t": 2.2
+     }
+    ],
+    "end": 2.75,
+    "en": "I recite:"
+   },
+   {
+    "words": [
+     {
+      "w": "قُلْ",
+      "t": 2.8
+     },
+     {
+      "w": "هُوَ",
+      "t": 3.04
+     },
+     {
+      "w": "اللَّهُ",
+      "t": 3.2
+     },
+     {
+      "w": "أَحَدٌ",
+      "t": 3.56
+     }
+    ],
+    "end": 4.15,
+    "en": "Say, \"He is Allah, One",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "اللَّهُ",
+      "t": 4.2
+     },
+     {
+      "w": "الصَّمَدُ",
+      "t": 4.56
+     }
+    ],
+    "end": 5.25,
+    "en": "Allah, the Eternal Refuge",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "لَمْ",
+      "t": 5.3
+     },
+     {
+      "w": "يَلِدْ",
+      "t": 5.54
+     },
+     {
+      "w": "وَلَمْ",
+      "t": 5.8
+     },
+     {
+      "w": "يُولَدْ",
+      "t": 6.06
+     }
+    ],
+    "end": 6.8,
+    "en": "He neither begets nor is born",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "وَلَمْ",
+      "t": 6.85
+     },
+     {
+      "w": "يَكُنْ",
+      "t": 7.09
+     },
+     {
+      "w": "لَهُ",
+      "t": 7.37
+     },
+     {
+      "w": "كُفُوًا",
+      "t": 7.59
+     },
+     {
+      "w": "أَحَدٌ",
+      "t": 7.81
+     }
+    ],
+    "end": 8.0,
+    "en": "Nor is there to Him any equivalent",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 8.1
+     },
+     {
+      "w": "بتحتفل",
+      "t": 8.11
+     },
+     {
+      "w": "بالميلاد",
+      "t": 8.55,
+      "gold": true
+     }
+    ],
+    "end": 9.0,
+    "en": "Don't you celebrate Christmas"
+   },
+   {
+    "words": [
+     {
+      "w": "مع",
+      "t": 9.05
+     },
+     {
+      "w": "إخوتك",
+      "t": 9.11
+     },
+     {
+      "w": "المسيحية؟",
+      "t": 9.53,
+      "gold": true
+     }
+    ],
+    "end": 10.2,
+    "en": "with your Christian brothers and sisters?"
+   },
+   {
+    "words": [
+     {
+      "w": "أكون",
+      "t": 10.3
+     },
+     {
+      "w": "منافقًا",
+      "t": 10.63
+     },
+     {
+      "w": "عندها",
+      "t": 11.21
+     }
+    ],
+    "end": 12.0,
+    "en": "I would be a hypocrite if I did."
+   },
+   {
+    "words": [
+     {
+      "w": "يعني",
+      "t": 12.05
+     },
+     {
+      "w": "هل",
+      "t": 12.54
+     },
+     {
+      "w": "أحتفل",
+      "t": 12.83
+     }
+    ],
+    "end": 13.65,
+    "en": "I mean, should I celebrate"
+   },
+   {
+    "words": [
+     {
+      "w": "بميلاد",
+      "t": 13.7
+     },
+     {
+      "w": "يصادم",
+      "t": 14.78
+     },
+     {
+      "w": "عقيدتي؟",
+      "t": 15.34,
+      "gold": true
+     }
+    ],
+    "end": 16.3,
+    "en": "a birth that contradicts my creed?"
+   },
+   {
+    "words": [
+     {
+      "w": "شوف..",
+      "t": 16.4
+     }
+    ],
+    "end": 17.4,
+    "en": "Look…"
+   },
+   {
+    "words": [
+     {
+      "w": "إذا",
+      "t": 17.5
+     },
+     {
+      "w": "النصراني",
+      "t": 17.64
+     },
+     {
+      "w": "اشترى",
+      "t": 18.12
+     },
+     {
+      "w": "سيارة",
+      "t": 18.46
+     }
+    ],
+    "end": 18.95,
+    "en": "If a Christian buys a car,"
+   },
+   {
+    "words": [
+     {
+      "w": "سأكون",
+      "t": 19.0
+     },
+     {
+      "w": "أول",
+      "t": 19.42
+     },
+     {
+      "w": "المهنئين",
+      "t": 19.64,
+      "gold": true
+     },
+     {
+      "w": "له",
+      "t": 20.0
+     }
+    ],
+    "end": 20.6,
+    "en": "I'll be the first to congratulate him."
+   },
+   {
+    "words": [
+     {
+      "w": "إذا",
+      "t": 20.7
+     },
+     {
+      "w": "تزوج",
+      "t": 21.1,
+      "gold": true
+     }
+    ],
+    "end": 21.5,
+    "en": "If he marries,"
+   },
+   {
+    "words": [
+     {
+      "w": "سأكون",
+      "t": 21.55
+     },
+     {
+      "w": "أول",
+      "t": 22.02
+     },
+     {
+      "w": "المهنئين",
+      "t": 22.26
+     },
+     {
+      "w": "له",
+      "t": 22.74
+     }
+    ],
+    "end": 23.2,
+    "en": "I'll be the first to congratulate him."
+   },
+   {
+    "words": [
+     {
+      "w": "إذا",
+      "t": 23.3
+     },
+     {
+      "w": "تخرج",
+      "t": 23.5,
+      "gold": true
+     },
+     {
+      "w": "نصراني",
+      "t": 24.02
+     }
+    ],
+    "end": 24.7,
+    "en": "If a Christian graduates,"
+   },
+   {
+    "words": [
+     {
+      "w": "تخرج",
+      "t": 24.8
+     },
+     {
+      "w": "من",
+      "t": 25.28
+     },
+     {
+      "w": "كلية",
+      "t": 25.42
+     },
+     {
+      "w": "الطب",
+      "t": 25.74
+     }
+    ],
+    "end": 26.5,
+    "en": "graduates from medical school,"
+   },
+   {
+    "words": [
+     {
+      "w": "وكلية",
+      "t": 26.55
+     },
+     {
+      "w": "الهندسة",
+      "t": 26.92
+     }
+    ],
+    "end": 28.4,
+    "en": "or from engineering,"
+   },
+   {
+    "words": [
+     {
+      "w": "سأكون",
+      "t": 28.5
+     },
+     {
+      "w": "أول",
+      "t": 28.88
+     },
+     {
+      "w": "المهنئين",
+      "t": 29.12
+     },
+     {
+      "w": "له",
+      "t": 29.64
+     }
+    ],
+    "end": 30.05,
+    "en": "I'll be the first to congratulate him."
+   },
+   {
+    "words": [
+     {
+      "w": "وأبارك",
+      "t": 30.1
+     },
+     {
+      "w": "وآتي",
+      "t": 30.68
+     },
+     {
+      "w": "بهدية",
+      "t": 31.12,
+      "gold": true
+     }
+    ],
+    "end": 31.8,
+    "en": "I'll wish him well and bring a gift"
+   },
+   {
+    "words": [
+     {
+      "w": "له",
+      "t": 31.85
+     },
+     {
+      "w": "بالمناسبة",
+      "t": 31.92
+     }
+    ],
+    "end": 33.2,
+    "en": "for him to mark the occasion."
+   },
+   {
+    "words": [
+     {
+      "w": "سآتي",
+      "t": 33.3
+     },
+     {
+      "w": "بهدية",
+      "t": 33.74,
+      "gold": true
+     },
+     {
+      "w": "أعطيها",
+      "t": 34.26
+     }
+    ],
+    "end": 34.45,
+    "en": "I'll bring a gift and give it to him,"
+   },
+   {
+    "words": [
+     {
+      "w": "إذا",
+      "t": 34.5
+     },
+     {
+      "w": "كان",
+      "t": 34.64
+     },
+     {
+      "w": "ليس",
+      "t": 34.98
+     },
+     {
+      "w": "محاربًا",
+      "t": 35.2,
+      "gold": true
+     },
+     {
+      "w": "للإسلام",
+      "t": 35.6
+     }
+    ],
+    "end": 36.8,
+    "en": "as long as he is not at war with Islam."
+   },
+   {
+    "words": [
+     {
+      "w": "لكن",
+      "t": 36.9
+     },
+     {
+      "w": "حين",
+      "t": 37.24
+     },
+     {
+      "w": "يقول",
+      "t": 37.48
+     },
+     {
+      "w": "لي",
+      "t": 37.84
+     }
+    ],
+    "end": 38.2,
+    "en": "But when he says to me,"
+   },
+   {
+    "words": [
+     {
+      "w": "ميري",
+      "t": 38.25
+     },
+     {
+      "w": "كريسمس",
+      "t": 38.58,
+      "gold": true
+     }
+    ],
+    "end": 39.0,
+    "en": "\"Merry Christmas\""
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 39.05
+     },
+     {
+      "w": "معنى",
+      "t": 39.2,
+      "gold": true
+     },
+     {
+      "w": "ميري",
+      "t": 39.46
+     },
+     {
+      "w": "كريسمس؟",
+      "t": 39.66
+     }
+    ],
+    "end": 39.95,
+    "en": "what does \"Merry Christmas\" mean?"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 42.25
+     },
+     {
+      "w": "صلبوه",
+      "t": 42.44
+     },
+     {
+      "w": "اليهود؟",
+      "t": 42.76
+     }
+    ],
+    "end": 43.8,
+    "en": "Didn't the Jews crucify him?"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 43.95
+     },
+     {
+      "w": "خلاص،",
+      "t": 44.09
+     },
+     {
+      "w": "ما",
+      "t": 44.36
+     },
+     {
+      "w": "دام",
+      "t": 44.49
+     },
+     {
+      "w": "هيصلبوه",
+      "t": 44.67
+     },
+     {
+      "w": "هيصلبوه",
+      "t": 45.03
+     }
+    ],
+    "end": 45.65,
+    "en": "Well, if they were going to crucify him anyway,"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 45.7
+     },
+     {
+      "w": "كان",
+      "t": 45.8
+     },
+     {
+      "w": "يقول",
+      "t": 45.93
+     },
+     {
+      "w": "لهم",
+      "t": 46.1
+     },
+     {
+      "w": "من",
+      "t": 46.23
+     },
+     {
+      "w": "البداية",
+      "t": 46.33
+     }
+    ],
+    "end": 46.75,
+    "en": "why not tell them from the start"
+   },
+   {
+    "words": [
+     {
+      "w": "إنه",
+      "t": 46.8
+     },
+     {
+      "w": "إله",
+      "t": 46.92,
+      "gold": true
+     },
+     {
+      "w": "وخلاص",
+      "t": 47.08
+     }
+    ],
+    "end": 47.35,
+    "en": "that he is God, and be done with it?"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 47.4
+     },
+     {
+      "w": "هو",
+      "t": 47.63
+     },
+     {
+      "w": "ميت",
+      "t": 47.71
+     },
+     {
+      "w": "ميت",
+      "t": 47.79
+     },
+     {
+      "w": "في",
+      "t": 47.87
+     },
+     {
+      "w": "الآخر",
+      "t": 47.95
+     }
+    ],
+    "end": 48.15,
+    "en": "He was going to die in the end anyway."
+   },
+   {
+    "words": [
+     {
+      "w": "بهذا",
+      "t": 48.2
+     },
+     {
+      "w": "المنطق",
+      "t": 48.48,
+      "gold": true
+     }
+    ],
+    "end": 49.1,
+    "en": "By that logic,"
+   },
+   {
+    "words": [
+     {
+      "w": "لماذا",
+      "t": 49.2
+     },
+     {
+      "w": "لم",
+      "t": 49.52
+     },
+     {
+      "w": "يقل",
+      "t": 49.64
+     },
+     {
+      "w": "لهم:",
+      "t": 49.84
+     },
+     {
+      "w": "أنا",
+      "t": 50.06
+     },
+     {
+      "w": "إله؟",
+      "t": 50.2,
+      "gold": true
+     }
+    ],
+    "end": 51.0,
+    "en": "why didn't he tell them: \"I am God\"?"
+   },
+   {
+    "words": [
+     {
+      "w": "لماذا",
+      "t": 51.1
+     },
+     {
+      "w": "لم",
+      "t": 51.33
+     },
+     {
+      "w": "يقل",
+      "t": 51.43
+     },
+     {
+      "w": "لهم:",
+      "t": 51.63
+     },
+     {
+      "w": "أنا",
+      "t": 51.83
+     },
+     {
+      "w": "الخالق؟",
+      "t": 51.95,
+      "gold": true
+     }
+    ],
+    "end": 52.35,
+    "en": "Why didn't he say: \"I am the Creator\"?"
+   },
+   {
+    "words": [
+     {
+      "w": "أنا",
+      "t": 52.4
+     },
+     {
+      "w": "الرب؟",
+      "t": 52.55
+     },
+     {
+      "w": "أنا",
+      "t": 52.93
+     },
+     {
+      "w": "الله؟",
+      "t": 53.09
+     }
+    ],
+    "end": 53.75,
+    "en": "\"I am the Lord\"? \"I am Allah\"?"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 53.85
+     },
+     {
+      "w": "فيش",
+      "t": 53.91
+     },
+     {
+      "w": "ولا",
+      "t": 54.0
+     },
+     {
+      "w": "نص",
+      "t": 54.08,
+      "gold": true
+     },
+     {
+      "w": "في",
+      "t": 54.17
+     },
+     {
+      "w": "الإنجيل",
+      "t": 54.23
+     }
+    ],
+    "end": 54.5,
+    "en": "There isn't a single passage in the Gospel"
+   },
+   {
+    "words": [
+     {
+      "w": "يصرّح",
+      "t": 54.55,
+      "gold": true
+     },
+     {
+      "w": "بذلك",
+      "t": 54.79
+     }
+    ],
+    "end": 55.65,
+    "en": "that states this explicitly."
+   },
+   {
+    "words": [
+     {
+      "w": "هل",
+      "t": 55.7
+     },
+     {
+      "w": "تعلم",
+      "t": 55.85
+     },
+     {
+      "w": "أن",
+      "t": 56.11
+     },
+     {
+      "w": "يسوع",
+      "t": 56.31
+     },
+     {
+      "w": "المسيح",
+      "t": 56.55
+     }
+    ],
+    "end": 56.9,
+    "en": "Do you know that Jesus Christ…"
+   },
+   {
+    "words": [
+     {
+      "w": "أنا",
+      "t": 56.95
+     },
+     {
+      "w": "بقول",
+      "t": 57.04
+     },
+     {
+      "w": "لك",
+      "t": 57.14
+     },
+     {
+      "w": "إنه",
+      "t": 57.21
+     },
+     {
+      "w": "ما",
+      "t": 57.29
+     },
+     {
+      "w": "في",
+      "t": 57.35
+     }
+    ],
+    "end": 57.5,
+    "en": "I am telling you, there is none."
+   },
+   {
+    "words": [
+     {
+      "w": "ولكن",
+      "t": 57.55
+     },
+     {
+      "w": "بما",
+      "t": 57.86
+     },
+     {
+      "w": "معناه",
+      "t": 58.1,
+      "gold": true
+     },
+     {
+      "w": "كان",
+      "t": 58.53
+     },
+     {
+      "w": "هو",
+      "t": 58.78
+     },
+     {
+      "w": "إله",
+      "t": 58.96
+     }
+    ],
+    "end": 59.5,
+    "en": "But in meaning, he was God."
+   },
+   {
+    "words": [
+     {
+      "w": "العقيدة",
+      "t": 59.6,
+      "gold": true
+     },
+     {
+      "w": "لا",
+      "t": 59.99
+     },
+     {
+      "w": "تؤخذ",
+      "t": 60.12
+     },
+     {
+      "w": "بشيء",
+      "t": 60.34
+     },
+     {
+      "w": "اسمه",
+      "t": 60.56
+     },
+     {
+      "w": "بما",
+      "t": 60.78
+     },
+     {
+      "w": "معناه",
+      "t": 60.95
+     }
+    ],
+    "end": 61.5,
+    "en": "Creed is not built on \"in meaning\"."
+   },
+   {
+    "words": [
+     {
+      "w": "مبلا،",
+      "t": 61.55
+     },
+     {
+      "w": "تفسير",
+      "t": 61.82,
+      "gold": true
+     }
+    ],
+    "end": 62.25,
+    "en": "Yes it is: through interpretation."
+   },
+   {
+    "words": [
+     {
+      "w": "قرآنك",
+      "t": 62.3
+     },
+     {
+      "w": "كله",
+      "t": 62.69
+     },
+     {
+      "w": "مبني",
+      "t": 62.96
+     },
+     {
+      "w": "على",
+      "t": 63.29
+     },
+     {
+      "w": "التفسير",
+      "t": 63.55,
+      "gold": true
+     },
+     {
+      "w": "كمان",
+      "t": 64.14
+     }
+    ],
+    "end": 64.85,
+    "en": "Your whole Quran rests on interpretation too!"
+   },
+   {
+    "words": [
+     {
+      "w": "العقيدة",
+      "t": 64.9
+     },
+     {
+      "w": "تؤخذ",
+      "t": 65.37
+     },
+     {
+      "w": "بنصوص",
+      "t": 65.69
+     },
+     {
+      "w": "صريحة",
+      "t": 66.13,
+      "gold": true
+     },
+     {
+      "w": "محكمة",
+      "t": 66.61
+     }
+    ],
+    "end": 67.3,
+    "en": "Creed is taken from explicit, decisive texts"
+   },
+   {
+    "words": [
+     {
+      "w": "لا",
+      "t": 67.4
+     },
+     {
+      "w": "تقبل",
+      "t": 67.57
+     },
+     {
+      "w": "الجدال",
+      "t": 67.89
+     }
+    ],
+    "end": 68.5,
+    "en": "that leave no room for dispute."
+   }
+  ],
+  "verses": [
+   {
+    "text": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+    "en": "Say, \"He is Allah, One",
+    "reference": "سورة الإخلاص · الآية ١",
+    "at": [
+     2.8,
+     4.15
+    ],
+    "top": 280
+   },
+   {
+    "text": "اللَّهُ الصَّمَدُ",
+    "en": "Allah, the Eternal Refuge",
+    "reference": "سورة الإخلاص · الآية ٢",
+    "at": [
+     4.2,
+     5.25
+    ],
+    "top": 280
+   },
+   {
+    "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+    "en": "He neither begets nor is born",
+    "reference": "سورة الإخلاص · الآية ٣",
+    "at": [
+     5.3,
+     6.8
+    ],
+    "top": 280
+   },
+   {
+    "text": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+    "en": "Nor is there to Him any equivalent",
+    "reference": "سورة الإخلاص · الآية ٤",
+    "at": [
+     6.85,
+     8.0
+    ],
+    "top": 280
+   }
+  ],
+  "brand": "بوصلة الحياة",
+  "endAt": 71.15,
+  "heading": {
+   "ar": "هل احترام الآخرين يعني موافقتهم؟",
+   "en": "Does respecting others mean agreeing with them?",
+   "at": [
+    0.0,
+    4.0
+   ]
+  },
+  "note": "رأي المتحدث · ويرى المسيحيون أن نصوصًا في الإنجيل تدلّ على ألوهية المسيح\n⁦The speaker's view. Christians hold that Gospel passages affirm Jesus's divinity.⁩",
+  "noteAt": [
+   53.8,
+   59.5
+  ],
+  "reflection": "نحترم الآخرين ونتمسّك بإيماننا",
+  "reflectionEn": "We respect others and remain true to our faith.",
+  "reflectionAt": [
+   68.55,
+   71.15
+  ],
+  "credit": "بين احترام الآخرين والثبات على العقيدة\nRespecting Others While Staying True to Faith\nالصوت الأصلي: ⁦@occzzx · @sy.lense.ai⁩"
+ }
+}

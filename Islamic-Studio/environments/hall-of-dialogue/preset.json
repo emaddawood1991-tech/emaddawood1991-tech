@@ -1,0 +1,28 @@
+{
+ "id": "andalus-hall-of-dialogue",
+ "title": "الأندلس — مجلس الحوار · The Hall of Dialogue",
+ "builder": "hall",
+ "lighting": "goldenHour",
+ "sky": {
+  "top": "#3f679c",
+  "mid": "#d8a878",
+  "horizon": "#ffd08a",
+  "stars": 0,
+  "clouds": 0.35,
+  "cloudColor": "#ffdcae"
+ },
+ "moon": false,
+ "sun": [
+  -0.5,
+  0.28,
+  -0.82
+ ],
+ "fog": [
+  "#bd9068",
+  0.007
+ ],
+ "birds": true,
+ "camera": "hallWide",
+ "particles": "motes",
+ "ambience": "fountain"
+}

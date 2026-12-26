@@ -66,3 +66,7 @@ Every episode, both videos, carries Arabic and English.
 ## Episode 08
 - A لماذا كان يدعو الله أن ينجيه (38.8 s, interfaith discussion, speakers' audio; scenes in components/story/Dialogue.tsx). Never depict prophets or crucifixion imagery.
 - B بسم الله الذي لا يضر x3, 12 s each (Abu Dawud 5088, sahih per al-Albani).
+
+## Episode 09 (special edition)
+- One combined bilingual video from two talk excerpts; no dhikr video for this one only. The two-video workflow stays for later episodes.
+- Interfaith topics: present claims as the speakers' view, note the other side's position, never depict prophets or other faiths' symbols.

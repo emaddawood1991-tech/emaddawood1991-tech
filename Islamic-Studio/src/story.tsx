@@ -7,14 +7,14 @@ import { BrandEnding, CompassMark } from "../components/story/Compass";
 import { BILINGUAL, English } from "../components/typography/English";
 
 export type Word = { w: string; t: number; gold?: boolean };
-export type Line = { words: Word[]; end: number; /** English translation shown under the Arabic */ en?: string };
+export type Line = { words: Word[]; end: number; /** English translation shown under the Arabic */ en?: string; /** in the SRT only: a verse card shows this text */ hidden?: boolean };
 export type Scene = { start: number; end: number; environment: string; move?: string; vignette: VignetteName; shade?: number };
 export type StoryProps = {
   title: string; duration: number; scenes: Scene[]; lines: Line[];
   verse?: string; verseRef?: string; verseAt?: [number, number]; credit: string; endAt: number; brand?: string;
-  /** editorial question, clearly not a quotation */ reflection?: string; reflectionAt?: [number, number];
+  /** editorial question, clearly not a quotation */ reflection?: string; reflectionEn?: string; reflectionAt?: [number, number];
   note?: string; noteAt?: [number, number];
-  /** several verified verse cards */ verses?: { text: string; reference: string; at: [number, number]; top?: number }[];
+  /** several verified verse cards */ verses?: { text: string; reference: string; at: [number, number]; top?: number; en?: string }[];
   /** opening title in both languages */ heading?: { ar: string; en: string; at: [number, number] };
   /** verified hadith card, shown apart from the speaker's own words */ hadith?: string; hadithRef?: string; hadithAt?: [number, number];
 };
@@ -44,7 +44,7 @@ const Caption = ({ line, start }: { line: Line; start: number }) => {
   const two = line.en !== undefined; // bilingual layout: larger Arabic, English directly underneath
   return (
     <div style={{ position: "absolute", top: two ? 240 : 270, left: two ? 60 : 70, right: two ? 60 : 70, textAlign: "center", opacity: fade }}>
-    <div style={{ direction: "rtl", fontFamily: "'Amiri'", fontWeight: 700, fontSize: two ? BILINGUAL.ar : 90, lineHeight: two ? 1.65 : 1.75 }}>
+    <div style={{ direction: "rtl", fontFamily: "'Amiri'", fontWeight: 700, fontSize: two ? BILINGUAL.ar : 90, lineHeight: two ? 1.65 : 1.75, textWrap: "balance" }}>
       {line.words.map((w, i) => {
         const on = c(f, w.t * fps - 2, w.t * fps + 5);
         const next = line.words[i + 1]?.t ?? line.end;
@@ -63,13 +63,14 @@ const Caption = ({ line, start }: { line: Line; start: number }) => {
 };
 
 /** Verse card: text comes only from the verified dataset (see sources.json). */
-const Verse = ({ text, reference, top = 900 }: { text: string; reference: string; top?: number }) => {
+const Verse = ({ text, reference, top = 900, en }: { text: string; reference: string; top?: number; en?: string }) => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
   return (
     <div style={{ position: "absolute", top, left: 60, right: 60, padding: "34px 30px 30px", borderRadius: 34, border: "3px solid #d8b36a", outline: "1px solid #d8b36a", outlineOffset: 10, background: "rgba(8,21,37,0.88)", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) * (1 - c(f, d - 14, d)), transform: `translateY(${(1 - c(f, 0, 24)) * 30}px)` }}>
       <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#4fb8ad" }}>قال الله تعالى</div>
       <div style={{ fontFamily: "'Amiri Quran'", fontSize: 68, lineHeight: 2.05, color: "#fff5dc", margin: "8px 0" }}>﴿{text}﴾</div>
+      {en && <English text={en} size={48} style={{ margin: "0 0 14px" }} />}
       <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#d8b36a" }}>{reference}</div>
     </div>
   );
@@ -87,13 +88,14 @@ const Hadith = ({ text, reference }: { text: string; reference: string }) => {
   );
 };
 
-const Reflection = ({ text }: { text: string }) => {
+const Reflection = ({ text, en }: { text: string; en?: string }) => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
   return (
     <div style={{ position: "absolute", top: 1020, left: 80, right: 80, direction: "rtl", textAlign: "center", opacity: c(f, 8, 30) * (1 - c(f, d - 10, d)) }}>
       <div style={{ fontFamily: "'Cairo'", fontSize: 34, color: "#7fe0d4", marginBottom: 18, textShadow: "0 2px 6px #000, 0 0 14px #000" }}>وقفة للتأمل</div>
       <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 88, lineHeight: 1.7, color: "#fff5dc", textShadow: "0 3px 10px #000, 0 0 30px #000", whiteSpace: "pre-line" }}>{text}</div>
+      {en && <English text={en} size={60} style={{ marginTop: 16 }} />}
     </div>
   );
 };
@@ -103,7 +105,7 @@ const Note = ({ text }: { text: string }) => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
   return (
-    <div style={{ position: "absolute", bottom: 130, left: 90, right: 90, padding: "12px 24px", borderRadius: 18, background: "rgba(5,12,24,0.78)", border: "1px solid rgba(216,179,106,0.6)", direction: "rtl", textAlign: "center", whiteSpace: "pre-line", fontFamily: "'Cairo'", fontSize: 30, lineHeight: 1.6, color: "#e8dcc0", opacity: c(f, 0, 15) * (1 - c(f, d - 10, d)) }}>{text}</div>
+    <div style={{ position: "absolute", bottom: 130, left: 50, right: 50, padding: "12px 24px", borderRadius: 18, background: "rgba(5,12,24,0.78)", border: "1px solid rgba(216,179,106,0.6)", direction: "rtl", textAlign: "center", whiteSpace: "pre-line", fontFamily: "'Cairo'", fontSize: 30, textWrap: "balance", lineHeight: 1.6, color: "#e8dcc0", opacity: c(f, 0, 15) * (1 - c(f, d - 10, d)) }}>{text}</div>
   );
 };
 
@@ -130,7 +132,7 @@ const Card = ({ title, sub }: { title: string; sub?: string }) => {
   );
 };
 
-export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt, hadith, hadithRef, hadithAt, verses, heading }: StoryProps) => {
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, reflectionEn, note, noteAt, hadith, hadithRef, hadithAt, verses, heading }: StoryProps) => {
   const { fps } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   const total = at(duration);
@@ -143,6 +145,7 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
         </Sequence>
       ))}
       {lines.map((l, i) => {
+        if (l.hidden) return null;
         const from = Math.max(at(l.words[0].t) - 8, 0);
         return <Sequence key={i} from={from} durationInFrames={at(l.end) - from}><Caption line={l} start={from} /></Sequence>;
       })}
@@ -153,13 +156,13 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
         <Sequence from={at(hadithAt[0])} durationInFrames={at(hadithAt[1]) - at(hadithAt[0])}><Hadith text={hadith} reference={hadithRef} /></Sequence>
       )}
       {verses?.map((v, i) => (
-        <Sequence key={"v" + i} from={at(v.at[0])} durationInFrames={at(v.at[1]) - at(v.at[0])}><Verse text={v.text} reference={v.reference} top={v.top} /></Sequence>
+        <Sequence key={"v" + i} from={at(v.at[0])} durationInFrames={at(v.at[1]) - at(v.at[0])}><Verse text={v.text} reference={v.reference} top={v.top} en={v.en} /></Sequence>
       ))}
       {heading && (
         <Sequence from={at(heading.at[0])} durationInFrames={at(heading.at[1]) - at(heading.at[0])}><Heading ar={heading.ar} en={heading.en} /></Sequence>
       )}
       {reflection && reflectionAt && (
-        <Sequence from={at(reflectionAt[0])} durationInFrames={at(reflectionAt[1]) - at(reflectionAt[0])}><Reflection text={reflection} /></Sequence>
+        <Sequence from={at(reflectionAt[0])} durationInFrames={at(reflectionAt[1]) - at(reflectionAt[0])}><Reflection text={reflection} en={reflectionEn} /></Sequence>
       )}
       {note && noteAt && (
         <Sequence from={at(noteAt[0])} durationInFrames={at(noteAt[1]) - at(noteAt[0])}><Note text={note} /></Sequence>

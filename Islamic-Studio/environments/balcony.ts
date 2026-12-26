@@ -7,7 +7,7 @@ import { glowSprite } from "../components/lighting/glow";
 import { cypress, jasmine, sway } from "../components/particles/vegetation";
 import type { Built, EnvSpec, Lighting } from "./types";
 
-const minaret = (mats: Mats, h: number) => {
+export const minaret = (mats: Mats, h: number) => {
   const g = new THREE.Group();
   g.add(box(1.5, h, 1.5, mats.plaster, 0, h / 2), box(1.8, 0.2, 1.8, mats.marble, 0, h), box(0.95, 1.6, 0.95, mats.plaster, 0, h + 0.9));
   for (const s of [-0.35, 0.35]) g.add(box(0.2, 0.6, 0.04, mats.glass, s, h - 1.1, 0.77));

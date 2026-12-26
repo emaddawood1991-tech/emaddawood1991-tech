@@ -1,0 +1,29 @@
+{
+ "claims": [
+  {
+   "type": "quran",
+   "surah": 112,
+   "ayah": 1,
+   "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ"
+  },
+  {
+   "type": "quran",
+   "surah": 112,
+   "ayah": 2,
+   "arabic": "اللَّهُ الصَّمَدُ"
+  },
+  {
+   "type": "quran",
+   "surah": 112,
+   "ayah": 3,
+   "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+  },
+  {
+   "type": "quran",
+   "surah": 112,
+   "ayah": 4,
+   "arabic": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ"
+  }
+ ],
+ "notes": "Verses checked against the Quran datasets; English is Saheeh International. Everything about greetings, scripture and interpretation is the speakers' own argument. The note about the Christian view and the closing line are editorial."
+}

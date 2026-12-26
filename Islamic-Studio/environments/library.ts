@@ -1,10 +1,32 @@
 // Andalusian study room with shelves, manuscripts and a window onto the palace.
 import * as THREE from "three";
 import { random } from "remotion";
-import { archPanel, box, column, lantern, makeMaterials, tiled, tower } from "../components/lighting/architecture";
+import { archPanel, box, column, lantern, makeMaterials, tiled, tower, Mats } from "../components/lighting/architecture";
 import { glowSprite } from "../components/lighting/glow";
 import { cypress, sway } from "../components/particles/vegetation";
 import type { Built, EnvSpec, Lighting } from "./types";
+
+export const bookSpines = () => ["#6e1f1a", "#104a43", "#123b52", "#7a5326", "#3a2416", "#a65c3d"].map((c) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.65 }));
+
+/** A wooden shelf of books and manuscripts. */
+export const bookShelf = (mats: Mats, s: number, spines = bookSpines()) => {
+  const shelf = new THREE.Group();
+  shelf.add(tiled(5.4, 6.6, 0.2, mats.wood, 1.6, 0, 3.3, -0.35));
+  for (let lv = 0; lv < 6; lv++) {
+    const y = 0.35 + lv * 1.05;
+    shelf.add(box(5.4, 0.09, 0.75, mats.wood, 0, y));
+    let x = -2.6, k = 0;
+    while (x < 2.45) {
+      const id = `${s}-${lv}-${k++}`, w = 0.09 + random("bw" + id) * 0.13, h = 0.55 + random("bh" + id) * 0.34;
+      if (random("gap" + id) > 0.88) { const st = 0.1; for (let j = 0; j < 3; j++) shelf.add(box(0.5, st, 0.45, spines[(k + j) % 6], x + 0.26, y + 0.1 + j * st, 0)); x += 0.58; continue; }
+      const b = box(w, h, 0.45, spines[Math.floor(random("bc" + id) * 6)], x + w / 2, y + 0.05 + h / 2, -0.04);
+      shelf.add(b, box(w * 1.02, 0.03, 0.46, mats.gold, x + w / 2, y + 0.05 + h * 0.78, -0.04));
+      x += w + 0.012;
+    }
+  }
+  for (const x of [-2.75, 2.75]) shelf.add(box(0.14, 6.6, 0.8, mats.wood, x, 3.3));
+  return shelf;
+};
 
 export const library = (_spec: EnvSpec, L: Lighting): Built => {
   const root = new THREE.Group();
@@ -30,26 +52,8 @@ export const library = (_spec: EnvSpec, L: Lighting): Built => {
   const plants = [add(cypress("lc1", 5.5), 1.2, 0, -16), add(cypress("lc2", 4.4), 2.4, 0, -18)];
   add(box(30, 2.4, 3, mats.plaster), 0, 0.2, -34);
   // shelves with books
-  const spines = ["#6e1f1a", "#104a43", "#123b52", "#7a5326", "#3a2416", "#a65c3d"].map((c) => new THREE.MeshStandardMaterial({ color: c, roughness: 0.65 }));
-  for (const s of [-1, 1]) {
-    const shelf = new THREE.Group();
-    shelf.add(tiled(5.4, 6.6, 0.2, mats.wood, 1.6, 0, 3.3, -0.35));
-    for (let lv = 0; lv < 6; lv++) {
-      const y = 0.35 + lv * 1.05;
-      shelf.add(box(5.4, 0.09, 0.75, mats.wood, 0, y));
-      let x = -2.6, k = 0;
-      while (x < 2.45) {
-        const id = `${s}-${lv}-${k++}`, w = 0.09 + random("bw" + id) * 0.13, h = 0.55 + random("bh" + id) * 0.34;
-        if (random("gap" + id) > 0.88) { const st = 0.1; for (let j = 0; j < 3; j++) shelf.add(box(0.5, st, 0.45, spines[(k + j) % 6], x + 0.26, y + 0.1 + j * st, 0)); x += 0.58; continue; }
-        const b = box(w, h, 0.45, spines[Math.floor(random("bc" + id) * 6)], x + w / 2, y + 0.05 + h / 2, -0.04);
-        shelf.add(b, box(w * 1.02, 0.03, 0.46, mats.gold, x + w / 2, y + 0.05 + h * 0.78, -0.04));
-        x += w + 0.012;
-      }
-    }
-    for (const x of [-2.75, 2.75]) shelf.add(box(0.14, 6.6, 0.8, mats.wood, x, 3.3));
-    shelf.rotation.y = -s * 1.15;
-    add(shelf, s * 4.6, 0, -3.4);
-  }
+  const spines = bookSpines();
+  for (const s of [-1, 1]) { const shelf = bookShelf(mats, s, spines); shelf.rotation.y = -s * 1.15; add(shelf, s * 4.6, 0, -3.4); }
   // low reading desk with open manuscript on a stand
   const paper = new THREE.MeshStandardMaterial({ color: "#f3e3bd", roughness: 0.9 });
   add(box(2.6, 0.14, 1.3, mats.wood), 0, 0.82, 0.6);

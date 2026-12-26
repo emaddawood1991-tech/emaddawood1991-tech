@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "reference": "Quran 112:1",
+      "matched": true,
+      "sourceExcerpt": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ"
+    },
+    {
+      "reference": "Quran 112:2",
+      "matched": true,
+      "sourceExcerpt": "ٱللَّهُ ٱلصَّمَدُ"
+    },
+    {
+      "reference": "Quran 112:3",
+      "matched": true,
+      "sourceExcerpt": "لَمۡ یَلِدۡ وَلَمۡ یُولَدۡ"
+    },
+    {
+      "reference": "Quran 112:4",
+      "matched": true,
+      "sourceExcerpt": "وَلَمۡ یَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+    }
+  ]
+}
