@@ -1,0 +1,23 @@
+{
+ "claims": [
+  {
+   "type": "quran",
+   "surah": 2,
+   "ayah": 183,
+   "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ"
+  },
+  {
+   "type": "quran",
+   "surah": 8,
+   "ayah": 56,
+   "arabic": "الَّذِينَ عَاهَدْتَ مِنْهُمْ ثُمَّ يَنْقُضُونَ عَهْدَهُمْ فِي كُلِّ مَرَّةٍ وَهُمْ لَا يَتَّقُونَ"
+  },
+  {
+   "type": "quran",
+   "surah": 9,
+   "ayah": 7,
+   "arabic": "فَمَا اسْتَقَامُوا لَكُمْ فَاسْتَقِيمُوا لَهُمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُتَّقِينَ"
+  }
+ ],
+ "notes": "The explanation of taqwa and of fasting as training is the speaker's own. 9:7 is an excerpt and labelled so. The source's trailing caption 'انه لا يكفي' is not audible and is not used."
+}

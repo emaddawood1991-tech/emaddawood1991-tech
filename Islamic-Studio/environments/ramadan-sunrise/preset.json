@@ -1,0 +1,29 @@
+{
+ "id": "ramadan-sunrise",
+ "title": "رمضان في الأندلس — Sunrise",
+ "builder": "courtyard",
+ "lighting": "morningLight",
+ "sky": {
+  "top": "#34508c",
+  "mid": "#9a8cc0",
+  "horizon": "#ffc79a",
+  "stars": 0.05,
+  "clouds": 0.3,
+  "cloudColor": "#f5c9bc"
+ },
+ "moon": false,
+ "fog": [
+  "#c0a0a8",
+  0.009
+ ],
+ "camera": "pushIn",
+ "particles": "motes",
+ "ambience": "fountain",
+ "birds": true,
+ "mist": true,
+ "sun": [
+  -0.6,
+  0.12,
+  -0.8
+ ]
+}

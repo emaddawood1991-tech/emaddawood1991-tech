@@ -1,0 +1,27 @@
+{
+ "id": "ramadan-maghrib",
+ "title": "رمضان في الأندلس — Maghrib",
+ "builder": "courtyard",
+ "lighting": "goldenHour",
+ "sky": {
+  "top": "#1d2456",
+  "mid": "#8c4a72",
+  "horizon": "#ff9a52",
+  "stars": 0.2,
+  "clouds": 0.4,
+  "cloudColor": "#e98a6a"
+ },
+ "moon": true,
+ "fog": [
+  "#80485e",
+  0.009
+ ],
+ "camera": "pullBack",
+ "particles": "motes",
+ "ambience": "fountain",
+ "sun": [
+  -0.5,
+  0.03,
+  -0.86
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "ramadan-afternoon",
+ "title": "رمضان في الأندلس — Afternoon",
+ "builder": "courtyard",
+ "lighting": "goldenHour",
+ "sky": {
+  "top": "#40669e",
+  "mid": "#d5ab80",
+  "horizon": "#ffdc9a",
+  "stars": 0,
+  "clouds": 0.35,
+  "cloudColor": "#ffe2b4"
+ },
+ "moon": false,
+ "fog": [
+  "#c29a72",
+  0.007
+ ],
+ "camera": "reveal",
+ "particles": "motes",
+ "ambience": "fountain",
+ "birds": true,
+ "sun": [
+  -0.45,
+  0.34,
+  -0.82
+ ]
+}

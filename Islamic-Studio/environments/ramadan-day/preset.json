@@ -1,0 +1,24 @@
+{
+ "id": "ramadan-day",
+ "title": "رمضان في الأندلس — Midday",
+ "builder": "courtyard",
+ "lighting": "softInterior",
+ "sky": {
+  "top": "#3b7cc4",
+  "mid": "#8cbbe6",
+  "horizon": "#eaf0f0",
+  "stars": 0,
+  "clouds": 0.3,
+  "cloudColor": "#ffffff"
+ },
+ "moon": false,
+ "fog": [
+  "#c8d6e0",
+  0.004
+ ],
+ "camera": "lateral",
+ "particles": "none",
+ "ambience": "fountain",
+ "birds": true,
+ "garden": true
+}

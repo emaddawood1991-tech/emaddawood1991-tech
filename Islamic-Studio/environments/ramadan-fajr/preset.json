@@ -1,0 +1,22 @@
+{
+ "id": "ramadan-fajr",
+ "title": "رمضان في الأندلس — Before Fajr",
+ "builder": "courtyard",
+ "lighting": "moonlight",
+ "sky": {
+  "top": "#050d22",
+  "mid": "#142a52",
+  "horizon": "#5a5f8c",
+  "stars": 0.8,
+  "clouds": 0.2,
+  "cloudColor": "#59628f"
+ },
+ "moon": true,
+ "fog": [
+  "#1c2b52",
+  0.01
+ ],
+ "camera": "elevate",
+ "particles": "motes",
+ "ambience": "fountain"
+}

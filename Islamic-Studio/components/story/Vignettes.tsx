@@ -7,6 +7,7 @@ import * as G from "./Guidance";
 import * as Q from "./Souq";
 import * as T from "./Thabat";
 import * as Z from "./Time";
+import * as R from "./Ramadan";
 
 const GROUND = 1600;
 const c = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -181,7 +182,7 @@ const WalkAway = ({ f, d }: { f: number; d: number }) => {
   );
 };
 
-export const vignettes = { meet: Meet, harsh: Harsh, separate: Separate, offer: Offer, receive: Receive, patience: Patience, flower: Flower, light: LightDoor, upright: Upright, walkaway: WalkAway, book: G.OpenBook, lanterns: G.Lanterns, compass: G.Compass, gap: G.Gap, pages: G.Pages, bridge: G.Bridge, roots: G.Roots, mist: G.Mist, path: G.Path, method: G.Method, souqHook: Q.Hook, merchant: Q.Merchant, sells: Q.Sells, transform: Q.Transform, popularity: Q.Popularity, mystery: Q.Mystery, storyteller: Q.Storyteller, neglected: Q.Neglected, message: Q.Message, reflect: Q.Reflect, doors: T.Doors, crossroads: T.Crossroads, ember: T.Ember, storm: T.Storm, temptations: T.Temptations, guided: T.Guided, hourglass: T.Hourglass, fading: T.Fading, arrival: T.Arrival, question: Z.Question, records: Z.Records, unknowns: Z.Unknowns, subtraction: Z.Subtraction, waiting: Z.Waiting, tenVs950: Z.TenVersus950, passage: Z.PassageOfTime, steadfast: Z.Steadfast, planting: Z.Planting, growth: Z.Growth, none: () => null } as const;
+export const vignettes = { meet: Meet, harsh: Harsh, separate: Separate, offer: Offer, receive: Receive, patience: Patience, flower: Flower, light: LightDoor, upright: Upright, walkaway: WalkAway, book: G.OpenBook, lanterns: G.Lanterns, compass: G.Compass, gap: G.Gap, pages: G.Pages, bridge: G.Bridge, roots: G.Roots, mist: G.Mist, path: G.Path, method: G.Method, souqHook: Q.Hook, merchant: Q.Merchant, sells: Q.Sells, transform: Q.Transform, popularity: Q.Popularity, mystery: Q.Mystery, storyteller: Q.Storyteller, neglected: Q.Neglected, message: Q.Message, reflect: Q.Reflect, doors: T.Doors, crossroads: T.Crossroads, ember: T.Ember, storm: T.Storm, temptations: T.Temptations, guided: T.Guided, hourglass: T.Hourglass, fading: T.Fading, arrival: T.Arrival, question: Z.Question, ramOpening: R.Opening, ramSharing: R.Sharing, ramQuran: R.QuranStand, ramPath: R.TaqwaPath, ramPact: R.Agreement, ramSchool: R.School, ramRestraint: R.Restraint, ramChoices: R.Choices, ramWater: R.WaterDay, ramCharacter: R.Character, ramIftar: R.Iftar, records: Z.Records, unknowns: Z.Unknowns, subtraction: Z.Subtraction, waiting: Z.Waiting, tenVs950: Z.TenVersus950, passage: Z.PassageOfTime, steadfast: Z.Steadfast, planting: Z.Planting, growth: Z.Growth, none: () => null } as const;
 export type VignetteName = keyof typeof vignettes;
 
 export const Vignette = ({ name }: { name: VignetteName }) => {

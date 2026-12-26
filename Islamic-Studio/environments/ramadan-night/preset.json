@@ -1,0 +1,22 @@
+{
+ "id": "ramadan-night",
+ "title": "رمضان في الأندلس — Night",
+ "builder": "courtyard",
+ "lighting": "moonlight",
+ "sky": {
+  "top": "#050c20",
+  "mid": "#12305a",
+  "horizon": "#35588a",
+  "stars": 1,
+  "clouds": 0.14,
+  "cloudColor": "#40608c"
+ },
+ "moon": true,
+ "fog": [
+  "#122648",
+  0.008
+ ],
+ "camera": "pullBack",
+ "particles": "motes",
+ "ambience": "fountain"
+}
