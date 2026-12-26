@@ -28,5 +28,5 @@ These rules apply to Islamic videos only, not to other folders or skills in this
 9. Choose a different appropriate Dhikr for each new episode.
 10. Never reduce religious repetition counts to fit short social media durations.
 
-Dhikr already used: سبحان الله (demo), أستغفر الله, أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه, سبحان الله وبحمده، سبحان الله وبحمده عدد خلقه ورضا نفسه وزنة عرشه ومداد كلماته.
+Dhikr already used: سبحان الله (demo), أستغفر الله, أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه, سبحان الله وبحمده، سبحان الله وبحمده عدد خلقه ورضا نفسه وزنة عرشه ومداد كلماته، أذكار ما بعد الصلاة (الحلقة ٧).
 Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `scripts/check_dhikr.py` on the MP4.

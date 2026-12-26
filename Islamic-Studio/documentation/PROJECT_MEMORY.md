@@ -51,3 +51,6 @@ Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `script
 
 - EP06 A ٩٥٠ سنة من الصبر (87.4 s; speaker audio; source handle @boslat.alhaya). Check by ear: الحقبة المكية (~27 s), ولم ييأس نوح (~54 s).
 - EP06 B سبحان الله وبحمده عدد خلقه... x3 (Muslim 2726, full wording). Dhikr now used.
+
+- EP07 A لماذا نصوم رمضان (90 s; speaker audio cut at 81.7 s; @boslat.alhaya).
+- EP07 B أذكار ما بعد الصلاة (13 parts, 111 counted repetitions, composition `adhkar`). Fajr/Maghrib additions left out.

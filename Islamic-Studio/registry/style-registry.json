@@ -109,6 +109,26 @@
     "components/story/Time.tsx"
    ],
    "note": "الأندلس — رحلة الزمن: PassageOfTime, GoldenYearCounter, HistoricalTimeline, GrowingOliveTree, AnimatedRoots, FourSeasonsTransition, DayNightCycle, AntiqueAstronomicalClock, GoldenHourglass, RainToSunlight, GrowingSeed, AnimatedManuscript"
+  },
+  {
+   "id": "env-ramadan-al-andalus",
+   "status": "pending-review",
+   "date": "2026-12-26",
+   "files": [
+    "environments/ramadan-*/preset.json",
+    "components/story/Ramadan.tsx"
+   ],
+   "note": "رمضان في الأندلس: six times of day; RamadanLantern, AnimatedCrescent, RamadanMoonPhases, WaterGlass, NaturalHand, DayToMaghrib, Spread (suhoor/iftar table), Agreement with wax seal"
+  },
+  {
+   "id": "composition-adhkar",
+   "status": "pending-review",
+   "date": "2026-12-26",
+   "files": [
+    "src/adhkar.tsx",
+    "episodes/ep07-adhkar/build.py"
+   ],
+   "note": "Multi-part adhkar: per-item counter, beads and DhikrPulse; Quran text from a dataset"
   }
  ]
 }

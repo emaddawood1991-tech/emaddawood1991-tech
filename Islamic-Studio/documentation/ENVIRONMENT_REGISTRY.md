@@ -23,3 +23,7 @@ Path of Steadfastness scenes and components: `components/story/Thabat.tsx`.
 | time-garden / time-dawn | الأندلس — رحلة الزمن | courtyard | softInterior, goldenHour |
 
 Passage of Time components: `components/story/Time.tsx`.
+
+| ramadan-fajr / sunrise / day / afternoon / maghrib / night | رمضان في الأندلس | courtyard | one fasting day |
+
+Ramadan scene components: `components/story/Ramadan.tsx`. The mosque/city skyline asked for in the brief is not built yet.
