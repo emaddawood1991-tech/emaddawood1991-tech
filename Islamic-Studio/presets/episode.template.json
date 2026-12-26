@@ -1,13 +1,15 @@
 {
-  "slug": "",
-  "composition": "dhikr",
-  "status": "draft",
-  "props": {
-    "environment": "moonlight",
-    "phrase": "",
-    "source": "",
-    "practiceLabel": "عدد تدريبيّ اختياريّ",
-    "repetitions": 10,
-    "material": "turquoise"
-  }
+ "slug": "",
+ "composition": "dhikr",
+ "status": "draft",
+ "props": {
+  "environment": "moonlight",
+  "phrase": "",
+  "source": "",
+  "practiceLabel": "عدد تدريبيّ اختياريّ",
+  "repetitions": 10,
+  "material": "turquoise",
+  "english": [],
+  "header": ""
+ }
 }

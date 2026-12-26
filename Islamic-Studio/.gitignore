@@ -25,3 +25,5 @@ renders/EP06_A*
 renders/EP07_A*
 # Episode 07 Video B is over GitHub's 100 MB limit
 renders/EP07_B_*.mp4
+# Episode 08 main video carries third-party audio
+renders/EP08_A_*.mp4

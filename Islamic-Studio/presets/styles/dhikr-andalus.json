@@ -47,5 +47,12 @@
   "ms": 433,
   "required": true
  },
- "secondsPerRepetition": "about 2.5 for short phrases; set from comfortable recitation"
+ "secondsPerRepetition": "about 2.5 for short phrases; set from comfortable recitation",
+ "bilingual": {
+  "default": true,
+  "arabic": "Amiri 700, #FFF5DC with #E9C277 word sync, RTL, 96 px",
+  "english": "Cairo 600, #EEEAE0, about 70% of Arabic, LTR, directly underneath",
+  "maxLinesPerLanguage": 2,
+  "field": "english[], header"
+ }
 }

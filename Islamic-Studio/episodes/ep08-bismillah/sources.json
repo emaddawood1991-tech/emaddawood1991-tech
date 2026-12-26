@@ -1,0 +1,13 @@
+{
+ "claims": [
+  {
+   "type": "hadith",
+   "collection": "abudawud",
+   "number": 5088,
+   "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+   "grade": "Sahih (al-Albani)",
+   "field": "phrase"
+  }
+ ],
+ "notes": "Count of three is stated in the narration, for morning and evening. The English is a meaning, not the Arabic recitation."
+}

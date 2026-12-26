@@ -60,3 +60,5 @@ description: Animated digital misbaha with pearl, turquoise, gold, amber or oliv
 
 Dhikr already used: سبحان الله (demo), أستغفر الله, أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه, سبحان الله وبحمده.
 Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `scripts/check_dhikr.py` on the MP4.
+
+Bilingual default: Arabic plus English (see `skill-islamic`, Bilingual subtitles).

@@ -36,3 +36,5 @@ Scene vignettes live in `components/story/Vignettes.tsx`; compose them in `episo
 
 ## Error recovery
 - No fitting symbol: use light and environment only.
+
+Bilingual default: Arabic plus English (see `skill-islamic`, Bilingual subtitles).

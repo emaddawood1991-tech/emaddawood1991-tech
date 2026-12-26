@@ -34,3 +34,5 @@ description: Arabic typography and text animation for Quran verses, Hadith, dhik
 ## Error recovery
 - Clipped marks: raise lineHeight.
 - Missing glyph: switch to Amiri.
+
+Bilingual default: Arabic plus English (see `skill-islamic`, Bilingual subtitles).

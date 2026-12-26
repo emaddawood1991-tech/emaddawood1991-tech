@@ -32,7 +32,7 @@ export const BrandEnding = ({ name, credit }: { name: string; credit?: string })
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", direction: "rtl", textAlign: "center", background: `rgba(5,12,24,${0.88 * c(f, 0, 24)})`, opacity: c(f, 0, 12) }}>
       <CompassMark size={380} needle={-150 * (1 - settle)} draw={c(f, 2, 40)} />
       <div style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 104, lineHeight: 1.6, color: "#fff5dc", marginTop: 30, opacity: c(f, 30, 52), textShadow: "0 0 30px rgba(216,179,106,0.45)" }}>{name}</div>
-      {credit && <div style={{ position: "absolute", bottom: 300, left: 60, right: 60, fontFamily: "'Cairo'", fontSize: 30, color: "#cdbf9c", opacity: c(f, 40, 60) }}>{credit}</div>}
+      {credit && <div style={{ position: "absolute", bottom: 300, left: 60, right: 60, fontFamily: "'Cairo'", fontSize: 30, whiteSpace: "pre-line", color: "#cdbf9c", opacity: c(f, 40, 60) }}>{credit}</div>}
     </AbsoluteFill>
   );
 };

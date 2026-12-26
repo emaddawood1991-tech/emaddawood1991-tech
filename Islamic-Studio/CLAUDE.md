@@ -39,3 +39,11 @@ Start every Islamic video with `skill-islamic`; it routes to the other skills. R
 
 Dhikr already used: سبحان الله (demo), أستغفر الله, أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه, سبحان الله وبحمده.
 Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `scripts/check_dhikr.py` on the MP4.
+
+## Bilingual subtitles (permanent default, user request, from Episode 08)
+Every episode, both videos, carries Arabic and English.
+- Arabic on top: Amiri, ivory, word-synced gold highlight, RTL, larger than before (96 px in talks).
+- English directly underneath: sans-serif, soft white, about 70% of the Arabic size, LTR.
+- Maximum two lines per language in talks. Short dhikr videos show the full text and its meaning.
+- Translate the meaning accurately, keep religious terms, and check the whole translation before export. The English is a translation, never narration or recitation.
+- Talks also export `.ar.srt` and `.en.srt` (`scripts/srt.py`, which fails if any caption lacks English).

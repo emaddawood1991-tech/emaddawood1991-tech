@@ -1,0 +1,33 @@
+{
+ "slug": "ep08-bismillah",
+ "composition": "dhikr",
+ "status": "draft-awaiting-review",
+ "props": {
+  "environment": "moonlight",
+  "header": "أذكار الصباح والمساء  ·  Morning & Evening Dhikr",
+  "phrase": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+  "lines": [
+   "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ",
+   "شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+   "وَهُوَ السَّمِيعُ الْعَلِيمُ"
+  ],
+  "lineSize": 76,
+  "english": [
+   "In the name of Allah, with whose name nothing on earth or in heaven can cause harm.",
+   "He is the All-Hearing, the All-Knowing."
+  ],
+  "source": "سنن أبي داود ٥٠٨٨ · Abu Dawud 5088",
+  "practiceLabel": "ثلاث مرات · Three times",
+  "repetitions": 3,
+  "material": "turquoise",
+  "ticks": [
+   450,
+   810,
+   1170
+  ],
+  "cycleStart": 90,
+  "durationFrames": 1260,
+  "plate": "plates/moonlight.mp4",
+  "plateFrames": 600
+ }
+}

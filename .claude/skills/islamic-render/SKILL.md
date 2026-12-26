@@ -34,3 +34,5 @@ description: Render, export and quality-check Islamic videos in 9:16 or 16:9 wit
 ## Error recovery
 - Timeout: lower `--concurrency` in render.mjs.
 - Do not point Remotion at desktop Chrome; use headless shell.
+
+Bilingual default: Arabic plus English (see `skill-islamic`, Bilingual subtitles).

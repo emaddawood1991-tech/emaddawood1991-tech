@@ -1,0 +1,591 @@
+{
+ "slug": "ep08-najjini",
+ "composition": "story",
+ "style": "09-andalusian-moral-stories",
+ "status": "draft-awaiting-review",
+ "props": {
+  "title": "لماذا كان يدعو الله أن ينجيه؟",
+  "duration": 38.8,
+  "scenes": [
+   {
+    "start": 0,
+    "end": 4.5,
+    "environment": "library",
+    "vignette": "dlgAsk",
+    "shade": 0.3,
+    "move": "pullBack"
+   },
+   {
+    "start": 4.5,
+    "end": 6.4,
+    "environment": "library",
+    "vignette": "dlgReply",
+    "shade": 0.3
+   },
+   {
+    "start": 6.4,
+    "end": 8.55,
+    "environment": "library",
+    "vignette": "dlgQuestion",
+    "shade": 0.4
+   },
+   {
+    "start": 8.55,
+    "end": 10.3,
+    "environment": "library",
+    "vignette": "dlgReply",
+    "shade": 0.3
+   },
+   {
+    "start": 10.3,
+    "end": 12.1,
+    "environment": "library",
+    "vignette": "dlgAsk",
+    "shade": 0.3
+   },
+   {
+    "start": 12.1,
+    "end": 13.55,
+    "environment": "library",
+    "vignette": "dlgReply",
+    "shade": 0.3
+   },
+   {
+    "start": 13.55,
+    "end": 15.3,
+    "environment": "library",
+    "vignette": "dlgDebate",
+    "shade": 0.3
+   },
+   {
+    "start": 15.3,
+    "end": 20.3,
+    "environment": "library",
+    "vignette": "dlgWritten",
+    "shade": 0.35,
+    "move": "pushIn"
+   },
+   {
+    "start": 20.3,
+    "end": 24.2,
+    "environment": "gardens",
+    "vignette": "dlgEnvoy",
+    "shade": 0.3
+   },
+   {
+    "start": 24.2,
+    "end": 28.7,
+    "environment": "gardens",
+    "vignette": "dlgTask",
+    "shade": 0.3
+   },
+   {
+    "start": 28.7,
+    "end": 30.85,
+    "environment": "library",
+    "vignette": "dlgDebate",
+    "shade": 0.3
+   },
+   {
+    "start": 30.85,
+    "end": 32.75,
+    "environment": "cordoba",
+    "vignette": "dlgCrossroads",
+    "shade": 0.35
+   },
+   {
+    "start": 32.75,
+    "end": 34.6,
+    "environment": "library",
+    "vignette": "dlgAnswer",
+    "shade": 0.3
+   },
+   {
+    "start": 34.6,
+    "end": 38.8,
+    "environment": "library",
+    "vignette": "none",
+    "shade": 0.4
+   }
+  ],
+  "lines": [
+   {
+    "words": [
+     {
+      "w": "لو",
+      "t": 0.24
+     },
+     {
+      "w": "كان",
+      "t": 0.46
+     },
+     {
+      "w": "المسيح",
+      "t": 0.76,
+      "gold": true
+     },
+     {
+      "w": "جاء",
+      "t": 1.28
+     },
+     {
+      "w": "ليُصلب",
+      "t": 1.7,
+      "gold": true
+     }
+    ],
+    "end": 2.25,
+    "en": "If the Messiah came to be crucified"
+   },
+   {
+    "words": [
+     {
+      "w": "من",
+      "t": 2.3
+     },
+     {
+      "w": "أجلك",
+      "t": 2.46
+     },
+     {
+      "w": "ومن",
+      "t": 3.26
+     },
+     {
+      "w": "أجلي",
+      "t": 3.6
+     },
+     {
+      "w": "كما",
+      "t": 3.92
+     },
+     {
+      "w": "تقولون",
+      "t": 4.16
+     }
+    ],
+    "end": 4.49,
+    "en": "for your sake and mine, as you say…"
+   },
+   {
+    "words": [
+     {
+      "w": "نعم،",
+      "t": 4.54
+     },
+     {
+      "w": "ومن",
+      "t": 4.93
+     },
+     {
+      "w": "أجلنا",
+      "t": 5.31
+     },
+     {
+      "w": "كلنا",
+      "t": 5.69
+     }
+    ],
+    "end": 6.03,
+    "en": "Yes, and for the sake of all of us."
+   },
+   {
+    "words": [
+     {
+      "w": "ممتاز",
+      "t": 6.08
+     }
+    ],
+    "end": 6.41,
+    "en": "Excellent."
+   },
+   {
+    "words": [
+     {
+      "w": "لماذا",
+      "t": 6.46,
+      "gold": true
+     },
+     {
+      "w": "كان",
+      "t": 6.9
+     },
+     {
+      "w": "يدعو",
+      "t": 7.16
+     },
+     {
+      "w": "الله",
+      "t": 7.38,
+      "gold": true
+     },
+     {
+      "w": "أن",
+      "t": 7.62
+     },
+     {
+      "w": "ينجيه؟",
+      "t": 7.74,
+      "gold": true
+     }
+    ],
+    "end": 8.54,
+    "en": "Why was he praying to God to save him?"
+   },
+   {
+    "words": [
+     {
+      "w": "تخيّل،",
+      "t": 8.59
+     },
+     {
+      "w": "زلمة",
+      "t": 9.45
+     },
+     {
+      "w": "عم",
+      "t": 9.73
+     },
+     {
+      "w": "ينصلب",
+      "t": 9.91
+     }
+    ],
+    "end": 10.31,
+    "en": "Imagine: a man being crucified."
+   },
+   {
+    "words": [
+     {
+      "w": "أيوه،",
+      "t": 10.36
+     },
+     {
+      "w": "مش",
+      "t": 10.82
+     },
+     {
+      "w": "هو",
+      "t": 11.27
+     },
+     {
+      "w": "جاي",
+      "t": 11.39
+     },
+     {
+      "w": "عشانك؟",
+      "t": 11.55,
+      "gold": true
+     }
+    ],
+    "end": 12.08,
+    "en": "Yes, but didn't he come for your sake?"
+   },
+   {
+    "words": [
+     {
+      "w": "هو",
+      "t": 12.13
+     },
+     {
+      "w": "المتجسد",
+      "t": 12.71,
+      "gold": true
+     }
+    ],
+    "end": 13.54,
+    "en": "He is the Incarnate."
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 13.59
+     },
+     {
+      "w": "هو",
+      "t": 13.73
+     },
+     {
+      "w": "لما",
+      "t": 14.07
+     },
+     {
+      "w": "يجي",
+      "t": 14.31
+     },
+     {
+      "w": "عشانك",
+      "t": 14.63
+     }
+    ],
+    "end": 15.28,
+    "en": "Well, if he comes for your sake,"
+   },
+   {
+    "words": [
+     {
+      "w": "المفروض",
+      "t": 15.33
+     },
+     {
+      "w": "هو",
+      "t": 15.71
+     },
+     {
+      "w": "مسبقًا",
+      "t": 16.21
+     },
+     {
+      "w": "يعلم",
+      "t": 16.85,
+      "gold": true
+     },
+     {
+      "w": "أنه",
+      "t": 17.27
+     },
+     {
+      "w": "سيُصلب",
+      "t": 17.59
+     }
+    ],
+    "end": 18.76,
+    "en": "he should know beforehand that he will be crucified,"
+   },
+   {
+    "words": [
+     {
+      "w": "وخلاص",
+      "t": 18.81
+     },
+     {
+      "w": "مقرّر",
+      "t": 19.47,
+      "gold": true
+     },
+     {
+      "w": "الموضوع",
+      "t": 19.89
+     }
+    ],
+    "end": 20.26,
+    "en": "and the matter is already decided."
+   },
+   {
+    "words": [
+     {
+      "w": "يعني",
+      "t": 20.31
+     },
+     {
+      "w": "أنت",
+      "t": 20.53
+     },
+     {
+      "w": "لما",
+      "t": 20.77
+     },
+     {
+      "w": "مثلاً",
+      "t": 21.33
+     }
+    ],
+    "end": 21.64,
+    "en": "I mean, say that you, for example,"
+   },
+   {
+    "words": [
+     {
+      "w": "مبعوث",
+      "t": 21.69,
+      "gold": true
+     },
+     {
+      "w": "لمشوار",
+      "t": 22.05
+     },
+     {
+      "w": "معيّن،",
+      "t": 22.45
+     },
+     {
+      "w": "تمام؟",
+      "t": 23.35
+     }
+    ],
+    "end": 24.2,
+    "en": "are sent on a particular errand, right?"
+   },
+   {
+    "words": [
+     {
+      "w": "وقيل",
+      "t": 24.25
+     },
+     {
+      "w": "لك:",
+      "t": 24.71
+     },
+     {
+      "w": "اذهب",
+      "t": 24.87
+     },
+     {
+      "w": "إلى",
+      "t": 25.13
+     },
+     {
+      "w": "هذا",
+      "t": 25.29
+     },
+     {
+      "w": "المكان",
+      "t": 25.47
+     }
+    ],
+    "end": 26.1,
+    "en": "You are told: \"Go to this place"
+   },
+   {
+    "words": [
+     {
+      "w": "وافعل",
+      "t": 26.15
+     },
+     {
+      "w": "هذه",
+      "t": 27.11
+     },
+     {
+      "w": "المهمة",
+      "t": 27.53,
+      "gold": true
+     },
+     {
+      "w": "في",
+      "t": 27.91
+     },
+     {
+      "w": "هذا",
+      "t": 28.03
+     },
+     {
+      "w": "المكان",
+      "t": 28.19
+     }
+    ],
+    "end": 28.66,
+    "en": "and carry out this task there,\""
+   },
+   {
+    "words": [
+     {
+      "w": "وأنت",
+      "t": 28.71
+     },
+     {
+      "w": "خلاص",
+      "t": 28.93
+     },
+     {
+      "w": "مقرّر",
+      "t": 29.19,
+      "gold": true
+     },
+     {
+      "w": "مسبقًا",
+      "t": 29.51
+     },
+     {
+      "w": "تفعل",
+      "t": 29.91
+     },
+     {
+      "w": "ذلك",
+      "t": 30.19
+     }
+    ],
+    "end": 30.82,
+    "en": "and you have already decided to do it."
+   },
+   {
+    "words": [
+     {
+      "w": "هل",
+      "t": 30.87
+     },
+     {
+      "w": "ستقول:",
+      "t": 31.05
+     },
+     {
+      "w": "يا",
+      "t": 31.43,
+      "gold": true
+     },
+     {
+      "w": "رب",
+      "t": 31.63,
+      "gold": true
+     }
+    ],
+    "end": 31.76,
+    "en": "Would you then say: \"O Lord,"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 31.81
+     },
+     {
+      "w": "أذهب",
+      "t": 31.99
+     },
+     {
+      "w": "إلى",
+      "t": 32.17
+     },
+     {
+      "w": "هذا",
+      "t": 32.29
+     },
+     {
+      "w": "المكان؟",
+      "t": 32.43
+     }
+    ],
+    "end": 33.48,
+    "en": "let me not go to that place\"?"
+   },
+   {
+    "words": [
+     {
+      "w": "جاوبني",
+      "t": 33.53,
+      "gold": true
+     }
+    ],
+    "end": 34.2,
+    "en": "Answer me."
+   }
+  ],
+  "brand": "بوصلة الحياة",
+  "endAt": 34.6,
+  "heading": {
+   "ar": "لماذا كان يدعو الله أن ينجيه؟",
+   "en": "Why Did He Ask God to Save Him?",
+   "at": [
+    0.2,
+    6.3
+   ]
+  },
+  "note": "حوار بين متحاورين، والآراء تعبّر عن أصحابها\n⁦A discussion: the views are the speakers' own.⁩",
+  "noteAt": [
+   8.7,
+   14.5
+  ],
+  "credit": "الصوت الأصلي: الشيخ زين خير الله مع كرم حلوم · برنامج الغرفة ٧\n⁦Original audio: Sheikh Zain Khairallah with Karam Halloum⁩"
+ }
+}

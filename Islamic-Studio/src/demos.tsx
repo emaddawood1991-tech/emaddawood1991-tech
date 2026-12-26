@@ -1,3 +1,4 @@
+import { English } from "../components/typography/English";
 import { AbsoluteFill, interpolate, Loop, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Environment3D } from "../environments/Environment3D";
 import { ArabicText, Fonts } from "../components/typography/text";
@@ -8,7 +9,8 @@ import { Dip } from "../components/transitions/transitions";
 export type DhikrProps = { environment: string; phrase: string; source: string; practiceLabel: string; repetitions: number; material: Material; ticks?: number[];
   /** long dhikr: lines shown together, words lit in reading order once per repetition (ticks = end of each) */
   lines?: string[]; cycleStart?: number; closing?: string; closingAt?: number; durationFrames?: number;
-  /** pre-rendered seamless environment loop under public/, used for long counts instead of live 3D */ plate?: string; plateFrames?: number; lineSize?: number; holdEnd?: boolean };
+  /** pre-rendered seamless environment loop under public/, used for long counts instead of live 3D */ plate?: string; plateFrames?: number; lineSize?: number; holdEnd?: boolean;
+  /** bilingual default: English meaning, one entry per paragraph */ english?: string[]; header?: string };
 
 export const LongDhikr = ({ lines, starts, ends, size = 96, fadeIn = [4, 36] }: { lines: string[]; starts: number[]; ends: number[]; size?: number; fadeIn?: number[] }) => {
   const frame = useCurrentFrame();
@@ -41,7 +43,7 @@ export const LongDhikr = ({ lines, starts, ends, size = 96, fadeIn = [4, 36] }: 
 };
 
 /** Text over environment: the reusable dhikr layout (9:16). */
-export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions, material, ticks, lines, cycleStart = 60, closing, closingAt, plate, plateFrames = 600, lineSize, holdEnd }: DhikrProps) => {
+export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions, material, ticks, lines, cycleStart = 60, closing, closingAt, plate, plateFrames = 600, lineSize, holdEnd , english, header }: DhikrProps) => {
   const frame = useCurrentFrame();
   const { durationInFrames: d, width, height } = useVideoConfig();
   const beats = ticks ?? evenTicks(repetitions, 60, d - 45);
@@ -52,11 +54,23 @@ export const Dhikr = ({ environment, phrase, source, practiceLabel, repetitions,
       <Fonts />
       {plate ? <Loop durationInFrames={plateFrames}><OffthreadVideo src={staticFile(plate)} muted /></Loop> : <Environment3D name={environment} />}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,10,22,0.35), rgba(4,10,22,0.62) 25%, rgba(4,10,22,0.25) 45%, rgba(4,10,22,0.55) 75%, rgba(4,10,22,0.4))" }} />
-      <div style={{ position: "absolute", top: wide ? 60 : lines ? 165 : 250, width: "100%" }}>
+      {english && lines ? (
+        // bilingual: Arabic, then the English meaning, then the source, all above the counter
+        <>
+          {header && <div style={{ position: "absolute", top: 56, width: "100%", textAlign: "center", font: "600 30px Cairo", color: "#D8B36A", textShadow: "0 2px 8px #000", direction: "rtl" }}>{header}</div>}
+          <div style={{ position: "absolute", top: 130, width: "100%" }}>
+            <LongDhikr lines={lines} starts={[cycleStart, ...beats.slice(0, -1)]} ends={beats} size={lineSize} />
+            <div style={{ margin: "14px 60px 0" }}>{english.map((l) => <English key={l} text={l} size={Math.round((lineSize ?? 76) * 0.62)} />)}</div>
+            <ArabicText text={source} preset="source" anim="opacity" from={15} />
+          </div>
+        </>
+      ) : (
+        <div style={{ position: "absolute", top: wide ? 60 : lines ? 165 : 250, width: "100%" }}>
         {lines ? <LongDhikr lines={lines} starts={[cycleStart, ...beats.slice(0, -1)]} ends={beats} size={lineSize} /> :
           <ArabicText text={phrase} preset="dhikr" anim="highlight" from={10} dur={30} size={wide ? 120 : 168} style={{ textShadow: `0 3px 10px #000, 0 0 ${30 + 40 * pulse}px rgba(216,179,106,${0.55 + 0.4 * pulse})` }} />}
         <ArabicText text={source} preset="source" anim="opacity" from={lines ? 15 : 35} />
       </div>
+      )}
       <div style={{ position: "absolute", top: wide ? 420 : 800, left: (width - 1080) / 2, opacity: interpolate(frame, [15, 45], [0, 1], { extrapolateRight: "clamp" }) }}>
         <Tasbih ticks={beats} material={material} practiceLabel={practiceLabel} lead={lines ? beats[0] - cycleStart : undefined} />
       </div>

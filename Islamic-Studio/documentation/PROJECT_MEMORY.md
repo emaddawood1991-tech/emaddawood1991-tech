@@ -54,3 +54,15 @@ Long counts: `bash scripts/make-plate.sh moonlight`, `props.plate`, then `script
 
 - EP07 A لماذا نصوم رمضان (90 s; speaker audio cut at 81.7 s; @boslat.alhaya).
 - EP07 B أذكار ما بعد الصلاة (13 parts, 111 counted repetitions, composition `adhkar`). Fajr/Maghrib additions left out.
+
+## Bilingual subtitles (permanent default, user request, from Episode 08)
+Every episode, both videos, carries Arabic and English.
+- Arabic on top: Amiri, ivory, word-synced gold highlight, RTL, larger than before (96 px in talks).
+- English directly underneath: sans-serif, soft white, about 70% of the Arabic size, LTR.
+- Maximum two lines per language in talks. Short dhikr videos show the full text and its meaning.
+- Translate the meaning accurately, keep religious terms, and check the whole translation before export. The English is a translation, never narration or recitation.
+- Talks also export `.ar.srt` and `.en.srt` (`scripts/srt.py`, which fails if any caption lacks English).
+
+## Episode 08
+- A لماذا كان يدعو الله أن ينجيه (38.8 s, interfaith discussion, speakers' audio; scenes in components/story/Dialogue.tsx). Never depict prophets or crucifixion imagery.
+- B بسم الله الذي لا يضر x3, 12 s each (Abu Dawud 5088, sahih per al-Albani).

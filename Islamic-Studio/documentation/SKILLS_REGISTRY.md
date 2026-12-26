@@ -24,3 +24,5 @@ skill-islamic, islamic-reference, andalus-environment, islamic-motion, islamic-t
 - Chatterbox multilingual (`chatterbox-tts`, PyPI): installed in `.cache/voice-venv` and tested with the Dawoud voice. Needs huggingface.co and us.aws.cdn.hf.co on first run.
 - sherpa-onnx with Whisper large-v3 and Omnilingual CTC (k2-fsa releases): installed and used for Episode 01 transcription and caption timing.
 - Where this file says either is missing, this update replaces it.
+
+From Episode 08 the video skills produce bilingual Arabic and English subtitles by default.

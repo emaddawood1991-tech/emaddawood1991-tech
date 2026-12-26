@@ -4,9 +4,10 @@ import { Environment3D } from "../environments/Environment3D";
 import { Vignette, VignetteName } from "../components/story/Vignettes";
 import { Fonts } from "../components/typography/text";
 import { BrandEnding, CompassMark } from "../components/story/Compass";
+import { BILINGUAL, English } from "../components/typography/English";
 
 export type Word = { w: string; t: number; gold?: boolean };
-export type Line = { words: Word[]; end: number };
+export type Line = { words: Word[]; end: number; /** English translation shown under the Arabic */ en?: string };
 export type Scene = { start: number; end: number; environment: string; move?: string; vignette: VignetteName; shade?: number };
 export type StoryProps = {
   title: string; duration: number; scenes: Scene[]; lines: Line[];
@@ -14,6 +15,7 @@ export type StoryProps = {
   /** editorial question, clearly not a quotation */ reflection?: string; reflectionAt?: [number, number];
   note?: string; noteAt?: [number, number];
   /** several verified verse cards */ verses?: { text: string; reference: string; at: [number, number]; top?: number }[];
+  /** opening title in both languages */ heading?: { ar: string; en: string; at: [number, number] };
   /** verified hadith card, shown apart from the speaker's own words */ hadith?: string; hadithRef?: string; hadithAt?: [number, number];
 };
 
@@ -39,8 +41,10 @@ const Caption = ({ line, start }: { line: Line; start: number }) => {
   const { fps } = useVideoConfig();
   // in after the previous line is gone, out before the next one starts: lines never overlap
   const fade = Math.min(c(f, line.words[0].t * fps - 1, line.words[0].t * fps + 4), 1 - c(f, line.end * fps - 5, line.end * fps - 1));
+  const two = line.en !== undefined; // bilingual layout: larger Arabic, English directly underneath
   return (
-    <div style={{ position: "absolute", top: 270, left: 70, right: 70, direction: "rtl", textAlign: "center", fontFamily: "'Amiri'", fontWeight: 700, fontSize: 90, lineHeight: 1.75, opacity: fade }}>
+    <div style={{ position: "absolute", top: two ? 240 : 270, left: two ? 60 : 70, right: two ? 60 : 70, textAlign: "center", opacity: fade }}>
+    <div style={{ direction: "rtl", fontFamily: "'Amiri'", fontWeight: 700, fontSize: two ? BILINGUAL.ar : 90, lineHeight: two ? 1.65 : 1.75 }}>
       {line.words.map((w, i) => {
         const on = c(f, w.t * fps - 2, w.t * fps + 5);
         const next = line.words[i + 1]?.t ?? line.end;
@@ -52,6 +56,8 @@ const Caption = ({ line, start }: { line: Line; start: number }) => {
           </span>
         );
       })}
+    </div>
+    {two && <English text={line.en!} style={{ marginTop: 14 }} />}
     </div>
   );
 };
@@ -97,7 +103,18 @@ const Note = ({ text }: { text: string }) => {
   const f = useCurrentFrame();
   const { durationInFrames: d } = useVideoConfig();
   return (
-    <div style={{ position: "absolute", bottom: 130, left: 90, right: 90, padding: "12px 24px", borderRadius: 18, background: "rgba(5,12,24,0.78)", border: "1px solid rgba(216,179,106,0.6)", direction: "rtl", textAlign: "center", fontFamily: "'Cairo'", fontSize: 30, lineHeight: 1.6, color: "#e8dcc0", opacity: c(f, 0, 15) * (1 - c(f, d - 10, d)) }}>{text}</div>
+    <div style={{ position: "absolute", bottom: 130, left: 90, right: 90, padding: "12px 24px", borderRadius: 18, background: "rgba(5,12,24,0.78)", border: "1px solid rgba(216,179,106,0.6)", direction: "rtl", textAlign: "center", whiteSpace: "pre-line", fontFamily: "'Cairo'", fontSize: 30, lineHeight: 1.6, color: "#e8dcc0", opacity: c(f, 0, 15) * (1 - c(f, d - 10, d)) }}>{text}</div>
+  );
+};
+
+const Heading = ({ ar, en }: { ar: string; en: string }) => {
+  const f = useCurrentFrame();
+  const { durationInFrames: d } = useVideoConfig();
+  return (
+    <div style={{ position: "absolute", bottom: 90, left: 60, right: 60, padding: "20px 30px 24px", borderRadius: 30, border: "2px solid rgba(216,179,106,0.75)", background: "rgba(5,12,24,0.82)", textAlign: "center", opacity: c(f, 0, 14) * (1 - c(f, d - 12, d)) }}>
+      <div style={{ direction: "rtl", fontFamily: "'Amiri'", fontWeight: 700, fontSize: 58, lineHeight: 1.7, color: "#e9c277" }}>{ar}</div>
+      <English text={en} size={40} />
+    </div>
   );
 };
 
@@ -113,7 +130,7 @@ const Card = ({ title, sub }: { title: string; sub?: string }) => {
   );
 };
 
-export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt, hadith, hadithRef, hadithAt, verses }: StoryProps) => {
+export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, endAt, duration, brand, reflection, reflectionAt, note, noteAt, hadith, hadithRef, hadithAt, verses, heading }: StoryProps) => {
   const { fps } = useVideoConfig();
   const at = (s: number) => Math.round(s * fps);
   const total = at(duration);
@@ -138,6 +155,9 @@ export const Story = ({ title, scenes, lines, verse, verseRef, verseAt, credit, 
       {verses?.map((v, i) => (
         <Sequence key={"v" + i} from={at(v.at[0])} durationInFrames={at(v.at[1]) - at(v.at[0])}><Verse text={v.text} reference={v.reference} top={v.top} /></Sequence>
       ))}
+      {heading && (
+        <Sequence from={at(heading.at[0])} durationInFrames={at(heading.at[1]) - at(heading.at[0])}><Heading ar={heading.ar} en={heading.en} /></Sequence>
+      )}
       {reflection && reflectionAt && (
         <Sequence from={at(reflectionAt[0])} durationInFrames={at(reflectionAt[1]) - at(reflectionAt[0])}><Reflection text={reflection} /></Sequence>
       )}
