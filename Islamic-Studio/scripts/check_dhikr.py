@@ -24,7 +24,7 @@ changed = [f for f in range(61, len(digits)) if np.unpackbits(digits[f] ^ digits
 warm = np.array(stream(505, 1186, 70, 30, lambda f: (f[..., 0] - f[..., 2]).mean()))
 # multi-dhikr videos: the counter restarts at each item, so compare inside each item's window
 items = ep["props"].get("items")
-spans = [(i["start"] + 45, i["start"] + i["duration"] - 20) for i in items] if items else [(0, len(digits))]
+spans = [(i["start"] + 45, i["start"] + i["duration"] - 20) for i in items] if items else [(0, len(digits) - 20)]  # the last frames fade to black
 on_tick = all([f for f in changed if a <= f < b] == [t for t in ticks if a <= t < b] for a, b in spans)
 rise = [float(warm[t + 2:t + 11].max() - warm[t - 12:t - 2].mean()) for t in ticks]
 quiet = [float(warm[t + 40:t + 50].max() - warm[t + 28:t + 38].mean()) for t, n in zip(ticks, ticks[1:]) if any(a <= t and n < b for a, b in spans)]
