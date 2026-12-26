@@ -1,0 +1,23 @@
+{
+ "id": "ramadan-city",
+ "title": "رمضان في الأندلس — The City",
+ "builder": "balcony",
+ "lighting": "moonlight",
+ "sky": {
+  "top": "#050c20",
+  "mid": "#14335e",
+  "horizon": "#6a5a80",
+  "stars": 1,
+  "clouds": 0.15,
+  "cloudColor": "#c98a90"
+ },
+ "moon": true,
+ "fog": [
+  "#5a3f66",
+  0.006
+ ],
+ "birds": true,
+ "camera": "pullBack",
+ "particles": "none",
+ "ambience": "fountain"
+}

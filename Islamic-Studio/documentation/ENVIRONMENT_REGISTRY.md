@@ -26,4 +26,4 @@ Passage of Time components: `components/story/Time.tsx`.
 
 | ramadan-fajr / sunrise / day / afternoon / maghrib / night | رمضان في الأندلس | courtyard | one fasting day |
 
-Ramadan scene components: `components/story/Ramadan.tsx`. The mosque/city skyline asked for in the brief is not built yet.
+Ramadan scene components: `components/story/Ramadan.tsx`. City view with minarets: `ramadan-city` (balcony builder).

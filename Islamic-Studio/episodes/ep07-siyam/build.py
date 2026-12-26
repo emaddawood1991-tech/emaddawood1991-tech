@@ -3,7 +3,7 @@ import json
 lines = json.load(open('episodes/ep07-siyam/lines.json'))
 def S(a, b, env, v, shade, move=None): return {"start": a, "end": b, "environment": env, "vignette": v, "shade": shade, **({"move": move} if move else {})}
 sc = [S(0, 7.1, "ramadan-night", "ramOpening", 0.18, "pullBack"), S(7.1, 10.6, "ramadan-fajr", "ramSharing", 0.2), S(10.6, 16.6, "ramadan-night", "ramQuran", 0.4, "pushIn"),
-      S(16.6, 22.3, "ramadan-sunrise", "ramPath", 0.22), S(22.3, 36.5, "market", "ramPact", 0.25, "souqDrift"), S(36.5, 47.5, "ramadan-fajr", "ramSchool", 0.42),
+      S(16.6, 22.3, "ramadan-sunrise", "ramPath", 0.22), S(22.3, 36.5, "market", "ramPact", 0.25, "souqDrift"), S(36.5, 47.5, "ramadan-city", "ramSchool", 0.3),
       S(47.5, 56.5, "ramadan-day", "ramRestraint", 0.22), S(56.5, 67.2, "ramadan-afternoon", "ramChoices", 0.15), S(67.2, 74.8, "ramadan-day", "ramWater", 0.15),
       S(74.8, 81.4, "ramadan-maghrib", "ramCharacter", 0.2), S(81.4, 86.4, "ramadan-night", "ramIftar", 0.12), S(86.4, 90, "ramadan-night", "none", 0.4)]
 Q = {(v["chapter"], v["verse"]): v["text"] for v in json.load(open('.cache/quran-simple.json'))['quran']}

@@ -48,9 +48,9 @@
    {
     "start": 36.5,
     "end": 47.5,
-    "environment": "ramadan-fajr",
+    "environment": "ramadan-city",
     "vignette": "ramSchool",
-    "shade": 0.42
+    "shade": 0.3
    },
    {
     "start": 47.5,
