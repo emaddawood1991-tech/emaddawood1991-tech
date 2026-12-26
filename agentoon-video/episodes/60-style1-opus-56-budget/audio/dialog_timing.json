@@ -1,0 +1,113 @@
+{
+ "total": 55.783,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "text": "Claude! Why are all the computers working at the same time?",
+   "speak": "Claude! Why are all the computers working at the same time?",
+   "start": 0.2,
+   "end": 3.548
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "text": "I got an upgrade!",
+   "speak": "I got an upgrade!",
+   "start": 3.718,
+   "end": 4.837
+  },
+  {
+   "id": "l03",
+   "who": "A",
+   "scene": "announce",
+   "text": "Another upgrade?",
+   "speak": "Another upgrade?",
+   "start": 4.957,
+   "end": 5.872
+  },
+  {
+   "id": "l04",
+   "who": "C",
+   "scene": "announce",
+   "text": "Opus 5.6! Better coding, stronger visual understanding, and more capable long-running workflows.",
+   "speak": "Opus five point six! Better coding, stronger visual understanding, and more capable long-running workflows.",
+   "start": 5.992,
+   "end": 13.489
+  },
+  {
+   "id": "l05",
+   "who": "A",
+   "scene": "workflow",
+   "text": "So, you can help us create more Agentoon videos?",
+   "speak": "So, you can help us create more Agentoon videos?",
+   "start": 13.859,
+   "end": 17.225
+  },
+  {
+   "id": "l06",
+   "who": "C",
+   "scene": "workflow",
+   "text": "Of course! Research, scripts, storyboards, captions. Give me the workflow and the right production tools.",
+   "speak": "Of course! Research, scripts, storyboards, captions. Give me the workflow and the right production tools.",
+   "start": 17.345,
+   "end": 23.891
+  },
+  {
+   "id": "l07",
+   "who": "C",
+   "scene": "joke",
+   "text": "I've got one small suggestion: let's plan fifty videos!",
+   "speak": "I've got one small suggestion: let's plan fifty videos!",
+   "start": 24.311,
+   "end": 27.928
+  },
+  {
+   "id": "l08",
+   "who": "A",
+   "scene": "joke",
+   "text": "Fifty?! Have you seen our AI budget?",
+   "speak": "Fifty?! Have you seen our A I budget?",
+   "start": 28.398,
+   "end": 31.674
+  },
+  {
+   "id": "l09",
+   "who": "C",
+   "scene": "model",
+   "text": "Relax. Use Sonnet 5.6 for everyday tasks and save Opus for the difficult ones. Choose the right model before starting your work.",
+   "speak": "Relax. Use Sonnet five point six for everyday tasks and save Opus for the difficult ones. Choose the right model before starting your work.",
+   "start": 32.244,
+   "end": 41.399
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "result",
+   "text": "Better AI, smarter spending. Now that's an upgrade!",
+   "speak": "Better A I, smarter spending. Now that's an upgrade!",
+   "start": 43.219,
+   "end": 46.986
+  },
+  {
+   "id": "l11",
+   "who": "C",
+   "scene": "result",
+   "text": "Exactly. Let's get back to work.",
+   "speak": "Exactly. Let's get back to work.",
+   "start": 47.105,
+   "end": 49.18
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "end",
+   "text": "Follow Agentoon.ai for smarter AI workflows!",
+   "speak": "Follow Agentoon.ai for smarter A I workflows!",
+   "start": 49.35,
+   "end": 53.663
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 4.5 · Claude subscription
+ ▝▝   ▝▝   @revit-bim:bim-agent · /tmp/claude-0/s/737012913194/scratchpad/ep60/cwd
+
+⚠ Claude Opus 4.5 retires January 22, 2027 · /model to switch
+⚠ 3 MCP servers need authentication · run /mcp
+
+  ✉ You've got mail · a letter from the Claude Code team · /letter to open
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  ❯ /model                                  Switch model (currently Opus 4.5)
+    …builder:model-builder (model-builder)  Build DCF, LBO, three-statement, and trading-comps
+                                            models from scratch in Excel from a ticker and assump…
+    …planetscale-mcp-agent-operating-model  Configure safe agent behavior around PlanetScale MCP,
+                                            Insights, schema recommendations, and repository work…
+────────────────────────────────────────────────────────────────────────────── revit-bim:bim-agent ─
+❯ /model
+────────────────────────────────────────────────────────────────────────────────────────────────────
+  ⏸ manual mode on

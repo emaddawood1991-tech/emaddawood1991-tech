@@ -63,3 +63,9 @@ episodes/58-style5-claude-masterclass-class05/audio/narration.wav
 episodes/58-style5-claude-masterclass-class05/audio/mix*.wav
 episodes/58-style5-claude-masterclass-class05/audio/ambience.wav
 episodes/58-style5-claude-masterclass-class05/out/ep58_raw.mp4
+
+# Episode 60 regenerable audio intermediates
+episodes/60-style1-opus-56-budget/audio/mix.wav
+episodes/60-style1-opus-56-budget/audio/rain.wav
+episodes/60-style1-opus-56-budget/audio/speakerA.wav
+episodes/60-style1-opus-56-budget/audio/speakerC.wav

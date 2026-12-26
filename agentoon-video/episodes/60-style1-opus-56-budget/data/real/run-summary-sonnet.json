@@ -1,0 +1,7 @@
+{
+ "model": "claude-sonnet-5-6",
+ "is_error": false,
+ "duration_ms": 8752,
+ "num_turns": 1,
+ "note": "Run 2026-12-26 with `claude -p <prompt> --model claude-sonnet-5-6 --tools ''` (Claude Code CLI v2.1.358). CLI-reported cost is NOT shown in the video: it includes this environment's large system context, not the prompt alone."
+}

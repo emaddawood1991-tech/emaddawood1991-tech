@@ -1,0 +1,102 @@
+{
+ "kokoro_ok": "claude-mascot",
+ "voices": {
+  "A": {
+   "name": "Agentoon robot",
+   "registry": "robot (local Chatterbox robot voice, owner alias Michelle)"
+  },
+  "C": {
+   "name": "Claude mascot",
+   "voice": "am_michael",
+   "engine": "kokoro",
+   "speed": 1.05,
+   "note": "approved Claude-mascot voice, unchanged by the voice lock"
+  }
+ },
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Claude! Why are all the computers working at the same time?",
+   "show": "Claude! Why are all the computers working at the same time?"
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "speak": "I got an upgrade!",
+   "show": "I got an upgrade!"
+  },
+  {
+   "id": "l03",
+   "who": "A",
+   "scene": "announce",
+   "speak": "Another upgrade?",
+   "show": "Another upgrade?"
+  },
+  {
+   "id": "l04",
+   "who": "C",
+   "scene": "announce",
+   "speak": "Opus five point six! Better coding, stronger visual understanding, and more capable long-running workflows.",
+   "show": "Opus 5.6! Better coding, stronger visual understanding, and more capable long-running workflows."
+  },
+  {
+   "id": "l05",
+   "who": "A",
+   "scene": "workflow",
+   "speak": "So, you can help us create more Agentoon videos?",
+   "show": "So, you can help us create more Agentoon videos?"
+  },
+  {
+   "id": "l06",
+   "who": "C",
+   "scene": "workflow",
+   "speak": "Of course! Research, scripts, storyboards, captions. Give me the workflow and the right production tools.",
+   "show": "Of course! Research, scripts, storyboards, captions. Give me the workflow and the right production tools."
+  },
+  {
+   "id": "l07",
+   "who": "C",
+   "scene": "joke",
+   "speak": "I've got one small suggestion: let's plan fifty videos!",
+   "show": "I've got one small suggestion: let's plan fifty videos!"
+  },
+  {
+   "id": "l08",
+   "who": "A",
+   "scene": "joke",
+   "speak": "Fifty?! Have you seen our A I budget?",
+   "show": "Fifty?! Have you seen our AI budget?"
+  },
+  {
+   "id": "l09",
+   "who": "C",
+   "scene": "model",
+   "speak": "Relax. Use Sonnet five point six for everyday tasks and save Opus for the difficult ones. Choose the right model before starting your work.",
+   "show": "Relax. Use Sonnet 5.6 for everyday tasks and save Opus for the difficult ones. Choose the right model before starting your work."
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "result",
+   "speak": "Better A I, smarter spending. Now that's an upgrade!",
+   "show": "Better AI, smarter spending. Now that's an upgrade!"
+  },
+  {
+   "id": "l11",
+   "who": "C",
+   "scene": "result",
+   "speak": "Exactly. Let's get back to work.",
+   "show": "Exactly. Let's get back to work."
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "end",
+   "speak": "Follow Agentoon.ai for smarter A I workflows!",
+   "show": "Follow Agentoon.ai for smarter AI workflows!"
+  }
+ ]
+}

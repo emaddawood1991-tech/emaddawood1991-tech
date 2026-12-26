@@ -1,0 +1,262 @@
+{
+ "meta": {
+  "episode": 60,
+  "style": "Style 1 (Episode 08)",
+  "duration_s": 55.8,
+  "promise": "A model upgrade is not a budget upgrade: pick the right Claude model for the job before you start.",
+  "note": "Creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0.0,
+   "t1": 3.5,
+   "phase": "HOOK",
+   "narration": "Claude! Why are all the computers working at the same time?",
+   "information": "Five task cards run at once above the desk; the robot is shocked",
+   "visual": "Standing wide shot of the Style 1 office, both characters on the floor, task cards floating in",
+   "motion": "Cards fly in with a pop each; slow camera push",
+   "robot": "Standing, looks up at the cards, mouth open, hands moving",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "question",
+   "changes": 3,
+   "viewer_curiosity": "Why is everything running at once?",
+   "sfx": "power, pops, keyboard",
+   "transition": "cut to medium",
+   "claims": [
+    {
+     "text": "Task cards are an illustration",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 3.5,
+   "t1": 6.0,
+   "phase": "BOOST",
+   "narration": "I got an upgrade! Another upgrade?",
+   "information": "Claude got a new model; the robot is worried about the cost",
+   "visual": "Medium floor shot of both; kinetic text CLAUDE JUST GOT SMARTER!",
+   "motion": "Kinetic type builds letter by letter",
+   "robot": "Worried mouth, one arm raised; Claude on the laptop prop talking",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "unexpected result",
+   "changes": 2,
+   "viewer_curiosity": "Which upgrade?",
+   "sfx": "sparkle",
+   "transition": "cut to desk zoom",
+   "claims": []
+  },
+  {
+   "t0": 6.0,
+   "t1": 13.9,
+   "phase": "REHOOK",
+   "narration": "Opus five point six! Better coding, stronger visual understanding, and more capable long-running workflows.",
+   "information": "The official announcement: Opus 5.6, released Dec 21, 2026, three verified improvements",
+   "visual": "Monitor expands to a full-width insert of the real Anthropic changelog capture with drawn-on highlights; reaction window below",
+   "motion": "Insert expand, zoom, three highlight boxes on the narrated words",
+   "robot": "Robot reacts in the lower window, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "real demonstration",
+   "changes": 4,
+   "viewer_curiosity": "What exactly improved?",
+   "sfx": "whoosh, ticks",
+   "transition": "insert expand",
+   "claims": [
+    {
+     "text": "Released December 21, 2026",
+     "status": "verified",
+     "source": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Opus 5.6 can work for hours with little steering",
+     "status": "verified",
+     "source": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+     "text": "Better at understanding charts, diagrams and 3D designs",
+     "status": "verified",
+     "source": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "t0": 13.9,
+   "t1": 17.3,
+   "phase": "REHOOK",
+   "narration": "So, you can help us create more Agentoon videos?",
+   "information": "New question: can Claude help produce our videos?",
+   "visual": "Floor medium shot, robot asking, Claude holds a clipboard",
+   "motion": "Camera drifts toward Claude; clipboard accessory",
+   "robot": "Robot leans toward Claude, expressive hands",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "new question",
+   "changes": 2,
+   "viewer_curiosity": "Can it really make our videos?",
+   "sfx": "click",
+   "transition": "cut",
+   "claims": []
+  },
+  {
+   "t0": 17.3,
+   "t1": 24.3,
+   "phase": "REHOOK",
+   "narration": "Of course! Research, scripts, storyboards, captions. Give me the workflow and the right production tools.",
+   "information": "Our configured pipeline: research, script, storyboard, animation, review, with our real episode covers moving through",
+   "visual": "Monitor insert with the five-stage pipeline; our own covers slide across; reaction window below",
+   "motion": "Stages build on the words; covers slide stage to stage",
+   "robot": "Robot listens, then smiles; Claude points the clipboard",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "new information",
+   "changes": 4,
+   "viewer_curiosity": "What does the workflow look like?",
+   "sfx": "pops, paper",
+   "transition": "insert expand",
+   "claims": [
+    {
+     "text": "Workflow is our own configured pipeline, not a built-in video generator",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 24.3,
+   "t1": 28.4,
+   "phase": "REHOOK",
+   "narration": "I've got one small suggestion: let's plan fifty videos!",
+   "information": "The joke: fifty videos",
+   "visual": "Insert with a queue of 50 cards counting up to a big red 50",
+   "motion": "Counter ticks, slam on 50 with a short boing",
+   "robot": "Robot worried while Claude is cheerful",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "surprising number",
+   "changes": 3,
+   "viewer_curiosity": "What will fifty cost?",
+   "sfx": "ticks, pop, boing",
+   "transition": "insert expand",
+   "claims": [
+    {
+     "text": "50 videos is a joke; none were made",
+     "status": "hypothetical"
+    }
+   ]
+  },
+  {
+   "t0": 28.4,
+   "t1": 32.2,
+   "phase": "REHOOK",
+   "narration": "Fifty?! Have you seen our A I budget?",
+   "information": "The budget worry made visible",
+   "visual": "Close floor shot, robot shocked holding a calculator prop showing 50 times question marks",
+   "motion": "Calculator pops in; ERROR buzz",
+   "robot": "Arms up, shocked face, feet planted",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "reaction",
+   "changes": 2,
+   "viewer_curiosity": "What is the fix?",
+   "sfx": "keys, buzz",
+   "transition": "cut",
+   "claims": [
+    {
+     "text": "Calculator is an illustrative prop",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 32.2,
+   "t1": 37.6,
+   "phase": "VALUE",
+   "narration": "Relax. Use Sonnet five point six for everyday tasks and save Opus for the difficult ones.",
+   "information": "The lesson: Sonnet 5.6 for everyday work, Opus 5.6 for the hardest jobs",
+   "visual": "Insert with the verbatim /model picker from the real Claude Code TUI; Sonnet row, then Opus row highlighted",
+   "motion": "/model typed, picker appears, highlight moves with the words",
+   "robot": "Both characters in the reaction window; Claude with a lightbulb",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "technique",
+   "changes": 3,
+   "viewer_curiosity": "What are the actual prices?",
+   "sfx": "typing, ticks",
+   "transition": "screen change",
+   "claims": [
+    {
+     "text": "Claude Code /model lists Opus 5.6 and Sonnet 5.6",
+     "status": "verified",
+     "source": "data/real/claude-code-model-picker.txt (live Claude Code v2.1.358, 2026-12-26)"
+    }
+   ]
+  },
+  {
+   "t0": 37.6,
+   "t1": 43.2,
+   "phase": "PROOF",
+   "narration": "Choose the right model before starting your work.",
+   "information": "API prices per million tokens: Opus 5.6 $4 in / $20 out, Sonnet 5.6 $2 in / $10 out; then a real prompt typed",
+   "visual": "Price cards with rolling counters, labelled API token prices, then the real prompt typing in Claude Code",
+   "motion": "Counters roll, prompt types",
+   "robot": "Both characters watch in the reaction window",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "real demonstration",
+   "changes": 3,
+   "viewer_curiosity": "What does Opus 5.6 produce for that prompt?",
+   "sfx": "pops, ticks, typing",
+   "transition": "screen change",
+   "claims": [
+    {
+     "text": "Opus 5.6 $4/$20 and Sonnet 5.6 $2/$10 per million tokens (API prices)",
+     "status": "verified",
+     "source": "https://platform.claude.com/docs/en/models/opus-5-6/overview and https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+   ]
+  },
+  {
+   "t0": 43.2,
+   "t1": 49.4,
+   "phase": "PAYOFF",
+   "narration": "Better A I, smarter spending. Now that's an upgrade! Exactly. Let's get back to work.",
+   "information": "The promise delivered: pick the right model; real Opus 5.6 output for the exact prompt, nothing published",
+   "visual": "Insert with three verbatim idea titles and hooks from the real claude-opus-5-6 run; then both characters celebrate",
+   "motion": "Cards slide in one by one; Claude celebrates",
+   "robot": "Robot happy, Claude celebrates, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "hook": "real demonstration",
+   "changes": 3,
+   "viewer_curiosity": "Follow for the next workflow",
+   "delivers_promise": true,
+   "sfx": "chime, pops, sparkle",
+   "transition": "pull-back",
+   "claims": [
+    {
+     "text": "Output is the verbatim result of the prompt run on claude-opus-5-6 (Claude Code CLI v2.1.358)",
+     "status": "verified",
+     "source": "data/real/opus-5-6-output.md"
+    }
+   ]
+  },
+  {
+   "t0": 49.4,
+   "t1": 55.8,
+   "phase": "CTA",
+   "narration": "Follow Agent toon dot A I for smarter A I workflows!",
+   "information": "One follow call to action",
+   "visual": "Standing wide shot, robot waves, brand text SMARTER SPENDING, FOLLOW @AGENTOON.AI, Real AI Tools • Skills • Automation",
+   "motion": "Text builds line by line; slow pull-back",
+   "robot": "Standing, waving, smiling, both feet planted",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "sfx": "sparkle, chime",
+   "transition": "end",
+   "claims": []
+  }
+ ]
+}
