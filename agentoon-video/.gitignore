@@ -69,3 +69,9 @@ episodes/60-style1-opus-56-budget/audio/mix.wav
 episodes/60-style1-opus-56-budget/audio/rain.wav
 episodes/60-style1-opus-56-budget/audio/speakerA.wav
 episodes/60-style1-opus-56-budget/audio/speakerC.wav
+
+# Episode 61 regenerable audio intermediates
+episodes/61-style1-offline-apps/audio/mix.wav
+episodes/61-style1-offline-apps/audio/rain.wav
+episodes/61-style1-offline-apps/audio/speakerA.wav
+episodes/61-style1-offline-apps/audio/speakerC.wav

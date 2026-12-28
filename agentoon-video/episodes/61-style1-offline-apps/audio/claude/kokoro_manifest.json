@@ -1,0 +1,16 @@
+{
+ "speaker": "claude-mascot",
+ "engine": "kokoro",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "reason": "approved Claude-mascot voice, unchanged by the voice lock (CLAUDE.md: Kokoro only for the Claude mascot)",
+ "lines": [
+  "l02",
+  "l03",
+  "l05",
+  "l07",
+  "l08",
+  "l10",
+  "l11"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "total": 60.701,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "text": "Imagine losing internet access tomorrow. Would your phone still be useful?",
+   "speak": "Imagine losing internet access tomorrow. Would your phone still be useful?",
+   "start": 0.2,
+   "end": 4.031
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "text": "It would, with these five apps.",
+   "speak": "It would, with these five apps.",
+   "start": 4.551,
+   "end": 6.231
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "kiwix",
+   "text": "First, Kiwix. Download a Wikipedia archive before you go offline, and carry an entire encyclopedia on your device.",
+   "speak": "First, Kee wix. Download a Wikipedia archive before you go offline, and carry an entire encyclopedia on your device.",
+   "start": 6.751,
+   "end": 15.142
+  },
+  {
+   "id": "l04",
+   "who": "A",
+   "scene": "kiwix",
+   "text": "Without searching the internet?",
+   "speak": "Without searching the internet?",
+   "start": 15.762,
+   "end": 16.842
+  },
+  {
+   "id": "l05",
+   "who": "C",
+   "scene": "kiwix",
+   "text": "Exactly.",
+   "speak": "Exactly.",
+   "start": 16.962,
+   "end": 17.764
+  },
+  {
+   "id": "l06",
+   "who": "A",
+   "scene": "pocketpal",
+   "text": "What about AI?",
+   "speak": "What about A I?",
+   "start": 18.784,
+   "end": 20.346
+  },
+  {
+   "id": "l07",
+   "who": "C",
+   "scene": "pocketpal",
+   "text": "PocketPal runs language models directly on your phone. Download a compatible model, load it, and ask questions even in airplane mode.",
+   "speak": "Pocket Pal runs language models directly on your phone. Download a compatible model, load it, and ask questions even in airplane mode.",
+   "start": 20.466,
+   "end": 29.617
+  },
+  {
+   "id": "l08",
+   "who": "C",
+   "scene": "maps",
+   "text": "Third, Google Maps. Tap your profile, choose Offline maps, and download your area before you travel.",
+   "speak": "Third, Google Maps. Tap your profile, choose Offline maps, and download your area before you travel.",
+   "start": 30.537,
+   "end": 36.837
+  },
+  {
+   "id": "l09",
+   "who": "A",
+   "scene": "translate",
+   "text": "And if I don't speak the local language?",
+   "speak": "And if I don't speak the local language?",
+   "start": 37.957,
+   "end": 39.914
+  },
+  {
+   "id": "l10",
+   "who": "C",
+   "scene": "translate",
+   "text": "Google Translate. Download the language pack, and translate offline.",
+   "speak": "Google Translate. Download the language pack, and translate offline.",
+   "start": 40.034,
+   "end": 44.212
+  },
+  {
+   "id": "l11",
+   "who": "C",
+   "scene": "bitchat",
+   "text": "Finally, Bitchat. Bluetooth mesh messaging with nearby users, even without internet.",
+   "speak": "Finally, Bit chat. Bluetooth mesh messaging with nearby users, even without internet.",
+   "start": 45.232,
+   "end": 51.06
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "end",
+   "text": "Five apps. No internet required after setup. Save this before you need it!",
+   "speak": "Five apps. No internet required after setup. Save this before you need it!",
+   "start": 51.98,
+   "end": 56.181
+  }
+ ]
+}

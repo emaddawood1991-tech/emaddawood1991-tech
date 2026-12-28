@@ -1,0 +1,102 @@
+{
+ "kokoro_ok": "claude-mascot",
+ "voices": {
+  "A": {
+   "name": "Agentoon robot",
+   "registry": "robot (local Chatterbox robot voice, owner alias Michelle)"
+  },
+  "C": {
+   "name": "Claude mascot",
+   "voice": "am_michael",
+   "engine": "kokoro",
+   "speed": 1.05,
+   "note": "approved Claude-mascot voice, unchanged by the voice lock"
+  }
+ },
+ "lines": [
+  {
+   "id": "l01",
+   "who": "A",
+   "scene": "hook",
+   "speak": "Imagine losing internet access tomorrow. Would your phone still be useful?",
+   "show": "Imagine losing internet access tomorrow. Would your phone still be useful?"
+  },
+  {
+   "id": "l02",
+   "who": "C",
+   "scene": "hook",
+   "speak": "It would, with these five apps.",
+   "show": "It would, with these five apps."
+  },
+  {
+   "id": "l03",
+   "who": "C",
+   "scene": "kiwix",
+   "speak": "First, Kee wix. Download a Wikipedia archive before you go offline, and carry an entire encyclopedia on your device.",
+   "show": "First, Kiwix. Download a Wikipedia archive before you go offline, and carry an entire encyclopedia on your device."
+  },
+  {
+   "id": "l04",
+   "who": "A",
+   "scene": "kiwix",
+   "speak": "Without searching the internet?",
+   "show": "Without searching the internet?"
+  },
+  {
+   "id": "l05",
+   "who": "C",
+   "scene": "kiwix",
+   "speak": "Exactly.",
+   "show": "Exactly."
+  },
+  {
+   "id": "l06",
+   "who": "A",
+   "scene": "pocketpal",
+   "speak": "What about A I?",
+   "show": "What about AI?"
+  },
+  {
+   "id": "l07",
+   "who": "C",
+   "scene": "pocketpal",
+   "speak": "Pocket Pal runs language models directly on your phone. Download a compatible model, load it, and ask questions even in airplane mode.",
+   "show": "PocketPal runs language models directly on your phone. Download a compatible model, load it, and ask questions even in airplane mode."
+  },
+  {
+   "id": "l08",
+   "who": "C",
+   "scene": "maps",
+   "speak": "Third, Google Maps. Tap your profile, choose Offline maps, and download your area before you travel.",
+   "show": "Third, Google Maps. Tap your profile, choose Offline maps, and download your area before you travel."
+  },
+  {
+   "id": "l09",
+   "who": "A",
+   "scene": "translate",
+   "speak": "And if I don't speak the local language?",
+   "show": "And if I don't speak the local language?"
+  },
+  {
+   "id": "l10",
+   "who": "C",
+   "scene": "translate",
+   "speak": "Google Translate. Download the language pack, and translate offline.",
+   "show": "Google Translate. Download the language pack, and translate offline."
+  },
+  {
+   "id": "l11",
+   "who": "C",
+   "scene": "bitchat",
+   "speak": "Finally, Bit chat. Bluetooth mesh messaging with nearby users, even without internet.",
+   "show": "Finally, Bitchat. Bluetooth mesh messaging with nearby users, even without internet."
+  },
+  {
+   "id": "l12",
+   "who": "A",
+   "scene": "end",
+   "speak": "Five apps. No internet required after setup. Save this before you need it!",
+   "show": "Five apps. No internet required after setup. Save this before you need it!"
+  }
+ ]
+}

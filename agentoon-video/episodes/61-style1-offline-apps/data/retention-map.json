@@ -1,0 +1,274 @@
+{
+ "meta": {
+  "episode": 61,
+  "style": "Style 1 (Episode 09)",
+  "duration_s": 60.7,
+  "promise": "Five free phone apps that keep working with no internet, and the one setup step for each, so you can prepare before the outage.",
+  "note": "Creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.5,
+   "phase": "HOOK",
+   "narration": "Imagine losing internet access tomorrow.",
+   "information": "A 3D phone loses its Wi-Fi bars and shows NO INTERNET",
+   "visual": "Standing wide shot of the rainy Style 1 office; a thick 3D phone floats in; rain on the Dubai window",
+   "motion": "Phone springs in and rotates; Wi-Fi arcs go out one by one; red slash",
+   "robot": "Robot standing, eyes on the phone, mouth moving, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "Would my phone still be useful?",
+   "sfx": "connection tick, pop",
+   "transition": "cut to Claude close",
+   "claims": [
+    {
+     "text": "Phone and Wi-Fi animation is an illustration",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "problem first"
+  },
+  {
+   "t0": 3.5,
+   "t1": 10.0,
+   "phase": "BOOST",
+   "narration": "Would your phone still be useful? It would, with these five apps. First, Kiwix.",
+   "information": "Five app tiles pop onto the phone: Kiwix, PocketPal, Google Maps, Google Translate, Bitchat",
+   "visual": "Claude answers; the phone shows the five official app tiles; camera pushes toward the monitor",
+   "motion": "Tiles pop in sequence; phone shrinks toward the monitor",
+   "robot": "Claude (right) answers with the laptop; robot listens and nods",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "Which five apps?",
+   "sfx": "five pops, sparkle",
+   "transition": "camera moves to the monitor",
+   "claims": [
+    {
+     "text": "App tiles use the official logos from the official pages; Translate tile is a text tile until the icon host is allowed",
+     "status": "verified",
+     "source": "https://support.google.com/maps/answer/6291838"
+    }
+   ],
+   "hook": "preview"
+  },
+  {
+   "t0": 10.0,
+   "t1": 15.8,
+   "phase": "REHOOK",
+   "narration": "Download a Wikipedia archive before you go offline, and carry an entire encyclopedia on your device.",
+   "information": "Real archive sizes from the Kiwix library: 121 GiB, 49.1 GiB, 7.22 GiB, 3.23 GiB, 1.74 GiB",
+   "visual": "Monitor expands to a full-width insert: real Kiwix library capture in a phone frame plus animated size bars",
+   "motion": "Rows build on the words; numbers count up; highlight on the download button",
+   "robot": "Both characters react in the lower window, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "How big is all of Wikipedia?",
+   "sfx": "paper, ticks, chime",
+   "transition": "monitor insert expand",
+   "claims": [
+    {
+     "text": "Wikipedia EN all with pictures is 121 GiB, no pictures 49.1 GiB (2026-06 build), Best of Wikipedia 7.22 GiB / 3.23 GiB, Medicine 1.74 GiB",
+     "status": "verified",
+     "source": "https://library.kiwix.org/"
+    }
+   ],
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 15.8,
+   "t1": 20.3,
+   "phase": "REHOOK",
+   "narration": "Without searching the internet? Exactly. What about AI?",
+   "information": "The robot asks the viewer's question: no search needed after the download; then asks about AI",
+   "visual": "Plate C, robot with palms up, then a curious head tilt; the rain starts to ease on the window",
+   "motion": "Camera push on the robot; weather change begins",
+   "robot": "Robot asks the two questions, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "Can AI work offline too?",
+   "sfx": "click, soft whoosh",
+   "transition": "cut to robot close",
+   "claims": [],
+   "hook": "new question"
+  },
+  {
+   "t0": 20.3,
+   "t1": 25.0,
+   "phase": "REHOOK",
+   "narration": "PocketPal runs language models directly on your phone.",
+   "information": "A 3D processor chip inside a phone in airplane mode",
+   "visual": "Insert: phone in airplane mode with an animated 3D chip, tokens flowing out, no cloud",
+   "motion": "Chip rotates and pulses; token chips rise",
+   "robot": "Reaction window, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "How can AI run with no internet?",
+   "sfx": "pops, ticks",
+   "transition": "monitor insert expand",
+   "claims": [
+    {
+     "text": "PocketPal runs language models on the phone, works offline, MIT licence",
+     "status": "verified",
+     "source": "https://github.com/a-ghorbani/pocketpal-ai"
+    },
+    {
+     "text": "Chip animation is an illustration, not a recorded run",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "surprising feature"
+  },
+  {
+   "t0": 25.0,
+   "t1": 30.0,
+   "phase": "REHOOK",
+   "narration": "Download a compatible model, load it, and ask questions even in airplane mode.",
+   "information": "Download once, load, then ask offline; speed depends on the phone, memory and model; not a medical adviser",
+   "visual": "Official pocketpal.dev capture beside the phone; caution chips appear",
+   "motion": "Lines build on the words; chips slide in",
+   "robot": "Reaction window, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "What are the exact steps?",
+   "sfx": "tick, chime",
+   "transition": "hold with slow push",
+   "claims": [
+    {
+     "text": "Works offline after the model is downloaded; speed depends on device and model",
+     "status": "verified",
+     "source": "https://pocketpal.dev/"
+    }
+   ],
+   "hook": "technique"
+  },
+  {
+   "t0": 30.0,
+   "t1": 37.5,
+   "phase": "PROOF",
+   "narration": "Third, Google Maps. Tap your profile, choose Offline maps, and download your area before you travel.",
+   "information": "The real Google Maps Help steps with drawn-on highlights, plus the two limits: some regions unavailable, no live traffic offline",
+   "visual": "3D city route flies into the real help-page capture; step chips; limit chips",
+   "motion": "City rises, route draws, zoom-through into the real page, highlights",
+   "robot": "Claude with the clipboard, robot listens, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "Is it that simple?",
+   "sfx": "ticks, clicks, chime",
+   "transition": "3D city zoom-through",
+   "claims": [
+    {
+     "text": "Profile > Offline maps > Select your own map > Download; not available in some countries or regions; offline driving has no live traffic",
+     "status": "verified",
+     "source": "https://support.google.com/maps/answer/6291838"
+    }
+   ],
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 37.5,
+   "t1": 44.5,
+   "phase": "REHOOK",
+   "narration": "And if I don't speak the local language? Google Translate. Download the language pack, and translate offline.",
+   "information": "Download a language pack on Wi-Fi, then translate offline; not every language can be downloaded",
+   "visual": "Kinetic multilingual words and a sentence morph above the real help-page steps with highlights",
+   "motion": "Words swap with blur; sentence types in three languages; highlights on the steps",
+   "robot": "Robot asks, Claude answers, both visible, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "Which languages work?",
+   "sfx": "ticks, click, chime",
+   "transition": "monitor insert expand",
+   "claims": [
+    {
+     "text": "Connect to Wi-Fi, choose the language, tap Download; if there is no download button the language cannot be downloaded",
+     "status": "verified",
+     "source": "https://support.google.com/translate/answer/6142473"
+    },
+    {
+     "text": "The multilingual words and sentence are an illustration, not a Translate recording",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "new question"
+  },
+  {
+   "t0": 44.5,
+   "t1": 52.0,
+   "phase": "VALUE",
+   "narration": "Finally, Bitchat. Bluetooth mesh messaging with nearby users, even without internet.",
+   "information": "A message hops between nearby phones over Bluetooth (max 7 hops); no accounts, phone numbers or servers; limited range",
+   "visual": "3D mesh of phones with a message packet hopping; official ASCII wordmark; chips",
+   "motion": "Nodes rise, links light up on each hop, counter increments",
+   "robot": "Both react in the lower window, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "Can phones talk with no signal?",
+   "sfx": "pops, ticks, chime",
+   "transition": "monitor insert expand",
+   "claims": [
+    {
+     "text": "Bluetooth mesh, multi-hop relay with max 7 hops, no accounts, phone numbers or central servers",
+     "status": "verified",
+     "source": "https://github.com/permissionlesstech/bitchat"
+    },
+    {
+     "text": "Mesh animation is an illustration, not a recorded message",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "surprising feature"
+  },
+  {
+   "t0": 52.0,
+   "t1": 56.5,
+   "phase": "PAYOFF",
+   "narration": "Save this first. Follow Agentoon.ai.",
+   "information": "All five apps with one setup step each and a check mark: set up before you need them",
+   "visual": "Recap insert with five rows and check marks",
+   "motion": "Rows slide in, check marks pop",
+   "robot": "Robot celebrates, Claude celebrates, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "Which one do I set up first?",
+   "sfx": "pops, chimes, sparkle",
+   "transition": "insert close",
+   "claims": [
+    {
+     "text": "Setup steps match the official pages (download archive, model, offline map, language packs, install)",
+     "status": "verified",
+     "source": "https://kiwix.org/en/"
+    }
+   ],
+   "hook": "unexpected result",
+   "delivers_promise": true
+  },
+  {
+   "t0": 56.5,
+   "t1": 60.7,
+   "phase": "CTA",
+   "narration": "Save this first. Follow Agentoon.ai.",
+   "information": "Save this first; follow @agentoon.ai; Real AI Tools, Skills, Automation",
+   "visual": "Standing wide shot, both characters, sunlit Dubai through the window, signature text",
+   "motion": "Pull-back, text lines build",
+   "robot": "Both characters standing and waving, legs visible",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "",
+   "sfx": "chime",
+   "transition": "fade",
+   "claims": []
+  }
+ ]
+}
