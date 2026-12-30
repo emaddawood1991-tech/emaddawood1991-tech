@@ -15,11 +15,11 @@ const night = { robe: "#24426e", cloak: "#122440" };
 const plum = { robe: "#4a2b55", cloak: "#26152e" };
 
 const useScene = () => ({ f: useCurrentFrame(), d: useVideoConfig().durationInFrames });
-const Svg = ({ children }: { children: React.ReactNode }) => <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>{children}</svg>;
-const Glow = ({ x, y, r, o = 1 }: { x: number; y: number; r: number; o?: number }) => (
+export const Svg = ({ children }: { children: React.ReactNode }) => <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>{children}</svg>;
+export const Glow = ({ x, y, r, o = 1 }: { x: number; y: number; r: number; o?: number }) => (
   <div style={{ position: "absolute", left: x - r, top: y - r, width: r * 2, height: r * 2, borderRadius: r, background: `radial-gradient(circle, rgba(255,212,138,${0.55 * o}), rgba(255,212,138,0) 70%)` }} />
 );
-const Label = ({ x, y, ar, en, o = 1, w = 420 }: { x: number; y: number; ar: string; en: string; o?: number; w?: number }) => (
+export const Label = ({ x, y, ar, en, o = 1, w = 420 }: { x: number; y: number; ar: string; en: string; o?: number; w?: number }) => (
   <div style={{ position: "absolute", left: x - w / 2, top: y, width: w, textAlign: "center", opacity: o, padding: "10px 6px 14px", borderRadius: 22, background: "rgba(5,12,24,0.82)", border: "2px solid rgba(216,179,106,0.8)" }}>
     <div dir="rtl" style={{ fontFamily: "'Amiri'", fontWeight: 700, fontSize: 48, lineHeight: 1.6, color: "#e9c277" }}>{ar}</div>
     <English text={en} size={34} />
@@ -81,7 +81,7 @@ export const NaturalHandGestures = (f: number, phase: number, talking: number, u
   bow: talking * 0.08 * Math.max(0, Math.sin(f / 9 + phase)) + (1 - talking) * 0.04 * Math.max(0, Math.sin(f / 31 + phase)),
 });
 
-const Manuscript = ({ x, y, k = 1, line = 0, f }: { x: number; y: number; k?: number; line?: number; f: number }) => (
+export const Manuscript = ({ x, y, k = 1, line = 0, f }: { x: number; y: number; k?: number; line?: number; f: number }) => (
   <Svg>
     <g transform={`translate(${x} ${y}) scale(${k})`}>
       <path d="M-70 110 L70 110 L140 190 L-140 190 Z" fill="#5a3820" stroke={GOLD} strokeWidth={3} />
@@ -361,7 +361,7 @@ export const BilingualQuestionReveal = ({ ar, en, sub, o }: { ar: string; en: st
   </div>
 );
 
-const Desk = () => (
+export const Desk = () => (
   <Svg>
     <path d="M110 1560 L970 1560 L1010 1610 L70 1610 Z" fill="#6b4426" stroke={GOLD} strokeWidth={3} />
     <rect x={130} y={1610} width={34} height={230} fill="#4a2e1a" /><rect x={916} y={1610} width={34} height={230} fill="#4a2e1a" />

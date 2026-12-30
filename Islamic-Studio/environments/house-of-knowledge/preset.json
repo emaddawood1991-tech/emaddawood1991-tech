@@ -1,0 +1,28 @@
+{
+ "id": "andalus-house-of-knowledge",
+ "title": "جامعة الأندلس — دار العلوم · The Andalusian House of Knowledge",
+ "builder": "university",
+ "lighting": "goldenHour",
+ "sky": {
+  "top": "#1f3f6e",
+  "mid": "#7f94a8",
+  "horizon": "#f4d49a",
+  "stars": 0,
+  "clouds": 0.3,
+  "cloudColor": "#f8e2bc"
+ },
+ "moon": false,
+ "sun": [
+  -0.5,
+  0.28,
+  -0.82
+ ],
+ "fog": [
+  "#9d9276",
+  0.007
+ ],
+ "birds": true,
+ "camera": "hallWide",
+ "particles": "motes",
+ "ambience": "fountain"
+}

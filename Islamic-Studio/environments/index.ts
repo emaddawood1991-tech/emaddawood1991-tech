@@ -22,11 +22,13 @@ import rCity from "./ramadan-city/preset.json";
 import hallP from "./hall-of-dialogue/preset.json";
 import { courtyard } from "./courtyard";
 import { hall } from "./hall";
+import knowledgeP from "./house-of-knowledge/preset.json";
+import { university } from "./university";
 import { market } from "./market";
 import { cordoba } from "./cordoba";
 import { library } from "./library";
 import { balcony } from "./balcony";
 import type { Built, EnvSpec, Lighting } from "./types";
 
-export const environments = { moonlight, rain, fajr, sunset, cordoba: cordobaP, gardens, library: libraryP, balcony: balconyP, market: marketP, "steadfast-night": sNight, "steadfast-storm": sStorm, "steadfast-dawn": sDawn, "time-garden": tGarden, "time-dawn": tDawn, "ramadan-fajr": rFajr, "ramadan-sunrise": rSunrise, "ramadan-day": rDay, "ramadan-afternoon": rAfternoon, "ramadan-maghrib": rMaghrib, "ramadan-night": rNight, "ramadan-city": rCity, "hall-of-dialogue": hallP } as unknown as Record<string, EnvSpec>;
-export const builders: Record<string, (s: EnvSpec, l: Lighting) => Built> = { courtyard, cordoba, library, balcony, market, hall };
+export const environments = { moonlight, rain, fajr, sunset, cordoba: cordobaP, gardens, library: libraryP, balcony: balconyP, market: marketP, "steadfast-night": sNight, "steadfast-storm": sStorm, "steadfast-dawn": sDawn, "time-garden": tGarden, "time-dawn": tDawn, "ramadan-fajr": rFajr, "ramadan-sunrise": rSunrise, "ramadan-day": rDay, "ramadan-afternoon": rAfternoon, "ramadan-maghrib": rMaghrib, "ramadan-night": rNight, "ramadan-city": rCity, "hall-of-dialogue": hallP, "house-of-knowledge": knowledgeP } as unknown as Record<string, EnvSpec>;
+export const builders: Record<string, (s: EnvSpec, l: Lighting) => Built> = { courtyard, cordoba, library, balcony, market, hall, university };

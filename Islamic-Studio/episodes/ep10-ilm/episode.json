@@ -1,0 +1,1331 @@
+{
+ "slug": "ep10-ilm",
+ "composition": "story",
+ "style": "09-andalusian-moral-stories",
+ "status": "draft-awaiting-review",
+ "props": {
+  "title": "هل العلم مكانة أم مسؤولية؟",
+  "duration": 80.3,
+  "scenes": [
+   {
+    "start": 0,
+    "end": 2.4,
+    "environment": "library",
+    "vignette": "kAstrolabe",
+    "shade": 0.45,
+    "move": "pushIn"
+   },
+   {
+    "start": 2.4,
+    "end": 5.5,
+    "environment": "house-of-knowledge",
+    "vignette": "kScales",
+    "shade": 0.25,
+    "move": "pullBack"
+   },
+   {
+    "start": 5.5,
+    "end": 9.4,
+    "environment": "library",
+    "vignette": "kMap",
+    "shade": 0.35
+   },
+   {
+    "start": 9.4,
+    "end": 13.7,
+    "environment": "house-of-knowledge",
+    "vignette": "kVerse",
+    "shade": 0.35,
+    "move": "pushIn"
+   },
+   {
+    "start": 13.7,
+    "end": 19.85,
+    "environment": "library",
+    "vignette": "kOpen",
+    "shade": 0.3,
+    "move": "lateral"
+   },
+   {
+    "start": 19.85,
+    "end": 25.85,
+    "environment": "house-of-knowledge",
+    "vignette": "kPaths",
+    "shade": 0.45,
+    "move": "elevate"
+   },
+   {
+    "start": 25.85,
+    "end": 29.7,
+    "environment": "house-of-knowledge",
+    "vignette": "kParallel",
+    "shade": 0.25,
+    "move": "hallWide"
+   },
+   {
+    "start": 29.7,
+    "end": 37.0,
+    "environment": "library",
+    "vignette": "kWriting",
+    "shade": 0.3,
+    "move": "pushIn"
+   },
+   {
+    "start": 37.0,
+    "end": 41.75,
+    "environment": "house-of-knowledge",
+    "vignette": "kDistance",
+    "shade": 0.2,
+    "move": "reveal"
+   },
+   {
+    "start": 41.75,
+    "end": 43.4,
+    "environment": "house-of-knowledge",
+    "vignette": "kStairs",
+    "shade": 0.2,
+    "move": "lateral"
+   },
+   {
+    "start": 43.4,
+    "end": 50.0,
+    "environment": "library",
+    "vignette": "kRanking",
+    "shade": 0.35
+   },
+   {
+    "start": 50.0,
+    "end": 56.45,
+    "environment": "house-of-knowledge",
+    "vignette": "kService",
+    "shade": 0.2,
+    "move": "pullBack"
+   },
+   {
+    "start": 56.45,
+    "end": 63.35,
+    "environment": "hall-of-dialogue",
+    "vignette": "kGathering",
+    "shade": 0.2,
+    "move": "lateral"
+   },
+   {
+    "start": 63.35,
+    "end": 66.55,
+    "environment": "hall-of-dialogue",
+    "vignette": "kPrivileges",
+    "shade": 0.3,
+    "move": "pushIn"
+   },
+   {
+    "start": 66.55,
+    "end": 69.05,
+    "environment": "library",
+    "vignette": "kEmpty",
+    "shade": 0.4,
+    "move": "pullBack"
+   },
+   {
+    "start": 69.05,
+    "end": 73.45,
+    "environment": "house-of-knowledge",
+    "vignette": "kWeight",
+    "shade": 0.35,
+    "move": "elevate"
+   },
+   {
+    "start": 73.45,
+    "end": 75.3,
+    "environment": "library",
+    "vignette": "kTwo",
+    "shade": 0.35
+   },
+   {
+    "start": 75.3,
+    "end": 77.3,
+    "environment": "house-of-knowledge",
+    "vignette": "kReturn",
+    "shade": 0.25,
+    "move": "waterLevel"
+   },
+   {
+    "start": 77.3,
+    "end": 80.3,
+    "environment": "house-of-knowledge",
+    "vignette": "none",
+    "shade": 0.4,
+    "move": "waterLevel"
+   }
+  ],
+  "lines": [
+   {
+    "words": [
+     {
+      "w": "وأنت",
+      "t": 0.4
+     },
+     {
+      "w": "إذا",
+      "t": 0.68
+     },
+     {
+      "w": "لاحظت",
+      "t": 0.8
+     },
+     {
+      "w": "أن",
+      "t": 1.49
+     }
+    ],
+    "end": 2.3,
+    "en": "And if you notice that"
+   },
+   {
+    "words": [
+     {
+      "w": "في",
+      "t": 2.4
+     },
+     {
+      "w": "القرآن",
+      "t": 2.88
+     }
+    ],
+    "end": 3.15,
+    "en": "in the Quran,"
+   },
+   {
+    "words": [
+     {
+      "w": "في",
+      "t": 3.2
+     },
+     {
+      "w": "سورة",
+      "t": 3.46
+     },
+     {
+      "w": "الروم",
+      "t": 3.6
+     }
+    ],
+    "end": 3.95,
+    "en": "in Surat Ar-Rum,"
+   },
+   {
+    "words": [
+     {
+      "w": "لما",
+      "t": 4.0
+     },
+     {
+      "w": "تكلم",
+      "t": 4.45
+     },
+     {
+      "w": "عن",
+      "t": 4.54
+     },
+     {
+      "w": "الحضارة",
+      "t": 4.62
+     },
+     {
+      "w": "البيزنطية",
+      "t": 4.9,
+      "gold": true
+     }
+    ],
+    "end": 5.45,
+    "en": "when it spoke about Byzantine civilization,"
+   },
+   {
+    "words": [
+     {
+      "w": "جاء",
+      "t": 5.55
+     },
+     {
+      "w": "بآية",
+      "t": 6.02
+     },
+     {
+      "w": "واحدة",
+      "t": 6.58
+     },
+     {
+      "w": "فقط",
+      "t": 6.88,
+      "gold": true
+     }
+    ],
+    "end": 7.1,
+    "en": "it brought just one verse,"
+   },
+   {
+    "words": [
+     {
+      "w": "لكنها",
+      "t": 7.2
+     },
+     {
+      "w": "ضربت",
+      "t": 7.54
+     },
+     {
+      "w": "الحضارة",
+      "t": 7.86
+     },
+     {
+      "w": "البيزنطية",
+      "t": 8.16
+     },
+     {
+      "w": "في",
+      "t": 8.64
+     },
+     {
+      "w": "العمق",
+      "t": 8.72,
+      "gold": true
+     }
+    ],
+    "end": 9.15,
+    "en": "yet it struck Byzantine civilization at its core."
+   },
+   {
+    "words": [
+     {
+      "w": "قال",
+      "t": 9.45
+     }
+    ],
+    "end": 9.7,
+    "en": "He said:",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "يَعْلَمُونَ",
+      "t": 9.72
+     },
+     {
+      "w": "ظَاهِرًا",
+      "t": 10.23
+     },
+     {
+      "w": "مِنَ",
+      "t": 10.67
+     },
+     {
+      "w": "الْحَيَاةِ",
+      "t": 10.79
+     },
+     {
+      "w": "الدُّنْيَا",
+      "t": 11.15
+     }
+    ],
+    "end": 11.7,
+    "en": "They know the outward aspects of worldly life,",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "وَهُمْ",
+      "t": 11.8
+     },
+     {
+      "w": "عَنِ",
+      "t": 12.07
+     },
+     {
+      "w": "الْآخِرَةِ",
+      "t": 12.21
+     },
+     {
+      "w": "هُمْ",
+      "t": 12.73
+     },
+     {
+      "w": "غَافِلُونَ",
+      "t": 12.89
+     }
+    ],
+    "end": 13.4,
+    "en": "yet they are heedless of the Hereafter.",
+    "hidden": true
+   },
+   {
+    "words": [
+     {
+      "w": "أثبت",
+      "t": 13.75
+     },
+     {
+      "w": "لهم",
+      "t": 14.13
+     },
+     {
+      "w": "أن",
+      "t": 14.33
+     },
+     {
+      "w": "في",
+      "t": 14.51
+     },
+     {
+      "w": "علم",
+      "t": 14.69,
+      "gold": true
+     }
+    ],
+    "end": 15.2,
+    "en": "It affirmed that they had knowledge,"
+   },
+   {
+    "words": [
+     {
+      "w": "لكن",
+      "t": 15.3
+     },
+     {
+      "w": "هذا",
+      "t": 15.39
+     },
+     {
+      "w": "العلم",
+      "t": 15.51
+     },
+     {
+      "w": "غير",
+      "t": 15.73,
+      "gold": true
+     },
+     {
+      "w": "نافع",
+      "t": 15.93
+     }
+    ],
+    "end": 16.35,
+    "en": "but this knowledge was not beneficial."
+   },
+   {
+    "words": [
+     {
+      "w": "العلم",
+      "t": 16.4
+     },
+     {
+      "w": "حينما",
+      "t": 16.73
+     },
+     {
+      "w": "لا",
+      "t": 16.99
+     },
+     {
+      "w": "يرتبط",
+      "t": 17.11
+     }
+    ],
+    "end": 17.55,
+    "en": "When knowledge is not tied"
+   },
+   {
+    "words": [
+     {
+      "w": "بالغايات",
+      "t": 17.6
+     },
+     {
+      "w": "النبيلة",
+      "t": 18.05,
+      "gold": true
+     }
+    ],
+    "end": 18.65,
+    "en": "to noble purposes,"
+   },
+   {
+    "words": [
+     {
+      "w": "لا",
+      "t": 18.7
+     },
+     {
+      "w": "يصبح",
+      "t": 18.79
+     },
+     {
+      "w": "له",
+      "t": 19.09
+     },
+     {
+      "w": "قيمة",
+      "t": 19.27,
+      "gold": true
+     }
+    ],
+    "end": 19.8,
+    "en": "it comes to have no value."
+   },
+   {
+    "words": [
+     {
+      "w": "الإسلام",
+      "t": 19.9
+     },
+     {
+      "w": "لا",
+      "t": 20.15
+     },
+     {
+      "w": "يثني",
+      "t": 20.24
+     },
+     {
+      "w": "على",
+      "t": 20.4
+     },
+     {
+      "w": "العلم",
+      "t": 20.52
+     }
+    ],
+    "end": 20.85,
+    "en": "Islam does not praise knowledge"
+   },
+   {
+    "words": [
+     {
+      "w": "لأنه",
+      "t": 20.9
+     },
+     {
+      "w": "علم",
+      "t": 21.11
+     }
+    ],
+    "end": 21.35,
+    "en": "just because it is knowledge."
+   },
+   {
+    "words": [
+     {
+      "w": "وإنما",
+      "t": 21.4
+     },
+     {
+      "w": "يثني",
+      "t": 21.68
+     },
+     {
+      "w": "على",
+      "t": 21.91
+     },
+     {
+      "w": "العلم",
+      "t": 22.1
+     }
+    ],
+    "end": 22.55,
+    "en": "Rather, it praises knowledge"
+   },
+   {
+    "words": [
+     {
+      "w": "حين",
+      "t": 22.6
+     },
+     {
+      "w": "يكون",
+      "t": 22.8
+     },
+     {
+      "w": "مسؤولية",
+      "t": 23.0,
+      "gold": true
+     }
+    ],
+    "end": 23.65,
+    "en": "when it is a responsibility."
+   },
+   {
+    "words": [
+     {
+      "w": "ليش",
+      "t": 23.7
+     },
+     {
+      "w": "العلم",
+      "t": 23.85
+     },
+     {
+      "w": "النافع",
+      "t": 24.07,
+      "gold": true
+     },
+     {
+      "w": "فقط",
+      "t": 24.36
+     }
+    ],
+    "end": 24.65,
+    "en": "Why is it only beneficial knowledge"
+   },
+   {
+    "words": [
+     {
+      "w": "الذي",
+      "t": 24.7
+     },
+     {
+      "w": "يثني",
+      "t": 24.9
+     },
+     {
+      "w": "عليه",
+      "t": 25.12
+     },
+     {
+      "w": "القرآن؟",
+      "t": 25.3
+     }
+    ],
+    "end": 25.75,
+    "en": "that the Quran praises?"
+   },
+   {
+    "words": [
+     {
+      "w": "لأنه",
+      "t": 25.9
+     },
+     {
+      "w": "هو",
+      "t": 26.28
+     },
+     {
+      "w": "المسؤولية",
+      "t": 26.4,
+      "gold": true
+     }
+    ],
+    "end": 27.3,
+    "en": "Because that is the responsibility."
+   },
+   {
+    "words": [
+     {
+      "w": "اليوم",
+      "t": 27.4
+     },
+     {
+      "w": "نحن",
+      "t": 27.6
+     },
+     {
+      "w": "نتصور",
+      "t": 27.8
+     },
+     {
+      "w": "العلم",
+      "t": 28.2
+     },
+     {
+      "w": "مكانة",
+      "t": 28.44,
+      "gold": true
+     }
+    ],
+    "end": 29.2,
+    "en": "Today we imagine knowledge as status."
+   },
+   {
+    "words": [
+     {
+      "w": "اليوم",
+      "t": 29.8
+     },
+     {
+      "w": "أنا",
+      "t": 30.14
+     },
+     {
+      "w": "مثلًا",
+      "t": 30.3
+     },
+     {
+      "w": "كأكاديمي",
+      "t": 30.52
+     }
+    ],
+    "end": 31.55,
+    "en": "Today, take me as an academic:"
+   },
+   {
+    "words": [
+     {
+      "w": "لا",
+      "t": 31.6
+     },
+     {
+      "w": "أنظر",
+      "t": 31.8
+     },
+     {
+      "w": "للأكاديمي",
+      "t": 32.02
+     }
+    ],
+    "end": 32.45,
+    "en": "I don't see being an academic"
+   },
+   {
+    "words": [
+     {
+      "w": "على",
+      "t": 32.5
+     },
+     {
+      "w": "أنها",
+      "t": 32.62
+     },
+     {
+      "w": "مسؤولية",
+      "t": 32.8,
+      "gold": true
+     }
+    ],
+    "end": 33.75,
+    "en": "as a responsibility."
+   },
+   {
+    "words": [
+     {
+      "w": "ولذلك",
+      "t": 33.8
+     },
+     {
+      "w": "تجد",
+      "t": 34.12
+     }
+    ],
+    "end": 34.35,
+    "en": "That is why you find"
+   },
+   {
+    "words": [
+     {
+      "w": "كثيرًا",
+      "t": 34.4
+     },
+     {
+      "w": "من",
+      "t": 34.58
+     },
+     {
+      "w": "الأكاديميين",
+      "t": 34.68
+     },
+     {
+      "w": "مثلًا",
+      "t": 35.16
+     }
+    ],
+    "end": 35.65,
+    "en": "many academics, for example,"
+   },
+   {
+    "words": [
+     {
+      "w": "ما",
+      "t": 35.7
+     },
+     {
+      "w": "له",
+      "t": 35.86
+     },
+     {
+      "w": "علاقة",
+      "t": 35.96
+     },
+     {
+      "w": "بمجتمعه",
+      "t": 36.18,
+      "gold": true
+     }
+    ],
+    "end": 36.9,
+    "en": "have no connection with their society."
+   },
+   {
+    "words": [
+     {
+      "w": "بل",
+      "t": 37.05
+     },
+     {
+      "w": "أنا",
+      "t": 37.15
+     },
+     {
+      "w": "سمعت",
+      "t": 37.28
+     },
+     {
+      "w": "مسؤولًا",
+      "t": 37.44
+     },
+     {
+      "w": "أكاديميًا",
+      "t": 37.7
+     }
+    ],
+    "end": 38.2,
+    "en": "I even heard an academic official"
+   },
+   {
+    "words": [
+     {
+      "w": "يقول:",
+      "t": 38.22
+     },
+     {
+      "w": "نحن",
+      "t": 38.54
+     },
+     {
+      "w": "كأكاديميين",
+      "t": 38.76
+     }
+    ],
+    "end": 39.55,
+    "en": "say: \"We, as academics,"
+   },
+   {
+    "words": [
+     {
+      "w": "المفترض",
+      "t": 39.6
+     },
+     {
+      "w": "ما",
+      "t": 40.06
+     },
+     {
+      "w": "ننزل",
+      "t": 40.16
+     },
+     {
+      "w": "لمستوى",
+      "t": 40.84
+     },
+     {
+      "w": "المجتمع",
+      "t": 41.18,
+      "gold": true
+     }
+    ],
+    "end": 41.65,
+    "en": "shouldn't come down to society's level.\""
+   },
+   {
+    "words": [
+     {
+      "w": "تخيل!",
+      "t": 41.9
+     },
+     {
+      "w": "إلى",
+      "t": 42.5
+     },
+     {
+      "w": "هذا",
+      "t": 42.58
+     },
+     {
+      "w": "المستوى",
+      "t": 42.72
+     }
+    ],
+    "end": 43.2,
+    "en": "Imagine! It has gone that far."
+   },
+   {
+    "words": [
+     {
+      "w": "فبالتالي",
+      "t": 43.45
+     },
+     {
+      "w": "حتى",
+      "t": 44.27
+     },
+     {
+      "w": "سعي",
+      "t": 44.57
+     },
+     {
+      "w": "الجامعات",
+      "t": 44.79
+     },
+     {
+      "w": "اليوم",
+      "t": 45.29
+     }
+    ],
+    "end": 45.45,
+    "en": "So even universities' pursuit today"
+   },
+   {
+    "words": [
+     {
+      "w": "للتصنيفات",
+      "t": 45.5,
+      "gold": true
+     },
+     {
+      "w": "الدولية",
+      "t": 46.05
+     }
+    ],
+    "end": 46.7,
+    "en": "of international rankings"
+   },
+   {
+    "words": [
+     {
+      "w": "هو",
+      "t": 46.8
+     },
+     {
+      "w": "سعي",
+      "t": 46.91
+     },
+     {
+      "w": "للمكانة",
+      "t": 47.13,
+      "gold": true
+     }
+    ],
+    "end": 47.95,
+    "en": "is a pursuit of status."
+   },
+   {
+    "words": [
+     {
+      "w": "يعني",
+      "t": 48.0
+     },
+     {
+      "w": "سعي",
+      "t": 48.25
+     },
+     {
+      "w": "الجامعات",
+      "t": 48.49
+     },
+     {
+      "w": "للتصنيف",
+      "t": 49.03
+     },
+     {
+      "w": "الدولي",
+      "t": 49.53
+     }
+    ],
+    "end": 49.95,
+    "en": "I mean, universities chase world rankings"
+   },
+   {
+    "words": [
+     {
+      "w": "أكثر",
+      "t": 50.0
+     },
+     {
+      "w": "من",
+      "t": 50.31
+     },
+     {
+      "w": "سعي",
+      "t": 50.45
+     },
+     {
+      "w": "الجامعات",
+      "t": 50.65
+     }
+    ],
+    "end": 51.05,
+    "en": "more than universities strive"
+   },
+   {
+    "words": [
+     {
+      "w": "لخدمة",
+      "t": 51.1,
+      "gold": true
+     },
+     {
+      "w": "المجتمع",
+      "t": 51.41
+     }
+    ],
+    "end": 52.4,
+    "en": "to serve society."
+   },
+   {
+    "words": [
+     {
+      "w": "فبالتالي",
+      "t": 52.75
+     },
+     {
+      "w": "صار",
+      "t": 53.66
+     },
+     {
+      "w": "العلم",
+      "t": 53.88
+     }
+    ],
+    "end": 54.45,
+    "en": "And so knowledge became"
+   },
+   {
+    "words": [
+     {
+      "w": "مكانة",
+      "t": 54.5,
+      "gold": true
+     },
+     {
+      "w": "وليس",
+      "t": 54.98
+     },
+     {
+      "w": "مسؤولية",
+      "t": 55.28
+     }
+    ],
+    "end": 56.2,
+    "en": "status, not responsibility."
+   },
+   {
+    "words": [
+     {
+      "w": "أنا",
+      "t": 56.7
+     },
+     {
+      "w": "أنظر",
+      "t": 57.04
+     },
+     {
+      "w": "للعلم",
+      "t": 57.34
+     },
+     {
+      "w": "كمكانة",
+      "t": 57.56
+     }
+    ],
+    "end": 58.2,
+    "en": "\"I see knowledge as status."
+   },
+   {
+    "words": [
+     {
+      "w": "أنا",
+      "t": 58.25
+     },
+     {
+      "w": "كأكاديمي",
+      "t": 58.26
+     }
+    ],
+    "end": 58.9,
+    "en": "I, as an academic,"
+   },
+   {
+    "words": [
+     {
+      "w": "لازم",
+      "t": 58.95
+     },
+     {
+      "w": "أحصّل",
+      "t": 59.08
+     },
+     {
+      "w": "مكانة",
+      "t": 59.42,
+      "gold": true
+     },
+     {
+      "w": "في",
+      "t": 59.66
+     },
+     {
+      "w": "المجتمع",
+      "t": 59.74
+     }
+    ],
+    "end": 60.25,
+    "en": "must gain status in society,"
+   },
+   {
+    "words": [
+     {
+      "w": "وبالتالي",
+      "t": 60.3
+     },
+     {
+      "w": "ينظر",
+      "t": 60.66
+     },
+     {
+      "w": "لي",
+      "t": 60.86
+     },
+     {
+      "w": "المجتمع",
+      "t": 60.94
+     }
+    ],
+    "end": 62.2,
+    "en": "so that society looks at me"
+   },
+   {
+    "words": [
+     {
+      "w": "بنظرة",
+      "t": 62.25
+     },
+     {
+      "w": "يعني",
+      "t": 62.26
+     },
+     {
+      "w": "عالية",
+      "t": 62.5,
+      "gold": true
+     }
+    ],
+    "end": 63.3,
+    "en": "in a, you know, elevated way,"
+   },
+   {
+    "words": [
+     {
+      "w": "ويُوسَّع",
+      "t": 63.4
+     },
+     {
+      "w": "لي",
+      "t": 63.98
+     },
+     {
+      "w": "في",
+      "t": 64.1
+     },
+     {
+      "w": "المجالس",
+      "t": 64.18,
+      "gold": true
+     }
+    ],
+    "end": 64.75,
+    "en": "room is made for me in gatherings,"
+   },
+   {
+    "words": [
+     {
+      "w": "وأحصل",
+      "t": 64.8
+     },
+     {
+      "w": "على",
+      "t": 65.28
+     },
+     {
+      "w": "مزايا",
+      "t": 65.44,
+      "gold": true
+     },
+     {
+      "w": "اجتماعية",
+      "t": 65.78
+     }
+    ],
+    "end": 66.55,
+    "en": "and I receive social privileges.\""
+   },
+   {
+    "words": [
+     {
+      "w": "هكذا",
+      "t": 66.6
+     },
+     {
+      "w": "تحوّل",
+      "t": 66.94
+     },
+     {
+      "w": "العلم",
+      "t": 67.28
+     }
+    ],
+    "end": 67.85,
+    "en": "This is how knowledge was transformed."
+   },
+   {
+    "words": [
+     {
+      "w": "في",
+      "t": 67.9
+     },
+     {
+      "w": "حين",
+      "t": 68.04
+     },
+     {
+      "w": "لما",
+      "t": 68.28
+     },
+     {
+      "w": "تنظر",
+      "t": 68.48
+     },
+     {
+      "w": "للعلم",
+      "t": 68.82
+     }
+    ],
+    "end": 69.05,
+    "en": "Whereas when you look at knowledge"
+   },
+   {
+    "words": [
+     {
+      "w": "في",
+      "t": 69.1
+     },
+     {
+      "w": "القرآن،",
+      "t": 69.18
+     },
+     {
+      "w": "لا",
+      "t": 69.56
+     }
+    ],
+    "end": 70.4,
+    "en": "in the Quran, no:"
+   },
+   {
+    "words": [
+     {
+      "w": "العلم",
+      "t": 70.45
+     },
+     {
+      "w": "مسؤولية",
+      "t": 70.81,
+      "gold": true
+     }
+    ],
+    "end": 71.2,
+    "en": "knowledge is a responsibility."
+   },
+   {
+    "words": [
+     {
+      "w": "وبالتالي",
+      "t": 71.25
+     },
+     {
+      "w": "إذا",
+      "t": 71.69
+     },
+     {
+      "w": "ما",
+      "t": 71.83
+     },
+     {
+      "w": "قمت",
+      "t": 72.19
+     },
+     {
+      "w": "بحقه",
+      "t": 72.41,
+      "gold": true
+     }
+    ],
+    "end": 73.45,
+    "en": "So if you don't give it its due,"
+   },
+   {
+    "words": [
+     {
+      "w": "يتحول",
+      "t": 73.6
+     },
+     {
+      "w": "إلى",
+      "t": 74.15
+     },
+     {
+      "w": "وبال",
+      "t": 74.31,
+      "gold": true
+     },
+     {
+      "w": "عليك",
+      "t": 74.61
+     }
+    ],
+    "end": 75.25,
+    "en": "it turns into a burden against you."
+   }
+  ],
+  "brand": "بوصلة الحياة",
+  "endAt": 77.3,
+  "heading": {
+   "ar": "هل العلم مكانة أم مسؤولية؟",
+   "en": "Is Knowledge a Status or a Responsibility?",
+   "at": [
+    0.0,
+    5.4
+   ]
+  },
+  "verses": [
+   {
+    "text": "يَعْلَمُونَ ظَاهِرًا مِنَ الْحَيَاةِ الدُّنْيَا وَهُمْ عَنِ الْآخِرَةِ هُمْ غَافِلُونَ",
+    "en": "They know the outward aspects of worldly life, yet they are heedless of the Hereafter.",
+    "reference": "سورة الروم · الآية ٧",
+    "at": [
+     9.4,
+     13.7
+    ],
+    "top": 270
+   }
+  ],
+  "note": "ربط الآية بالحضارة البيزنطية من تفسير المتحدث\n⁦The link to Byzantine civilization is the speaker's reading.⁩",
+  "noteAt": [
+   5.6,
+   9.3
+  ],
+  "reflection": "ماذا فعلتَ بما تعلّمت؟",
+  "reflectionEn": "What have you done with what you learned?",
+  "reflectionAt": [
+   75.3,
+   77.3
+  ],
+  "credit": "الصوت الأصلي: د. نايف بن نهار\n⁦Original audio: Dr. Nayef bin Nahar⁩\n⁦@boslat.alhaya⁩"
+ }
+}
