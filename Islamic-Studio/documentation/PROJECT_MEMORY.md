@@ -70,3 +70,7 @@ Every episode, both videos, carries Arabic and English.
 ## Episode 09 (special edition)
 - One combined bilingual video from two talk excerpts; no dhikr video for this one only. The two-video workflow stays for later episodes.
 - Interfaith topics: present claims as the speakers' view, note the other side's position, never depict prophets or other faiths' symbols.
+
+## Guided Dua module
+- `presets/styles/guided-dua.json`, composition `guided-dua`: for authentic supplications with no prescribed count. Progress ring, one pulse, fountain only, never a repetition number.
+- EP10: A هل العلم مكانة أم مسؤولية؟ (Dr. Nayef bin Nahar, original audio); B دعاء العلم النافع (Ibn Majah 925).

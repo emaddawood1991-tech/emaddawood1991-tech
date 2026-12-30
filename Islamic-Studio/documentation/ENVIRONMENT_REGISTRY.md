@@ -29,3 +29,5 @@ Passage of Time components: `components/story/Time.tsx`.
 Ramadan scene components: `components/story/Ramadan.tsx`. City view with minarets: `ramadan-city` (balcony builder).
 
 | hall-of-dialogue | الأندلس — مجلس الحوار | hall | goldenHour | Scholarly discussion: courtyard, emerald and ivory columns, bookshelves, manuscripts, city skyline. Scenes: `components/story/Hall.tsx`. |
+
+| house-of-knowledge | جامعة الأندلس — دار العلوم | university | goldenHour | Scholarship: upper library galleries, observatory dome, armillary spheres, globes. Scenes: `components/story/Knowledge.tsx`. |

@@ -21,12 +21,13 @@ export const tickState = (frame: number, ticks: number[], lead = 40) => {
   return { count, inRep, since, done: count >= ticks.length };
 };
 
-export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40, pulse = true }: { pulse?: boolean; /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
+export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40, pulse = true, reading }: { pulse?: boolean; /** guided dua without a count: the ring shows reading progress, no number and no bead slide */ reading?: { from: number; to: number }; /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
   const frame = useCurrentFrame();
   const total = ticks.length;
   const { count, inRep, since, done } = tickState(frame, ticks, lead);
   const slide = count ? interpolate(since, [0, pulse ? 9 : 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 0;
-  const pos = count ? count - 1 + slide : 0; // bead index at the centre
+  const pos = reading ? 0 : count ? count - 1 + slide : 0; // bead index at the centre
+  const read = reading ? interpolate(frame, [reading.from, reading.to], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
   const [hi, body, edge, glow] = MAT[material];
   const H = 620, cx = width / 2, arcY = (dx: number) => 500 - (dx * dx) / 1500;
   const RING = 150, circ = 2 * Math.PI * RING;
@@ -35,7 +36,7 @@ export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLa
     const d = i - pos, dx = d * 108 + Math.sign(d) * Math.min(Math.abs(d), 1) * 30;
     if (Math.abs(dx) > width / 2 + 60) continue;
     const near = Math.max(0, 1 - Math.abs(d));
-    const r = (46 + 24 * near) * (pulse && count && i === count ? pulseScale(since) : 1);
+    const r = (46 + 24 * near) * (pulse && count && i === (reading ? 0 : count) ? pulseScale(since) : 1);
     const x = cx + dx, y = arcY(dx) + Math.sin(frame / 24 + i) * 2;
     beads.push(
       <g key={i} style={{ filter: Math.abs(d) > 2.5 ? `blur(${Math.min((Math.abs(d) - 2.5) * 2, 6)}px)` : undefined }}>
@@ -57,9 +58,19 @@ export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLa
       <circle cx={cx} cy={185} r={RING + 30} fill="#081525" opacity={0.82} />
       <circle cx={cx} cy={185} r={RING + 30} fill="none" stroke="#D8B36A" strokeWidth={2} opacity={0.7} />
       <circle cx={cx} cy={185} r={RING} fill="none" stroke="#FFF5DC" strokeOpacity={0.14} strokeWidth={12} />
-      <circle cx={cx} cy={185} r={RING} fill="none" stroke="#D8B36A" strokeWidth={12} strokeLinecap="round" strokeDasharray={circ} strokeDashoffset={circ * (1 - (count + (done ? 0 : inRep * 0.999)) / total)} transform={`rotate(-90 ${cx} 185)`} />
+      <circle cx={cx} cy={185} r={RING} fill="none" stroke="#D8B36A" strokeWidth={12} strokeLinecap="round" strokeDasharray={circ} strokeDashoffset={circ * (1 - (reading ? read : (count + (done ? 0 : inRep * 0.999)) / total))} transform={`rotate(-90 ${cx} 185)`} />
+      {reading ? (
+        // no count is prescribed: an open book instead of a number
+        <g transform={`translate(${cx} 185)`}>
+          <circle r={96} fill="#ffdc8a" opacity={0.06 + 0.14 * read} />
+          <path d="M-84 -44 Q-42 -64 0 -32 Q42 -64 84 -44 L84 40 Q42 20 0 54 Q-42 20 -84 40 Z" fill="#FFF5DC" stroke="#D8B36A" strokeWidth={6} strokeLinejoin="round" />
+          <line y1={-32} y2={54} stroke="#D8B36A" strokeWidth={4} />
+          {[0, 1, 2].flatMap((i) => [-1, 1].map((k) => <line key={`${i}${k}`} x1={k * 16} y1={-14 + i * 18} x2={k * 66} y2={-26 + i * 18} stroke="#6b5a36" strokeWidth={4} strokeLinecap="round" />))}
+        </g>
+      ) : (<>
       <text x={cx} y={222} textAnchor="middle" fontFamily="Reem Kufi" fontWeight={600} fontSize={150} fill="#FFF5DC">{arabicDigits(count)}</text>
       <text x={cx} y={285} textAnchor="middle" direction="rtl" fontFamily="Noto Naskh Arabic" fontSize={36} fill="#D8B36A">{`من ${arabicDigits(total)}`}</text>
+      </>)}
       <path d={`M-40 ${arcY(-cx - 40)} Q${cx} ${2 * arcY(0) - arcY(cx + 40)} ${width + 40} ${arcY(cx + 40)}`} stroke="#D8B36A" strokeWidth={5} fill="none" opacity={0.85} />
       {pulse && count > 0 && <DhikrPulse cx={cx} cy={arcY(0)} r={70} since={since} />}
       {beads}

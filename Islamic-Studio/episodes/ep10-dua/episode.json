@@ -1,0 +1,41 @@
+{
+ "slug": "ep10-dua",
+ "composition": "guided-dua",
+ "status": "draft-awaiting-review",
+ "props": {
+  "environment": "fajr",
+  "title": "دعاء العلم النافع",
+  "titleEn": "A Supplication for Beneficial Knowledge",
+  "header": "دعاء بعد صلاة الفجر  ·  A supplication after Fajr prayer",
+  "phrase": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+  "phrases": [
+   {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا",
+    "en": "O Allah, I ask You for beneficial knowledge,",
+    "from": 90,
+    "to": 270,
+    "symbol": "manuscript"
+   },
+   {
+    "ar": "وَرِزْقًا طَيِّبًا",
+    "en": "wholesome provision,",
+    "from": 270,
+    "to": 420,
+    "symbol": "olive"
+   },
+   {
+    "ar": "وَعَمَلًا مُتَقَبَّلًا",
+    "en": "and deeds that You accept.",
+    "from": 420,
+    "to": 570,
+    "symbol": "light"
+   }
+  ],
+  "source": "سنن ابن ماجه ٩٢٥ · صححه الألباني",
+  "pulseAt": 600,
+  "closing": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+  "closingEn": "May Allah accept from us and from you.",
+  "closingAt": 630,
+  "durationFrames": 720
+ }
+}

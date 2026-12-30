@@ -38,3 +38,6 @@ Every episode, both videos, carries Arabic and English.
 - Maximum two lines per language in talks. Short dhikr videos show the full text and its meaning.
 - Translate the meaning accurately, keep religious terms, and check the whole translation before export. The English is a translation, never narration or recitation.
 - Talks also export `.ar.srt` and `.en.srt` (`scripts/srt.py`, which fails if any caption lacks English).
+
+## Guided Dua — دعاء بدون عدد محدد (user request, EP10)
+Supplications with no prescribed count use `presets/styles/guided-dua.json` (composition `guided-dua`): full Arabic, English meaning, reference, reading-progress ring, one completion pulse, fountain only. Never invent a count.

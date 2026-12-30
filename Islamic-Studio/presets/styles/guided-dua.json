@@ -1,0 +1,10 @@
+{
+ "id": "guided-dua",
+ "name": "GUIDED DUA — دعاء بدون عدد محدد",
+ "composition": "guided-dua",
+ "template": "episodes/ep10-dua/build.py",
+ "use_for": "authentic supplications with no prescribed repetition count",
+ "keep": ["complete Arabic", "accurate English meaning", "reference and grade", "reading-progress ring", "one completion pulse", "fountain ambience only (assets/audio/ambience/fountain-dhikr-10s.wav, looped)", "no repetition number"],
+ "render": ["scripts/verify.py <episode>", "scripts/render.mjs guided-dua --props <props>", "mux the fountain audio", "scripts/qa.py <mp4> --seconds 24"],
+ "status": "pending-review"
+}

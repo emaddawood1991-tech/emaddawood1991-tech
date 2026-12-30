@@ -152,6 +152,27 @@
     "environments/hall-of-dialogue/preset.json",
     "components/story/Hall.tsx"
    ]
+  },
+  {
+   "id": "house-of-knowledge",
+   "kind": "environment",
+   "status": "pending-review",
+   "since": "EP10",
+   "files": [
+    "environments/university.ts",
+    "environments/house-of-knowledge/preset.json",
+    "components/story/Knowledge.tsx"
+   ]
+  },
+  {
+   "id": "guided-dua",
+   "kind": "module",
+   "status": "pending-review",
+   "since": "EP10",
+   "files": [
+    "src/dua.tsx",
+    "presets/styles/guided-dua.json"
+   ]
   }
  ]
 }

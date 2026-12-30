@@ -8,3 +8,5 @@
 - Beads: `components/tasbih`. Text animations: `components/typography`.
 
 Hall of Dialogue (`components/story/Hall.tsx`): AnimatedScholarConversation, NaturalHandGestures, GoldenBalanceScale, GiftBoxTransition, ManuscriptPageTurn, BilingualQuestionReveal, AnimatedMagnifyingGlass, CinematicLibraryTransition, GoldenCompassReflection. The dialogue hall itself (AndalusianDialogueHall) is `environments/hall.ts`.
+
+House of Knowledge (`components/story/Knowledge.tsx`): GoldenAstrolabe, KnowledgeLightPath, AnimatedScholarWriting, PrestigeBalanceScale, HistoricalRankingBoard, TurningManuscriptPages, CommunityConnection, GoldenCompassTransition, ParallelStorytelling. AndalusianUniversity and the observatory are `environments/university.ts`.

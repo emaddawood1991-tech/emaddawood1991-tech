@@ -1,0 +1,13 @@
+{
+ "claims": [
+  {
+   "type": "hadith",
+   "collection": "ibnmajah",
+   "number": 925,
+   "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+   "grade": "Sahih (al-Albani; Abd al-Baqi). Zubair Ali Zai graded it weak.",
+   "field": "phrase"
+  }
+ ],
+ "notes": "Umm Salamah: said after the salam of the Fajr prayer. No repetition count is mentioned, so none is shown. The closing line is a general wish, not part of the narration."
+}
