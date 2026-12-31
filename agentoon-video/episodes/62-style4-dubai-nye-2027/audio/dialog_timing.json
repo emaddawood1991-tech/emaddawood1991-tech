@@ -1,0 +1,93 @@
+{
+ "total": 52.5,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "D",
+   "scene": "s1",
+   "start": 0.1,
+   "end": 3.134,
+   "show": "Driving to Burj Khalifa tonight? Check this first."
+  },
+  {
+   "id": "l02",
+   "who": "D",
+   "scene": "s2",
+   "start": 3.434,
+   "end": 14.375,
+   "show": "Downtown roads start closing at four P M. Al Sukook Street follows at eight, and the Financial Centre Street upper deck at nine. At eleven, part of Sheikh Zayed Road is scheduled to close. Timings depend on traffic and crowds."
+  },
+  {
+   "id": "l03",
+   "who": "A",
+   "scene": "s3",
+   "start": 14.775,
+   "end": 16.012,
+   "show": "Can we take the Metro?"
+  },
+  {
+   "id": "l04",
+   "who": "D",
+   "scene": "s3",
+   "start": 16.192,
+   "end": 20.424,
+   "show": "Yes, but Burj Khalifa station is scheduled to close at five P M, maybe earlier."
+  },
+  {
+   "id": "l05",
+   "who": "D",
+   "scene": "s4",
+   "start": 20.744,
+   "end": 28.185,
+   "show": "Use Business Bay or Financial Centre stations instead. Follow official walking routes and free shuttle buses. The Metro runs for forty-four hours."
+  },
+  {
+   "id": "l06",
+   "who": "D",
+   "scene": "s5",
+   "start": 28.505,
+   "end": 31.858,
+   "show": "About eight hundred thousand people were expected downtown last year, reports say."
+  },
+  {
+   "id": "l07",
+   "who": "A",
+   "scene": "s6",
+   "start": 32.178,
+   "end": 32.771,
+   "show": "Another place to celebrate?"
+  },
+  {
+   "id": "l08",
+   "who": "D",
+   "scene": "s6",
+   "start": 32.931,
+   "end": 40.096,
+   "show": "Kite Beach has its first fireworks show, free to watch, with a view of Burj Al Arab. Countdown at eleven fifty-nine."
+  },
+  {
+   "id": "l09",
+   "who": "D",
+   "scene": "s7",
+   "start": 40.396,
+   "end": 46.633,
+   "show": "Global Village has seven countdowns, from eight P M, plus fireworks and drone shows. A ticket is required."
+  },
+  {
+   "id": "l10",
+   "who": "A",
+   "scene": "s8",
+   "start": 46.973,
+   "end": 47.869,
+   "show": "Now that's a better plan!"
+  },
+  {
+   "id": "l11",
+   "who": "D",
+   "scene": "s8",
+   "start": 48.029,
+   "end": 52.5,
+   "show": "Share this with whoever is driving tonight. Happy New Year, Dubai!"
+  }
+ ]
+}

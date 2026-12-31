@@ -1,0 +1,330 @@
+{
+ "meta": {
+  "episode": 62,
+  "style": "Style 4",
+  "duration_s": 55.7,
+  "promise": "Tonight's Dubai road and Metro closures in time order, what to do instead, and two other places to celebrate, using official sources.",
+  "note": "Creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.3,
+   "phase": "HOOK",
+   "narration": "Driving to Burj Khalifa tonight? Check this first.",
+   "information": "Roads to Downtown close tonight; a red closure line draws onto the road",
+   "visual": "Night skyline with a Burj-style tower, perspective road with moving traffic, DUBAI ROAD CLOSURES headline",
+   "motion": "Push-in, red line draws, headline springs in",
+   "robot": "Robot stands apart on the right looking at Dawoud; Dawoud points up at the tower; both full body",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "Which roads, and when?",
+   "sfx": "soft impact",
+   "transition": "fade through navy",
+   "claims": [
+    {
+     "text": "31 Dec 2026 closures",
+     "status": "verified",
+     "source": "RTA press release 22 Dec 2026 (rta.ae)"
+    },
+    {
+     "text": "Road and city are illustrations",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "problem first"
+  },
+  {
+   "t0": 3.3,
+   "t1": 9.8,
+   "phase": "BOOST",
+   "narration": "Downtown roads start closing at four P M. Al Sukook Street follows at eight, and the Financial Centre Street upper deck at nine.",
+   "information": "The 4 PM, 8 PM and 9 PM closure phases with the streets",
+   "visual": "Phase cards build on the spoken times over a dimmed city with a network diagram",
+   "motion": "Cards stagger in, network lines light up",
+   "robot": "Dawoud gestures on four; robot listens",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "Will my road be shut?",
+   "sfx": "ticks per card",
+   "transition": "cards stagger",
+   "claims": [
+    {
+     "text": "4 PM, 8 PM, 9 PM phases and streets",
+     "status": "verified",
+     "source": "Khaleej Times 30 Dec 2026 (Dubai Media Office video)"
+    },
+    {
+     "text": "Network diagram is schematic, not a map",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "surprising number"
+  },
+  {
+   "t0": 9.8,
+   "t1": 14.63,
+   "phase": "REHOOK",
+   "narration": "At eleven, part of Sheikh Zayed Road is scheduled to close. Timings depend on traffic and crowds.",
+   "information": "Only one segment of Sheikh Zayed Road closes, at 11 PM, and times can change",
+   "visual": "11 PM card with the exact segment, red glow, timings caveat chip",
+   "motion": "Card lands, caveat chip pops",
+   "robot": "Dawoud points up on eleven, explains on timings",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "Is the whole highway shut?",
+   "sfx": "tick",
+   "transition": "cut to station scene",
+   "claims": [
+    {
+     "text": "11 PM segment between Al Meydan Street intersection and Trade Centre Interchange",
+     "status": "verified",
+     "source": "Khaleej Times 30 Dec 2026 (Dubai Media Office video)"
+    },
+    {
+     "text": "Closures phased 4-11 PM depending on traffic and crowd density",
+     "status": "verified",
+     "source": "RTA press release 22 Dec 2026 (rta.ae)"
+    }
+   ],
+   "hook": "confound"
+  },
+  {
+   "t0": 14.63,
+   "t1": 16.2,
+   "phase": "REHOOK",
+   "narration": "Can we take the Metro?",
+   "information": "A viewer question: is the Metro a safe alternative?",
+   "visual": "Station with arching roof, train slides in",
+   "motion": "Train arrives, camera push",
+   "robot": "Robot asks and points; Dawoud listens",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "What happens to the Metro?",
+   "sfx": "train arrival",
+   "transition": "none",
+   "claims": [
+    {
+     "text": "Station drawing is an illustration",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "new question"
+  },
+  {
+   "t0": 16.2,
+   "t1": 20.6,
+   "phase": "VALUE",
+   "narration": "Yes, but Burj Khalifa station is scheduled to close at five P M, maybe earlier.",
+   "information": "The Burj Khalifa/Dubai Mall station closes at 5 PM or earlier if full",
+   "visual": "Clock hand sweeps 4 to 5, red CLOSES sign",
+   "motion": "Clock sweeps, sign pops on the word five",
+   "robot": "Dawoud raises a finger on five; robot nods",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "viewer_curiosity": "Where do I go instead?",
+   "sfx": "chime",
+   "transition": "dip through navy",
+   "claims": [
+    {
+     "text": "Station closes 5 PM or earlier at capacity",
+     "status": "verified",
+     "source": "RTA promotion page nye-road-closure-2027; Khaleej Times 30 Dec 2026 (Dubai Media Office video)"
+    }
+   ],
+   "hook": "problem then solution"
+  },
+  {
+   "t0": 20.6,
+   "t1": 28.37,
+   "phase": "REHOOK",
+   "narration": "Use Business Bay or Financial Centre stations instead. Follow official walking routes and free shuttle buses. The Metro runs for forty-four hours.",
+   "information": "Which stations to use, walking and shuttles, and the 44 hours of nonstop Metro",
+   "visual": "Four station cards (two highlighted), two option chips, a 44 HOURS counter",
+   "motion": "Cards stagger in, chips pop, counter rolls to 44",
+   "robot": "Dawoud explains with open palm and a finger on forty-four; robot listens",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 6,
+   "viewer_curiosity": "How long does the Metro run?",
+   "sfx": "ticks, counter",
+   "transition": "dip through navy",
+   "claims": [
+    {
+     "text": "Alternative stations and free shuttles",
+     "status": "verified",
+     "source": "Khaleej Times 30 Dec 2026 (Dubai Media Office video)"
+    },
+    {
+     "text": "Metro non-stop 44 hours, 5 AM Thu 31 Dec to 1 AM Sat 2 Jan",
+     "status": "verified",
+     "source": "RTA press release 22 Dec 2026 (rta.ae)"
+    },
+    {
+     "text": "Cards are not a line map",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "technique"
+  },
+  {
+   "t0": 28.37,
+   "t1": 32.03,
+   "phase": "PROOF",
+   "narration": "About eight hundred thousand people were expected downtown last year, reports say.",
+   "information": "The scale of last year's expected crowd (reported, not official)",
+   "visual": "Burj tower with fireworks over a crowd silhouette; counter rolling to 800,000+",
+   "motion": "Counter rolls, three bursts, camera pushes in",
+   "robot": "Dawoud opens his palm on eight; robot watches",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "How big is the crowd?",
+   "sfx": "counter ticks, soft thumps",
+   "transition": "dip through navy",
+   "claims": [
+    {
+     "text": "800,000 expected last year: social post caption, not an official count",
+     "status": "reported"
+    },
+    {
+     "text": "Crowd and fireworks are illustration",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "surprising number"
+  },
+  {
+   "t0": 32.03,
+   "t1": 36.2,
+   "phase": "REHOOK",
+   "narration": "Another place to celebrate? Kite Beach has its first fireworks show, free to watch",
+   "information": "Kite Beach is hosting its first-ever free fireworks show",
+   "visual": "Night sea, sail-shaped tower silhouette, crowd on sand, fireworks over water",
+   "motion": "Fireworks burst on the spoken beats",
+   "robot": "Robot asks and presents; Dawoud points on Kite",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "Is there a quieter option?",
+   "sfx": "soft thumps",
+   "transition": "none",
+   "claims": [
+    {
+     "text": "First-ever free show at Kite Beach",
+     "status": "verified",
+     "source": "Time Out Dubai 30 Dec 2026"
+    },
+    {
+     "text": "Silhouette and fireworks are illustration",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "new question"
+  },
+  {
+   "t0": 36.2,
+   "t1": 40.27,
+   "phase": "REHOOK",
+   "narration": "with a view of Burj Al Arab. Countdown at eleven fifty-nine.",
+   "information": "Four-minute show, countdown 11:59 PM, access subject to capacity",
+   "visual": "Chips land on first, 4 min and 11:59, capacity note",
+   "motion": "Chips pop, more bursts",
+   "robot": "Dawoud opens his palm on free",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "What time does it start?",
+   "sfx": "sparkle",
+   "transition": "dip through navy",
+   "claims": [
+    {
+     "text": "4 minutes, countdown 11:59 PM, Burj Al Arab view",
+     "status": "verified",
+     "source": "Time Out Dubai 30 Dec 2026"
+    }
+   ],
+   "hook": "new information"
+  },
+  {
+   "t0": 40.27,
+   "t1": 46.83,
+   "phase": "REHOOK",
+   "narration": "Global Village has seven countdowns, from eight P M, plus fireworks and drone shows. A ticket is required.",
+   "information": "Seven countdowns from 8 PM and the ticket requirement",
+   "visual": "Stylised gate arch with lights, seven time-zone chips, fireworks",
+   "motion": "Seven chips pop in order, fireworks burst",
+   "robot": "Dawoud holds up a finger on seven; robot listens",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 7,
+   "viewer_curiosity": "Which countries count down?",
+   "sfx": "seven pops",
+   "transition": "dip through navy",
+   "claims": [
+    {
+     "text": "Seven countdowns, fireworks and drone shows, entry ticket",
+     "status": "verified",
+     "source": "globalvillage.ae/en/events-0"
+    },
+    {
+     "text": "Gate is stylised, not the real entrance",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "surprising feature"
+  },
+  {
+   "t0": 46.83,
+   "t1": 52.5,
+   "phase": "PAYOFF",
+   "narration": "Now that's a better plan! Share this with whoever is driving tonight. Happy New Year, Dubai!",
+   "information": "The plan: avoid the closures, use the alternatives, celebrate at Kite Beach or Global Village",
+   "visual": "Burj skyline under a finale of fireworks, WELCOME 2027",
+   "motion": "Eight bursts, headline rises",
+   "robot": "Both characters stand together celebrating; robot presents, Dawoud smiles",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 5,
+   "viewer_curiosity": "Send it to the driver",
+   "sfx": "chime",
+   "transition": "none",
+   "claims": [
+    {
+     "text": "Check RTA and Dubai Police for live updates",
+     "status": "verified",
+     "source": "RTA press release 22 Dec 2026 (rta.ae)"
+    }
+   ],
+   "hook": "unexpected result",
+   "delivers_promise": true
+  },
+  {
+   "t0": 52.5,
+   "t1": 55.7,
+   "phase": "CTA",
+   "narration": "(on screen) FOLLOW @agentoon.ai",
+   "information": "Signature ending",
+   "visual": "WELCOME 2027, signature, disclaimer",
+   "motion": "Signature fades in",
+   "robot": "Both smile",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 2,
+   "viewer_curiosity": "Follow for the next check",
+   "sfx": "sparkle",
+   "transition": "end",
+   "claims": [
+    {
+     "text": "Disclaimer and sources shown",
+     "status": "illustrative"
+    }
+   ]
+  }
+ ]
+}

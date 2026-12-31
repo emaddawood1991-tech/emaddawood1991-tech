@@ -1,0 +1,5 @@
+# Plan: Dubai New Year's Eve 2027 (Style 4, Dawoud & Agentoon) 55-60 s
+Who needs this: Dubai residents and visitors driving to Downtown tonight. Problem: roads and the Burj Khalifa Metro station close early; people get stuck. Why they stop: it is happening today. What they learn: the phases, the 5 PM station closure, the alternatives, two other places to celebrate. Why follow: "we check the official sources so you don't have to".
+Hook candidates: (1) "Driving to Burj Khalifa tonight? Check this first." (2) "At 5 PM the Burj Khalifa Metro station closes." (3) "Part of Sheikh Zayed Road closes at 11 PM." Chosen 1 (immediate action + question, paid off in 4 s with the closure phases).
+Engines actually used: Remotion (SVG/CSS motion graphics, Dawoud 2D rig, robot rig, captions, counters, fireworks particles), Chatterbox (voices), FFmpeg (finishing). Not used: Blender, three.js, Figma, Vercel, Motion Canvas (no value without real geometry).
+Skills applied as code patterns: kinetic chips, AnimatedCounter (data-motion), progressive build, camera push-ins, particle fireworks (cinematic-fx style), robot lip-sync (agentoon-robot), Style 4 Dawoud rig.

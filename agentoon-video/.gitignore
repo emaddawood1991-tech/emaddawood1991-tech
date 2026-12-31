@@ -75,3 +75,13 @@ episodes/61-style1-offline-apps/audio/mix.wav
 episodes/61-style1-offline-apps/audio/rain.wav
 episodes/61-style1-offline-apps/audio/speakerA.wav
 episodes/61-style1-offline-apps/audio/speakerC.wav
+
+# Episode 62 regenerable audio tracks and temp review frames
+episodes/62-style4-dubai-nye-2027/audio/speakerA.wav
+episodes/62-style4-dubai-nye-2027/audio/speakerC.wav
+episodes/62-style4-dubai-nye-2027/audio/narration.wav
+episodes/62-style4-dubai-nye-2027/audio/mix.wav
+episodes/62-style4-dubai-nye-2027/audio/mix_amb.wav
+episodes/62-style4-dubai-nye-2027/audio/ambience.wav
+episodes/62-style4-dubai-nye-2027/out/*.mobile/
+remotion-fx/public/audio/ep62-mix.wav

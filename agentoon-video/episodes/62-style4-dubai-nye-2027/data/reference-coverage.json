@@ -1,0 +1,75 @@
+{
+ "reference": "1000299099.mp4 (owner upload, 47.7 s, Arvo TV edit)",
+ "items": [
+  {
+   "ts": "0:00",
+   "item": "Dubai closing Sheikh Zayed Road 11 PM, NYE",
+   "verified": "Khaleej Times 30 Dec 2026: from 11 PM, only between Al Meydan St intersection and Trade Centre Interchange",
+   "scene": "s2 (11 PM card)",
+   "status": "covered, corrected to the exact segment"
+  },
+  {
+   "ts": "0:03",
+   "item": "Orange route to Burj Khalifa on map",
+   "verified": "no route geometry verifiable",
+   "scene": "s1 red line, labelled illustration",
+   "status": "covered as illustration"
+  },
+  {
+   "ts": "0:06-0:12",
+   "item": "4 PM downtown roads",
+   "verified": "RTA + Khaleej Times",
+   "scene": "s2",
+   "status": "covered"
+  },
+  {
+   "ts": "0:12-0:16",
+   "item": "5 PM Khalifa Metro station",
+   "verified": "RTA notice: 5 PM or earlier if full",
+   "scene": "s3",
+   "status": "covered"
+  },
+  {
+   "ts": "0:18-0:22",
+   "item": "Business Bay + walk",
+   "verified": "Khaleej Times (Business Bay, Financial Centre stations)",
+   "scene": "s4",
+   "status": "covered"
+  },
+  {
+   "ts": "0:23-0:30",
+   "item": "Kite Beach first-time fireworks",
+   "verified": "Time Out Dubai",
+   "scene": "s6",
+   "status": "covered"
+  },
+  {
+   "ts": "0:30-0:34",
+   "item": "Global Village",
+   "verified": "globalvillage.ae",
+   "scene": "s7",
+   "status": "covered"
+  },
+  {
+   "ts": "0:35-0:40",
+   "item": "in bed by midnight / get home",
+   "verified": "opinion, not factual",
+   "scene": "-",
+   "status": "omitted"
+  },
+  {
+   "ts": "0:42-0:47",
+   "item": "New Dubai rules from Jan 1 promo",
+   "verified": "different topic",
+   "scene": "-",
+   "status": "omitted (off-topic for this brief)"
+  },
+  {
+   "ts": "brief",
+   "item": "800,000 attended last year",
+   "verified": "unverified expectation",
+   "scene": "s5",
+   "status": "attributed 'reported, not official'"
+  }
+ ]
+}

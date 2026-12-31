@@ -1,0 +1,6 @@
+# BLOCKERS and MUST-DO (why this file is a PREVIEW)
+1. REAL MAP: overpass-api.de (listed as allowed) and download.geofabrik.de (allowed on request) both reset the connection mid-exchange from this container; nominatim is not allowed. No real Dubai geometry exists in the repo (Ep42's map is stylised; OSM data is Abu Dhabi only). The video therefore shows closure PHASES as cards and a schematic network, labelled SCHEMATIC, never implying real road positions. To upgrade: supply an OSM extract (ODbL, keep attribution) of Downtown Dubai/Business Bay/Sheikh Zayed Road, or fix the egress to the OSM hosts.
+2. REAL BUILDINGS: no licensed photo or model of the Burj Khalifa, the Metro station, Burj Al Arab or the Global Village entrance in the repo; the Blender photoreal route is unavailable (no GPU, no assets). Stylised silhouettes are used and labelled. Style 4 standard: supply official photos/renders to make these real.
+3. ATTENDANCE: the 800,000 figure is an unverified expectation; shown attributed, not as official attendance.
+4. PACE: Chatterbox voices speak ~185 wpm while speaking, above the 155-170 wpm target; changing speed would alter the approved voices.
+5. TIME-SENSITIVE: figures are valid on 31 Dec 2026; recheck RTA before publishing.
