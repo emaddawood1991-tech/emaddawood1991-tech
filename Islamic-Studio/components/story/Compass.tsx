@@ -45,6 +45,8 @@ export const SignatureEnding = ({ name, ar, en, credit }: { name: string; ar: st
   return (
     <AbsoluteFill style={{ alignItems: "center", direction: "rtl", textAlign: "center", opacity: c(f, 0, 20) }}>
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(5,20,24,0.95), rgba(8,48,42,0.86) 55%, rgba(5,20,24,0.55))" }} />
+      {/* slow push-in and rising gold motes so the held card never freezes */}
+      <AbsoluteFill style={{ alignItems: "center", transform: `scale(${1 + 0.05 * c(f, 0, d)})` }}>
       <div style={{ position: "absolute", top: 260 }}><CompassMark size={340} needle={-150 * (1 - settle)} draw={c(f, 2, 34)} /></div>
       <div style={{ position: "absolute", top: 700, width: "100%", fontFamily: "'Amiri'", fontWeight: 700, fontSize: 112, lineHeight: 1.6, color: "#fff5dc", opacity: c(f, 16, 36), textShadow: "0 0 30px rgba(216,179,106,0.45)" }}>{name}</div>
       <div style={{ position: "absolute", top: 940, left: 60, right: 60, opacity: c(f, 28, 50) }}>
@@ -56,6 +58,10 @@ export const SignatureEnding = ({ name, ar, en, credit }: { name: string; ar: st
       <div style={{ position: "absolute", top: 1290, transform: `scaleY(-0.6) skewX(${Math.sin(f / 11) * 3}deg)`, opacity: 0.22 * c(f, 10, 40), filter: "blur(5px)" }}><CompassMark size={340} draw={c(f, 2, 34)} /></div>
       <svg width={1080} height={420} style={{ position: "absolute", bottom: 170 }}>
         {Array.from({ length: 9 }, (_, i) => <line key={i} x1={540 - 300 + i * 18 + Math.sin(f / 9 + i) * 30} x2={540 + 300 - i * 18 + Math.sin(f / 9 + i) * 30} y1={30 + i * 34} y2={30 + i * 34} stroke="#d8b36a" strokeWidth={3} strokeLinecap="round" opacity={0.28 - i * 0.024} />)}
+      </svg>
+      </AbsoluteFill>
+      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        {Array.from({ length: 36 }, (_, i) => <circle key={i} cx={(i * 397) % 1040 + 20 + Math.sin(f / 17 + i) * 18} cy={1920 - ((i * 271 + f * (1.4 + (i % 4) * 0.5)) % 1920)} r={2.5 + (i % 3) * 1.5} fill="#e9c277" opacity={0.18 + 0.22 * Math.abs(Math.sin(f / 13 + i))} />)}
       </svg>
       <AbsoluteFill style={{ background: "#000", opacity: c(f, d - 14, d - 1) }} />
     </AbsoluteFill>

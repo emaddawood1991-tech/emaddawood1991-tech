@@ -1,0 +1,21 @@
+{
+  "file": "Boslat-Al-Hayat-EP11-Final.mp4",
+  "passed": true,
+  "checks": {
+    "codec_h264": true,
+    "yuv420p": true,
+    "size": true,
+    "fps30": true,
+    "frames": true,
+    "decodes_cleanly": true,
+    "no_frozen_video": true,
+    "no_long_black": true,
+    "no_clipping": true
+  },
+  "frames": 2358,
+  "duration": 78.6,
+  "sizeMB": 57.7,
+  "audioTracks": 1,
+  "lufs": -14.9,
+  "truePeak": -3.4
+}
