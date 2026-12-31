@@ -1,0 +1,893 @@
+{
+ "slug": "ep11-waqt",
+ "composition": "combined",
+ "style": "09-andalusian-moral-stories",
+ "status": "draft-awaiting-review",
+ "props": {
+  "phrase": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+  "story": {
+   "title": "كيف تغتنم وقتك؟",
+   "duration": 56.2,
+   "scenes": [
+    {
+     "start": 0,
+     "end": 4.7,
+     "environment": "balcony",
+     "vignette": "wClock",
+     "shade": 0.2,
+     "move": "pushIn"
+    },
+    {
+     "start": 4.7,
+     "end": 9.3,
+     "environment": "market",
+     "vignette": "wGather",
+     "shade": 0.3,
+     "move": "elevate"
+    },
+    {
+     "start": 9.3,
+     "end": 16.0,
+     "environment": "market",
+     "vignette": "wRooms",
+     "shade": 0.55,
+     "move": "lateral"
+    },
+    {
+     "start": 16.0,
+     "end": 18.5,
+     "environment": "gardens",
+     "vignette": "wOuting",
+     "shade": 0.3,
+     "move": "lateral"
+    },
+    {
+     "start": 18.5,
+     "end": 23.0,
+     "environment": "cordoba",
+     "vignette": "wWords",
+     "shade": 0.55,
+     "move": "pushIn"
+    },
+    {
+     "start": 23.0,
+     "end": 28.05,
+     "environment": "moonlight",
+     "vignette": "wWise",
+     "shade": 0.25,
+     "move": "pullBack"
+    },
+    {
+     "start": 28.05,
+     "end": 34.4,
+     "environment": "balcony",
+     "vignette": "wWindows",
+     "shade": 0.4,
+     "move": "lateral"
+    },
+    {
+     "start": 34.4,
+     "end": 37.4,
+     "environment": "market",
+     "vignette": "wCafe",
+     "shade": 0.45,
+     "move": "pushIn"
+    },
+    {
+     "start": 37.4,
+     "end": 43.3,
+     "environment": "library",
+     "vignette": "wScreen",
+     "shade": 0.55,
+     "move": "pushIn"
+    },
+    {
+     "start": 43.3,
+     "end": 49.7,
+     "environment": "cordoba",
+     "vignette": "wSteps",
+     "shade": 0.6,
+     "move": "pullBack"
+    },
+    {
+     "start": 49.7,
+     "end": 51.75,
+     "environment": "gardens",
+     "vignette": "wGarden",
+     "shade": 0.15,
+     "move": "pushIn"
+    },
+    {
+     "start": 51.75,
+     "end": 56.2,
+     "environment": "moonlight",
+     "vignette": "wMosque",
+     "shade": 0.3,
+     "move": "elevate"
+    }
+   ],
+   "lines": [
+    {
+     "words": [
+      {
+       "w": "غدًا",
+       "t": 0.3
+      },
+      {
+       "w": "أكبر",
+       "t": 0.62
+      },
+      {
+       "w": "ليلة",
+       "t": 1.16
+      }
+     ],
+     "end": 1.9,
+     "en": "Tomorrow is the night in which"
+    },
+    {
+     "words": [
+      {
+       "w": "يُعصى",
+       "t": 1.95,
+       "gold": true
+      },
+      {
+       "w": "الله",
+       "t": 2.0
+      },
+      {
+       "w": "عز",
+       "t": 2.24
+      },
+      {
+       "w": "وجل",
+       "t": 2.5
+      },
+      {
+       "w": "فيها",
+       "t": 2.78
+      }
+     ],
+     "end": 3.4,
+     "en": "Allah Almighty is disobeyed the most."
+    },
+    {
+     "words": [
+      {
+       "w": "بكرة",
+       "t": 3.45
+      },
+      {
+       "w": "ليلة",
+       "t": 3.72
+      },
+      {
+       "w": "رأس",
+       "t": 3.98
+      },
+      {
+       "w": "السنة",
+       "t": 4.19
+      }
+     ],
+     "end": 4.7,
+     "en": "Tomorrow is New Year's Eve,"
+    },
+    {
+     "words": [
+      {
+       "w": "الليلة",
+       "t": 4.75
+      },
+      {
+       "w": "التي",
+       "t": 4.92
+      },
+      {
+       "w": "يجتمع",
+       "t": 5.24
+      },
+      {
+       "w": "فيها",
+       "t": 5.72
+      },
+      {
+       "w": "الناس",
+       "t": 5.96
+      }
+     ],
+     "end": 6.5,
+     "en": "the night when people gather"
+    },
+    {
+     "words": [
+      {
+       "w": "من",
+       "t": 6.55
+      },
+      {
+       "w": "كل",
+       "t": 6.46
+      },
+      {
+       "w": "مكان",
+       "t": 6.76
+      }
+     ],
+     "end": 7.3,
+     "en": "from everywhere."
+    },
+    {
+     "words": [
+      {
+       "w": "لكنهم",
+       "t": 7.35
+      },
+      {
+       "w": "يتفاوتون",
+       "t": 7.76,
+       "gold": true
+      },
+      {
+       "w": "ويختلفون",
+       "t": 8.99
+      }
+     ],
+     "end": 9.3,
+     "en": "Yet they differ and vary:"
+    },
+    {
+     "words": [
+      {
+       "w": "بعضهم",
+       "t": 9.35
+      },
+      {
+       "w": "يجمع…",
+       "t": 9.85
+      }
+     ],
+     "end": 10.9,
+     "en": "some gather…"
+    },
+    {
+     "words": [
+      {
+       "w": "والمعاصي",
+       "t": 10.95,
+       "gold": true
+      },
+      {
+       "w": "والغناء",
+       "t": 12.05
+      }
+     ],
+     "end": 12.9,
+     "en": "…and sins and singing;"
+    },
+    {
+     "words": [
+      {
+       "w": "وبعضهم",
+       "t": 12.95
+      },
+      {
+       "w": "يجمع",
+       "t": 13.43
+      },
+      {
+       "w": "النساء",
+       "t": 13.81
+      }
+     ],
+     "end": 14.7,
+     "en": "some gather women,"
+    },
+    {
+     "words": [
+      {
+       "w": "والفجور",
+       "t": 14.75,
+       "gold": true
+      },
+      {
+       "w": "والفواحش",
+       "t": 15.19
+      }
+     ],
+     "end": 15.95,
+     "en": "with immorality and indecency;"
+    },
+    {
+     "words": [
+      {
+       "w": "وبعضهم",
+       "t": 16.0
+      },
+      {
+       "w": "يخرج",
+       "t": 16.41
+      },
+      {
+       "w": "للنزهة",
+       "t": 16.85
+      }
+     ],
+     "end": 17.35,
+     "en": "some go out for leisure;"
+    },
+    {
+     "words": [
+      {
+       "w": "وبعضهم",
+       "t": 17.4
+      },
+      {
+       "w": "يختلط",
+       "t": 17.9
+      }
+     ],
+     "end": 18.5,
+     "en": "some mix freely;"
+    },
+    {
+     "words": [
+      {
+       "w": "وبعضهم",
+       "t": 18.55
+      },
+      {
+       "w": "يعني",
+       "t": 18.9
+      },
+      {
+       "w": "يعصي",
+       "t": 19.14,
+       "gold": true
+      },
+      {
+       "w": "الله",
+       "t": 19.44
+      },
+      {
+       "w": "عز",
+       "t": 19.69
+      },
+      {
+       "w": "وجل",
+       "t": 19.84
+      }
+     ],
+     "end": 20.3,
+     "en": "and some, well, disobey Allah Almighty"
+    },
+    {
+     "words": [
+      {
+       "w": "بألفاظ",
+       "t": 20.35
+      },
+      {
+       "w": "محرمة",
+       "t": 21.09,
+       "gold": true
+      }
+     ],
+     "end": 21.7,
+     "en": "with forbidden words."
+    },
+    {
+     "words": [
+      {
+       "w": "الناس",
+       "t": 21.75
+      },
+      {
+       "w": "يتفاوتون",
+       "t": 22.09
+      }
+     ],
+     "end": 23.0,
+     "en": "People differ."
+    },
+    {
+     "words": [
+      {
+       "w": "لكن",
+       "t": 23.05
+      },
+      {
+       "w": "اللبيب",
+       "t": 23.29,
+       "gold": true
+      },
+      {
+       "w": "العاقل",
+       "t": 23.77
+      }
+     ],
+     "end": 24.4,
+     "en": "But the wise, discerning person,"
+    },
+    {
+     "words": [
+      {
+       "w": "والمسلم",
+       "t": 24.45
+      },
+      {
+       "w": "الذكي",
+       "t": 24.93,
+       "gold": true
+      }
+     ],
+     "end": 25.9,
+     "en": "the intelligent Muslim,"
+    },
+    {
+     "words": [
+      {
+       "w": "والذي",
+       "t": 25.95
+      },
+      {
+       "w": "يفكر",
+       "t": 26.22
+      },
+      {
+       "w": "كيف",
+       "t": 26.45
+      }
+     ],
+     "end": 26.75,
+     "en": "is the one who thinks how"
+    },
+    {
+     "words": [
+      {
+       "w": "يغتنم",
+       "t": 26.8,
+       "gold": true
+      },
+      {
+       "w": "هذه",
+       "t": 27.2
+      },
+      {
+       "w": "الليلة",
+       "t": 27.42
+      }
+     ],
+     "end": 28.0,
+     "en": "to make good use of this night,"
+    },
+    {
+     "words": [
+      {
+       "w": "التي",
+       "t": 28.05
+      },
+      {
+       "w": "أكثر",
+       "t": 28.48
+      },
+      {
+       "w": "سكان",
+       "t": 28.9
+      },
+      {
+       "w": "الأرض",
+       "t": 29.32
+      }
+     ],
+     "end": 30.15,
+     "en": "when most of the people on earth"
+    },
+    {
+     "words": [
+      {
+       "w": "يعصون",
+       "t": 30.2,
+       "gold": true
+      },
+      {
+       "w": "الله",
+       "t": 31.04
+      },
+      {
+       "w": "فيها",
+       "t": 31.64
+      }
+     ],
+     "end": 32.6,
+     "en": "disobey Allah."
+    },
+    {
+     "words": [
+      {
+       "w": "حتى",
+       "t": 32.65
+      },
+      {
+       "w": "يعني",
+       "t": 32.88
+      },
+      {
+       "w": "أقل",
+       "t": 33.17
+      },
+      {
+       "w": "الناس",
+       "t": 33.4
+      },
+      {
+       "w": "حالًا",
+       "t": 33.75
+      }
+     ],
+     "end": 34.35,
+     "en": "Even those least at fault:"
+    },
+    {
+     "words": [
+      {
+       "w": "اللي",
+       "t": 34.4
+      },
+      {
+       "w": "بس",
+       "t": 34.75
+      },
+      {
+       "w": "ضيّع",
+       "t": 34.96,
+       "gold": true
+      },
+      {
+       "w": "الوقت",
+       "t": 35.38
+      }
+     ],
+     "end": 36.05,
+     "en": "the one who just wastes time,"
+    },
+    {
+     "words": [
+      {
+       "w": "اللي",
+       "t": 36.1
+      },
+      {
+       "w": "يسهر",
+       "t": 36.5
+      },
+      {
+       "w": "على",
+       "t": 36.88
+      },
+      {
+       "w": "كافيه",
+       "t": 37.1
+      }
+     ],
+     "end": 37.35,
+     "en": "who stays up late at a café,"
+    },
+    {
+     "words": [
+      {
+       "w": "اللي",
+       "t": 37.4
+      },
+      {
+       "w": "يقعد",
+       "t": 37.64
+      },
+      {
+       "w": "يتفرج",
+       "t": 37.88
+      },
+      {
+       "w": "على",
+       "t": 38.34
+      },
+      {
+       "w": "القنوات",
+       "t": 38.46
+      }
+     ],
+     "end": 39.05,
+     "en": "who sits watching TV channels,"
+    },
+    {
+     "words": [
+      {
+       "w": "اللي",
+       "t": 39.1
+      },
+      {
+       "w": "يحط",
+       "t": 39.35
+      },
+      {
+       "w": "رجل",
+       "t": 39.56
+      },
+      {
+       "w": "على",
+       "t": 39.76
+      },
+      {
+       "w": "رجل",
+       "t": 39.96
+      }
+     ],
+     "end": 40.35,
+     "en": "who sits back, legs crossed,"
+    },
+    {
+     "words": [
+      {
+       "w": "ويقعد",
+       "t": 40.4
+      },
+      {
+       "w": "يشرب",
+       "t": 40.81
+      },
+      {
+       "w": "حاجة",
+       "t": 41.16
+      }
+     ],
+     "end": 41.7,
+     "en": "sipping a drink,"
+    },
+    {
+     "words": [
+      {
+       "w": "يعصي",
+       "t": 41.75,
+       "gold": true
+      },
+      {
+       "w": "الله",
+       "t": 41.94
+      },
+      {
+       "w": "عز",
+       "t": 42.06
+      },
+      {
+       "w": "وجل",
+       "t": 42.32
+      },
+      {
+       "w": "بها",
+       "t": 42.68
+      }
+     ],
+     "end": 43.25,
+     "en": "disobeying Allah Almighty with it —"
+    },
+    {
+     "words": [
+      {
+       "w": "هذا",
+       "t": 43.3
+      },
+      {
+       "w": "أقل",
+       "t": 43.22
+      },
+      {
+       "w": "الناس",
+       "t": 43.72
+      },
+      {
+       "w": "معصية",
+       "t": 44.2
+      }
+     ],
+     "end": 44.75,
+     "en": "and he is the least sinful of people!"
+    },
+    {
+     "words": [
+      {
+       "w": "ناهيك",
+       "t": 44.8
+      },
+      {
+       "w": "عمن",
+       "t": 45.22
+      },
+      {
+       "w": "يفجر",
+       "t": 45.64
+      },
+      {
+       "w": "ويفسق",
+       "t": 46.25
+      }
+     ],
+     "end": 46.75,
+     "en": "Let alone those who sin openly,"
+    },
+    {
+     "words": [
+      {
+       "w": "ويدعو",
+       "t": 46.8
+      },
+      {
+       "w": "الناس",
+       "t": 47.37
+      },
+      {
+       "w": "إلى",
+       "t": 47.95
+      },
+      {
+       "w": "الفجور",
+       "t": 48.09,
+       "gold": true
+      },
+      {
+       "w": "والفسوق",
+       "t": 48.59
+      }
+     ],
+     "end": 48.95,
+     "en": "and call people to immorality and vice —"
+    },
+    {
+     "words": [
+      {
+       "w": "والعياذ",
+       "t": 49.0
+      },
+      {
+       "w": "بالله",
+       "t": 49.32
+      }
+     ],
+     "end": 49.65,
+     "en": "may Allah protect us."
+    },
+    {
+     "words": [
+      {
+       "w": "تخيلوا",
+       "t": 49.7
+      },
+      {
+       "w": "هذه",
+       "t": 50.43
+      },
+      {
+       "w": "الليلة",
+       "t": 50.81
+      },
+      {
+       "w": "العظيمة",
+       "t": 51.21,
+       "gold": true
+      }
+     ],
+     "end": 51.7,
+     "en": "Imagine this momentous night!"
+    },
+    {
+     "words": [
+      {
+       "w": "الواجب",
+       "t": 51.75
+      },
+      {
+       "w": "على",
+       "t": 52.14
+      },
+      {
+       "w": "المسلم",
+       "t": 52.36
+      },
+      {
+       "w": "فيها",
+       "t": 52.75
+      }
+     ],
+     "end": 53.25,
+     "en": "What a Muslim must do on it"
+    },
+    {
+     "words": [
+      {
+       "w": "أن",
+       "t": 53.3
+      },
+      {
+       "w": "يطيع",
+       "t": 53.51,
+       "gold": true
+      },
+      {
+       "w": "الله",
+       "t": 53.93
+      }
+     ],
+     "end": 54.45,
+     "en": "is to obey Allah,"
+    },
+    {
+     "words": [
+      {
+       "w": "سبحانه",
+       "t": 54.5
+      },
+      {
+       "w": "وتعالى",
+       "t": 55.13
+      }
+     ],
+     "end": 55.9,
+     "en": "Glorified and Exalted."
+    }
+   ],
+   "brand": "بوصلة الحياة",
+   "endAt": 200,
+   "credit": "",
+   "heading": {
+    "ar": "كيف تغتنم وقتك؟",
+    "en": "How Do You Spend Your Time?",
+    "at": [
+     0.0,
+     4.6
+    ]
+   },
+   "note": "وصف «أكثر ليلة» و«أكثر أهل الأرض» رأي المتحدث، وليس نصًّا شرعيًّا\n⁦The “most” comparisons are the speaker’s own view, not scripture.⁩",
+   "noteAt": [
+    28.1,
+    34.3
+   ]
+  },
+  "dua": {
+   "environment": "moonlight",
+   "title": "لِنَدْعُ اللهَ مَعًا",
+   "titleEn": "Let us pray together.",
+   "header": "دعاء من السنّة  ·  A supplication from the Sunnah",
+   "phrase": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+   "phrases": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى",
+     "en": "O Allah, I ask You for guidance,",
+     "from": 105,
+     "to": 285
+    },
+    {
+     "ar": "وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+     "en": "piety, chastity and freedom from need.",
+     "from": 285,
+     "to": 465
+    }
+   ],
+   "source": "صحيح مسلم ٢٧٢١  ·  ⁦Sahih Muslim 2721a⁩",
+   "pulseAt": 474,
+   "closing": "",
+   "closingEn": "",
+   "closingAt": 558,
+   "durationFrames": 560,
+   "lively": true,
+   "noDip": true
+  },
+  "duaFrom": 1668,
+  "endingFrom": 2208,
+  "durationFrames": 2358,
+  "ending": {
+   "name": "بوصلة الحياة",
+   "ar": "وَاجْعَلْ فِي يَوْمِكَ وَقْتًا لِذِكْرِ اللهِ",
+   "en": "Make time in your day to remember Allah."
+  }
+ }
+}

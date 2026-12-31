@@ -50,3 +50,6 @@ Every episode, both videos, carries Arabic and English.
 
 ## Guided Dua — دعاء بدون عدد محدد (user request, EP10)
 Supplications with no prescribed count use `presets/styles/guided-dua.json` (composition `guided-dua`): full Arabic, English meaning, reference, reading-progress ring, one completion pulse, fountain only. Never invent a count.
+
+## Combined episode (user request, EP11)
+When the user asks for one video: composition `combined` (talk, then guided dua over fountain light, then signature ending). Check source audio for a music bed and strip it with `scripts/voice_only.py`.

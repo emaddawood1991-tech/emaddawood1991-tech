@@ -50,7 +50,7 @@ def main(media, out):
     d = model(WHISPER)
     asr = so.OfflineRecognizer.from_whisper(encoder=str(d / "large-v3-encoder.int8.onnx"), decoder=str(d / "large-v3-decoder.int8.onnx"), tokens=str(d / "large-v3-tokens.txt"), language="ar", num_threads=3)
     lines = []
-    for a, b in cuts(x, sr, 8, 25):
+    for a, b in cuts(x, sr, 6, 12):
         s = asr.create_stream()
         s.set_option("max_tokens_per_second", "30"); s.set_option("max_context_tokens", "448")  # defaults truncate Arabic
         s.accept_waveform(sr, x[int(a * sr):int(b * sr)]); asr.decode_stream(s)

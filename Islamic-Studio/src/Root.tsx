@@ -5,6 +5,7 @@ import { Dhikr, DhikrProps, MotionSheet, TypeSheet } from "./demos";
 import { Story, StoryProps } from "./story";
 import { Adhkar, AdhkarProps } from "./adhkar";
 import { GuidedDua, GuidedDuaProps } from "./dua";
+import { Combined, CombinedProps } from "./combined";
 import demo from "../episodes/tech-demo-subhanallah/episode.json";
 
 const EnvClip = ({ name }: { name: string }) => {
@@ -43,6 +44,7 @@ export const Root = () => (
     <Composition id="dhikr-wide" component={Dhikr} calculateMetadata={length} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={demo.props as never} />
     <Composition id="adhkar" component={Adhkar} width={1080} height={1920} fps={30} durationInFrames={300} calculateMetadata={({ props }: { props: AdhkarProps }) => ({ durationInFrames: props.durationFrames })} defaultProps={{ title: "", items: [], introFrames: 60, endStart: 200, durationFrames: 300, plate: "plates/moonlight.mp4", plateFrames: 600 }} />
     <Composition id="guided-dua" component={GuidedDua} width={1080} height={1920} fps={30} durationInFrames={720} calculateMetadata={({ props }: { props: GuidedDuaProps }) => ({ durationInFrames: props.durationFrames })} defaultProps={{ environment: "fajr", title: "", titleEn: "", header: "", phrases: [], source: "", pulseAt: 600, closing: "", closingEn: "", closingAt: 630, durationFrames: 720 }} />
+    <Composition id="combined" component={Combined} width={1080} height={1920} fps={30} durationInFrames={2358} calculateMetadata={({ props }: { props: CombinedProps }) => ({ durationInFrames: props.durationFrames })} defaultProps={{ story: EMPTY, dua: { environment: "moonlight", title: "", titleEn: "", header: "", phrases: [], source: "", pulseAt: 1, closing: "", closingEn: "", closingAt: 2, durationFrames: 3 }, duaFrom: 1, endingFrom: 2, durationFrames: 30, ending: { name: "", ar: "", en: "" } }} />
     <Composition id="story" component={Story} width={1080} height={1920} fps={30} durationInFrames={1660} calculateMetadata={({ props }: { props: StoryProps }) => ({ durationInFrames: Math.round(props.duration * 30) })} defaultProps={EMPTY} />
     {/* re-render chosen frames of the story: props.frames lists them */}
     <Composition id="story-patch" component={Patch} width={1080} height={1920} fps={30} durationInFrames={1660} defaultProps={{ ...EMPTY, frames: [0] } as never} />

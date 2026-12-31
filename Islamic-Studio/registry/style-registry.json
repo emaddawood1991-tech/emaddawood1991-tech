@@ -173,6 +173,12 @@
     "src/dua.tsx",
     "presets/styles/guided-dua.json"
    ]
+  },
+  {
+   "id": "combined-reminder-dua",
+   "name": "Combined reminder + guided dua + signature ending",
+   "status": "pending-review",
+   "episode": "ep11-waqt"
   }
  ]
 }

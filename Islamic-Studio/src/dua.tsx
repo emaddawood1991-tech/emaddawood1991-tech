@@ -13,6 +13,7 @@ export type GuidedDuaProps = {
   environment: string; title: string; titleEn: string; header: string; source: string;
   /** one entry per phrase: Arabic, meaning, reading window in frames, and its symbolic moment */
   phrases: { ar: string; en: string; from: number; to: number; symbol?: Symbol3 }[];
+  /** beads: advance one after the pulse, travelling light */ lively?: boolean; /** joined to another scene: no dip from black */ noDip?: boolean;
   pulseAt: number; closing: string; closingEn: string; closingAt: number; durationFrames: number;
 };
 const c = (f: number, a: number, b: number) => interpolate(f, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -89,7 +90,7 @@ export const GuidedDua = (p: GuidedDuaProps) => {
         <div style={{ position: "absolute", top: 880, width: "100%", textAlign: "center", direction: "rtl", font: "32px 'Noto Naskh Arabic'", color: "#d8b36a", textShadow: "0 2px 8px #000" }}>{p.source}</div>
       </div>
       <div style={{ position: "absolute", top: 940, left: 0, opacity: c(f, 15, 45) }}>
-        <Tasbih ticks={[p.pulseAt]} reading={{ from: first, to: last }} />
+        <Tasbih ticks={[p.pulseAt]} reading={{ from: first, to: last }} advance={p.lively} shimmer={p.lively} />
       </div>
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {p.phrases.map((x, i) => x.symbol ? <g key={i} opacity={c(f, x.from, x.from + 12) * (1 - c(f, x.to - 8, x.to + 6))}><Symbol kind={x.symbol} k={c(f, x.from, x.from + (x.to - x.from) * 0.8)} /></g> : null)}
@@ -98,7 +99,7 @@ export const GuidedDua = (p: GuidedDuaProps) => {
         <div style={{ direction: "rtl", font: "700 66px Amiri", lineHeight: 1.7, color: "#e9c277", textShadow: shadow }}>{p.closing}</div>
         <English text={p.closingEn} size={44} />
       </div>
-      <Dip frame={f} total={d * 2} frames={14} />
+      {!p.noDip && <Dip frame={f} total={d * 2} frames={14} />}
     </AbsoluteFill>
   );
 };

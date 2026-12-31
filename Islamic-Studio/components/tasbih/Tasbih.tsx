@@ -21,12 +21,13 @@ export const tickState = (frame: number, ticks: number[], lead = 40) => {
   return { count, inRep, since, done: count >= ticks.length };
 };
 
-export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40, pulse = true, reading }: { pulse?: boolean; /** guided dua without a count: the ring shows reading progress, no number and no bead slide */ reading?: { from: number; to: number }; /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
+export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLabel, lead = 40, pulse = true, reading, advance, shimmer }: { /** after the pulse one bead moves on (reading mode) */ advance?: boolean; /** a golden light travels along the strand */ shimmer?: boolean; pulse?: boolean; /** guided dua without a count: the ring shows reading progress, no number and no bead slide */ reading?: { from: number; to: number }; /** frames the ring takes to fill before the first tick */ lead?: number; ticks: number[]; material?: Material; width?: number; practiceLabel?: string }) => {
   const frame = useCurrentFrame();
   const total = ticks.length;
   const { count, inRep, since, done } = tickState(frame, ticks, lead);
   const slide = count ? interpolate(since, [0, pulse ? 9 : 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 0;
-  const pos = reading ? 0 : count ? count - 1 + slide : 0; // bead index at the centre
+  const step = advance && count ? interpolate(since, [13, 34], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) }) : 0;
+  const pos = reading ? step : count ? count - 1 + slide : 0; // bead index at the centre
   const read = reading ? interpolate(frame, [reading.from, reading.to], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 0;
   const [hi, body, edge, glow] = MAT[material];
   const H = 620, cx = width / 2, arcY = (dx: number) => 500 - (dx * dx) / 1500;
@@ -74,6 +75,7 @@ export const Tasbih = ({ ticks, material = "turquoise", width = 1080, practiceLa
       <path d={`M-40 ${arcY(-cx - 40)} Q${cx} ${2 * arcY(0) - arcY(cx + 40)} ${width + 40} ${arcY(cx + 40)}`} stroke="#D8B36A" strokeWidth={5} fill="none" opacity={0.85} />
       {pulse && count > 0 && <DhikrPulse cx={cx} cy={arcY(0)} r={70} since={since} />}
       {beads}
+      {shimmer && (() => { const x = ((frame * 7) % (width + 360)) - 180; return <><radialGradient id="shimmer"><stop offset="0" stopColor="#ffe3a8" stopOpacity="0.85" /><stop offset="1" stopColor="#ffd98a" stopOpacity="0" /></radialGradient><circle cx={x} cy={arcY(x - cx)} r={105} fill="url(#shimmer)" style={{ mixBlendMode: "screen" }} /></>; })()}
       {total >= 50 && Array.from({ length: Math.floor(total / 10) }, (_, k) => {
         const a = ((k + 1) * 10 * 2 * Math.PI) / total - Math.PI / 2;
         const at = ticks[(k + 1) * 10 - 1], lit = interpolate(frame, [at, at + 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });

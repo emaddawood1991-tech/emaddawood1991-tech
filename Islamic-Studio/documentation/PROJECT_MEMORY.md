@@ -74,3 +74,8 @@ Every episode, both videos, carries Arabic and English.
 ## Guided Dua module
 - `presets/styles/guided-dua.json`, composition `guided-dua`: for authentic supplications with no prescribed count. Progress ring, one pulse, fountain only, never a repetition number.
 - EP10: A هل العلم مكانة أم مسؤولية؟ (Dr. Nayef bin Nahar, original audio); B دعاء العلم النافع (Ibn Majah 925).
+
+## Episode 11 (2026-12-31): combined single-video format
+- On request, talk + guided dua + signature ending can be ONE video (composition `combined`, `src/combined.tsx`); the two-video rule stays the default.
+- A source with a music bed: `scripts/voice_only.py <media> <out.wav>` keeps the speaker only (offline UVR model). Run it BEFORE transcribing; transcription is far better on the isolated voice.
+- Guided dua options: `lively` (one bead advances after the pulse, travelling light), `noDip` (join to another scene). Ending: `SignatureEnding` in components/story/Compass.tsx.
