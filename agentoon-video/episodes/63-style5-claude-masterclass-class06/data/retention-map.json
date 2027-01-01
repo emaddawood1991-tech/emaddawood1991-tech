@@ -1,0 +1,387 @@
+{
+ "meta": {
+  "episode": 63,
+  "style": "Style 5",
+  "duration_s": 77.2,
+  "promise": "How to write, package, install and reuse your own Claude skill (claude.ai and Claude Code), with the official steps and a real tested example.",
+  "note": "Creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.0,
+   "phase": "HOOK",
+   "narration": "Still typing the same long prompt into Claude every day? Stop.",
+   "information": "Five repeated chats pile up on screen; the problem is recognisable",
+   "visual": "Golden-hour Dubai office; five stacked recreated chats fly into a 3D SKILL.md document",
+   "motion": "Chats stack in, merge, document turns in 3D \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Can one file really replace all those pasted prompts?",
+   "sfx": "power hit, pops per chat",
+   "transition": "chats fly into the document",
+   "claims": [
+    {
+     "text": "The repeated chats and the 3D document are illustrations",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "problem first"
+  },
+  {
+   "t0": 3.0,
+   "t1": 10.0,
+   "phase": "BOOST",
+   "narration": "Turn it into a reusable skill instead. A skill is a reusable set of instructions that teaches Claude how to perform a specific task.",
+   "information": "The five chats merge into one SKILL.md (WRITE ONCE. REUSE.) and what a skill is",
+   "visual": "SKILL.md card opens into instructions, templates, supporting files; ordinary prompt shown as retyped each chat",
+   "motion": "Card unfolds, chips build on spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 5,
+   "viewer_curiosity": "What goes inside one?",
+   "sfx": "chime on reusable, pops per chip",
+   "transition": "card transforms",
+   "claims": [
+    {
+     "text": "A skill is a folder with a SKILL.md (frontmatter name and description)",
+     "status": "verified",
+     "source": "support.claude.com How to create custom skills, read 1 Jan 2027"
+    },
+    {
+     "text": "Diagram is an illustration",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "before/after comparison"
+  },
+  {
+   "t0": 10.0,
+   "t1": 14.0,
+   "phase": "REHOOK",
+   "narration": "Whenever you need it. Let's create a skill for social media captions.",
+   "information": "The live build starts: a social-caption skill from one creation prompt",
+   "visual": "Monitor expands into a full-width RECREATED Claude chat, exact prompt types character by character",
+   "motion": "Monitor to insert zoom, typing, labels pop \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "What does Claude hand back?",
+   "sfx": "keyboard typing, sparkle at the end",
+   "transition": "monitor expands to full screen",
+   "claims": [
+    {
+     "text": "claude.ai window is RECREATED; the prompt is the exact text from the lesson",
+     "status": "recreated"
+    }
+   ],
+   "hook": "preview of the final result"
+  },
+  {
+   "t0": 14.0,
+   "t1": 18.3,
+   "phase": "REHOOK",
+   "narration": "Instead of explaining your brand every time, save your requirements inside one skill.",
+   "information": "The creation prompt starts typing: what will one prompt produce?",
+   "visual": "Monitor expands into a full-width RECREATED Claude chat, exact prompt types character by character",
+   "motion": "Monitor to insert zoom, typing, labels pop \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What does Claude hand back?",
+   "sfx": "keyboard typing, sparkle at the end",
+   "transition": "monitor expands to full screen",
+   "claims": [
+    {
+     "text": "claude.ai window is RECREATED; the prompt is the exact text from the lesson",
+     "status": "recreated"
+    }
+   ],
+   "hook": "a question with an upcoming answer"
+  },
+  {
+   "t0": 18.3,
+   "t1": 21.5,
+   "phase": "VALUE",
+   "narration": "The exact creation prompt types into Claude, character by character.",
+   "information": "The exact creation prompt typed character by character",
+   "visual": "Monitor expands into a full-width RECREATED Claude chat, exact prompt types character by character",
+   "motion": "Monitor to insert zoom, typing, labels pop \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What does Claude hand back?",
+   "sfx": "keyboard typing, sparkle at the end",
+   "transition": "monitor expands to full screen",
+   "claims": [
+    {
+     "text": "claude.ai window is RECREATED; the prompt is the exact text from the lesson",
+     "status": "recreated"
+    }
+   ]
+  },
+  {
+   "t0": 21.7,
+   "t1": 27.0,
+   "phase": "REHOOK",
+   "narration": "Claude writes the skill dot M D file and packs the folder into a zip. The skill folder must be the root of that zip.",
+   "information": "The real generated skill and the real unzip listing; folder at the ZIP root",
+   "visual": "Verbatim unzip -l listing with the skill folder row and SKILL.md highlighted",
+   "motion": "Rows light up on the spoken words, label chips \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Why does the zip layout matter?",
+   "sfx": "pops on folder and zip",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "ZIP must contain the skill folder as root",
+     "status": "verified",
+     "source": "support.claude.com How to create custom skills, read 1 Jan 2027"
+    },
+    {
+     "text": "unzip listing and generated SKILL.md are real output of a Claude Code CLI run on this build",
+     "status": "verified",
+     "source": "resources/claude-creation-run-VERBATIM.txt"
+    }
+   ],
+   "hook": "surprising feature"
+  },
+  {
+   "t0": 27.1,
+   "t1": 34.5,
+   "phase": "REHOOK",
+   "narration": "Download the zip file, open Claude's Plugins section, and upload it. If you're using the Customize interface, go to Skills and select Upload a skill.",
+   "information": "Two official upload paths exist, the new Plugins page and the older Customize > Skills page",
+   "visual": "Step cards for Plugins > Add > Upload plugin and Customize > Skills > + > Upload a skill",
+   "motion": "Steps light up in order on the spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 5,
+   "viewer_curiosity": "Which interface will I see?",
+   "sfx": "ticks per step, chime on select",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "Plugins > Add > Upload plugin (new) / Customize > Skills > + Create skill > Upload a skill (older)",
+     "status": "verified",
+     "source": "support.claude.com Use skills in Claude, read 1 Jan 2027"
+    }
+   ],
+   "hook": "surprising feature"
+  },
+  {
+   "t0": 34.9,
+   "t1": 39.7,
+   "phase": "REHOOK",
+   "narration": "Make sure code execution and file creation is switched on in your settings.",
+   "information": "Skills need code execution and file creation enabled",
+   "visual": "Official wording card: Settings > Capabilities > Code execution and file creation",
+   "motion": "Card pops, path chips appear \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Is that the reason mine would not work?",
+   "sfx": "pop, tick",
+   "transition": "cut to result",
+   "claims": [
+    {
+     "text": "Settings > Capabilities > Code execution and file creation (Create and edit files in the updated layout)",
+     "status": "verified",
+     "source": "support.claude.com Use skills in Claude, read 1 Jan 2027"
+    }
+   ],
+   "hook": "a common mistake"
+  },
+  {
+   "t0": 39.9,
+   "t1": 43.6,
+   "phase": "REHOOK",
+   "narration": "Now open a new chat and ask Claude to use your social caption skill.",
+   "information": "Plain request typed into a new chat; no pasted instructions",
+   "visual": "Real caption from the skill: hook, body, one CTA, five hashtags highlighted",
+   "motion": "Request types, answer blocks light up \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Does it really follow my rules?",
+   "sfx": "typing, chime on answer",
+   "transition": "monitor stays",
+   "claims": [
+    {
+     "text": "Caption is real output of the skill run in Claude Code CLI (claude.ai window not recorded)",
+     "status": "verified",
+     "source": "resources/claude-code-use-my-skill-VERBATIM.txt"
+    }
+   ],
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 43.6,
+   "t1": 46.9,
+   "phase": "PROOF",
+   "narration": "It already knows the structure and instructions.",
+   "information": "Real caption from the skill: hook, body, one CTA, five hashtags highlighted",
+   "visual": "Real caption from the skill: hook, body, one CTA, five hashtags highlighted",
+   "motion": "Request types, answer blocks light up \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Does it really follow my rules?",
+   "sfx": "typing, chime on answer",
+   "transition": "monitor stays",
+   "claims": [
+    {
+     "text": "Caption is real output of the skill run in Claude Code CLI (claude.ai window not recorded)",
+     "status": "verified",
+     "source": "resources/claude-code-use-my-skill-VERBATIM.txt"
+    }
+   ],
+   "hook": null
+  },
+  {
+   "t0": 47.3,
+   "t1": 54.2,
+   "phase": "REHOOK",
+   "narration": "Using Claude Code? Create a skill dot M D file inside your project's skills folder, then call it directly with a slash command.",
+   "information": "Claude Code method: .claude/skills/social-caption/SKILL.md",
+   "visual": "Animated folder tree and the exact SKILL.md from the lesson",
+   "motion": "Tree builds line by line, file fades in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "What does the slash command look like?",
+   "sfx": "ticks per level",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": ".claude/skills/<name>/SKILL.md",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/skills, read 1 Jan 2027"
+    }
+   ],
+   "hook": "new technique"
+  },
+  {
+   "t0": 54.6,
+   "t1": 58.7,
+   "phase": "REHOOK",
+   "narration": "The folder name becomes the command, so this one is slash social caption.",
+   "information": "Viewers may think /social-caption is built in; it is a skill we created, run for real",
+   "visual": "Terminal types /social-caption ... and shows the verbatim output; label: OUR OWN SKILL, NOT A BUILT-IN COMMAND",
+   "motion": "Typing, output blocks reveal, label pops \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Is that a built-in command?",
+   "sfx": "typing, chime",
+   "transition": "insert collapses back to the office",
+   "claims": [
+    {
+     "text": "Folder name becomes the slash command",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/skills, read 1 Jan 2027"
+    },
+    {
+     "text": "Output is verbatim from claude -p on this build",
+     "status": "verified",
+     "source": "resources/claude-code-social-caption-VERBATIM.txt"
+    }
+   ],
+   "hook": "common mistake"
+  },
+  {
+   "t0": 58.8,
+   "t1": 63.5,
+   "phase": "REHOOK",
+   "narration": "Reusable skills save repetitive work and improve consistency.",
+   "information": "BEFORE vs AFTER: repeated instructions across chats vs one reusable workflow",
+   "visual": "Before/after comparison in the office; banner: usage depends on the skill and the task, no guaranteed savings",
+   "motion": "Left column stacks, right column resolves to SKILL.md \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 5,
+   "viewer_curiosity": "What do I build first?",
+   "sfx": "pops on save/once",
+   "transition": "dissolve to the wide shot",
+   "claims": [
+    {
+     "text": "A skill's body loads only when used (so long reference material costs little until needed)",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/skills, read 1 Jan 2027"
+    },
+    {
+     "text": "No guaranteed token or money savings",
+     "status": "hypothetical"
+    }
+   ],
+   "hook": "before/after comparison"
+  },
+  {
+   "t0": 63.5,
+   "t1": 69.1,
+   "phase": "PAYOFF",
+   "narration": "They can help reduce unnecessary context. Build your workflow once instead of explaining it every time.",
+   "information": "Payoff: write once, reuse everywhere, with the honest caveat that usage depends on the skill and the task",
+   "visual": "Before/after comparison in the office; banner: usage depends on the skill and the task, no guaranteed savings",
+   "motion": "Left column stacks, right column resolves to SKILL.md \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What do I build first?",
+   "sfx": "pops on save/once",
+   "transition": "dissolve to the wide shot",
+   "claims": [
+    {
+     "text": "A skill's body loads only when used (so long reference material costs little until needed)",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/skills, read 1 Jan 2027"
+    },
+    {
+     "text": "No guaranteed token or money savings",
+     "status": "hypothetical"
+    }
+   ],
+   "delivers_promise": true
+  },
+  {
+   "t0": 69.5,
+   "t1": 77.2,
+   "phase": "CTA",
+   "narration": "That's Class Six. Save this lesson and follow Agentoon dot A I for Class Seven.",
+   "information": "Series progress and one follow CTA",
+   "visual": "Standing wide shot, full body with legs; CLASS 06/08 COMPLETE; FOLLOW @agentoon.ai; Real AI Tools \u2022 Skills \u2022 Automation",
+   "motion": "Banner springs in, Dawoud steps into the wide shot \u00b7 Dawoud: standing, legs and feet visible",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "What is Class Seven?",
+   "sfx": "step sounds, chime, sparkle",
+   "transition": "sunset into lit evening skyline",
+   "claims": [
+    {
+     "text": "Series count 06/08",
+     "status": "verified",
+     "source": "agentoon-video/docs/SKILL-REGISTRY.md (Style 5 registry)"
+    }
+   ]
+  }
+ ]
+}

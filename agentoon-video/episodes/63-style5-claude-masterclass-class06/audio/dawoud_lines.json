@@ -1,0 +1,46 @@
+[
+ {
+  "id": "l1",
+  "text": "Still typing the same long prompt into Claude every day? Stop. Turn it into a reusable skill instead."
+ },
+ {
+  "id": "l2",
+  "text": "A skill is a reusable set of instructions that teaches Claude how to perform a specific task, whenever you need it."
+ },
+ {
+  "id": "l3",
+  "text": "Let's create a skill for social media captions. Instead of explaining your brand every time, save your requirements inside one skill."
+ },
+ {
+  "id": "l3b",
+  "text": "Claude writes the skill dot M D file and packs the folder into a zip. The skill folder must be the root of that zip."
+ },
+ {
+  "id": "l4",
+  "text": "Download the zip file, open Claude's Plugins section, and upload it. If you're using the Customize interface, go to Skills and select Upload a skill."
+ },
+ {
+  "id": "l4b",
+  "text": "Make sure code execution and file creation is switched on in your settings."
+ },
+ {
+  "id": "l5",
+  "text": "Now open a new chat and ask Claude to use your social caption skill. It already knows the structure and instructions."
+ },
+ {
+  "id": "l6",
+  "text": "Using Claude Code? Create a skill dot M D file inside your project's skills folder, then call it directly with a slash command."
+ },
+ {
+  "id": "l6b",
+  "text": "The folder name becomes the command, so this one is slash social caption."
+ },
+ {
+  "id": "l7",
+  "text": "Reusable skills save repetitive work, improve consistency, and can help reduce unnecessary context. Build your workflow once instead of explaining it every time."
+ },
+ {
+  "id": "l8",
+  "text": "That's Class Six. Save this lesson and follow Agentoon.ai for Class Seven."
+ }
+]

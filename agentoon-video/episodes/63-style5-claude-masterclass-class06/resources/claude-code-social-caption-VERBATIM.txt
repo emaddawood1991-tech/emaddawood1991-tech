@@ -1,0 +1,24 @@
+# Social Media Caption: Claude Skills
+
+---
+
+**Stop teaching Claude the same thing twice.**
+
+Claude Skills are packaged instructions that transform how you work with Claude Code. Instead of explaining your deployment process, code review checklist, or project conventions every conversation — define them once.
+
+Skills can:
+→ Run built-in workflows (code reviews, debugging, brainstorming)
+→ Encode your team's specific processes
+→ Chain together for complex multi-step tasks
+→ Be shared across your entire organization
+
+Think of them as reusable expertise that Claude applies automatically when the context fits.
+
+**Explore available skills with `/skills` or invoke one directly with `/skill-name`.**
+
+#ClaudeAI #DeveloperProductivity #AIAssistant #CodingTools #Anthropic
+
+---
+
+*Character count: ~650 (suitable for LinkedIn; trim for X/Twitter)*
+exit 0

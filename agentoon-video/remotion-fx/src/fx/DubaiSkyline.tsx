@@ -25,8 +25,8 @@ export const DubaiSkyline: React.FC<{ plate: RainPlate; enabled?: boolean; child
   const { box } = plate; const url = `url(${staticFile(plate.mask)})`;
   const k = Math.max(box.w / SKY_W, box.h / SKY_H); const tx = (box.w - SKY_W * k) / 2, ty = box.h - SKY_H * k;
   const dx1 = -f * 0.018, dx2 = -f * 0.03, dx3 = -f * 0.05; const fw = wx ? wx.warp(f) : f; const c1 = (fw * 0.16) % CLOUD_W, c2 = (fw * 0.3) % CLOUD_W;
-  const d = wx ? wx.day : 0; const sun = wx ? wx.sun : 0;
-  const cf = d > 0 ? `brightness(${1 + 3.1 * d}) saturate(${1 - 0.55 * d})` : undefined; const tf = (k: number) => (d > 0 ? `brightness(${1 + k * d}) saturate(${1 - 0.3 * d}) hue-rotate(${-16 * d}deg)` : undefined);
+  const d = wx ? wx.day : 0; const sun = wx ? wx.sun : 0; const dusk = wx?.dusk ?? 0; const sunY = wx?.sunY ?? 0.7;
+  const cf = d > 0 ? `brightness(${1 + 3.1 * d}) saturate(${1 - 0.55 * d})` : dusk > 0 ? `sepia(${0.85 * dusk}) saturate(${1 + 1.6 * dusk}) hue-rotate(${-14 * dusk}deg) brightness(${1 + 1.5 * dusk})` : undefined; const tf = (k: number) => (d > 0 ? `brightness(${1 + k * d}) saturate(${1 - 0.3 * d}) hue-rotate(${-16 * d}deg)` : dusk > 0 ? `sepia(${0.55 * dusk}) saturate(${1 + 0.9 * dusk}) hue-rotate(${-10 * dusk}deg) brightness(${1 + 0.32 * k * dusk})` : undefined);
   const mx = (a: number[], b: number[], t: number) => `rgba(${a.map((v, i) => Math.round(v + (b[i] - v) * t)).join(",")})`;
   const img = (n: string, x: number, w: number, extra?: React.CSSProperties) => <Img src={P(n)} style={{ position: "absolute", left: x, top: 0, width: w, height: SKY_H, display: "block", ...extra }} />;
   return (
@@ -35,6 +35,8 @@ export const DubaiSkyline: React.FC<{ plate: RainPlate; enabled?: boolean; child
         <div style={{ position: "absolute", left: 0, top: 0, width: SKY_W, height: SKY_H, transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${k})` }}>
           {img("sky", 0, SKY_W)}
           {d > 0 ? <div style={{ position: "absolute", left: 0, top: 0, width: SKY_W, height: SKY_H, opacity: d, background: "linear-gradient(180deg, #4d98e0 0%, #7ab9ee 36%, #b9ddf4 66%, #f1e5c9 90%, #f0d6ad 100%)" }} /> : null}
+          {dusk > 0 ? <div style={{ position: "absolute", left: 0, top: 0, width: SKY_W, height: SKY_H, opacity: dusk, background: "linear-gradient(180deg, #2a2a72 0%, #5b3b8c 24%, #b4528a 46%, #ff7a55 68%, #ffb56b 86%, #ffd9a0 100%)" }} /> : null}
+          {dusk > 0 ? <div style={{ position: "absolute", left: 0, top: 0, width: SKY_W, height: SKY_H, opacity: dusk, background: `radial-gradient(circle at 72% ${Math.round(sunY * 100)}%, rgba(255,246,214,1) 0, rgba(255,214,140,.95) 2.6%, rgba(255,160,80,.55) 9%, rgba(255,120,70,.25) 24%, rgba(255,120,70,0) 52%)` }} /> : null}
           {sun > 0 ? <div style={{ position: "absolute", left: 0, top: 0, width: SKY_W, height: SKY_H, opacity: sun, background: "radial-gradient(circle at 76% 22%, rgba(255,251,230,.98) 0, rgba(255,240,180,.7) 3.2%, rgba(255,222,150,.32) 12%, rgba(255,214,140,.12) 30%, rgba(255,214,140,0) 52%)" }} /> : null}
           <div style={{ position: "absolute", left: 0, top: 0, width: SKY_W, height: SKY_H, overflow: "hidden" }}>
             <div style={{ position: "absolute", left: -c1 - 150, top: 0, width: CLOUD_W * 2, height: SKY_H, filter: cf, opacity: 1 - 0.18 * d }}>{img("cloudsB", 0, CLOUD_W)}{img("cloudsB", CLOUD_W, CLOUD_W)}</div>

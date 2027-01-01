@@ -1,0 +1,23 @@
+Here's a social media caption for your Claude Skills tutorial:
+
+---
+
+**Stop repeating yourself to AI.**
+
+Claude Skills let you teach Claude your workflows once — then reuse them forever. Think of them as saved instructions that activate when you need them.
+
+Here's what makes Skills powerful:
+• They capture your exact process, not generic prompts
+• They trigger automatically or on demand with a slash command
+• They can include reference files, checklists, and multi-step workflows
+• They're shareable — install community skills or create your own
+
+Whether you're standardizing code reviews, automating research, or building custom workflows, Skills turn Claude into a specialist that already knows how you work.
+
+**Watch the full tutorial to build your first skill in under 10 minutes.**
+
+#ClaudeAI #AIProductivity #DeveloperTools #PromptEngineering #AIWorkflows
+
+---
+
+Want me to adjust the tone (more casual/professional), shorten it for a specific platform like Twitter/X, or add any specific details about what your tutorial covers?

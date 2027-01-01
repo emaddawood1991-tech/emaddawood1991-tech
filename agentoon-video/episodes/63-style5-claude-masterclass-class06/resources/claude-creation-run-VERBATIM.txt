@@ -1,0 +1,22 @@
+Done! I've created the **social-caption** skill and packaged it as a ZIP.
+
+## What's Inside
+
+**SKILL.md** includes:
+- **Triggering description** — activates on "caption", "hashtags", "social post", "IG post", "TikTok caption", or social media promotion requests
+- **4-part caption structure:**
+  1. **Hook** — scroll-stopping first line with examples of strong vs weak hooks
+  2. **Educational body** — 2-4 short, scannable paragraphs
+  3. **Call to action** — exactly one CTA matched to content goal
+  4. **Hashtags** — exactly 5 (2 broad, 2 niche, 1 specific)
+- **No-invention rule** — explicitly prohibits making up statistics or studies; provides alternative phrasing patterns
+- **Platform guidance** — differences between Instagram and TikTok
+- **Full example** — complete caption demonstrating the structure
+- **Tone guidelines** — confident, helpful, specific, conversational
+
+## To Install
+
+Unzip and place the `social-caption/` folder in your Claude skills directory (typically `~/.claude/skills/` or your project's `.claude/skills/`).
+
+Then invoke with `/social-caption` or let it trigger naturally when you ask for social media captions.
+exit 0

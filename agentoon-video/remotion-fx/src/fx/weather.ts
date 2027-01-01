@@ -10,7 +10,7 @@
  */
 export const WX0 = 600, WX1 = 1050;
 const sm = (f: number, a: number, b: number) => { const t = Math.min(1, Math.max(0, (f - a) / (b - a))); return t * t * (3 - 2 * t); };
-export type Wx = { rain: number; wet: number; day: number; sun: number; light: number; warp: (f: number) => number };
+export type Wx = { rain: number; wet: number; day: number; sun: number; light: number; warp: (f: number) => number; dusk?: number; sunY?: number; night?: number };   // dusk/sunY/night (Class 06, 2027-01-01): optional golden-hour to evening sky; absent = unchanged behaviour
 export const wxWarp = (f: number) => { const t = Math.min(1, Math.max(0, (f - 620) / 360)); return f + 5 * 360 * (t / 2 - Math.sin(2 * Math.PI * t) / (4 * Math.PI)); };
 export const wxAt = (f: number): Wx => ({
   rain: 1 - sm(f, WX0, 900), wet: 1 - sm(f, WX0 + 60, 1060), day: sm(f, WX0, WX1), sun: sm(f, 760, 1050), light: sm(f, 640, 1050), warp: wxWarp,

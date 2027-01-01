@@ -1,0 +1,26 @@
+{
+ "chat": {
+  "hook": "Stop repeating yourself to AI.",
+  "body": "Claude Skills let you teach Claude your workflows once \u2014 then reuse them forever. Think of them as saved instructions that activate when you need them.",
+  "cta": "Watch the full tutorial to build your first skill in under 10 minutes.",
+  "tags": "#ClaudeAI #AIProductivity #DeveloperTools #PromptEngineering #AIWorkflows"
+ },
+ "cli": {
+  "hook": "Stop teaching Claude the same thing twice.",
+  "body": "Claude Skills are packaged instructions that transform how you work with Claude Code. Instead of explaining your deployment process, code review checklist, or project conventions every conversation \u2014 define them once.",
+  "cta": "Explore available skills with `/skills` or invoke one directly with `/skill-name`.",
+  "tags": "# Social Media Caption: Claude Skills"
+ },
+ "zip": [
+  "Archive:  ../episodes/63-style5-claude-masterclass-class06/resources/generated-social-caption.zip",
+  "  Length      Date    Time    Name",
+  "---------  ---------- -----   ----",
+  "        0  2027-01-01 14:36   social-caption/",
+  "     4587  2027-01-01 14:36   social-caption/SKILL.md",
+  "---------                     -------",
+  "     4587                     2 files"
+ ],
+ "genDesc": "Generate professional Instagram and TikTok captions with a strong hook, educational content, call to action, and hashtags. Use this skill whenever someone asks for social media captions, Instagram posts, TikTok descriptions, reel captions, or wants help writing engaging short-form social content. Also trigger when the user mentions \"caption\", \"hashtags\", \"social post\", \"IG post\", \"TikTok caption\", or wants to promote something on social media.",
+ "genBytes": 4587,
+ "briefSkill": "---\nname: social-caption\ndescription: Create professional social media captions.\n---\n\nWrite a strong hook, concise educational content,\none call to action and five relevant hashtags.\nNever invent facts or statistics.\n"
+}
