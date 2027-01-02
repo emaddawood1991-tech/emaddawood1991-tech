@@ -1,0 +1,61 @@
+{
+ "title": "Business Expense Dashboard - Implementation Plan",
+ "arch": [
+  "index.html: structure + inline SVG chart",
+  "styles.css: mobile-first responsive styles",
+  "app.js: data management, rendering, chart logic"
+ ],
+ "cats": "Travel, Meals, Office Supplies, Software, Marketing, Utilities, Other",
+ "components": [
+  [
+   "Summary Cards",
+   "Total expenses, this month, category count"
+  ],
+  [
+   "Category Filter",
+   "Dropdown to filter list and chart"
+  ],
+  [
+   "Bar Chart",
+   "Horizontal bars by category (SVG)"
+  ],
+  [
+   "Add Form",
+   "Description, amount, category, date"
+  ],
+  [
+   "Expense Table",
+   "List with delete buttons"
+  ]
+ ],
+ "verify": [
+  "Open at 390px width: no horizontal overflow",
+  "Add expense, refresh: data persists",
+  "Filter by category: list and chart update",
+  "Delete expense: totals recalculate",
+  "'Sample data' badge visible"
+ ],
+ "prompt": "Build a responsive business expense dashboard using HTML, CSS and JavaScript. Include sample expenses, a category filter, automatic totals, a chart and the ability to add or delete expenses. Store data locally. First propose an implementation plan. After approval, build the application and test its functionality. Do not install unnecessary dependencies.",
+ "seg": [
+  [
+   0,
+   78
+  ],
+  [
+   78,
+   211
+  ],
+  [
+   211,
+   265
+  ],
+  [
+   265,
+   315
+  ],
+  [
+   315,
+   355
+  ]
+ ]
+}

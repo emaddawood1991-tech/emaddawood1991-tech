@@ -1,0 +1,28 @@
+{
+ "speaker": "dawoud",
+ "label": "Dawoud (the owner's own voice)",
+ "engine": "chatterbox",
+ "reference": "assets/style4/voices/dawoud-chatterbox-reference.wav",
+ "reference_sha256": "a24726e793b83a81fde10974a7e0af4125d9f2518936a9da514958689693bc4f",
+ "post_processing": "Dawoud Studio Voice (version B)",
+ "studio_chain_applied": true,
+ "lock": "voice-lock-2026-12-26",
+ "lines": [
+  "l1",
+  "l1b",
+  "l2",
+  "l3",
+  "l4",
+  "l4b",
+  "l5",
+  "l5b",
+  "l6",
+  "l6b",
+  "l7",
+  "l7b",
+  "l8",
+  "l9",
+  "l10"
+ ],
+ "generated_utc": "2027-01-02T17:29:58Z"
+}

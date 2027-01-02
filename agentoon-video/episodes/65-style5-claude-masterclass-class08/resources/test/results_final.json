@@ -1,0 +1,76 @@
+{
+ "res": [
+  {
+   "n": "0 sample data loads",
+   "pass": true,
+   "d": "rows=8 total=1267"
+  },
+  {
+   "n": "0 sample badge visible",
+   "pass": true
+  },
+  {
+   "n": "0 total equals sum of rows",
+   "pass": true,
+   "d": "sum=1267.00 shown=1267"
+  },
+  {
+   "n": "1 add: total rises by 42.50",
+   "pass": true,
+   "d": "before=1267 after=1309.5"
+  },
+  {
+   "n": "1 add: one more row",
+   "pass": true,
+   "d": "rows 8->9"
+  },
+  {
+   "n": "2 filter: only Meals rows",
+   "pass": true,
+   "d": "[\"Meals\",\"Meals\",\"Meals\"]"
+  },
+  {
+   "n": "2 filter: filtered total matches listed rows",
+   "pass": true,
+   "d": "filtered total 347.5 vs rows 347.50"
+  },
+  {
+   "n": "2 filter: overall total unchanged",
+   "pass": true
+  },
+  {
+   "n": "3 delete: total drops by deleted amount",
+   "pass": true,
+   "d": "deleted \"Printer paper\" 32: 1309.5->1277.5"
+  },
+  {
+   "n": "3 delete: one fewer row",
+   "pass": true,
+   "d": "rows 9->8"
+  },
+  {
+   "n": "4 persistence: total unchanged after refresh",
+   "pass": true,
+   "d": "1277.5 -> 1277.5"
+  },
+  {
+   "n": "4 persistence: new expense kept",
+   "pass": true
+  },
+  {
+   "n": "4 persistence: deleted expense stays deleted",
+   "pass": true
+  },
+  {
+   "n": "5 mobile 390px: no horizontal overflow",
+   "pass": true,
+   "d": "overflow px=0"
+  },
+  {
+   "n": "no console or page errors",
+   "pass": true,
+   "d": ""
+  }
+ ],
+ "errs": []
+}

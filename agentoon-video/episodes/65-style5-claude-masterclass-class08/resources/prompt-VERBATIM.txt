@@ -1,0 +1,1 @@
+Build a responsive business expense dashboard using HTML, CSS and JavaScript. Include sample expenses, a category filter, automatic totals, a chart and the ability to add or delete expenses. Store data locally. First propose an implementation plan. After approval, build the application and test its functionality. Do not install unnecessary dependencies.

@@ -1,0 +1,439 @@
+{
+ "meta": {
+  "episode": 65,
+  "style": "Style 5",
+  "duration_s": 88.8,
+  "promise": "One brief, a reviewed plan, a build and real browser tests turn a prompt into a working expense dashboard, using everything from the eight classes.",
+  "note": "Creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.6,
+   "phase": "HOOK",
+   "hook": "result first",
+   "narration": "Eight classes later, let's put everything together and build a real application with Claude.",
+   "information": "The finished expense dashboard, running: summary cards, a category chart, totals",
+   "visual": "Golden Dubai sunset; the monitor expands into a browser window with the real dashboard (screenshots); banner FROM ONE PROMPT TO A WORKING APP \u00b7 CLASS 08/08",
+   "motion": "Insert expands, rings draw round the cards and chart, push-in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Did one prompt really build that?",
+   "sfx": "power hit, ticks, pops",
+   "transition": "monitor expands to an insert",
+   "claims": [
+    {
+     "text": "The dashboard shown is a real screenshot of the app Claude Code built in this class (sample data is fictional and labelled)",
+     "status": "verified",
+     "source": "resources/expense-dashboard + resources/test/results_final.json"
+    }
+   ]
+  },
+  {
+   "t0": 3.6,
+   "t1": 9.0,
+   "phase": "BOOST",
+   "hook": "preview of the final result",
+   "narration": "Here it is, running in a real browser. The secret isn't sending more prompts.",
+   "information": "It was tested in a real Chromium browser; the method matters more than the number of prompts",
+   "visual": "Browser window crossfades through add, filter states; caption highlights the claim",
+   "motion": "Screens change on the spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "What is the method, then?",
+   "sfx": "pops",
+   "transition": "insert holds, then office returns",
+   "claims": [
+    {
+     "text": "Tested with Playwright in Chromium: 15 of 15 checks pass",
+     "status": "verified",
+     "source": "episodes/65-*/resources/test/results_final.json"
+    }
+   ]
+  },
+  {
+   "t0": 9.0,
+   "t1": 14.8,
+   "phase": "REHOOK",
+   "hook": "new technique",
+   "narration": "It's choosing the right model, giving clear instructions, planning your work and verifying the result.",
+   "information": "The five-stage workflow PLAN, BUILD, TEST, IMPROVE, DELIVER that the rest of the class follows",
+   "visual": "Five 3D stage cards connected by flowing lines, building on the spoken words; progress rail at the bottom",
+   "motion": "Cards rise in sequence, lines flow, push-in from wide to medium \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 5,
+   "viewer_curiosity": "What does each stage look like for real?",
+   "sfx": "pops, whoosh",
+   "transition": "cards dissolve into the model choices",
+   "claims": [
+    {
+     "text": "The workflow diagram is a method illustration, not a result",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 14.8,
+   "t1": 21.3,
+   "phase": "REHOOK",
+   "hook": "real demonstration",
+   "narration": "Start with an efficient model for everyday work. Reserve more powerful reasoning for tasks that actually need it.",
+   "information": "Four model tiers named from the Claude Code docs: Haiku, Sonnet, Opus and the heaviest tier, and when to use each",
+   "visual": "Four model cards light up on the spoken words, each with its /model command",
+   "motion": "Cards glow in sequence \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Which one should I use for this job?",
+   "sfx": "ticks on each card",
+   "transition": "cards fade to the monitor insert",
+   "claims": [
+    {
+     "text": "Model names and the /model command come from the Claude Code model-config page",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/model-config, read 2 Jan 2027"
+    },
+    {
+     "text": "No speed, quality or price comparison is shown",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 25.0,
+   "phase": "REHOOK",
+   "hook": "command",
+   "narration": "Instead of requesting every feature separately, give Claude a clear objective,",
+   "information": "The exact mission prompt types out on screen: an expense dashboard with filter, totals, chart, add/delete, local storage, plan first",
+   "visual": "Claude Code terminal card, prompt typing at a readable size",
+   "motion": "Typing with caret, zoom into the prompt \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Will that prompt be enough?",
+   "sfx": "typing",
+   "transition": "monitor insert",
+   "claims": [
+    {
+     "text": "The prompt shown is the exact text given to Claude Code in the real run",
+     "status": "verified",
+     "source": "resources/prompt-VERBATIM.txt"
+    },
+    {
+     "text": "The terminal card is a RECREATED layout around the verbatim text",
+     "status": "recreated"
+    }
+   ]
+  },
+  {
+   "t0": 25.0,
+   "t1": 28.5,
+   "phase": "VALUE",
+   "narration": "requirements and a definition of success.",
+   "information": "What a good brief contains: an objective, requirements, a plan-first instruction and a definition of success (it works when it passes the checks)",
+   "visual": "Prompt keeps typing; first two sentences (objective, requirements) are already on screen",
+   "motion": "Typing with caret, zoom into the prompt \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What are the four parts called?",
+   "sfx": "typing",
+   "transition": "monitor insert",
+   "claims": [
+    {
+     "text": "The prompt shown is the exact text given to Claude Code",
+     "status": "verified",
+     "source": "resources/prompt-VERBATIM.txt"
+    }
+   ]
+  },
+  {
+   "t0": 28.5,
+   "t1": 32.1,
+   "phase": "REHOOK",
+   "hook": "step change",
+   "narration": "Objective. Requirements. Planning. Testing.",
+   "information": "The prompt splits into four colour-coded parts: objective, requirements, planning, testing",
+   "visual": "The four parts of the prompt get highlighted and labelled one by one",
+   "motion": "Colour highlights and labels on the spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Where do I put my own plan step?",
+   "sfx": "pops",
+   "transition": "card stays, plan screen follows",
+   "claims": [
+    {
+     "text": "The four parts are the structure of the verbatim prompt",
+     "status": "verified",
+     "source": "resources/prompt-VERBATIM.txt"
+    }
+   ]
+  },
+  {
+   "t0": 32.1,
+   "t1": 36.5,
+   "phase": "PROOF",
+   "narration": "Use Plan Mode to review Claude's approach before it starts editing. Fix misunderstandings here instead of rebuilding everything later.",
+   "information": "The real plan Claude Code returned in plan mode: three files, components, and the checks it promised to run",
+   "visual": "Plan Mode screen with verbatim excerpts of the real plan; blueprint to structure",
+   "motion": "Lines build on the words, zoom to the verification list \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Will I be able to approve it?",
+   "sfx": "tick, pop",
+   "transition": "plan stays",
+   "claims": [
+    {
+     "text": "The plan text is a verbatim excerpt of a real plan-mode run (Claude Code CLI 2.1.358)",
+     "status": "verified",
+     "source": "resources/plan-mode-output-VERBATIM.md"
+    },
+    {
+     "text": "The terminal card is RECREATED around the verbatim text",
+     "status": "recreated"
+    }
+   ]
+  },
+  {
+   "t0": 36.5,
+   "t1": 42.6,
+   "phase": "REHOOK",
+   "hook": "new information",
+   "narration": "Review the plan, approve it, and only then let Claude build.",
+   "information": "The approval moment: the plan is approved and only then does the build start; the three files appear",
+   "visual": "Approve button turns green, three file chips slide into place",
+   "motion": "Button pulse, chips stagger in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What else is already in my toolbox?",
+   "sfx": "chime, sparkle",
+   "transition": "plan dissolves into four tool cards",
+   "claims": [
+    {
+     "text": "The approve step is the normal Claude Code plan flow",
+     "status": "hypothetical"
+    }
+   ]
+  },
+  {
+   "t0": 42.6,
+   "t1": 50.2,
+   "phase": "REHOOK",
+   "hook": "unexpected demo",
+   "narration": "Reuse your existing Skills, connect external tools only when necessary, and keep your project instructions focused.",
+   "information": "Three things from earlier classes that make a project cheaper to work in: the project's CLAUDE.md, a reusable Skill, and connectors only when needed",
+   "visual": "Four cards: the real CLAUDE.md for this project, the Class 06 skill, connectors, context numbers",
+   "motion": "Cards light up on the spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "How big is my context right now?",
+   "sfx": "pops",
+   "transition": "cards stay",
+   "claims": [
+    {
+     "text": "CLAUDE.md shown is the real file used in the run",
+     "status": "verified",
+     "source": "resources/expense-dashboard/CLAUDE.md"
+    },
+    {
+     "text": "Connector note: official usage page says tools and connectors are token-intensive",
+     "status": "verified",
+     "source": "support.claude.com 11647753, read 2 Jan 2027"
+    },
+    {
+     "text": "Connector chips are examples",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 50.2,
+   "t1": 55.5,
+   "phase": "REHOOK",
+   "hook": "real demonstration",
+   "narration": "Keep an eye on your context with slash context, and summarize with slash compact.",
+   "information": "Real numbers from Class 07: messages 21.8k tokens (10.9%), free space 141k; /compact took the conversation from 59,402 to 32,395 tokens",
+   "visual": "Context card with the real /context rows and the real compact before/after fields",
+   "motion": "Numbers count in, arrow draws \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Now let's build it.",
+   "sfx": "ticks",
+   "transition": "office returns",
+   "claims": [
+    {
+     "text": "/context and /compact numbers come from real runs made for Class 07 on a tiny demo project; not typical savings",
+     "status": "verified",
+     "source": "episodes/64-*/resources"
+    }
+   ]
+  },
+  {
+   "t0": 55.5,
+   "t1": 58.5,
+   "phase": "REHOOK",
+   "hook": "challenge",
+   "narration": "Now let Claude build the application. But don't stop at the first result.",
+   "information": "The build result: three real files, about 1,100 lines of plain HTML, CSS and JavaScript",
+   "visual": "Build result card with the real file line counts",
+   "motion": "Lines tick in, wipe to the browser \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What will the tests find?",
+   "sfx": "typing, chime",
+   "transition": "card wipes to the real browser window",
+   "claims": [
+    {
+     "text": "File sizes are from the files Claude Code produced (135 + 493 + 508 lines at first build)",
+     "status": "verified",
+     "source": "resources/claude-code-build-result-VERBATIM.md"
+    }
+   ]
+  },
+  {
+   "t0": 58.5,
+   "t1": 63.4,
+   "phase": "PROOF",
+   "narration": "Test the buttons, calculations, filters and mobile layout.",
+   "information": "Real browser test screenshots in Chromium: the checks list across the bottom fills in",
+   "visual": "Browser window with real screenshots and a six-chip check row",
+   "motion": "Screens change with each check \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Did it pass everything?",
+   "sfx": "ticks",
+   "transition": "stays",
+   "claims": [
+    {
+     "text": "All test screenshots are real Playwright captures of the built app",
+     "status": "verified",
+     "source": "resources/test/results_final.json"
+    }
+   ]
+  },
+  {
+   "t0": 63.4,
+   "t1": 69.4,
+   "phase": "REHOOK",
+   "hook": "before/after",
+   "narration": "Add an expense. Check the total. Filter by category. Delete one. Refresh the page. Then switch to mobile.",
+   "information": "Six real checks pass in order, and one gap found in testing (no total for a filtered list) that Claude then fixed",
+   "visual": "Screenshots for add (total $1,309.50), filter (Meals $347.50), delete, refresh, 390 px phone; IMPROVE badge",
+   "motion": "Step-by-step screenshots, phone scrolls \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 6,
+   "viewer_curiosity": "Is there a lesson in the bug?",
+   "sfx": "type, chimes, pops",
+   "transition": "insert closes to the office",
+   "claims": [
+    {
+     "text": "The filtered total was missing on the first build and added after the first test round",
+     "status": "verified",
+     "source": "resources/test/results_round1.json + claude-code-fix-result-VERBATIM.md"
+    },
+    {
+     "text": "The sample data is fictional and labelled",
+     "status": "verified",
+     "source": "resources/expense-dashboard/app.js"
+    }
+   ]
+  },
+  {
+   "t0": 69.4,
+   "t1": 76.0,
+   "phase": "REHOOK",
+   "hook": "unexpected comparison",
+   "narration": "Now you know how to choose models, organize projects, connect tools, automate work, create Skills and manage your usage.",
+   "information": "The full eight-class recap: each class card checks off, a progress bar reaches 8/8",
+   "visual": "Grid of frames from Classes 01 to 07 plus the finished app, a progress bar and 8/8 CLASSES COMPLETED",
+   "motion": "Cards pop in one by one, bar fills \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 5,
+   "viewer_curiosity": "What did I forget?",
+   "sfx": "pops, chime",
+   "transition": "grid fades to the wide shot",
+   "claims": [
+    {
+     "text": "Recap frames are from the earlier Agentoon.ai class previews",
+     "status": "verified",
+     "source": "agentoon-video/episodes/54..58,63,64"
+    }
+   ]
+  },
+  {
+   "t0": 76.0,
+   "t1": 80.8,
+   "phase": "PAYOFF",
+   "narration": "AI isn't just about asking questions. It's about building smarter workflows.",
+   "information": "The promise is delivered: one brief, a plan, a build and real tests produced a working app",
+   "visual": "Standing wide shot, Dawoud full body beside the lit skyline; banner CLAUDE MASTERCLASS 8/8 COMPLETED",
+   "motion": "Banner springs in, Dawoud walks into the wide shot, legs and feet visible \u00b7 Dawoud: standing",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 3,
+   "delivers_promise": true,
+   "viewer_curiosity": "What can I build next?",
+   "sfx": "steps, chime",
+   "transition": "evening city glow",
+   "claims": [
+    {
+     "text": "The app was built from the class prompt and passes the real tests shown",
+     "status": "verified",
+     "source": "resources/test/results_final.json"
+    }
+   ]
+  },
+  {
+   "t0": 80.8,
+   "t1": 88.8,
+   "phase": "CTA",
+   "narration": "Congratulations, you've completed the Agentoon.ai Claude masterclass.",
+   "information": "Series complete plus one follow CTA; the robot cameos to celebrate",
+   "visual": "Dawoud and the robot, full bodies with legs, night skyline; CONGRATULATIONS \u00b7 COMPLETED; FOLLOW @agentoon.ai; Real AI Tools \u2022 Skills \u2022 Automation",
+   "motion": "Robot cameo enters and celebrates, signature text builds \u00b7 Dawoud: standing, legs and feet visible",
+   "robot": "original Agentoon robot (celebrating, legs visible)",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "Where do I learn more?",
+   "sfx": "sparkles",
+   "transition": "holds on the night skyline",
+   "claims": [
+    {
+     "text": "Series count 08/08",
+     "status": "verified",
+     "source": "agentoon-video/docs/SKILL-REGISTRY.md"
+    }
+   ]
+  }
+ ]
+}

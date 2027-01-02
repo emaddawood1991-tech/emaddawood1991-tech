@@ -1,0 +1,62 @@
+[
+ {
+  "id": "l1",
+  "text": "Eight classes later, let's put everything together and build a real application with Claude."
+ },
+ {
+  "id": "l1b",
+  "text": "Here it is, running in a real browser."
+ },
+ {
+  "id": "l2",
+  "text": "The secret isn't sending more prompts. It's choosing the right model, giving clear instructions, planning your work and verifying the result."
+ },
+ {
+  "id": "l3",
+  "text": "Start with an efficient model for everyday work. Reserve more powerful reasoning for tasks that actually need it."
+ },
+ {
+  "id": "l4",
+  "text": "Instead of requesting every feature separately, give Claude a clear objective, requirements and a definition of success."
+ },
+ {
+  "id": "l4b",
+  "text": "Objective. Requirements. Planning. Testing."
+ },
+ {
+  "id": "l5",
+  "text": "Use Plan Mode to review Claude's approach before it starts editing. Fix misunderstandings here instead of rebuilding everything later."
+ },
+ {
+  "id": "l5b",
+  "text": "Review the plan, approve it, and only then let Claude build."
+ },
+ {
+  "id": "l6",
+  "text": "Reuse your existing Skills, connect external tools only when necessary, and keep your project instructions focused."
+ },
+ {
+  "id": "l6b",
+  "text": "Keep an eye on your context with slash context, and summarize with slash compact."
+ },
+ {
+  "id": "l7",
+  "text": "Now let Claude build the application. But don't stop at the first result. Test the buttons, calculations, filters and mobile layout."
+ },
+ {
+  "id": "l7b",
+  "text": "Add an expense. Check the total. Filter by category. Delete one. Refresh the page. Then switch to mobile."
+ },
+ {
+  "id": "l8",
+  "text": "Now you know how to choose models, organize projects, connect tools, automate work, create Skills and manage your usage."
+ },
+ {
+  "id": "l9",
+  "text": "AI isn't just about asking questions. It's about building smarter workflows."
+ },
+ {
+  "id": "l10",
+  "text": "Congratulations, you've completed the Agentoon.ai Claude masterclass."
+ }
+]

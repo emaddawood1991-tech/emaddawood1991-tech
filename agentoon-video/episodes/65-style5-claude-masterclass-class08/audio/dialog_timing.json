@@ -1,0 +1,110 @@
+{
+ "total": 86.23,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Eight classes later, let's put everything together and build a real application with Claude.",
+   "show": "FROM ONE PROMPT TO A WORKING APP",
+   "start": 0.15,
+   "end": 4.28
+  },
+  {
+   "id": "l1b",
+   "text": "Here it is, running in a real browser.",
+   "show": "CLASS 08/08",
+   "start": 4.5,
+   "end": 7.073
+  },
+  {
+   "id": "l2",
+   "text": "The secret isn't sending more prompts. It's choosing the right model, giving clear instructions, planning your work and verifying the result.",
+   "show": "PLAN \u2192 BUILD \u2192 TEST \u2192 IMPROVE \u2192 DELIVER",
+   "start": 7.293,
+   "end": 14.264
+  },
+  {
+   "id": "l3",
+   "text": "Start with an efficient model for everyday work. Reserve more powerful reasoning for tasks that actually need it.",
+   "show": "CHOOSE THE RIGHT MODEL",
+   "start": 14.784,
+   "end": 20.735
+  },
+  {
+   "id": "l4",
+   "text": "Instead of requesting every feature separately, give Claude a clear objective, requirements and a definition of success.",
+   "show": "ONE CLEAR MISSION",
+   "start": 21.255,
+   "end": 27.979
+  },
+  {
+   "id": "l4b",
+   "text": "Objective. Requirements. Planning. Testing.",
+   "show": "OBJECTIVE \u00b7 REQUIREMENTS \u00b7 PLANNING \u00b7 TESTING",
+   "start": 28.499,
+   "end": 31.842
+  },
+  {
+   "id": "l5",
+   "text": "Use Plan Mode to review Claude's approach before it starts editing. Fix misunderstandings here instead of rebuilding everything later.",
+   "show": "PLAN FIRST. BUILD SECOND.",
+   "start": 32.062,
+   "end": 38.713
+  },
+  {
+   "id": "l5b",
+   "text": "Review the plan, approve it, and only then let Claude build.",
+   "show": "APPROVE THE PLAN",
+   "start": 39.233,
+   "end": 42.407
+  },
+  {
+   "id": "l6",
+   "text": "Reuse your existing Skills, connect external tools only when necessary, and keep your project instructions focused.",
+   "show": "SKILLS \u00b7 TOOLS \u00b7 INSTRUCTIONS",
+   "start": 42.627,
+   "end": 49.678
+  },
+  {
+   "id": "l6b",
+   "text": "Keep an eye on your context with slash context, and summarize with slash compact.",
+   "show": "/context \u00b7 /compact",
+   "start": 50.198,
+   "end": 55.315
+  },
+  {
+   "id": "l7",
+   "text": "Now let Claude build the application. But don't stop at the first result. Test the buttons, calculations, filters and mobile layout.",
+   "show": "BUILD \u2192 TEST \u2192 VERIFY",
+   "start": 55.535,
+   "end": 62.871
+  },
+  {
+   "id": "l7b",
+   "text": "Add an expense. Check the total. Filter by category. Delete one. Refresh the page. Then switch to mobile.",
+   "show": "SIX CHECKS",
+   "start": 63.391,
+   "end": 69.205
+  },
+  {
+   "id": "l8",
+   "text": "Now you know how to choose models, organize projects, connect tools, automate work, create Skills and manage your usage.",
+   "show": "8/8 CLASSES COMPLETED",
+   "start": 69.425,
+   "end": 75.454
+  },
+  {
+   "id": "l9",
+   "text": "AI isn't just about asking questions. It's about building smarter workflows.",
+   "show": "CLAUDE MASTERCLASS",
+   "start": 75.974,
+   "end": 80.263
+  },
+  {
+   "id": "l10",
+   "text": "Congratulations, you've completed the Agentoon.ai Claude masterclass.",
+   "show": "COMPLETED",
+   "start": 80.783,
+   "end": 85.31
+  }
+ ]
+}
