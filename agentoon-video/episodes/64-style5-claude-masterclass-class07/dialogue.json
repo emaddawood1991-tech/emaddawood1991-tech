@@ -1,0 +1,80 @@
+[
+ {
+  "id": "l1",
+  "speaker": "dawoud",
+  "text": "Running out of Claude usage too quickly? You might be wasting tokens without realizing it.",
+  "show": "STOP WASTING CLAUDE USAGE"
+ },
+ {
+  "id": "l1b",
+  "speaker": "dawoud",
+  "text": "Here are six practical ways to stop it.",
+  "show": "6 CLAUDE USAGE TIPS"
+ },
+ {
+  "id": "l2",
+  "speaker": "dawoud",
+  "text": "Claude uses part of its available capacity to process your conversation, attachments and connected tools. Longer conversations can consume more usage.",
+  "show": "CONTEXT = CONVERSATION + FILES + TOOLS"
+ },
+ {
+  "id": "l3",
+  "speaker": "dawoud",
+  "text": "First, open Claude's settings and select Usage. On supported plans, you can monitor your session and weekly limits.",
+  "show": "01 \u2014 CHECK YOUR USAGE"
+ },
+ {
+  "id": "l3b",
+  "speaker": "dawoud",
+  "text": "You'll also see when each limit resets.",
+  "show": "SESSION AND WEEKLY RESET TIMES"
+ },
+ {
+  "id": "l4",
+  "speaker": "dawoud",
+  "text": "Starting an unrelated task? Open a new conversation instead of carrying unnecessary information from your previous chat.",
+  "show": "02 \u2014 NEW TASK, NEW CHAT"
+ },
+ {
+  "id": "l5",
+  "speaker": "dawoud",
+  "text": "In Claude Code, type slash context. This shows what's occupying your current context window.",
+  "show": "03 \u2014 /context"
+ },
+ {
+  "id": "l6",
+  "speaker": "dawoud",
+  "text": "When your coding conversation becomes too long, use slash compact. It summarizes the conversation while keeping important information for your next steps.",
+  "show": "04 \u2014 /compact"
+ },
+ {
+  "id": "l6b",
+  "speaker": "dawoud",
+  "text": "Compaction can lose some detail, and it doesn't restore your usage limits.",
+  "show": "SUMMARIZE YOUR CONTEXT"
+ },
+ {
+  "id": "l7",
+  "speaker": "dawoud",
+  "text": "Finished one task and starting something completely different? Save your progress, then use slash clear to start with fresh conversational context.",
+  "show": "05 \u2014 /clear"
+ },
+ {
+  "id": "l7b",
+  "speaker": "dawoud",
+  "text": "It doesn't delete your project files, and it doesn't reset your usage allowance.",
+  "show": "START FRESH"
+ },
+ {
+  "id": "l8",
+  "speaker": "dawoud",
+  "text": "Finally, use lower effort for simple tasks, and enable research or connected tools only when you actually need them.",
+  "show": "06 \u2014 MATCH EFFORT TO TASK"
+ },
+ {
+  "id": "l9",
+  "speaker": "dawoud",
+  "text": "Work smarter with Claude, not longer. Save this lesson and follow Agentoon.ai for our final class.",
+  "show": "CLASS 07/08 COMPLETE"
+ }
+]

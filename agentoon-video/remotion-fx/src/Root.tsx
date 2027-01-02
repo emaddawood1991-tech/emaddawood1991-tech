@@ -19,6 +19,7 @@ import { Ep60, Ep60QC, Ep60Cover, EP60_FRAMES } from "./ep60/Ep60";
 import { Ep61, Ep61QC, Ep61Cover, EP61_FRAMES } from "./ep61/Ep61";
 import { Ep62, Ep62Cover, EP62_FRAMES } from "./ep62/Ep62";
 import { Ep63, Ep63Cover, EP63_FRAMES } from "./ep63/Ep63";
+import { Ep64, Ep64Cover, EP64_FRAMES } from "./ep64/Ep64";
 import { Ep44, Ep44Cover, EP44_FRAMES } from "./ep44/Ep44";
 import { SkyArt } from "./fx/DubaiSkylineArt";
 import { Ep35, Ep35Cover, Ep35QC, EP35_FRAMES } from "./ep35/Ep35";
@@ -109,6 +110,8 @@ export const Root: React.FC = () => (
     <Composition id="Ep62Cover" component={Ep62Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Ep63" component={Ep63} durationInFrames={EP63_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep63Cover" component={Ep63Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Ep64" component={Ep64} durationInFrames={EP64_FRAMES} fps={FPS} width={W} height={H} />
+    <Composition id="Ep64Cover" component={Ep64Cover} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Ep61QC" component={Ep61QC} durationInFrames={EP61_FRAMES} fps={FPS} width={W} height={H} defaultProps={{ pk: "B" as const, s: 1.2, ox: 560, oy: 1250 }} />
     <Composition id="Ep43" component={Ep43} durationInFrames={EP43_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="Ep43QC" component={Ep43QC} durationInFrames={EP43_FRAMES} fps={FPS} width={W} height={H} defaultProps={{ pk: "A" as const, s: 1.7, ox: 450, oy: 1250 }} />

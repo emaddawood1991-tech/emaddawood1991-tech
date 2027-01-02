@@ -1,0 +1,61 @@
+{
+ "before": {
+  "model": "claude-opus-4-5",
+  "tokens": "59k / 200k (29%)",
+  "rows": [
+   [
+    "System prompt",
+    "1.1k",
+    "0.6%"
+   ],
+   [
+    "System tools",
+    "14.3k",
+    "7.2%"
+   ],
+   [
+    "MCP server instructions",
+    "1.9k",
+    "1.0%"
+   ],
+   [
+    "MCP tools (deferred)",
+    "122.4k",
+    "61.2%"
+   ],
+   [
+    "System tools (deferred)",
+    "16.8k",
+    "8.4%"
+   ],
+   [
+    "Custom agents",
+    "6.2k",
+    "3.1%"
+   ],
+   [
+    "Skills",
+    "13.6k",
+    "6.8%"
+   ],
+   [
+    "Messages",
+    "21.8k",
+    "10.9%"
+   ],
+   [
+    "Free space",
+    "141k",
+    "70.5%"
+   ]
+  ]
+ },
+ "compact": {
+  "trigger": "manual",
+  "pre_tokens": 59402,
+  "post_tokens": 32395,
+  "cumulative_dropped_tokens": 27007,
+  "duration_ms": 18372
+ },
+ "cli": "Claude Code 2.1.358"
+}

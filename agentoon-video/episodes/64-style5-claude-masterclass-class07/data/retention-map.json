@@ -1,0 +1,440 @@
+{
+ "meta": {
+  "episode": 64,
+  "style": "Style 5",
+  "duration_s": 77.7,
+  "promise": "Six practical ways to manage context and usage in Claude and Claude Code, each taken from official pages and shown with real command runs.",
+  "note": "Creative hypothesis, not analytics."
+ },
+ "rows": [
+  {
+   "t0": 0,
+   "t1": 3.6,
+   "phase": "HOOK",
+   "narration": "Running out of Claude usage too quickly? You might be wasting tokens without realizing it.",
+   "information": "The pain: limits run out sooner than expected, and tokens may be wasted",
+   "visual": "Bright morning Dubai office; illustrative usage card with bars filling; banner STOP WASTING CLAUDE USAGE",
+   "motion": "Card fills, banner springs in, push-in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Is that really me?",
+   "sfx": "power hit, ticks",
+   "transition": "fade into the context window",
+   "claims": [
+    {
+     "text": "Usage card bars are an illustration, not real data",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "problem first"
+  },
+  {
+   "t0": 3.6,
+   "t1": 9.5,
+   "phase": "BOOST",
+   "narration": "Here are six practical ways to stop it. Claude uses part of its available capacity to process your conversation, attachments and connected tools.",
+   "information": "Six tips preview and what fills the context: conversation, attachments, tools",
+   "visual": "Six numbered tip chips; glass context window fills with message, document and connector blocks, token particles flow in",
+   "motion": "Chips stagger in, blocks drop in on the spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 5,
+   "viewer_curiosity": "Which of those am I overusing?",
+   "sfx": "pops per block",
+   "transition": "push from medium to wide",
+   "claims": [
+    {
+     "text": "Usage is affected by conversation length, attachments, tool use",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    },
+    {
+     "text": "Blocks and particles are an illustration: no token numbers",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "preview of the final result"
+  },
+  {
+   "t0": 9.5,
+   "t1": 14.6,
+   "phase": "REHOOK",
+   "narration": "Longer conversations can consume more usage.",
+   "information": "The window fills: more context means more usage",
+   "visual": "The window turns amber; MORE CONTEXT \u2192 MORE USAGE",
+   "motion": "Fill gauge rises, glow \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "So how do I keep it small?",
+   "sfx": "chime",
+   "transition": "monitor expands",
+   "claims": [
+    {
+     "text": "Longer conversations can consume more usage",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    }
+   ],
+   "hook": "a verified statistic"
+  },
+  {
+   "t0": 14.6,
+   "t1": 22.0,
+   "phase": "REHOOK",
+   "narration": "First, open Claude's settings and select Usage. On supported plans, you can monitor your session and weekly limits.",
+   "information": "Tip 1: where to see session and weekly limits",
+   "visual": "Monitor expands to a full-width RECREATED Settings > Usage layout; rings on session and weekly bars",
+   "motion": "Insert zoom, rings draw on the spoken words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "What will my own limits say?",
+   "sfx": "ticks",
+   "transition": "monitor expands to full screen",
+   "claims": [
+    {
+     "text": "Settings > Usage shows session and weekly limits on supported plans",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    },
+    {
+     "text": "Screen is a RECREATED layout with no account data",
+     "status": "recreated"
+    }
+   ],
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 22.0,
+   "t1": 25.0,
+   "phase": "REHOOK",
+   "narration": "You'll also see when each limit resets.",
+   "information": "Five-hour session and fixed weekly reset",
+   "visual": "Reset chips appear under the bars",
+   "motion": "Chips pop in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "When exactly does it reset?",
+   "sfx": "pop",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "Session resets five hours after the first message; weekly at a fixed time",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    }
+   ],
+   "hook": "a common mistake"
+  },
+  {
+   "t0": 25.0,
+   "t1": 28.5,
+   "phase": "REHOOK",
+   "narration": "Starting an unrelated task? Open a new conversation instead of carrying unnecessary information from your previous chat.",
+   "information": "Tip 2: new task, new chat",
+   "visual": "Long marketing chat on the left; the New chat button pulses",
+   "motion": "Bubbles stack, button glows \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Is my old chat costing me?",
+   "sfx": "tick, chime",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "Start a new conversation near your usage limit in a long chat",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    },
+    {
+     "text": "Chats are recreated illustrations",
+     "status": "recreated"
+    }
+   ],
+   "hook": "a common mistake"
+  },
+  {
+   "t0": 28.5,
+   "t1": 32.0,
+   "phase": "VALUE",
+   "narration": "Open a new conversation instead of carrying unnecessary information from your previous chat.",
+   "information": "A fresh focused chat for the coding task",
+   "visual": "A new right-hand chat slides in with only the coding request",
+   "motion": "Pane slides in, two bubbles \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What changes in the new chat?",
+   "sfx": "pop",
+   "transition": "cut to terminal",
+   "claims": [
+    {
+     "text": "Two example chats, no real conversation",
+     "status": "illustrative"
+    }
+   ]
+  },
+  {
+   "t0": 32.0,
+   "t1": 35.0,
+   "phase": "REHOOK",
+   "narration": "In Claude Code, type slash context.",
+   "information": "Tip 3: the /context command",
+   "visual": "Terminal types /context",
+   "motion": "Typing, table fades in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "What is filling my window?",
+   "sfx": "typing, pop",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "/context shows what is consuming context",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/sessions, read 2 Jan 2027"
+    }
+   ],
+   "hook": "new technique"
+  },
+  {
+   "t0": 35.0,
+   "t1": 38.0,
+   "phase": "PROOF",
+   "narration": "This shows what's occupying your current context window.",
+   "information": "The real category table of the demo session",
+   "visual": "Real /context table: system, tools, skills, messages, free space with bars; Messages and Free space highlighted",
+   "motion": "Rows highlight on the words \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Where do my tokens actually go?",
+   "sfx": "ticks",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "59k / 200k context and the category rows",
+     "status": "verified",
+     "source": "Claude Code CLI 2.1.358 real run on this build (resources/)"
+    }
+   ],
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 38.0,
+   "t1": 42.0,
+   "phase": "REHOOK",
+   "narration": "When your coding conversation becomes too long, use slash compact.",
+   "information": "Tip 4: /compact with a focus instruction",
+   "visual": "Terminal types /compact Keep project decisions, unfinished tasks and test results.",
+   "motion": "Typing, Compacted line \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Will it forget my decisions?",
+   "sfx": "typing",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "/compact replaces history with a summary, optionally focused",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/sessions, read 2 Jan 2027"
+    }
+   ],
+   "hook": "a question with an upcoming answer"
+  },
+  {
+   "t0": 42.0,
+   "t1": 45.7,
+   "phase": "PROOF",
+   "narration": "It summarizes the conversation while keeping important information for your next steps.",
+   "information": "The real compact event fields",
+   "visual": "Real fields: context before 59,402, after 32,395, 27,007 dropped, 18.4 s; an illustrated stack compresses into a summary",
+   "motion": "Numbers reveal, stack collapses \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "How much did it drop?",
+   "sfx": "chime",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "59,402 to 32,395 tokens, 27,007 dropped, 18.4 s (tiny demo project; not typical savings)",
+     "status": "verified",
+     "source": "Claude Code CLI 2.1.358 real run on this build (resources/)"
+    },
+    {
+     "text": "The compressing stack is an illustration",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "real demonstration"
+  },
+  {
+   "t0": 45.7,
+   "t1": 49.6,
+   "phase": "REHOOK",
+   "narration": "Compaction can lose some detail, and it doesn't restore your usage limits.",
+   "information": "Honest limits of /compact",
+   "visual": "Warning chips: SOME DETAIL CAN BE LOST, USAGE LIMITS NOT RESTORED",
+   "motion": "Chips pop in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Is there a catch?",
+   "sfx": "pop",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "Compaction can lose detail; limits reset on their own schedule",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    }
+   ],
+   "hook": "a common mistake"
+  },
+  {
+   "t0": 49.6,
+   "t1": 56.7,
+   "phase": "REHOOK",
+   "narration": "Finished one task and starting something completely different? Save your progress, then use slash clear to start with fresh conversational context.",
+   "information": "Tip 5: save progress, then /clear",
+   "visual": "Real NOTES.md of the demo project, then /clear typed; two official ticks",
+   "motion": "Notes fade in, command types \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "What do I keep when I clear?",
+   "sfx": "typing, sparkle",
+   "transition": "stay in insert",
+   "claims": [
+    {
+     "text": "/clear starts fresh with an empty context; the previous session is saved",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/sessions, read 2 Jan 2027"
+    }
+   ],
+   "hook": "new technique"
+  },
+  {
+   "t0": 56.7,
+   "t1": 60.9,
+   "phase": "REHOOK",
+   "narration": "It doesn't delete your project files, and it doesn't reset your usage allowance.",
+   "information": "What /clear does not do",
+   "visual": "Two more cards: files stay on disk, usage limits not reset",
+   "motion": "Cards slide in \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "So is it free?",
+   "sfx": "ticks",
+   "transition": "cut to the office",
+   "claims": [
+    {
+     "text": "Usage limits reset on their own schedule (five-hour session, weekly)",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    },
+    {
+     "text": "/clear clears the conversation, not your project files",
+     "status": "verified",
+     "source": "code.claude.com/docs/en/sessions, read 2 Jan 2027"
+    }
+   ],
+   "hook": "a common mistake"
+  },
+  {
+   "t0": 60.9,
+   "t1": 64.5,
+   "phase": "REHOOK",
+   "narration": "Finally, use lower effort for simple tasks, and enable research or connected tools only when you actually need them.",
+   "information": "Tip 6: match effort and tools to the task",
+   "visual": "Two cards: routine writing at lower effort, complex coding or research at higher effort with toggles",
+   "motion": "Effort bars fill, toggles switch on \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 4,
+   "viewer_curiosity": "Is my effort setting too high?",
+   "sfx": "pops",
+   "transition": "dissolve",
+   "claims": [
+    {
+     "text": "Higher effort uses more tokens; tools and connectors are token-intensive",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    },
+    {
+     "text": "Cards are examples, not settings screens",
+     "status": "illustrative"
+    }
+   ],
+   "hook": "before/after comparison"
+  },
+  {
+   "t0": 64.5,
+   "t1": 67.9,
+   "phase": "PAYOFF",
+   "narration": "Enable research or connected tools only when you actually need them.",
+   "information": "All six tips delivered: usage, new chat, /context, /compact, /clear, effort",
+   "visual": "Tip rail shows all six ticked; official quote on effort and tools",
+   "motion": "Ticks complete \u00b7 Dawoud: seated teacher, natural gestures",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": false,
+   "changes": 3,
+   "viewer_curiosity": "Ready for the final class",
+   "sfx": "chime",
+   "transition": "dissolve to the wide shot",
+   "claims": [
+    {
+     "text": "All six tips come from the official pages and docs",
+     "status": "verified",
+     "source": "support.claude.com Usage limit best practices + How do usage and length limits work, read 2 Jan 2027"
+    }
+   ],
+   "delivers_promise": true
+  },
+  {
+   "t0": 67.9,
+   "t1": 77.7,
+   "phase": "CTA",
+   "narration": "Work smarter with Claude, not longer. Save this lesson and follow Agentoon dot A I for our final class.",
+   "information": "Series progress and one follow CTA",
+   "visual": "Standing wide shot, full body with legs; CLASS 07/08 COMPLETE; NEXT: THE FINAL CLASS; FOLLOW @agentoon.ai; Real AI Tools \u2022 Skills \u2022 Automation",
+   "motion": "Banner springs in, Dawoud steps into the wide shot \u00b7 Dawoud: standing, legs and feet visible",
+   "robot": "none",
+   "risk": "low",
+   "legs_visible": true,
+   "changes": 4,
+   "viewer_curiosity": "What is the final class?",
+   "sfx": "step sounds, chime, sparkle",
+   "transition": "morning light stays",
+   "claims": [
+    {
+     "text": "Series count 07/08",
+     "status": "verified",
+     "source": "agentoon-video/docs/SKILL-REGISTRY.md"
+    }
+   ]
+  }
+ ]
+}

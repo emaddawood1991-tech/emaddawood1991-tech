@@ -1,0 +1,1883 @@
+## Context Usage
+
+**Model:** claude-opus-4-5  
+**Tokens:** 59k / 200k (29%)
+
+### Estimated usage by category
+
+| Category | Tokens | Percentage |
+|----------|--------|------------|
+| System prompt | 1.1k | 0.6% |
+| System tools | 14.3k | 7.2% |
+| MCP server instructions | 1.9k | 1.0% |
+| MCP tools (deferred) | 122.4k | 61.2% |
+| System tools (deferred) | 16.8k | 8.4% |
+| Custom agents | 6.2k | 3.1% |
+| Skills | 13.6k | 6.8% |
+| Messages | 21.8k | 10.9% |
+| Free space | 141k | 70.5% |
+
+### MCP Tools
+
+| Tool | Server | Tokens |
+|------|--------|--------|
+| mcp__plugin_browser-use_browser-use__browser_exec | plugin_browser-use_browser-use | 385 |
+| mcp__plugin_browser-use_browser-use__browser_feedback | plugin_browser-use_browser-use | 239 |
+| mcp__plugin_browser-use_browser-use__browser_login | plugin_browser-use_browser-use | 139 |
+| mcp__plugin_browser-use_browser-use__browser_screenshot | plugin_browser-use_browser-use | 130 |
+| mcp__plugin_claude-for-financial-advisors_gmail__apply_sensitive_message_label | plugin_claude-for-financial-advisors_gmail | 298 |
+| mcp__plugin_claude-for-financial-advisors_gmail__apply_sensitive_thread_label | plugin_claude-for-financial-advisors_gmail | 248 |
+| mcp__plugin_claude-for-financial-advisors_gmail__create_draft | plugin_claude-for-financial-advisors_gmail | 1.4k |
+| mcp__plugin_claude-for-financial-advisors_gmail__create_filter | plugin_claude-for-financial-advisors_gmail | 1.3k |
+| mcp__plugin_claude-for-financial-advisors_gmail__create_label | plugin_claude-for-financial-advisors_gmail | 1.4k |
+| mcp__plugin_claude-for-financial-advisors_gmail__forward | plugin_claude-for-financial-advisors_gmail | 1.4k |
+| mcp__plugin_claude-for-financial-advisors_gmail__get_draft | plugin_claude-for-financial-advisors_gmail | 746 |
+| mcp__plugin_claude-for-financial-advisors_gmail__get_message | plugin_claude-for-financial-advisors_gmail | 757 |
+| mcp__plugin_claude-for-financial-advisors_gmail__get_thread | plugin_claude-for-financial-advisors_gmail | 845 |
+| mcp__plugin_claude-for-financial-advisors_gmail__label_message | plugin_claude-for-financial-advisors_gmail | 348 |
+| mcp__plugin_claude-for-financial-advisors_gmail__label_thread | plugin_claude-for-financial-advisors_gmail | 358 |
+| mcp__plugin_claude-for-financial-advisors_gmail__list_drafts | plugin_claude-for-financial-advisors_gmail | 1.5k |
+| mcp__plugin_claude-for-financial-advisors_gmail__list_filters | plugin_claude-for-financial-advisors_gmail | 305 |
+| mcp__plugin_claude-for-financial-advisors_gmail__list_labels | plugin_claude-for-financial-advisors_gmail | 289 |
+| mcp__plugin_claude-for-financial-advisors_gmail__mark_message_spam | plugin_claude-for-financial-advisors_gmail | 126 |
+| mcp__plugin_claude-for-financial-advisors_gmail__mark_thread_spam | plugin_claude-for-financial-advisors_gmail | 180 |
+| mcp__plugin_claude-for-financial-advisors_gmail__reply | plugin_claude-for-financial-advisors_gmail | 1.5k |
+| mcp__plugin_claude-for-financial-advisors_gmail__search_threads | plugin_claude-for-financial-advisors_gmail | 2.3k |
+| mcp__plugin_claude-for-financial-advisors_gmail__send_message | plugin_claude-for-financial-advisors_gmail | 1.7k |
+| mcp__plugin_claude-for-financial-advisors_gmail__trash_message | plugin_claude-for-financial-advisors_gmail | 238 |
+| mcp__plugin_claude-for-financial-advisors_gmail__trash_thread | plugin_claude-for-financial-advisors_gmail | 234 |
+| mcp__plugin_claude-for-financial-advisors_gmail__unlabel_message | plugin_claude-for-financial-advisors_gmail | 280 |
+| mcp__plugin_claude-for-financial-advisors_gmail__unlabel_thread | plugin_claude-for-financial-advisors_gmail | 342 |
+| mcp__plugin_claude-for-financial-advisors_gmail__unmark_message_spam | plugin_claude-for-financial-advisors_gmail | 157 |
+| mcp__plugin_claude-for-financial-advisors_gmail__unmark_thread_spam | plugin_claude-for-financial-advisors_gmail | 140 |
+| mcp__plugin_claude-for-financial-advisors_gmail__untrash_message | plugin_claude-for-financial-advisors_gmail | 158 |
+| mcp__plugin_claude-for-financial-advisors_gmail__untrash_thread | plugin_claude-for-financial-advisors_gmail | 140 |
+| mcp__plugin_claude-for-financial-advisors_gmail__update_draft | plugin_claude-for-financial-advisors_gmail | 1.7k |
+| mcp__plugin_claude-for-financial-advisors_gmail__update_label | plugin_claude-for-financial-advisors_gmail | 1.3k |
+| mcp__plugin_claude-for-financial-advisors_gmail__update_message_labels | plugin_claude-for-financial-advisors_gmail | 403 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__create_event | plugin_claude-for-financial-advisors_google-calendar | 2.7k |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__delete_event | plugin_claude-for-financial-advisors_google-calendar | 309 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__get_event | plugin_claude-for-financial-advisors_google-calendar | 156 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__list_calendars | plugin_claude-for-financial-advisors_google-calendar | 254 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__list_events | plugin_claude-for-financial-advisors_google-calendar | 993 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__respond_to_event | plugin_claude-for-financial-advisors_google-calendar | 435 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__search_events | plugin_claude-for-financial-advisors_google-calendar | 304 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__suggest_time | plugin_claude-for-financial-advisors_google-calendar | 594 |
+| mcp__plugin_claude-for-financial-advisors_google-calendar__update_event | plugin_claude-for-financial-advisors_google-calendar | 2.2k |
+| mcp__plugin_claude-for-financial-advisors_google-drive__add_comment_reply | plugin_claude-for-financial-advisors_google-drive | 193 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__copy_file | plugin_claude-for-financial-advisors_google-drive | 411 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__create_file | plugin_claude-for-financial-advisors_google-drive | 1.2k |
+| mcp__plugin_claude-for-financial-advisors_google-drive__download_file_content | plugin_claude-for-financial-advisors_google-drive | 348 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__get_file_metadata | plugin_claude-for-financial-advisors_google-drive | 492 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__get_file_permissions | plugin_claude-for-financial-advisors_google-drive | 105 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__get_shared_drive_metadata | plugin_claude-for-financial-advisors_google-drive | 148 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__list_file_revisions | plugin_claude-for-financial-advisors_google-drive | 137 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__list_recent_files | plugin_claude-for-financial-advisors_google-drive | 558 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__list_shared_drives | plugin_claude-for-financial-advisors_google-drive | 272 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__read_file_content | plugin_claude-for-financial-advisors_google-drive | 733 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__request_access | plugin_claude-for-financial-advisors_google-drive | 196 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__resolve_comment_thread | plugin_claude-for-financial-advisors_google-drive | 205 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__search_files | plugin_claude-for-financial-advisors_google-drive | 1.7k |
+| mcp__plugin_claude-for-financial-advisors_google-drive__share_file | plugin_claude-for-financial-advisors_google-drive | 676 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__trash_file | plugin_claude-for-financial-advisors_google-drive | 120 |
+| mcp__plugin_claude-for-financial-advisors_google-drive__update_file | plugin_claude-for-financial-advisors_google-drive | 1.5k |
+| mcp__plugin_claude-for-financial-advisors_google-drive__upload_file_revision | plugin_claude-for-financial-advisors_google-drive | 479 |
+| mcp__plugin_playwright_playwright__browser_click | plugin_playwright_playwright | 247 |
+| mcp__plugin_playwright_playwright__browser_close | plugin_playwright_playwright | 69 |
+| mcp__plugin_playwright_playwright__browser_console_messages | plugin_playwright_playwright | 247 |
+| mcp__plugin_playwright_playwright__browser_drag | plugin_playwright_playwright | 237 |
+| mcp__plugin_playwright_playwright__browser_drop | plugin_playwright_playwright | 277 |
+| mcp__plugin_playwright_playwright__browser_emulate_media | plugin_playwright_playwright | 312 |
+| mcp__plugin_playwright_playwright__browser_evaluate | plugin_playwright_playwright | 328 |
+| mcp__plugin_playwright_playwright__browser_file_upload | plugin_playwright_playwright | 120 |
+| mcp__plugin_playwright_playwright__browser_fill_form | plugin_playwright_playwright | 303 |
+| mcp__plugin_playwright_playwright__browser_find | plugin_playwright_playwright | 353 |
+| mcp__plugin_playwright_playwright__browser_handle_dialog | plugin_playwright_playwright | 119 |
+| mcp__plugin_playwright_playwright__browser_hover | plugin_playwright_playwright | 145 |
+| mcp__plugin_playwright_playwright__browser_navigate | plugin_playwright_playwright | 87 |
+| mcp__plugin_playwright_playwright__browser_navigate_back | plugin_playwright_playwright | 73 |
+| mcp__plugin_playwright_playwright__browser_network_request | plugin_playwright_playwright | 254 |
+| mcp__plugin_playwright_playwright__browser_network_requests | plugin_playwright_playwright | 297 |
+| mcp__plugin_playwright_playwright__browser_press_key | plugin_playwright_playwright | 106 |
+| mcp__plugin_playwright_playwright__browser_resize | plugin_playwright_playwright | 114 |
+| mcp__plugin_playwright_playwright__browser_run_code_unsafe | plugin_playwright_playwright | 240 |
+| mcp__plugin_playwright_playwright__browser_select_option | plugin_playwright_playwright | 195 |
+| mcp__plugin_playwright_playwright__browser_snapshot | plugin_playwright_playwright | 244 |
+| mcp__plugin_playwright_playwright__browser_tabs | plugin_playwright_playwright | 249 |
+| mcp__plugin_playwright_playwright__browser_take_screenshot | plugin_playwright_playwright | 531 |
+| mcp__plugin_playwright_playwright__browser_type | plugin_playwright_playwright | 244 |
+| mcp__plugin_playwright_playwright__browser_wait_for | plugin_playwright_playwright | 189 |
+| mcp__plugin_qrp_qrp__compare_coverage | plugin_qrp_qrp | 351 |
+| mcp__plugin_qrp_qrp__export_cbom | plugin_qrp_qrp | 539 |
+| mcp__plugin_qrp_qrp__list_algorithms | plugin_qrp_qrp | 228 |
+| mcp__plugin_qrp_qrp__prove_closure | plugin_qrp_qrp | 473 |
+| mcp__plugin_qrp_qrp__scan_repo | plugin_qrp_qrp | 886 |
+| mcp__plugin_rea_rea__address_name | plugin_rea_rea | 131 |
+| mcp__plugin_rea_rea__address_to_file_offset | plugin_rea_rea | 200 |
+| mcp__plugin_rea_rea__analyze_function | plugin_rea_rea | 313 |
+| mcp__plugin_rea_rea__analyze_javascript_application | plugin_rea_rea | 1.1k |
+| mcp__plugin_rea_rea__analyze_swift_types | plugin_rea_rea | 274 |
+| mcp__plugin_rea_rea__analyze_web_bundle | plugin_rea_rea | 1.3k |
+| mcp__plugin_rea_rea__annotate_native_function | plugin_rea_rea | 246 |
+| mcp__plugin_rea_rea__batch_decompile | plugin_rea_rea | 221 |
+| mcp__plugin_rea_rea__binary_overview | plugin_rea_rea | 197 |
+| mcp__plugin_rea_rea__binary_session | plugin_rea_rea | 175 |
+| mcp__plugin_rea_rea__build_call_path | plugin_rea_rea | 210 |
+| mcp__plugin_rea_rea__build_reconstruction_obligation_ledger | plugin_rea_rea | 307 |
+| mcp__plugin_rea_rea__capture_adb_screen | plugin_rea_rea | 173 |
+| mcp__plugin_rea_rea__capture_browser_scenario | plugin_rea_rea | 1k |
+| mcp__plugin_rea_rea__capture_electron_scenario | plugin_rea_rea | 548 |
+| mcp__plugin_rea_rea__capture_native_ui_scenario | plugin_rea_rea | 466 |
+| mcp__plugin_rea_rea__capture_process_scenario | plugin_rea_rea | 1.4k |
+| mcp__plugin_rea_rea__capture_web_screenshot | plugin_rea_rea | 184 |
+| mcp__plugin_rea_rea__close_binary | plugin_rea_rea | 285 |
+| mcp__plugin_rea_rea__close_frida_session | plugin_rea_rea | 205 |
+| mcp__plugin_rea_rea__close_gdb_session | plugin_rea_rea | 274 |
+| mcp__plugin_rea_rea__close_rizin_debug_session | plugin_rea_rea | 272 |
+| mcp__plugin_rea_rea__collect_adb_bugreport | plugin_rea_rea | 189 |
+| mcp__plugin_rea_rea__comment | plugin_rea_rea | 119 |
+| mcp__plugin_rea_rea__compare_application_versions | plugin_rea_rea | 349 |
+| mcp__plugin_rea_rea__compare_artifacts | plugin_rea_rea | 309 |
+| mcp__plugin_rea_rea__compare_bundles | plugin_rea_rea | 303 |
+| mcp__plugin_rea_rea__compare_functions | plugin_rea_rea | 245 |
+| mcp__plugin_rea_rea__compare_javascript_export_shapes | plugin_rea_rea | 475 |
+| mcp__plugin_rea_rea__compare_managed_members | plugin_rea_rea | 462 |
+| mcp__plugin_rea_rea__compare_process_captures | plugin_rea_rea | 313 |
+| mcp__plugin_rea_rea__compare_source_to_bundle | plugin_rea_rea | 404 |
+| mcp__plugin_rea_rea__compare_wasm_interfaces | plugin_rea_rea | 344 |
+| mcp__plugin_rea_rea__compare_web_captures | plugin_rea_rea | 518 |
+| mcp__plugin_rea_rea__compare_web_screenshots | plugin_rea_rea | 297 |
+| mcp__plugin_rea_rea__correlate_static_and_runtime | plugin_rea_rea | 306 |
+| mcp__plugin_rea_rea__current_address | plugin_rea_rea | 109 |
+| mcp__plugin_rea_rea__current_document | plugin_rea_rea | 73 |
+| mcp__plugin_rea_rea__current_procedure | plugin_rea_rea | 99 |
+| mcp__plugin_rea_rea__cutter_command | plugin_rea_rea | 386 |
+| mcp__plugin_rea_rea__decode_android_resources | plugin_rea_rea | 421 |
+| mcp__plugin_rea_rea__decode_interface_builder | plugin_rea_rea | 275 |
+| mcp__plugin_rea_rea__decode_signal_recording | plugin_rea_rea | 501 |
+| mcp__plugin_rea_rea__decompile_all | plugin_rea_rea | 940 |
+| mcp__plugin_rea_rea__decompile_jeb_item | plugin_rea_rea | 186 |
+| mcp__plugin_rea_rea__demangle_swift | plugin_rea_rea | 415 |
+| mcp__plugin_rea_rea__discover_webmcp_tools | plugin_rea_rea | 219 |
+| mcp__plugin_rea_rea__evaluate_reconstruction_coverage | plugin_rea_rea | 246 |
+| mcp__plugin_rea_rea__execute_rizin_command | plugin_rea_rea | 476 |
+| mcp__plugin_rea_rea__export_environment_bundle | plugin_rea_rea | 664 |
+| mcp__plugin_rea_rea__export_evidence_bundle | plugin_rea_rea | 216 |
+| mcp__plugin_rea_rea__export_web_scripts | plugin_rea_rea | 307 |
+| mcp__plugin_rea_rea__extract_artifact | plugin_rea_rea | 256 |
+| mcp__plugin_rea_rea__extract_firmware | plugin_rea_rea | 641 |
+| mcp__plugin_rea_rea__find_changed_behavior | plugin_rea_rea | 224 |
+| mcp__plugin_rea_rea__find_xrefs_to_name | plugin_rea_rea | 129 |
+| mcp__plugin_rea_rea__frida_session_status | plugin_rea_rea | 255 |
+| mcp__plugin_rea_rea__gdb_console | plugin_rea_rea | 408 |
+| mcp__plugin_rea_rea__gdb_session_status | plugin_rea_rea | 180 |
+| mcp__plugin_rea_rea__get_call_graph | plugin_rea_rea | 184 |
+| mcp__plugin_rea_rea__get_evidence_bundle | plugin_rea_rea | 329 |
+| mcp__plugin_rea_rea__get_navigation_context | plugin_rea_rea | 139 |
+| mcp__plugin_rea_rea__get_objc_classes | plugin_rea_rea | 179 |
+| mcp__plugin_rea_rea__get_objc_protocols | plugin_rea_rea | 73 |
+| mcp__plugin_rea_rea__goto_address | plugin_rea_rea | 164 |
+| mcp__plugin_rea_rea__identify_flutter_build | plugin_rea_rea | 234 |
+| mcp__plugin_rea_rea__import_evidence_bundle | plugin_rea_rea | 187 |
+| mcp__plugin_rea_rea__import_managed_reconstruction | plugin_rea_rea | 292 |
+| mcp__plugin_rea_rea__inline_comment | plugin_rea_rea | 111 |
+| mcp__plugin_rea_rea__inspect_adb_client | plugin_rea_rea | 121 |
+| mcp__plugin_rea_rea__inspect_adb_device | plugin_rea_rea | 180 |
+| mcp__plugin_rea_rea__inspect_adb_display | plugin_rea_rea | 159 |
+| mcp__plugin_rea_rea__inspect_adb_package | plugin_rea_rea | 209 |
+| mcp__plugin_rea_rea__inspect_adb_window | plugin_rea_rea | 188 |
+| mcp__plugin_rea_rea__inspect_address_context | plugin_rea_rea | 159 |
+| mcp__plugin_rea_rea__inspect_analysis_settings | plugin_rea_rea | 305 |
+| mcp__plugin_rea_rea__inspect_analysis_view | plugin_rea_rea | 1.3k |
+| mcp__plugin_rea_rea__inspect_android_class | plugin_rea_rea | 190 |
+| mcp__plugin_rea_rea__inspect_android_method | plugin_rea_rea | 199 |
+| mcp__plugin_rea_rea__inspect_android_package | plugin_rea_rea | 299 |
+| mcp__plugin_rea_rea__inspect_apk_signature | plugin_rea_rea | 377 |
+| mcp__plugin_rea_rea__inspect_apktool_client | plugin_rea_rea | 119 |
+| mcp__plugin_rea_rea__inspect_apple_ips | plugin_rea_rea | 373 |
+| mcp__plugin_rea_rea__inspect_artifact | plugin_rea_rea | 371 |
+| mcp__plugin_rea_rea__inspect_asset_catalog | plugin_rea_rea | 148 |
+| mcp__plugin_rea_rea__inspect_binary_layout | plugin_rea_rea | 723 |
+| mcp__plugin_rea_rea__inspect_byte_entropy | plugin_rea_rea | 369 |
+| mcp__plugin_rea_rea__inspect_dart_aot | plugin_rea_rea | 421 |
+| mcp__plugin_rea_rea__inspect_desktop_application | plugin_rea_rea | 393 |
+| mcp__plugin_rea_rea__inspect_devicetree | plugin_rea_rea | 359 |
+| mcp__plugin_rea_rea__inspect_electron_fuses | plugin_rea_rea | 284 |
+| mcp__plugin_rea_rea__inspect_electron_page | plugin_rea_rea | 328 |
+| mcp__plugin_rea_rea__inspect_elf_notes | plugin_rea_rea | 286 |
+| mcp__plugin_rea_rea__inspect_erlang_beam | plugin_rea_rea | 518 |
+| mcp__plugin_rea_rea__inspect_evm_interface | plugin_rea_rea | 678 |
+| mcp__plugin_rea_rea__inspect_firmware_regions | plugin_rea_rea | 358 |
+| mcp__plugin_rea_rea__inspect_go_binary | plugin_rea_rea | 703 |
+| mcp__plugin_rea_rea__inspect_gpu_code_objects | plugin_rea_rea | 629 |
+| mcp__plugin_rea_rea__inspect_il2cpp_metadata | plugin_rea_rea | 785 |
+| mcp__plugin_rea_rea__inspect_jeb_client | plugin_rea_rea | 129 |
+| mcp__plugin_rea_rea__inspect_kernel_module | plugin_rea_rea | 397 |
+| mcp__plugin_rea_rea__inspect_keyed_archive | plugin_rea_rea | 205 |
+| mcp__plugin_rea_rea__inspect_macho | plugin_rea_rea | 262 |
+| mcp__plugin_rea_rea__inspect_managed_artifact | plugin_rea_rea | 303 |
+| mcp__plugin_rea_rea__inspect_managed_members | plugin_rea_rea | 459 |
+| mcp__plugin_rea_rea__inspect_managed_native_boundaries | plugin_rea_rea | 166 |
+| mcp__plugin_rea_rea__inspect_model_artifact | plugin_rea_rea | 579 |
+| mcp__plugin_rea_rea__inspect_native_api | plugin_rea_rea | 158 |
+| mcp__plugin_rea_rea__inspect_native_data_type | plugin_rea_rea | 166 |
+| mcp__plugin_rea_rea__inspect_native_dispatch_metadata | plugin_rea_rea | 397 |
+| mcp__plugin_rea_rea__inspect_native_exports | plugin_rea_rea | 530 |
+| mcp__plugin_rea_rea__inspect_native_instruction | plugin_rea_rea | 220 |
+| mcp__plugin_rea_rea__inspect_native_load_image | plugin_rea_rea | 209 |
+| mcp__plugin_rea_rea__inspect_packet_capture | plugin_rea_rea | 649 |
+| mcp__plugin_rea_rea__inspect_packet_fields | plugin_rea_rea | 383 |
+| mcp__plugin_rea_rea__inspect_pcap_capture | plugin_rea_rea | 289 |
+| mcp__plugin_rea_rea__inspect_pcap_client | plugin_rea_rea | 137 |
+| mcp__plugin_rea_rea__inspect_pe_certificates | plugin_rea_rea | 445 |
+| mcp__plugin_rea_rea__inspect_pe_imports | plugin_rea_rea | 493 |
+| mcp__plugin_rea_rea__inspect_pe_load_config | plugin_rea_rea | 319 |
+| mcp__plugin_rea_rea__inspect_pe_resources | plugin_rea_rea | 385 |
+| mcp__plugin_rea_rea__inspect_plist | plugin_rea_rea | 287 |
+| mcp__plugin_rea_rea__inspect_python_pyc | plugin_rea_rea | 749 |
+| mcp__plugin_rea_rea__inspect_recorded_crash | plugin_rea_rea | 589 |
+| mcp__plugin_rea_rea__inspect_rust_binary | plugin_rea_rea | 729 |
+| mcp__plugin_rea_rea__inspect_signal_decoders | plugin_rea_rea | 348 |
+| mcp__plugin_rea_rea__inspect_signature | plugin_rea_rea | 211 |
+| mcp__plugin_rea_rea__inspect_sqlite_database | plugin_rea_rea | 842 |
+| mcp__plugin_rea_rea__inspect_wasm_artifact | plugin_rea_rea | 672 |
+| mcp__plugin_rea_rea__inspect_web_event_listeners | plugin_rea_rea | 268 |
+| mcp__plugin_rea_rea__inspect_web_network_capture | plugin_rea_rea | 1.1k |
+| mcp__plugin_rea_rea__inspect_web_page | plugin_rea_rea | 524 |
+| mcp__plugin_rea_rea__inspect_with_objdump | plugin_rea_rea | 740 |
+| mcp__plugin_rea_rea__install_adb_package | plugin_rea_rea | 210 |
+| mcp__plugin_rea_rea__instrument_with_frida | plugin_rea_rea | 388 |
+| mcp__plugin_rea_rea__list_adb_devices | plugin_rea_rea | 140 |
+| mcp__plugin_rea_rea__list_adb_directory | plugin_rea_rea | 190 |
+| mcp__plugin_rea_rea__list_adb_features | plugin_rea_rea | 118 |
+| mcp__plugin_rea_rea__list_adb_packages | plugin_rea_rea | 156 |
+| mcp__plugin_rea_rea__list_adb_processes | plugin_rea_rea | 129 |
+| mcp__plugin_rea_rea__list_adb_services | plugin_rea_rea | 109 |
+| mcp__plugin_rea_rea__list_architectures | plugin_rea_rea | 148 |
+| mcp__plugin_rea_rea__list_bookmarks | plugin_rea_rea | 120 |
+| mcp__plugin_rea_rea__list_browser_targets | plugin_rea_rea | 219 |
+| mcp__plugin_rea_rea__list_cutter_sessions | plugin_rea_rea | 194 |
+| mcp__plugin_rea_rea__list_documents | plugin_rea_rea | 97 |
+| mcp__plugin_rea_rea__list_electron_targets | plugin_rea_rea | 139 |
+| mcp__plugin_rea_rea__list_frida_devices | plugin_rea_rea | 218 |
+| mcp__plugin_rea_rea__list_frida_processes | plugin_rea_rea | 264 |
+| mcp__plugin_rea_rea__list_javascript_runtime_targets | plugin_rea_rea | 159 |
+| mcp__plugin_rea_rea__list_jeb_units | plugin_rea_rea | 174 |
+| mcp__plugin_rea_rea__list_names | plugin_rea_rea | 162 |
+| mcp__plugin_rea_rea__list_procedures | plugin_rea_rea | 160 |
+| mcp__plugin_rea_rea__list_segments | plugin_rea_rea | 120 |
+| mcp__plugin_rea_rea__list_strings | plugin_rea_rea | 238 |
+| mcp__plugin_rea_rea__list_unknowns | plugin_rea_rea | 262 |
+| mcp__plugin_rea_rea__load_frida_script | plugin_rea_rea | 240 |
+| mcp__plugin_rea_rea__match_native_functions | plugin_rea_rea | 495 |
+| mcp__plugin_rea_rea__next_address | plugin_rea_rea | 114 |
+| mcp__plugin_rea_rea__observe_javascript_runtime | plugin_rea_rea | 431 |
+| mcp__plugin_rea_rea__observe_native_calls | plugin_rea_rea | 515 |
+| mcp__plugin_rea_rea__observe_native_ui | plugin_rea_rea | 288 |
+| mcp__plugin_rea_rea__observe_web_execution | plugin_rea_rea | 306 |
+| mcp__plugin_rea_rea__observe_web_session | plugin_rea_rea | 230 |
+| mcp__plugin_rea_rea__open_binary | plugin_rea_rea | 642 |
+| mcp__plugin_rea_rea__open_bundle_resources | plugin_rea_rea | 215 |
+| mcp__plugin_rea_rea__open_jeb_project | plugin_rea_rea | 156 |
+| mcp__plugin_rea_rea__prev_address | plugin_rea_rea | 131 |
+| mcp__plugin_rea_rea__procedure_address | plugin_rea_rea | 120 |
+| mcp__plugin_rea_rea__procedure_assembly | plugin_rea_rea | 168 |
+| mcp__plugin_rea_rea__procedure_callees | plugin_rea_rea | 168 |
+| mcp__plugin_rea_rea__procedure_callers | plugin_rea_rea | 158 |
+| mcp__plugin_rea_rea__procedure_info | plugin_rea_rea | 215 |
+| mcp__plugin_rea_rea__procedure_pseudo_code | plugin_rea_rea | 256 |
+| mcp__plugin_rea_rea__procedure_references | plugin_rea_rea | 181 |
+| mcp__plugin_rea_rea__project_android_application_graph | plugin_rea_rea | 218 |
+| mcp__plugin_rea_rea__project_apple_application_graph | plugin_rea_rea | 272 |
+| mcp__plugin_rea_rea__project_harmony_application_graph | plugin_rea_rea | 275 |
+| mcp__plugin_rea_rea__project_managed_application_graph | plugin_rea_rea | 324 |
+| mcp__plugin_rea_rea__pull_adb_file | plugin_rea_rea | 200 |
+| mcp__plugin_rea_rea__pull_adb_package | plugin_rea_rea | 249 |
+| mcp__plugin_rea_rea__push_adb_file | plugin_rea_rea | 305 |
+| mcp__plugin_rea_rea__read_adb_logcat | plugin_rea_rea | 198 |
+| mcp__plugin_rea_rea__read_adb_setting | plugin_rea_rea | 185 |
+| mcp__plugin_rea_rea__read_bytes | plugin_rea_rea | 158 |
+| mcp__plugin_rea_rea__read_function_instructions | plugin_rea_rea | 139 |
+| mcp__plugin_rea_rea__reconcile_javascript_runtime | plugin_rea_rea | 318 |
+| mcp__plugin_rea_rea__record_unknown | plugin_rea_rea | 714 |
+| mcp__plugin_rea_rea__recover_javascript_sources | plugin_rea_rea | 376 |
+| mcp__plugin_rea_rea__resolve_adb_packages | plugin_rea_rea | 173 |
+| mcp__plugin_rea_rea__resolve_containing_procedure | plugin_rea_rea | 150 |
+| mcp__plugin_rea_rea__resolve_native_call_targets | plugin_rea_rea | 142 |
+| mcp__plugin_rea_rea__resume_frida_session | plugin_rea_rea | 167 |
+| mcp__plugin_rea_rea__rizin_debug_command | plugin_rea_rea | 391 |
+| mcp__plugin_rea_rea__rizin_debug_session_status | plugin_rea_rea | 215 |
+| mcp__plugin_rea_rea__search_android_classes | plugin_rea_rea | 198 |
+| mcp__plugin_rea_rea__search_bytes | plugin_rea_rea | 235 |
+| mcp__plugin_rea_rea__search_procedures | plugin_rea_rea | 407 |
+| mcp__plugin_rea_rea__search_strings | plugin_rea_rea | 559 |
+| mcp__plugin_rea_rea__set_address_name | plugin_rea_rea | 189 |
+| mcp__plugin_rea_rea__set_addresses_names | plugin_rea_rea | 227 |
+| mcp__plugin_rea_rea__set_bookmark | plugin_rea_rea | 168 |
+| mcp__plugin_rea_rea__set_comment | plugin_rea_rea | 145 |
+| mcp__plugin_rea_rea__set_inline_comment | plugin_rea_rea | 150 |
+| mcp__plugin_rea_rea__start_adb_activity | plugin_rea_rea | 311 |
+| mcp__plugin_rea_rea__start_adb_app | plugin_rea_rea | 215 |
+| mcp__plugin_rea_rea__start_frida_session | plugin_rea_rea | 311 |
+| mcp__plugin_rea_rea__start_gdb_session | plugin_rea_rea | 287 |
+| mcp__plugin_rea_rea__start_rizin_debug_session | plugin_rea_rea | 342 |
+| mcp__plugin_rea_rea__stop_adb_app | plugin_rea_rea | 170 |
+| mcp__plugin_rea_rea__trace_android_references | plugin_rea_rea | 287 |
+| mcp__plugin_rea_rea__trace_application_feature | plugin_rea_rea | 277 |
+| mcp__plugin_rea_rea__trace_call_path | plugin_rea_rea | 226 |
+| mcp__plugin_rea_rea__trace_dylib_resolution | plugin_rea_rea | 374 |
+| mcp__plugin_rea_rea__trace_feature | plugin_rea_rea | 147 |
+| mcp__plugin_rea_rea__trace_javascript_semantics | plugin_rea_rea | 213 |
+| mcp__plugin_rea_rea__trace_native_ui_action | plugin_rea_rea | 240 |
+| mcp__plugin_rea_rea__trace_native_values | plugin_rea_rea | 345 |
+| mcp__plugin_rea_rea__trace_web_module_imports | plugin_rea_rea | 442 |
+| mcp__plugin_rea_rea__trace_web_source_location | plugin_rea_rea | 555 |
+| mcp__plugin_rea_rea__uninstall_adb_package | plugin_rea_rea | 173 |
+| mcp__plugin_rea_rea__unload_frida_script | plugin_rea_rea | 226 |
+| mcp__plugin_rea_rea__unset_bookmark | plugin_rea_rea | 141 |
+| mcp__plugin_rea_rea__update_analysis_settings | plugin_rea_rea | 1.2k |
+| mcp__plugin_rea_rea__update_unknown | plugin_rea_rea | 521 |
+| mcp__plugin_rea_rea__verify_managed_native_boundaries | plugin_rea_rea | 290 |
+| mcp__plugin_rea_rea__verify_reconstruction | plugin_rea_rea | 188 |
+| mcp__plugin_rea_rea__verify_unknown_resolution | plugin_rea_rea | 142 |
+| mcp__plugin_rea_rea__xrefs | plugin_rea_rea | 176 |
+
+### Custom Agents
+
+| Agent Type | Source | Tokens |
+|------------|--------|--------|
+| activecampaign:data-operations | Plugin | 47 |
+| activecampaign:marketing-planner | Plugin | 62 |
+| adspirer-ads-agent:performance-marketing-agent | Plugin | 93 |
+| brand-voice:content-generation | Plugin | 253 |
+| brand-voice:conversation-analysis | Plugin | 219 |
+| brand-voice:discover-brand | Plugin | 314 |
+| brand-voice:document-analysis | Plugin | 207 |
+| brand-voice:quality-assurance | Plugin | 219 |
+| claude-for-financial-advisors:compliance-lookup | Plugin | 128 |
+| claude-for-financial-advisors:compliance-scan | Plugin | 117 |
+| claude-for-financial-advisors:holdings-sanity | Plugin | 100 |
+| claude-for-financial-advisors:research-read | Plugin | 111 |
+| claude-for-financial-advisors:source-extract | Plugin | 127 |
+| claude-for-financial-advisors:statement-extract | Plugin | 85 |
+| claude-for-financial-advisors:titling-compare | Plugin | 94 |
+| claude-security:attack-surface-redactor | Plugin | 56 |
+| claude-security:attack-surface-stage | Plugin | 67 |
+| claude-security:attack-surface-verifier | Plugin | 62 |
+| claude-security:claude-security | Plugin | 109 |
+| claude-security:explore | Plugin | 56 |
+| claude-security:finding-explainer | Plugin | 46 |
+| claude-security:patch-generator | Plugin | 50 |
+| claude-security:patch-verifier | Plugin | 62 |
+| claude-security:scan-component-researcher | Plugin | 50 |
+| claude-security:scan-context | Plugin | 46 |
+| claude-security:scan-inventory | Plugin | 61 |
+| claude-security:scan-loader | Plugin | 44 |
+| claude-security:scan-path-checker | Plugin | 57 |
+| claude-security:scan-redactor | Plugin | 50 |
+| claude-security:scan-researcher | Plugin | 39 |
+| claude-security:scan-sheet-researcher | Plugin | 46 |
+| claude-security:scan-verifier | Plugin | 43 |
+| cockroachdb:cockroachdb-dba | Plugin | 75 |
+| cockroachdb:cockroachdb-developer | Plugin | 91 |
+| cockroachdb:cockroachdb-operator | Plugin | 85 |
+| githubclip:orchestrator | Plugin | 63 |
+| honeycomb:honeycomb-investigator | Plugin | 377 |
+| honeycomb:instrumentation-advisor | Plugin | 471 |
+| impeccable:impeccable-asset-producer | Plugin | 41 |
+| impeccable:impeccable-documenter | Plugin | 50 |
+| impeccable:impeccable-finish-reviewer | Plugin | 51 |
+| impeccable:impeccable-manual-edit-applier | Plugin | 44 |
+| impeccable:impeccable-motion-reviewer | Plugin | 46 |
+| jtbd-base:analyst | Plugin | 93 |
+| jtbd-base:auditor | Plugin | 91 |
+| nimble:nimble-analyst | Plugin | 83 |
+| nimble:nimble-researcher | Plugin | 91 |
+| product-tracking-skills:tracking-watchdog | Plugin | 101 |
+| qt-development-skills:cpp-review-agent | Plugin | 81 |
+| qt-development-skills:qml-review-agent | Plugin | 83 |
+| revit-bim:acc-agent | Plugin | 117 |
+| revit-bim:bim-agent | Plugin | 89 |
+| revit-bim:project-setup-agent | Plugin | 103 |
+| ruflo-ai-team:builder | Plugin | 61 |
+| ruflo-ai-team:researcher | Plugin | 55 |
+| ruflo-ai-team:team-coordinator | Plugin | 61 |
+| ruflo-ai-team:verifier | Plugin | 53 |
+| searchfit-seo:competitor-analyzer:AGENT | Plugin | 76 |
+| searchfit-seo:content-strategist:AGENT | Plugin | 87 |
+| searchfit-seo:seo-auditor:AGENT | Plugin | 95 |
+| vercel:ai-architect | Plugin | 72 |
+| vercel:deployment-expert | Plugin | 68 |
+| vercel:performance-optimizer | Plugin | 67 |
+| zapier:Zapier MCP Specialist | Plugin | 49 |
+
+### Skills
+
+| Skill | Source | Tokens |
+|-------|--------|--------|
+| startup-hook-skill | User | < 20 |
+| claude-security:triage | claude.ai sync | < 20 |
+| claude-security:scan | claude.ai sync | < 20 |
+| vercel:bootstrap | claude.ai sync | < 20 |
+| vercel:deploy | claude.ai sync | < 20 |
+| vercel:env | claude.ai sync | < 20 |
+| vercel:status | claude.ai sync | < 20 |
+| ruflo-ai-team:team-board | claude.ai sync | < 20 |
+| ruflo-ai-team:team-remember | claude.ai sync | < 20 |
+| ruflo-ai-team:team-review | claude.ai sync | < 20 |
+| ruflo-ai-team:team-start | claude.ai sync | < 20 |
+| ruflo-ai-team:team-status | claude.ai sync | < 20 |
+| ruflo-ai-team:team-stop | claude.ai sync | < 20 |
+| carta-investors:portco-financials-and-kpis-review | claude.ai sync | < 20 |
+| activecampaign:audience-health | claude.ai sync | < 20 |
+| activecampaign:automation-audit | claude.ai sync | < 20 |
+| activecampaign:campaign-report | claude.ai sync | < 20 |
+| activecampaign:deal-pipeline-review | claude.ai sync | < 20 |
+| activecampaign:weekly-digest | claude.ai sync | < 20 |
+| honeycomb:honeycomb-setup | claude.ai sync | < 20 |
+| githubclip:githubclip-init | claude.ai sync | < 20 |
+| githubclip:githubclip-status | claude.ai sync | < 20 |
+| githubclip:heartbeat | claude.ai sync | < 20 |
+| equity-research:catalysts | claude.ai sync | < 20 |
+| equity-research:earnings-preview | claude.ai sync | < 20 |
+| equity-research:earnings | claude.ai sync | < 20 |
+| equity-research:initiate | claude.ai sync | < 20 |
+| equity-research:model-update | claude.ai sync | < 20 |
+| equity-research:morning-note | claude.ai sync | < 20 |
+| equity-research:screen | claude.ai sync | < 20 |
+| equity-research:sector | claude.ai sync | < 20 |
+| equity-research:thesis | claude.ai sync | < 20 |
+| claude-md-management:revise-claude-md | claude.ai sync | < 20 |
+| mcp-tunnels:create-docker-mcp-tunnel | claude.ai sync | < 20 |
+| vpai:skip_sample | claude.ai sync | < 20 |
+| lseg:analyze-bond-basis | claude.ai sync | < 20 |
+| lseg:analyze-bond-rv | claude.ai sync | < 20 |
+| lseg:analyze-fx-carry | claude.ai sync | < 20 |
+| lseg:analyze-option-vol | claude.ai sync | < 20 |
+| lseg:analyze-swap-curve | claude.ai sync | < 20 |
+| lseg:macro-rates | claude.ai sync | < 20 |
+| lseg:research-equity | claude.ai sync | < 20 |
+| lseg:review-fi-portfolio | claude.ai sync | < 20 |
+| pdf-viewer:annotate | claude.ai sync | < 20 |
+| pdf-viewer:fill-form | claude.ai sync | < 20 |
+| pdf-viewer:open | claude.ai sync | < 20 |
+| pdf-viewer:sign | claude.ai sync | < 20 |
+| searchfit-seo:create-content | claude.ai sync | < 20 |
+| searchfit-seo:create-topic | claude.ai sync | < 20 |
+| searchfit-seo:generate-schema | claude.ai sync | < 20 |
+| searchfit-seo:keyword-cluster | claude.ai sync | < 20 |
+| searchfit-seo:seo-check | claude.ai sync | < 20 |
+| searchfit-seo:translate-content | claude.ai sync | < 20 |
+| nimble:search | claude.ai sync | < 20 |
+| sanity:deploy-schema | claude.ai sync | < 20 |
+| sanity:sanity-review | claude.ai sync | < 20 |
+| sanity:sanity | claude.ai sync | < 20 |
+| sanity:typegen | claude.ai sync | < 20 |
+| adspirer-ads-agent:performance-review | claude.ai sync | < 20 |
+| adspirer-ads-agent:refresh-brand-context | claude.ai sync | < 20 |
+| adspirer-ads-agent:setup | claude.ai sync | < 20 |
+| adspirer-ads-agent:wasted-spend | claude.ai sync | < 20 |
+| adspirer-ads-agent:write-ad-copy | claude.ai sync | < 20 |
+| brand-voice:discover-brand | claude.ai sync | < 20 |
+| brand-voice:enforce-voice | claude.ai sync | < 20 |
+| brand-voice:generate-guidelines | claude.ai sync | < 20 |
+| common-room:generate-account-plan | claude.ai sync | < 20 |
+| common-room:weekly-brief | claude.ai sync | < 20 |
+| slack-by-salesforce:channel-digest | claude.ai sync | < 20 |
+| slack-by-salesforce:draft-announcement | claude.ai sync | < 20 |
+| slack-by-salesforce:find-discussions | claude.ai sync | < 20 |
+| slack-by-salesforce:standup | claude.ai sync | < 20 |
+| slack-by-salesforce:summarize-channel | claude.ai sync | < 20 |
+| product-management:brainstorm | claude.ai sync | < 20 |
+| taste-skill:taste-copywriting | claude.ai sync | < 20 |
+| taste-skill:design-taste-frontend | claude.ai sync | < 20 |
+| emil:animate-expo | claude.ai sync | < 20 |
+| emil:animation-vocabulary | claude.ai sync | < 20 |
+| emil:apple-design | claude.ai sync | < 20 |
+| emil:ask-sonner | claude.ai sync | < 20 |
+| emil:break-ui | claude.ai sync | < 20 |
+| emil:choreograph | claude.ai sync | < 20 |
+| emil:emil-design-eng | claude.ai sync | < 20 |
+| emil:fix-layout-shift | claude.ai sync | < 20 |
+| emil:gestures | claude.ai sync | < 20 |
+| emil:improve-animations | claude.ai sync | < 20 |
+| emil:mobile-native | claude.ai sync | < 20 |
+| emil:ui-research | claude.ai sync | < 20 |
+| emil:write-swift | claude.ai sync | < 20 |
+| islamic-studio:andalus-environment | claude.ai sync | < 20 |
+| islamic-studio:islamic-audio | claude.ai sync | < 20 |
+| islamic-studio:islamic-motion | claude.ai sync | < 20 |
+| islamic-studio:islamic-reference | claude.ai sync | < 20 |
+| islamic-studio:islamic-render | claude.ai sync | < 20 |
+| islamic-studio:islamic-storytelling | claude.ai sync | < 20 |
+| islamic-studio:islamic-style-registry | claude.ai sync | < 20 |
+| islamic-studio:islamic-tasbih | claude.ai sync | < 20 |
+| islamic-studio:islamic-typography | claude.ai sync | < 20 |
+| islamic-studio:islamic-verification | claude.ai sync | < 20 |
+| islamic-studio:islamic-video-recreation | claude.ai sync | < 20 |
+| islamic-studio:skill-islamic | claude.ai sync | < 20 |
+| paperclic-web:verify-references | claude.ai sync | < 20 |
+| cleanyourphone:cleanyourphone | claude.ai sync | < 20 |
+| arena-skill:arena | claude.ai sync | < 20 |
+| approval-call:approval-call | claude.ai sync | < 20 |
+| trader-skill:trader-alerts | claude.ai sync | < 20 |
+| trader-skill:trader-analyst | claude.ai sync | < 20 |
+| trader-skill:trader-broker | claude.ai sync | < 20 |
+| trader-skill:trader-budget | claude.ai sync | < 20 |
+| trader-skill:trader-copycat | claude.ai sync | < 20 |
+| trader-skill:trader-news | claude.ai sync | < 20 |
+| trader-skill:trader-pelosi | claude.ai sync | < 20 |
+| trader-skill:trader-rebalance | claude.ai sync | < 20 |
+| trader-skill:trader-risk | claude.ai sync | < 20 |
+| trader-skill:trader-screener | claude.ai sync | < 20 |
+| trader-skill:trader-tax | claude.ai sync | < 20 |
+| find-skills:find-skills | claude.ai sync | < 20 |
+| founder-skill:founder-board | claude.ai sync | < 20 |
+| founder-skill:founder-brand | claude.ai sync | < 20 |
+| founder-skill:founder-cfo | claude.ai sync | < 20 |
+| founder-skill:founder-competitors | claude.ai sync | < 20 |
+| founder-skill:founder-consumer | claude.ai sync | < 20 |
+| founder-skill:founder-launch | claude.ai sync | < 20 |
+| founder-skill:founder-marketing | claude.ai sync | < 20 |
+| founder-skill:founder-offer | claude.ai sync | < 20 |
+| founder-skill:founder-ops | claude.ai sync | < 20 |
+| founder-skill:founder-plan | claude.ai sync | < 20 |
+| founder-skill:founder-pricing | claude.ai sync | < 20 |
+| security-audit:security-audit | claude.ai sync | < 20 |
+| amd-skills:local-ai-use | claude.ai sync | < 20 |
+| amd-skills:local-ai-app-integration | claude.ai sync | < 20 |
+| amd-skills:serving-llms-on-instinct | claude.ai sync | < 20 |
+| amd-skills:tracelens-analysis-orchestrator | claude.ai sync | < 20 |
+| amd-skills:hyperloom-workload-optimizer | claude.ai sync | < 20 |
+| jtbd-base:capture | claude.ai sync | < 20 |
+| jtbd-base:ingest | claude.ai sync | < 20 |
+| jtbd-base:method | claude.ai sync | < 20 |
+| jtbd-base:query | claude.ai sync | < 20 |
+| jtbd-base:setup | claude.ai sync | < 20 |
+| wp-image-fixer:optimize-wordpress-images | claude.ai sync | < 20 |
+| lapyn:lapyn | claude.ai sync | < 20 |
+| gtfs-validator:gtfs | claude.ai sync | < 20 |
+| claude-for-manufacturing:breakdown-diagnosis | claude.ai sync | < 20 |
+| claude-for-manufacturing:breakdown-to-next-report | claude.ai sync | < 20 |
+| claude-for-manufacturing:custom-connector | claude.ai sync | < 20 |
+| claude-for-manufacturing:customer-inquiry-intake | claude.ai sync | < 20 |
+| claude-for-manufacturing:daily-production-report | claude.ai sync | < 20 |
+| claude-for-manufacturing:data-consolidate | claude.ai sync | < 20 |
+| claude-for-manufacturing:design-space-explore | claude.ai sync | < 20 |
+| claude-for-manufacturing:inspection-to-capa | claude.ai sync | < 20 |
+| claude-for-manufacturing:morning-plant-pulse | claude.ai sync | < 20 |
+| claude-for-manufacturing:ncr-writeup | claude.ai sync | < 20 |
+| claude-for-manufacturing:onboarding | claude.ai sync | < 20 |
+| claude-for-manufacturing:quote-build | claude.ai sync | < 20 |
+| claude-for-manufacturing:rfq-to-quote | claude.ai sync | < 20 |
+| claude-for-manufacturing:root-cause-capa | claude.ai sync | < 20 |
+| claude-for-manufacturing:supplier-escape-to-alternate-source | claude.ai sync | < 20 |
+| claude-for-manufacturing:supplier-quote-request | claude.ai sync | < 20 |
+| claude-for-manufacturing:trade-study-report | claude.ai sync | < 20 |
+| vercel:access-protected-vercel-deployment | claude.ai sync | < 20 |
+| vercel:ai-gateway | claude.ai sync | < 20 |
+| vercel:ai-sdk | claude.ai sync | < 20 |
+| vercel:auth | claude.ai sync | < 20 |
+| vercel:botid | claude.ai sync | < 20 |
+| vercel:build-agents | claude.ai sync | < 20 |
+| vercel:cdn-caching | claude.ai sync | < 20 |
+| vercel:chat-sdk | claude.ai sync | < 20 |
+| vercel:client-side-security | claude.ai sync | < 20 |
+| vercel:create-a-backend | claude.ai sync | < 20 |
+| vercel:custom-metrics | claude.ai sync | < 20 |
+| vercel:daemons | claude.ai sync | < 20 |
+| vercel:deployments-cicd | claude.ai sync | < 20 |
+| vercel:domains | claude.ai sync | < 20 |
+| vercel:env-vars | claude.ai sync | < 20 |
+| vercel:eve | claude.ai sync | < 20 |
+| vercel:flags-sdk | claude.ai sync | < 20 |
+| vercel:is-agentic | claude.ai sync | < 20 |
+| vercel:knowledge-update | claude.ai sync | < 20 |
+| vercel:marketplace | claude.ai sync | < 20 |
+| vercel:microfrontends | claude.ai sync | < 20 |
+| vercel:offload-to-sandbox | claude.ai sync | < 20 |
+| vercel:queues | claude.ai sync | < 20 |
+| vercel:react-best-practices | claude.ai sync | < 20 |
+| vercel:routing-middleware | claude.ai sync | < 20 |
+| vercel:runtime-cache | claude.ai sync | < 20 |
+| vercel:vercel-agent | claude.ai sync | < 20 |
+| vercel:vercel-ci | claude.ai sync | < 20 |
+| vercel:vercel-cli | claude.ai sync | < 20 |
+| vercel:vercel-connect | claude.ai sync | < 20 |
+| vercel:vercel-firewall | claude.ai sync | < 20 |
+| vercel:vercel-flags | claude.ai sync | < 20 |
+| vercel:vercel-functions | claude.ai sync | < 20 |
+| vercel:vercel-sandbox | claude.ai sync | < 20 |
+| vercel:vercel-schedules | claude.ai sync | < 20 |
+| vercel:vercel-services | claude.ai sync | < 20 |
+| vercel:vercel-storage | claude.ai sync | < 20 |
+| vercel:vercel-tracing | claude.ai sync | < 20 |
+| vercel:verification | claude.ai sync | < 20 |
+| vercel:workflow | claude.ai sync | < 20 |
+| replica-deploy:replica-deploy | claude.ai sync | < 20 |
+| replica-launch:replica-launch | claude.ai sync | < 20 |
+| replica-brand:replica-brand | claude.ai sync | < 20 |
+| replica-entrepreneur:replica-entrepreneur | claude.ai sync | < 20 |
+| replica-diff:replica-diff | claude.ai sync | < 20 |
+| replica-test:replica-test | claude.ai sync | < 20 |
+| replica-backend:replica-backend | claude.ai sync | < 20 |
+| replica-build:replica-build | claude.ai sync | < 20 |
+| replica-architect:replica-architect | claude.ai sync | < 20 |
+| replica-design:replica-design | claude.ai sync | < 20 |
+| replica-recon:replica-recon | claude.ai sync | < 20 |
+| linkedin-engager-analytics:linkedin-engager-analytics | claude.ai sync | < 20 |
+| li-reply:li-reply | claude.ai sync | < 20 |
+| li-post:li-post | claude.ai sync | < 20 |
+| li-human:li-human | claude.ai sync | < 20 |
+| ig-hashtag-strategist:ig-hashtag-strategist | claude.ai sync | < 20 |
+| ig-caption-writer:ig-caption-writer | claude.ai sync | < 20 |
+| runway-api:runway-dev | claude.ai sync | < 20 |
+| runway-api:runway-dev-characters | claude.ai sync | < 20 |
+| runway-api:runway-dev-model-routers | claude.ai sync | < 20 |
+| runway-api:runway-dev-models | claude.ai sync | < 20 |
+| runway-api:runway-dev-recipes | claude.ai sync | < 20 |
+| runway-api:runway-dev-setup | claude.ai sync | < 20 |
+| runway-api:runway-dev-workflows | claude.ai sync | < 20 |
+| public-apis:public-api-finder | claude.ai sync | < 20 |
+| claude-code-setup:claude-automation-recommender | claude.ai sync | < 20 |
+| rea:reverse-engineer-anything | claude.ai sync | < 20 |
+| skilldb:find-skills | claude.ai sync | < 20 |
+| agentoon-video-producer:agentoon-video-producer | claude.ai sync | < 20 |
+| agentoon-episode:agentoon-episode | claude.ai sync | < 20 |
+| 8b-ai-website-builder:site | claude.ai sync | < 20 |
+| kmj-codebridge:codebridge | claude.ai sync | < 20 |
+| potion:podcast-feeds | claude.ai sync | < 20 |
+| potion:setup | claude.ai sync | < 20 |
+| potion:upload-local-audio | claude.ai sync | < 20 |
+| streampay:managing-streampay | claude.ai sync | < 20 |
+| qrp:pqc-scan | claude.ai sync | < 20 |
+| instagram-skills:ig-audience-insights | claude.ai sync | < 20 |
+| instagram-skills:ig-caption-writer | claude.ai sync | < 20 |
+| instagram-skills:ig-carousel-planner | claude.ai sync | < 20 |
+| instagram-skills:ig-content-planner | claude.ai sync | < 20 |
+| instagram-skills:ig-hashtag-strategist | claude.ai sync | < 20 |
+| instagram-skills:ig-hook-extractor | claude.ai sync | < 20 |
+| instagram-skills:ig-humanizer | claude.ai sync | < 20 |
+| instagram-skills:ig-profile-optimizer | claude.ai sync | < 20 |
+| instagram-skills:ig-repurposer | claude.ai sync | < 20 |
+| linkedin-agent:li-audit | claude.ai sync | < 20 |
+| linkedin-agent:li-carousel | claude.ai sync | < 20 |
+| linkedin-agent:li-comment | claude.ai sync | < 20 |
+| linkedin-agent:li-dm | claude.ai sync | < 20 |
+| linkedin-agent:li-human | claude.ai sync | < 20 |
+| linkedin-agent:li-inbox | claude.ai sync | < 20 |
+| linkedin-agent:li-plan | claude.ai sync | < 20 |
+| linkedin-agent:li-post | claude.ai sync | < 20 |
+| linkedin-agent:li-profile | claude.ai sync | < 20 |
+| linkedin-agent:li-reply | claude.ai sync | < 20 |
+| linkedin-agent:li-repurpose | claude.ai sync | < 20 |
+| claude-jev:jev | claude.ai sync | < 20 |
+| earnings-reviewer:earnings-reviewer | claude.ai sync | < 20 |
+| model-builder:model-builder | claude.ai sync | < 20 |
+| market-researcher:market-researcher | claude.ai sync | < 20 |
+| cli-anything-obs-studio:cli-anything-obs-studio | claude.ai sync | < 20 |
+| cli-anything-audacity:cli-anything-audacity | claude.ai sync | < 20 |
+| cli-anything-inkscape:cli-anything-inkscape | claude.ai sync | < 20 |
+| free-llm-apis:free-llm-apis | claude.ai sync | < 20 |
+| screenshot-to-code:screenshot-to-code | claude.ai sync | < 20 |
+| google-maps-scraper-kit:google-maps-scraper-kit | claude.ai sync | < 20 |
+| chrome-devtools-mcp:chrome-devtools-mcp | claude.ai sync | < 20 |
+| glyph-mcp:glyph-mcp | claude.ai sync | < 20 |
+| firecrawl-mcp:firecrawl-mcp | claude.ai sync | < 20 |
+| playwright-mcp:playwright-mcp | claude.ai sync | < 20 |
+| perplexity-mcp:perplexity-mcp | claude.ai sync | < 20 |
+| geo-optimizer:geo-optimizer | claude.ai sync | < 20 |
+| openseo-seo-audit:openseo-seo-audit | claude.ai sync | < 20 |
+| openseo-competitor-analysis:openseo-competitor-analysis | claude.ai sync | < 20 |
+| openseo-keyword-research:openseo-keyword-research | claude.ai sync | < 20 |
+| mcp-gsc:mcp-gsc | claude.ai sync | < 20 |
+| ruflo-ai-team:coordinate-team-work | claude.ai sync | < 20 |
+| ruflo-ai-team:launch-ai-team | claude.ai sync | < 20 |
+| ruflo-ai-team:manage-team-lifecycle | claude.ai sync | < 20 |
+| ruflo-ai-team:monitor-ai-team | claude.ai sync | < 20 |
+| ruflo-ai-team:remember-team-context | claude.ai sync | < 20 |
+| ruflo-ai-team:review-team-deliverables | claude.ai sync | < 20 |
+| cli-anything-shotcut:cli-anything-shotcut | claude.ai sync | < 20 |
+| cli-anything-kdenlive:cli-anything-kdenlive | claude.ai sync | < 20 |
+| cli-anything-krita:cli-anything-krita | claude.ai sync | < 20 |
+| shopify-plugin:shopify-admin | claude.ai sync | < 20 |
+| shopify-plugin:shopify-app-pricing | claude.ai sync | < 20 |
+| shopify-plugin:shopify-app-store-review | claude.ai sync | < 20 |
+| shopify-plugin:shopify-custom-data | claude.ai sync | < 20 |
+| shopify-plugin:shopify-customer | claude.ai sync | < 20 |
+| shopify-plugin:shopify-dev | claude.ai sync | < 20 |
+| shopify-plugin:shopify-functions | claude.ai sync | < 20 |
+| shopify-plugin:shopify-hydrogen | claude.ai sync | < 20 |
+| shopify-plugin:shopify-liquid | claude.ai sync | < 20 |
+| shopify-plugin:shopify-onboarding-dev | claude.ai sync | < 20 |
+| shopify-plugin:shopify-onboarding-merchant | claude.ai sync | < 20 |
+| shopify-plugin:shopify-partner | claude.ai sync | < 20 |
+| shopify-plugin:shopify-payments-apps | claude.ai sync | < 20 |
+| shopify-plugin:shopify-polaris-admin-extensions | claude.ai sync | < 20 |
+| shopify-plugin:shopify-polaris-app-home | claude.ai sync | < 20 |
+| shopify-plugin:shopify-polaris-checkout-extensions | claude.ai sync | < 20 |
+| shopify-plugin:shopify-polaris-customer-account-extensions | claude.ai sync | < 20 |
+| shopify-plugin:shopify-pos-ui | claude.ai sync | < 20 |
+| shopify-plugin:shopify-shopifyql | claude.ai sync | < 20 |
+| shopify-plugin:shopify-storefront-graphql | claude.ai sync | < 20 |
+| shopify-plugin:shopify-use-shopify-cli | claude.ai sync | < 20 |
+| shopify-plugin:ucp | claude.ai sync | < 20 |
+| auth0:auth0 | claude.ai sync | < 20 |
+| gemini-live-api:gemini-live-api | claude.ai sync | < 20 |
+| gemini-agents-api:gemini-agents-api | claude.ai sync | < 20 |
+| gemini-api:gemini-api | claude.ai sync | < 20 |
+| google-cloud-recipe-onboarding:google-cloud-recipe-onboarding | claude.ai sync | < 20 |
+| gcloud:gcloud | claude.ai sync | < 20 |
+| iam-helper-for-privileged-access-management:iam-helper-for-privileged-access-management | claude.ai sync | ~20 |
+| moneyprinterturbo-video:moneyprinterturbo-video | claude.ai sync | < 20 |
+| wiser:Build Concepts | claude.ai sync | < 20 |
+| wiser:Build Voice | claude.ai sync | < 20 |
+| wiser:Categorize Content | claude.ai sync | < 20 |
+| wiser:Classifier Trial | claude.ai sync | < 20 |
+| wiser:Cloudflare Pages | claude.ai sync | < 20 |
+| wiser:Color Palette Design | claude.ai sync | < 20 |
+| wiser:Component Design | claude.ai sync | < 20 |
+| wiser:Connect Account | claude.ai sync | < 20 |
+| wiser:Connection Troubleshooter | claude.ai sync | < 20 |
+| wiser:Connector Author | claude.ai sync | < 20 |
+| wiser:Content Author | claude.ai sync | < 20 |
+| wiser:Create Presentation | claude.ai sync | < 20 |
+| wiser:Data Analysis | claude.ai sync | < 20 |
+| wiser:Deep Research | claude.ai sync | < 20 |
+| wiser:Design System | claude.ai sync | < 20 |
+| wiser:Designer | claude.ai sync | < 20 |
+| wiser:External Research | claude.ai sync | < 20 |
+| wiser:Funnel Design | claude.ai sync | < 20 |
+| wiser:Headshot Normalizer | claude.ai sync | < 20 |
+| wiser:Housekeeping | claude.ai sync | < 20 |
+| wiser:Internal Research | claude.ai sync | < 20 |
+| wiser:Knowledge Curation | claude.ai sync | < 20 |
+| wiser:Knowledge Map | claude.ai sync | < 20 |
+| wiser:Knowledge Recall | claude.ai sync | < 20 |
+| wiser:Knowledge Set Onboarding | claude.ai sync | < 20 |
+| wiser:List Hygiene | claude.ai sync | < 20 |
+| wiser:Marketing Page Design | claude.ai sync | < 20 |
+| wiser:Media Generator | claude.ai sync | < 20 |
+| wiser:Onboard Plugin Root | claude.ai sync | < 20 |
+| wiser:Onboard Root | claude.ai sync | < 20 |
+| wiser:Play Author | claude.ai sync | < 20 |
+| wiser:Playbook Author | claude.ai sync | < 20 |
+| wiser:Proposal Author | claude.ai sync | < 20 |
+| wiser:Scope Plugin Bench | claude.ai sync | < 20 |
+| wiser:SEO Assets | claude.ai sync | < 20 |
+| wiser:Set Up Connectors | claude.ai sync | < 20 |
+| wiser:Site Author | claude.ai sync | < 20 |
+| wiser:Speech Writing | claude.ai sync | < 20 |
+| wiser:Transcript Summary | claude.ai sync | < 20 |
+| wiser:Typography Design | claude.ai sync | < 20 |
+| wiser:Vercel Deploy | claude.ai sync | < 20 |
+| wiser:Visualizer | claude.ai sync | < 20 |
+| wiser:Zone Publisher | claude.ai sync | < 20 |
+| ship-a-cloudflare-worker:ship-a-cloudflare-worker | claude.ai sync | < 20 |
+| superpowers:brainstorming | claude.ai sync | < 20 |
+| superpowers:diagnosing-superpowers | claude.ai sync | < 20 |
+| superpowers:dispatching-parallel-agents | claude.ai sync | < 20 |
+| superpowers:executing-plans | claude.ai sync | < 20 |
+| superpowers:finishing-a-development-branch | claude.ai sync | < 20 |
+| superpowers:receiving-code-review | claude.ai sync | < 20 |
+| superpowers:requesting-code-review | claude.ai sync | < 20 |
+| superpowers:subagent-driven-development | claude.ai sync | < 20 |
+| superpowers:systematic-debugging | claude.ai sync | < 20 |
+| superpowers:test-driven-development | claude.ai sync | < 20 |
+| superpowers:using-git-worktrees | claude.ai sync | < 20 |
+| superpowers:using-superpowers | claude.ai sync | < 20 |
+| superpowers:verification-before-completion | claude.ai sync | < 20 |
+| superpowers:writing-plans | claude.ai sync | < 20 |
+| superpowers:writing-skills | claude.ai sync | < 20 |
+| remotion:remotion-best-practices | claude.ai sync | < 20 |
+| remotion:remotion-captions | claude.ai sync | < 20 |
+| remotion:remotion-create | claude.ai sync | < 20 |
+| remotion:remotion-docs | claude.ai sync | < 20 |
+| remotion:remotion-elements | claude.ai sync | < 20 |
+| remotion:remotion-interactivity | claude.ai sync | < 20 |
+| remotion:remotion-license | claude.ai sync | < 20 |
+| remotion:remotion-maps | claude.ai sync | < 20 |
+| remotion:remotion-markup | claude.ai sync | < 20 |
+| remotion:remotion-multimedia | claude.ai sync | < 20 |
+| remotion:remotion-render | claude.ai sync | < 20 |
+| remotion:remotion-saas | claude.ai sync | < 20 |
+| remotion:remotion-studio | claude.ai sync | < 20 |
+| remotion:remotion-upgrade | claude.ai sync | < 20 |
+| exa:exa-agent | claude.ai sync | < 20 |
+| exa:search | claude.ai sync | < 20 |
+| carta-investors:carta-agm-deck-builder | claude.ai sync | < 20 |
+| carta-investors:carta-audit | claude.ai sync | < 20 |
+| carta-investors:carta-brand-extraction | claude.ai sync | < 20 |
+| carta-investors:carta-closings-companion | claude.ai sync | < 20 |
+| carta-investors:carta-co-investors | claude.ai sync | < 20 |
+| carta-investors:carta-consolidating-financial-reports | claude.ai sync | < 20 |
+| carta-investors:carta-credit-card-reconciliation | claude.ai sync | < 20 |
+| carta-investors:carta-data-collection | claude.ai sync | < 20 |
+| carta-investors:carta-download-firm-document | claude.ai sync | < 20 |
+| carta-investors:carta-explore-data | claude.ai sync | < 20 |
+| carta-investors:carta-form-adv | claude.ai sync | < 20 |
+| carta-investors:carta-fund-admin-requests | claude.ai sync | < 20 |
+| carta-investors:carta-fund-forecasting | claude.ai sync | < 20 |
+| carta-investors:carta-fund-modeling | claude.ai sync | < 20 |
+| carta-investors:carta-fund-performance | claude.ai sync | < 20 |
+| carta-investors:carta-home-build | claude.ai sync | < 20 |
+| carta-investors:carta-investment-companion | claude.ai sync | < 20 |
+| carta-investors:carta-kyc-fill-form | claude.ai sync | < 20 |
+| carta-investors:carta-loan-dashboard | claude.ai sync | < 20 |
+| carta-investors:carta-lp-dashboard | claude.ai sync | < 20 |
+| carta-investors:carta-lp-summary | claude.ai sync | < 20 |
+| carta-investors:carta-lpa-audit | claude.ai sync | < 20 |
+| carta-investors:carta-lpa-governance | claude.ai sync | < 20 |
+| carta-investors:carta-manco | claude.ai sync | < 20 |
+| carta-investors:carta-manco-reporting | claude.ai sync | < 20 |
+| carta-investors:carta-nda-dashboard | claude.ai sync | < 20 |
+| carta-investors:carta-partner-rollforward | claude.ai sync | < 20 |
+| carta-investors:carta-portco-financials-and-kpis | claude.ai sync | < 20 |
+| carta-investors:carta-portfolio-analytics-app | claude.ai sync | < 20 |
+| carta-investors:carta-portfolio-ownership | claude.ai sync | < 20 |
+| carta-investors:carta-portfolio-valuations | claude.ai sync | < 20 |
+| carta-investors:carta-round-benchmarks | claude.ai sync | < 20 |
+| carta-investors:carta-soi | claude.ai sync | < 20 |
+| carta-investors:carta-spa-audit | claude.ai sync | < 20 |
+| carta-investors:carta-upload-firm-document | claude.ai sync | < 20 |
+| carta-investors:carta-waterfall-modeling | claude.ai sync | < 20 |
+| carta-investors:carta-workhub-build | claude.ai sync | < 20 |
+| carta-cap-table:carta-boardroom | claude.ai sync | < 20 |
+| carta-cap-table:carta-cap-table | claude.ai sync | < 20 |
+| carta-cap-table:carta-captable-home-build | claude.ai sync | < 20 |
+| carta-cap-table:carta-company-users | claude.ai sync | < 20 |
+| carta-cap-table:carta-compensation-benchmarks | claude.ai sync | < 20 |
+| carta-cap-table:carta-compensation-rolematcher | claude.ai sync | < 20 |
+| carta-cap-table:carta-compensation-scorecard | claude.ai sync | < 20 |
+| carta-cap-table:carta-conversion-calculator | claude.ai sync | < 20 |
+| carta-cap-table:carta-equity-plans | claude.ai sync | < 20 |
+| carta-cap-table:carta-field-definitions | claude.ai sync | < 20 |
+| carta-cap-table:carta-grant-vesting | claude.ai sync | < 20 |
+| carta-cap-table:carta-hmrc-limits | claude.ai sync | < 20 |
+| carta-cap-table:carta-issuance | claude.ai sync | < 20 |
+| carta-cap-table:carta-manage-securities | claude.ai sync | < 20 |
+| carta-cap-table:carta-market-benchmarks | claude.ai sync | < 20 |
+| carta-cap-table:carta-portfolio-alerts | claude.ai sync | < 20 |
+| carta-cap-table:carta-register-of-allotments | claude.ai sync | < 20 |
+| carta-cap-table:carta-reporting | claude.ai sync | < 20 |
+| carta-cap-table:carta-reporting-excel | claude.ai sync | < 20 |
+| carta-cap-table:carta-reporting-markdown | claude.ai sync | < 20 |
+| carta-cap-table:carta-round-history | claude.ai sync | < 20 |
+| carta-cap-table:carta-share-classes | claude.ai sync | < 20 |
+| carta-cap-table:carta-start | claude.ai sync | < 20 |
+| carta-cap-table:carta-stock-comp-expense | claude.ai sync | < 20 |
+| carta-cap-table:carta-terminate-stakeholder | claude.ai sync | < 20 |
+| carta-cap-table:carta-valuation-history | claude.ai sync | < 20 |
+| carta-cap-table:carta-vesting | claude.ai sync | < 20 |
+| carta-cap-table:carta-witness-signatures | claude.ai sync | < 20 |
+| carta-crm:carta-crm-add-company | claude.ai sync | < 20 |
+| carta-crm:carta-crm-add-contact | claude.ai sync | < 20 |
+| carta-crm:carta-crm-add-deal | claude.ai sync | < 20 |
+| carta-crm:carta-crm-add-fundraising | claude.ai sync | < 20 |
+| carta-crm:carta-crm-add-investor | claude.ai sync | < 20 |
+| carta-crm:carta-crm-add-note | claude.ai sync | < 20 |
+| carta-crm:carta-crm-adviser-tracker | claude.ai sync | < 20 |
+| carta-crm:carta-crm-deal-flow-analytics | claude.ai sync | < 20 |
+| carta-crm:carta-crm-dedupe-contacts | claude.ai sync | < 20 |
+| carta-crm:carta-crm-enrich-company | claude.ai sync | < 20 |
+| carta-crm:carta-crm-fund-closings | claude.ai sync | < 20 |
+| carta-crm:carta-crm-get-angles | claude.ai sync | < 20 |
+| carta-crm:carta-crm-home | claude.ai sync | < 20 |
+| carta-crm:carta-crm-home-build | claude.ai sync | < 20 |
+| carta-crm:carta-crm-prepare-for-meeting | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-companies | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-contacts | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-deals | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-fundraisings | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-investors | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-notes | claude.ai sync | < 20 |
+| carta-crm:carta-crm-search-reports | claude.ai sync | < 20 |
+| carta-crm:carta-crm-tutorial | claude.ai sync | < 20 |
+| carta-crm:carta-crm-update-company | claude.ai sync | < 20 |
+| carta-crm:carta-crm-update-contact | claude.ai sync | < 20 |
+| carta-crm:carta-crm-update-deal | claude.ai sync | < 20 |
+| carta-crm:carta-crm-update-fundraising | claude.ai sync | < 20 |
+| carta-crm:carta-crm-update-investor | claude.ai sync | < 20 |
+| carta-crm:carta-crm-update-note | claude.ai sync | < 20 |
+| buildkite:buildkite-agent-runtime | claude.ai sync | < 20 |
+| buildkite:buildkite-api | claude.ai sync | < 20 |
+| buildkite:buildkite-cache | claude.ai sync | < 20 |
+| buildkite:buildkite-cli | claude.ai sync | < 20 |
+| buildkite:buildkite-migration | claude.ai sync | < 20 |
+| buildkite:buildkite-pipelines | claude.ai sync | < 20 |
+| buildkite:buildkite-preflight | claude.ai sync | < 20 |
+| claude-for-financial-advisors:alts-brief | claude.ai sync | < 20 |
+| claude-for-financial-advisors:compliance | claude.ai sync | < 20 |
+| claude-for-financial-advisors:estate-and-tax-brief | claude.ai sync | < 20 |
+| claude-for-financial-advisors:onboarding | claude.ai sync | < 20 |
+| claude-for-financial-advisors:portfolio-rebalance-review | claude.ai sync | < 20 |
+| claude-for-financial-advisors:post-meeting | claude.ai sync | < 20 |
+| claude-for-financial-advisors:pre-meeting | claude.ai sync | < 20 |
+| claude-for-financial-advisors:prospect-intake | claude.ai sync | < 20 |
+| activecampaign:automation-builder | claude.ai sync | < 20 |
+| activecampaign:campaign-strategist | claude.ai sync | < 20 |
+| activecampaign:contact-operations | claude.ai sync | < 20 |
+| activecampaign:deals-crm | claude.ai sync | < 20 |
+| activecampaign:deliverability-advisor | claude.ai sync | < 20 |
+| activecampaign:reporting-analyst | claude.ai sync | < 20 |
+| unity:using-unity | claude.ai sync | < 20 |
+| revit-bim:acc-api-setup | claude.ai sync | < 20 |
+| revit-bim:acc-coordinate | claude.ai sync | < 20 |
+| revit-bim:acc-design-collaboration | claude.ai sync | < 20 |
+| revit-bim:acc-docs | claude.ai sync | < 20 |
+| revit-bim:acc-reports | claude.ai sync | < 20 |
+| revit-bim:analyze-rooms | claude.ai sync | < 20 |
+| revit-bim:audit-model | claude.ai sync | < 20 |
+| revit-bim:batch-rename-elements | claude.ai sync | < 20 |
+| revit-bim:clash-detection | claude.ai sync | < 20 |
+| revit-bim:create-schedule | claude.ai sync | < 20 |
+| revit-bim:create-view-filters | claude.ai sync | < 20 |
+| revit-bim:export-dynamo-file | claude.ai sync | < 20 |
+| revit-bim:export-ifc | claude.ai sync | < 20 |
+| revit-bim:export-to-excel | claude.ai sync | < 20 |
+| revit-bim:generate-dynamo | claude.ai sync | < 20 |
+| revit-bim:linked-model-check | claude.ai sync | < 20 |
+| revit-bim:manage-parameters | claude.ai sync | < 20 |
+| revit-bim:manage-sheets | claude.ai sync | < 20 |
+| revit-bim:manipulate-elements | claude.ai sync | < 20 |
+| revit-bim:project-setup | claude.ai sync | < 20 |
+| revit-bim:query-model | claude.ai sync | < 20 |
+| revit-bim:revit-api-code | claude.ai sync | < 20 |
+| revit-bim:shared-parameters | claude.ai sync | < 20 |
+| revit-bim:validate-parameters | claude.ai sync | < 20 |
+| revit-bim:workset-manager | claude.ai sync | < 20 |
+| qt-development-skills:qt-canvas2d | claude.ai sync | < 20 |
+| qt-development-skills:qt-cmake-project | claude.ai sync | < 20 |
+| qt-development-skills:qt-cpp-docs | claude.ai sync | < 20 |
+| qt-development-skills:qt-cpp-review | claude.ai sync | < 20 |
+| qt-development-skills:qt-figma-component-generation | claude.ai sync | < 20 |
+| qt-development-skills:qt-figma-token-extraction | claude.ai sync | < 20 |
+| qt-development-skills:qt-qml | claude.ai sync | < 20 |
+| qt-development-skills:qt-qml-docs | claude.ai sync | < 20 |
+| qt-development-skills:qt-qml-profiler | claude.ai sync | < 20 |
+| qt-development-skills:qt-qml-review | claude.ai sync | < 20 |
+| qt-development-skills:qt-qml-test | claude.ai sync | < 20 |
+| qt-development-skills:qt-qml-test-run | claude.ai sync | < 20 |
+| qt-development-skills:qt-ui-design | claude.ai sync | < 20 |
+| qt-development-skills:qt-widgets-to-quick | claude.ai sync | < 20 |
+| tavily:tavily-search | claude.ai sync | < 20 |
+| tavily:tavily-entity | claude.ai sync | < 20 |
+| tavily:tavily-list | claude.ai sync | < 20 |
+| tavily:tavily-monitor | claude.ai sync | < 20 |
+| tavily:tavily-research | claude.ai sync | < 20 |
+| tavily:tavily-sdk | claude.ai sync | < 20 |
+| supabase:supabase | claude.ai sync | < 20 |
+| supabase:supabase-postgres-best-practices | claude.ai sync | < 20 |
+| qodo:qodo-codebase-wisdom | claude.ai sync | < 20 |
+| qodo:qodo-review | claude.ai sync | < 20 |
+| qodo:qodo-review-notes | claude.ai sync | < 20 |
+| qodo:qodo-review-resolver | claude.ai sync | < 20 |
+| qodo:qodo-setup | claude.ai sync | < 20 |
+| neon:neon | claude.ai sync | < 20 |
+| neon:neon-ai-gateway | claude.ai sync | < 20 |
+| neon:neon-auth | claude.ai sync | < 20 |
+| neon:neon-functions | claude.ai sync | < 20 |
+| neon:neon-object-storage | claude.ai sync | < 20 |
+| neon:neon-postgres | claude.ai sync | < 20 |
+| neon:neon-realtime | claude.ai sync | < 20 |
+| monday-com:board-setup | claude.ai sync | < 20 |
+| monday-com:docs-collaborator | claude.ai sync | < 20 |
+| monday-com:forms-builder | claude.ai sync | < 20 |
+| monday-com:onboard-to-monday | claude.ai sync | < 20 |
+| monday-com:project-status-report | claude.ai sync | < 20 |
+| monday-com:task-management | claude.ai sync | < 20 |
+| langfuse:langfuse | claude.ai sync | < 20 |
+| langfuse:migrate-to-langfuse | claude.ai sync | < 20 |
+| huggingface-skills:hf-cli | claude.ai sync | < 20 |
+| huggingface-skills:hf-cloud-aws-context-discovery | claude.ai sync | < 20 |
+| huggingface-skills:hf-cloud-python-env-setup | claude.ai sync | < 20 |
+| huggingface-skills:hf-cloud-sagemaker-deployment-planner | claude.ai sync | < 20 |
+| huggingface-skills:hf-cloud-sagemaker-iam-preflight | claude.ai sync | < 20 |
+| huggingface-skills:hf-cloud-sagemaker-production-defaults | claude.ai sync | < 20 |
+| huggingface-skills:hf-cloud-serving-image-selection | claude.ai sync | < 20 |
+| huggingface-skills:hf-mem | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-datasets | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-gradio | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-papers | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-spaces | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-trackio | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-vision-trainer | claude.ai sync | < 20 |
+| huggingface-skills:huggingface-zerogpu | claude.ai sync | < 20 |
+| huggingface-skills:train-sentence-transformers | claude.ai sync | < 20 |
+| huggingface-skills:transformers-js | claude.ai sync | < 20 |
+| huggingface-skills:trl-training | claude.ai sync | < 20 |
+| hostinger:audit-hosting | claude.ai sync | < 20 |
+| hostinger:connect-domain | claude.ai sync | < 20 |
+| hostinger:deploy-to-hosting | claude.ai sync | < 20 |
+| hostinger:hostinger-headless | claude.ai sync | < 20 |
+| hostinger:maintain-wordpress | claude.ai sync | < 20 |
+| hostinger:migrate-to-hosting | claude.ai sync | < 20 |
+| hostinger:troubleshoot-website | claude.ai sync | < 20 |
+| honeycomb:beeline-migration | claude.ai sync | < 20 |
+| honeycomb:create-honeycomb-board | claude.ai sync | < 20 |
+| honeycomb:metrics-queries | claude.ai sync | < 20 |
+| honeycomb:observability-fundamentals | claude.ai sync | < 20 |
+| honeycomb:otel-genai-instrumentation | claude.ai sync | < 20 |
+| honeycomb:otel-instrumentation | claude.ai sync | < 20 |
+| honeycomb:otel-migration | claude.ai sync | < 20 |
+| honeycomb:production-investigation | claude.ai sync | < 20 |
+| honeycomb:query-patterns | claude.ai sync | < 20 |
+| honeycomb:slos-and-triggers | claude.ai sync | < 20 |
+| honeycomb:verify-recent-trace | claude.ai sync | < 20 |
+| githubclip:heartbeat-log | claude.ai sync | < 20 |
+| githubclip:githubclip-init | claude.ai sync | < 20 |
+| githubclip:persona-create | claude.ai sync | < 20 |
+| githubclip:persona-import | claude.ai sync | < 20 |
+| githubclip:persona-list | claude.ai sync | < 20 |
+| githubclip:githubclip-status | claude.ai sync | < 20 |
+| grafana-cloud-mcp:grafana-cloud-mcp-tools | claude.ai sync | < 20 |
+| unreal-engine-skills-for-claude-code:create-toolset | claude.ai sync | < 20 |
+| unreal-engine-skills-for-claude-code:unreal-mcp | claude.ai sync | < 20 |
+| unreal-engine-skills-for-claude-code:unreal-skill | claude.ai sync | < 20 |
+| dropbox:clean-up-dropbox-content | claude.ai sync | < 20 |
+| dropbox:collect-files-with-request | claude.ai sync | < 20 |
+| dropbox:find-dropbox-content | claude.ai sync | < 20 |
+| dropbox:inspect-dropbox-file | claude.ai sync | < 20 |
+| dropbox:organize-dropbox-folder | claude.ai sync | < 20 |
+| dropbox:share-dropbox-content | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-agent-assist | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-agent-llm-selection | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-app-framework-cicd | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-data-preparation | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-discover | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-external-agent-monitoring | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-feature-engineering | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-model-deployment | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-model-explainability | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-model-monitoring | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-model-training | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-predictions | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-setup | claude.ai sync | < 20 |
+| datarobot-agent-skills:datarobot-workload-api | claude.ai sync | < 20 |
+| cloudflare:agents-sdk | claude.ai sync | < 20 |
+| cloudflare:artifacts | claude.ai sync | < 20 |
+| cloudflare:basin | claude.ai sync | < 20 |
+| cloudflare:cf-cli | claude.ai sync | < 20 |
+| cloudflare:cloudflare | claude.ai sync | < 20 |
+| cloudflare:cloudflare-app-bootstrap | claude.ai sync | < 20 |
+| cloudflare:cloudflare-email-service | claude.ai sync | < 20 |
+| cloudflare:cloudflare-one | claude.ai sync | < 20 |
+| cloudflare:cloudflare-one-migrations | claude.ai sync | < 20 |
+| cloudflare:durable-objects | claude.ai sync | < 20 |
+| cloudflare:flagship | claude.ai sync | < 20 |
+| cloudflare:frameworks-on-cloudflare | claude.ai sync | < 20 |
+| cloudflare:gateway-workers | claude.ai sync | < 20 |
+| cloudflare:k2 | claude.ai sync | < 20 |
+| cloudflare:nextjs-on-cloudflare | claude.ai sync | < 20 |
+| cloudflare:programmable-flow-protection | claude.ai sync | < 20 |
+| cloudflare:sandbox-migrate-to-next | claude.ai sync | < 20 |
+| cloudflare:sandbox-next | claude.ai sync | < 20 |
+| cloudflare:sandbox-stable | claude.ai sync | < 20 |
+| cloudflare:turnstile-spin | claude.ai sync | < 20 |
+| cloudflare:web-perf | claude.ai sync | < 20 |
+| cloudflare:workers-best-practices | claude.ai sync | < 20 |
+| cloudflare:workers-development | claude.ai sync | < 20 |
+| cloudflare:workers-profiling | claude.ai sync | < 20 |
+| cloudflare:wrangler | claude.ai sync | < 20 |
+| canva:canva-agent-guide | claude.ai sync | < 20 |
+| canva:canva-autofill | claude.ai sync | < 20 |
+| canva:canva-brand-check | claude.ai sync | < 20 |
+| canva:canva-bulk-create | claude.ai sync | < 20 |
+| canva:canva-cli | claude.ai sync | < 20 |
+| canva:canva-create-flyer | claude.ai sync | < 20 |
+| canva:canva-design-feedback | claude.ai sync | < 20 |
+| canva:canva-edit-design | claude.ai sync | < 20 |
+| canva:canva-implement-feedback | claude.ai sync | < 20 |
+| canva:canva-instagram-post | claude.ai sync | < 20 |
+| canva:canva-product-ad | claude.ai sync | < 20 |
+| canva:canva-resize-for-social-media | claude.ai sync | < 20 |
+| canva:canva-social-media-campaign | claude.ai sync | < 20 |
+| canva:canva-template-autofill-setup | claude.ai sync | < 20 |
+| canva:canva-thumbnail-maker | claude.ai sync | < 20 |
+| b12-claude-plugin:b12-website-editor | claude.ai sync | < 20 |
+| b12-claude-plugin:website-generator | claude.ai sync | < 20 |
+| equity-research:catalyst-calendar | claude.ai sync | < 20 |
+| equity-research:earnings-analysis | claude.ai sync | < 20 |
+| equity-research:idea-generation | claude.ai sync | < 20 |
+| equity-research:initiating-coverage | claude.ai sync | < 20 |
+| equity-research:sector-overview | claude.ai sync | < 20 |
+| equity-research:thesis-tracker | claude.ai sync | < 20 |
+| telegram:access | claude.ai sync | < 20 |
+| telegram:configure | claude.ai sync | < 20 |
+| claude-md-management:claude-md-improver | claude.ai sync | < 20 |
+| claude-security:attack-surface-analysis | claude.ai sync | < 20 |
+| claude-security:claude-security | claude.ai sync | < 20 |
+| claude-security:hosted | claude.ai sync | < 20 |
+| frontend-design:frontend-design | claude.ai sync | < 20 |
+| skill-creator:skill-creator | claude.ai sync | < 20 |
+| discord:access | claude.ai sync | < 20 |
+| discord:configure | claude.ai sync | < 20 |
+| law-student:bar-prep-questions | claude.ai sync | < 20 |
+| law-student:case-brief | claude.ai sync | < 20 |
+| law-student:cold-call-prep | claude.ai sync | < 20 |
+| law-student:cold-start-interview | claude.ai sync | < 20 |
+| law-student:customize | claude.ai sync | < 20 |
+| law-student:exam-forecast | claude.ai sync | < 20 |
+| law-student:flashcards | claude.ai sync | < 20 |
+| law-student:irac-practice | claude.ai sync | < 20 |
+| law-student:legal-writing | claude.ai sync | < 20 |
+| law-student:outline-builder | claude.ai sync | < 20 |
+| law-student:session | claude.ai sync | < 20 |
+| law-student:socratic-drill | claude.ai sync | < 20 |
+| law-student:study-plan | claude.ai sync | < 20 |
+| ai-governance-legal:ai-inventory | claude.ai sync | < 20 |
+| ai-governance-legal:aia-generation | claude.ai sync | < 20 |
+| ai-governance-legal:cold-start-interview | claude.ai sync | < 20 |
+| ai-governance-legal:customize | claude.ai sync | < 20 |
+| ai-governance-legal:matter-workspace | claude.ai sync | < 20 |
+| ai-governance-legal:policy-monitor | claude.ai sync | < 20 |
+| ai-governance-legal:policy-starter | claude.ai sync | < 20 |
+| ai-governance-legal:reg-gap-analysis | claude.ai sync | < 20 |
+| ai-governance-legal:use-case-triage | claude.ai sync | < 20 |
+| ai-governance-legal:vendor-ai-review | claude.ai sync | < 20 |
+| shopify-pos-ui:shopify-pos-ui | claude.ai sync | < 20 |
+| shopify-polaris-customer-account-extensions:shopify-polaris-customer-account-extensions | claude.ai sync | ~20 |
+| shopify-polaris-checkout-extensions:shopify-polaris-checkout-extensions | claude.ai sync | < 20 |
+| shopify-polaris-app-home:shopify-polaris-app-home | claude.ai sync | < 20 |
+| shopify-polaris-admin-extensions:shopify-polaris-admin-extensions | claude.ai sync | < 20 |
+| shopify-payments-apps:shopify-payments-apps | claude.ai sync | < 20 |
+| shopify-partner:shopify-partner | claude.ai sync | < 20 |
+| shopify-liquid:shopify-liquid | claude.ai sync | < 20 |
+| shopify-hydrogen:shopify-hydrogen | claude.ai sync | < 20 |
+| shopify-functions:shopify-functions | claude.ai sync | < 20 |
+| shopify-dev:shopify-dev | claude.ai sync | < 20 |
+| shopify-customer:shopify-customer | claude.ai sync | < 20 |
+| shopify-custom-data:shopify-custom-data | claude.ai sync | < 20 |
+| shopify-admin:shopify-admin | claude.ai sync | < 20 |
+| build-with-exa:build-with-exa | claude.ai sync | < 20 |
+| tavily-best-practices:tavily-best-practices | claude.ai sync | < 20 |
+| tavily-dynamic-search:tavily-dynamic-search | claude.ai sync | < 20 |
+| tavily-research:tavily-research | claude.ai sync | < 20 |
+| tavily-map:tavily-map | claude.ai sync | < 20 |
+| tavily-crawl:tavily-crawl | claude.ai sync | < 20 |
+| write-memo:write-memo | claude.ai sync | < 20 |
+| x-research:x-research | claude.ai sync | < 20 |
+| dcf-valuation:dcf-valuation | claude.ai sync | < 20 |
+| opus-4-5-migration:opus-4-5-migration | claude.ai sync | < 20 |
+| writing-hookify-rules:writing-hookify-rules | claude.ai sync | < 20 |
+| skill-development:skill-development | claude.ai sync | < 20 |
+| plugin-structure:plugin-structure | claude.ai sync | < 20 |
+| plugin-settings:plugin-settings | claude.ai sync | < 20 |
+| mcp-integration:mcp-integration | claude.ai sync | < 20 |
+| hook-development:hook-development | claude.ai sync | < 20 |
+| command-development:command-development | claude.ai sync | < 20 |
+| agent-development:agent-development | claude.ai sync | < 20 |
+| palabre:palabre | claude.ai sync | < 20 |
+| remotion-markup:remotion-markup | claude.ai sync | < 20 |
+| remotion-best-practices:remotion-best-practices | claude.ai sync | < 20 |
+| remotion-upgrade:remotion-upgrade | claude.ai sync | < 20 |
+| remotion-saas:remotion-saas | claude.ai sync | < 20 |
+| remotion-multimedia:remotion-multimedia | claude.ai sync | < 20 |
+| remotion-maps:remotion-maps | claude.ai sync | < 20 |
+| remotion-captions:remotion-captions | claude.ai sync | < 20 |
+| remotion-interactivity:remotion-interactivity | claude.ai sync | < 20 |
+| remotion-studio:remotion-studio | claude.ai sync | < 20 |
+| remotion-render:remotion-render | claude.ai sync | < 20 |
+| remotion-docs:remotion-docs | claude.ai sync | < 20 |
+| remotion-create:remotion-create | claude.ai sync | < 20 |
+| gemini-interactions-api:gemini-interactions-api | claude.ai sync | < 20 |
+| ui-ux-pro-max-slides:ui-ux-pro-max-slides | claude.ai sync | < 20 |
+| ui-ux-pro-max-banner-design:ui-ux-pro-max-banner-design | claude.ai sync | < 20 |
+| ui-ux-pro-max-ui-styling:ui-ux-pro-max-ui-styling | claude.ai sync | < 20 |
+| ui-ux-pro-max-brand:ui-ux-pro-max-brand | claude.ai sync | < 20 |
+| ui-ux-pro-max-design-system:ui-ux-pro-max-design-system | claude.ai sync | < 20 |
+| ui-ux-pro-max-design:ui-ux-pro-max-design | claude.ai sync | < 20 |
+| ui-ux-pro-max:ui-ux-pro-max | claude.ai sync | < 20 |
+| wrap-up:wrap-up | claude.ai sync | < 20 |
+| omnisocials:omnisocials | claude.ai sync | < 20 |
+| nano-banana:nano-banana | claude.ai sync | < 20 |
+| cybersecurity-skillset-index:cybersecurity-skillset-index | claude.ai sync | < 20 |
+| persistent-memory:persistent-memory | claude.ai sync | < 20 |
+| octogent:octogent | claude.ai sync | < 20 |
+| five-essential-agent-skills:five-essential-agent-skills | claude.ai sync | < 20 |
+| remotion-cloud-video-studio:remotion-cloud-video-studio | claude.ai sync | < 20 |
+| remotion-animal-teaching:remotion-animal-teaching | claude.ai sync | < 20 |
+| remotion-cartoons-education:remotion-cartoons-education | claude.ai sync | < 20 |
+| remotion-quick-start:remotion-quick-start | claude.ai sync | < 20 |
+| remotion-overview:remotion-overview | claude.ai sync | < 20 |
+| remotion-complete-guide:remotion-complete-guide | claude.ai sync | < 20 |
+| modern-web-guidance:chrome-extensions | claude.ai sync | < 20 |
+| modern-web-guidance:modern-web-guidance | claude.ai sync | < 20 |
+| website-style-selector:website-style-selector | claude.ai sync | < 20 |
+| waikato-complete:waikato-complete | claude.ai sync | < 20 |
+| system-prompt-researcher:system-prompt-researcher | claude.ai sync | < 20 |
+| mcp-web-creative-toolkit:mcp-web-creative-toolkit | claude.ai sync | < 20 |
+| impeccable:impeccable | claude.ai sync | < 20 |
+| the-council:the-council | claude.ai sync | < 20 |
+| qdrant:qdrant-clients-sdk | claude.ai sync | < 20 |
+| qdrant:qdrant-deployment-options | claude.ai sync | < 20 |
+| qdrant:qdrant-edge | claude.ai sync | < 20 |
+| qdrant:qdrant-hybrid-cloud-setup | claude.ai sync | < 20 |
+| qdrant:qdrant-migration-tool | claude.ai sync | < 20 |
+| qdrant:qdrant-model-migration | claude.ai sync | < 20 |
+| qdrant:qdrant-monitoring | claude.ai sync | < 20 |
+| qdrant:qdrant-multitenancy | claude.ai sync | < 20 |
+| qdrant:qdrant-performance-optimization | claude.ai sync | < 20 |
+| qdrant:qdrant-scaling | claude.ai sync | < 20 |
+| qdrant:qdrant-search-quality | claude.ai sync | < 20 |
+| qdrant:qdrant-sizing | claude.ai sync | < 20 |
+| qdrant:qdrant-version-upgrade | claude.ai sync | < 20 |
+| learn-with-coursera:learn-with-coursera | claude.ai sync | < 20 |
+| wix:wix-app | claude.ai sync | < 20 |
+| wix:wix-base44-connector | claude.ai sync | < 20 |
+| wix:wix-design-system | claude.ai sync | < 20 |
+| wix:wix-docs | claude.ai sync | < 20 |
+| wix:wix-harmony-editor | claude.ai sync | < 20 |
+| wix:wix-headless | claude.ai sync | < 20 |
+| wix:wix-headless-cold-start | claude.ai sync | < 20 |
+| wix:wix-headless-kit | claude.ai sync | < 20 |
+| wix:wix-headless-replatform | claude.ai sync | < 20 |
+| wix:wix-headless-templates | claude.ai sync | < 20 |
+| wix:wix-manage | claude.ai sync | < 20 |
+| wix:wix-readme | claude.ai sync | < 20 |
+| wix:wix-replatform | claude.ai sync | < 20 |
+| wix:wix-studio-two | claude.ai sync | < 20 |
+| wix:wix-vibe-headless | claude.ai sync | < 20 |
+| datadog:datadog-app | claude.ai sync | < 20 |
+| datadog:ddconfig | claude.ai sync | < 20 |
+| datadog:ddsetup | claude.ai sync | < 20 |
+| datadog:ddtoolsets | claude.ai sync | < 20 |
+| datadog:ddviz | claude.ai sync | < 20 |
+| datadog:visualizations | claude.ai sync | < 20 |
+| base44:base44-cli | claude.ai sync | < 20 |
+| base44:base44-remote-dev | claude.ai sync | < 20 |
+| base44:base44-sandbox | claude.ai sync | < 20 |
+| base44:base44-sdk | claude.ai sync | < 20 |
+| base44:base44-troubleshooter | claude.ai sync | < 20 |
+| ai-firstify:ai-firstify | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-account-setup | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-agent-augmentation-architect | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-ai-agent-architect | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-call-recordings | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-cli-reference | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-compliance-onboarding | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-compliance-traffic | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-conference-calls | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-content-template-builder | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-conversation-intelligence | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-conversation-memory | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-conversation-orchestrator | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-conversations-classic-api | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-customer-support-architect | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-debugging-observability | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-email-deliverability-advisor | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-email-send | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-enterprise-knowledge | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-iam-auth-setup | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-identity-verification-advisor | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-lookup-phone-intelligence | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-marketing-promotions-advisor | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-messaging-channel-advisor | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-messaging-overview | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-messaging-services | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-messaging-webhooks | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-migrate-messaging-to-verify | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-notifications-alerts-advisor | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-numbers-senders | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-organizations-setup | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-rcs-messaging | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-regulatory-compliance-bundles | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-reliability-patterns | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-security-api-auth | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-security-compliance-hipaa | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-security-hardening | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-send-message | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-isv-sms-best-practices | claude.ai sync | ~20 |
+| twilio-developer-kit:twilio-sms-send-message | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-studio-flows | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-taskrouter-routing | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-verify-send-otp | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-voice-conversation-relay | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-voice-outbound-calls | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-voice-twiml | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-webhook-architecture | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-whatsapp-manage-senders | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-whatsapp-send-message | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-account-setup | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-deliverability-advisor | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-email-send | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-email-settings | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-engagement-quality | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-inbound-parse | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-suppressions | claude.ai sync | < 20 |
+| twilio-developer-kit:twilio-sendgrid-webhooks | claude.ai sync | < 20 |
+| servicenow-sdk:now-sdk | claude.ai sync | < 20 |
+| desktop-commander:ai-tools-setup | claude.ai sync | < 20 |
+| desktop-commander:computer-health-check | claude.ai sync | < 20 |
+| desktop-commander:desktop-commander-overview | claude.ai sync | < 20 |
+| desktop-commander:knowledge-base | claude.ai sync | < 20 |
+| desktop-commander:obsidian-vault | claude.ai sync | < 20 |
+| desktop-commander:terminal | claude.ai sync | < 20 |
+| vpai:vibe-prospecting | claude.ai sync | < 20 |
+| airtable:agent-activity-log | claude.ai sync | < 20 |
+| airtable:airtable-cli | claude.ai sync | < 20 |
+| airtable:airtable-filters | claude.ai sync | < 20 |
+| airtable:airtable-overview | claude.ai sync | < 20 |
+| airtable:marketing-ops | claude.ai sync | < 20 |
+| airtable:product-ops | claude.ai sync | < 20 |
+| airtable:sales-ops | claude.ai sync | < 20 |
+| airtable:show-airtable-link | claude.ai sync | < 20 |
+| vanta:fix-test | claude.ai sync | < 20 |
+| vanta:list-tests | claude.ai sync | < 20 |
+| vanta:test-remediation | claude.ai sync | < 20 |
+| zapier:zapier-demo | claude.ai sync | < 20 |
+| zapier:zapier-explore | claude.ai sync | < 20 |
+| zapier:zapier-onboard | claude.ai sync | < 20 |
+| zapier:zapier-status | claude.ai sync | < 20 |
+| small-business:ad-manager | claude.ai sync | < 20 |
+| small-business:ap-processor | claude.ai sync | < 20 |
+| small-business:brand-style | claude.ai sync | < 20 |
+| small-business:build-agent | claude.ai sync | < 20 |
+| small-business:build-connector | claude.ai sync | < 20 |
+| small-business:business-pulse | claude.ai sync | < 20 |
+| small-business:call-list | claude.ai sync | < 20 |
+| small-business:canva-creator | claude.ai sync | < 20 |
+| small-business:cash-flow-snapshot | claude.ai sync | < 20 |
+| small-business:close-month | claude.ai sync | < 20 |
+| small-business:content-strategy | claude.ai sync | < 20 |
+| small-business:contract-review | claude.ai sync | < 20 |
+| small-business:crm-autopilot | claude.ai sync | < 20 |
+| small-business:grant-rfp-writer | claude.ai sync | < 20 |
+| small-business:grow-pipeline | claude.ai sync | < 20 |
+| small-business:growth-pulse | claude.ai sync | < 20 |
+| small-business:hiring-screener | claude.ai sync | < 20 |
+| small-business:inbox-manager | claude.ai sync | < 20 |
+| small-business:inventory-planner | claude.ai sync | < 20 |
+| small-business:invoice-chase | claude.ai sync | < 20 |
+| small-business:job-post-builder | claude.ai sync | < 20 |
+| small-business:lead-finder | claude.ai sync | < 20 |
+| small-business:lead-triage | claude.ai sync | < 20 |
+| small-business:marketing-monday | claude.ai sync | < 20 |
+| small-business:monday-brief | claude.ai sync | < 20 |
+| small-business:month-end-prep | claude.ai sync | < 20 |
+| small-business:outreach-composer | claude.ai sync | < 20 |
+| small-business:pay-the-bills | claude.ai sync | < 20 |
+| small-business:payroll-prep | claude.ai sync | < 20 |
+| small-business:plan-payroll | claude.ai sync | < 20 |
+| small-business:proposal-builder | claude.ai sync | < 20 |
+| small-business:reactivate | claude.ai sync | < 20 |
+| small-business:report-builder | claude.ai sync | < 20 |
+| small-business:report-pack | claude.ai sync | < 20 |
+| small-business:restock | claude.ai sync | < 20 |
+| small-business:review-reputation | claude.ai sync | < 20 |
+| small-business:seo-ai-visibility | claude.ai sync | < 20 |
+| small-business:smb-onboard | claude.ai sync | < 20 |
+| small-business:smb-router | claude.ai sync | < 20 |
+| small-business:social-content-engine | claude.ai sync | < 20 |
+| small-business:speed-to-lead | claude.ai sync | < 20 |
+| small-business:tax-prep | claude.ai sync | < 20 |
+| small-business:tax-season-organizer | claude.ai sync | < 20 |
+| small-business:ticket-deflector | claude.ai sync | < 20 |
+| lseg:bond-futures-basis | claude.ai sync | < 20 |
+| lseg:bond-relative-value | claude.ai sync | < 20 |
+| lseg:equity-research | claude.ai sync | < 20 |
+| lseg:fixed-income-portfolio | claude.ai sync | < 20 |
+| lseg:fx-carry-trade | claude.ai sync | < 20 |
+| lseg:macro-rates-monitor | claude.ai sync | < 20 |
+| lseg:option-vol-analysis | claude.ai sync | < 20 |
+| lseg:swap-curve-strategy | claude.ai sync | < 20 |
+| sp-global:earnings-preview-single | claude.ai sync | < 20 |
+| sp-global:funding-digest | claude.ai sync | < 20 |
+| sp-global:tear-sheet | claude.ai sync | < 20 |
+| box:box | claude.ai sync | < 20 |
+| box:box-cli | claude.ai sync | < 20 |
+| box:box-integration-best-practices | claude.ai sync | < 20 |
+| box:box-legal-workflows | claude.ai sync | < 20 |
+| box:box-legal-workflows-contract | claude.ai sync | < 20 |
+| box:box-legal-workflows-intake | claude.ai sync | < 20 |
+| box:box-legal-workflows-ma | claude.ai sync | < 20 |
+| box:box-mcp | claude.ai sync | < 20 |
+| box:box-sdk-development | claude.ai sync | < 20 |
+| pdf-viewer:view-pdf | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-anydocx | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-anyexcel | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-anypdf | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-anypptx | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-batch-edit-photos | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-create-pdfs-from-data | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-create-social-variations | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-design-from-template | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-design-to-pdf | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-document-review | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-edit-quick-cut | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-fonts | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-resize-photos-and-videos | claude.ai sync | < 20 |
+| adobe-for-creativity:adobe-retouch-portraits | claude.ai sync | < 20 |
+| figma:figma-3d-transforms | claude.ai sync | < 20 |
+| figma:figma-code-connect | claude.ai sync | < 20 |
+| figma:figma-code-workflows | claude.ai sync | < 20 |
+| figma:figma-create-new-file | claude.ai sync | < 20 |
+| figma:figma-design-to-code | claude.ai sync | < 20 |
+| figma:figma-generate-design | claude.ai sync | < 20 |
+| figma:figma-generate-diagram | claude.ai sync | < 20 |
+| figma:figma-generate-library | claude.ai sync | < 20 |
+| figma:figma-generative-plugins | claude.ai sync | < 20 |
+| figma:figma-implement-motion | claude.ai sync | < 20 |
+| figma:figma-shaders | claude.ai sync | < 20 |
+| figma:figma-spec | claude.ai sync | < 20 |
+| figma:figma-swiftui | claude.ai sync | < 20 |
+| figma:figma-use | claude.ai sync | < 20 |
+| figma:figma-use-figjam | claude.ai sync | < 20 |
+| figma:figma-use-motion | claude.ai sync | < 20 |
+| figma:figma-use-slides | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-audit-current-tracking | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-business-case | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-design-tracking-plan | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-generate-implementation-guide | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-implement-tracking | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-instrument-new-feature | claude.ai sync | < 20 |
+| product-tracking-skills:product-tracking-model-product | claude.ai sync | < 20 |
+| atlan:atlan-search | claude.ai sync | < 20 |
+| searchfit-seo:ai-visibility | claude.ai sync | < 20 |
+| searchfit-seo:broken-links | claude.ai sync | < 20 |
+| searchfit-seo:content-brief | claude.ai sync | < 20 |
+| searchfit-seo:content-strategy | claude.ai sync | < 20 |
+| searchfit-seo:content-translation | claude.ai sync | < 20 |
+| searchfit-seo:internal-linking | claude.ai sync | < 20 |
+| searchfit-seo:keyword-clustering | claude.ai sync | < 20 |
+| searchfit-seo:on-page-seo | claude.ai sync | < 20 |
+| searchfit-seo:schema-markup | claude.ai sync | < 20 |
+| searchfit-seo:seo-audit | claude.ai sync | < 20 |
+| searchfit-seo:technical-seo | claude.ai sync | < 20 |
+| brightdata-plugin:agent-onboarding | claude.ai sync | < 20 |
+| brightdata-plugin:brand-listening | claude.ai sync | < 20 |
+| brightdata-plugin:brd-browser-debug | claude.ai sync | < 20 |
+| brightdata-plugin:bright-data-best-practices | claude.ai sync | < 20 |
+| brightdata-plugin:bright-data-mcp | claude.ai sync | < 20 |
+| brightdata-plugin:brightdata-cli | claude.ai sync | < 20 |
+| brightdata-plugin:competitive-intel | claude.ai sync | < 20 |
+| brightdata-plugin:data-feeds | claude.ai sync | < 20 |
+| brightdata-plugin:design-mirror | claude.ai sync | < 20 |
+| brightdata-plugin:discover-api | claude.ai sync | < 20 |
+| brightdata-plugin:brightdata-sdk-js | claude.ai sync | ~20 |
+| brightdata-plugin:live-research | claude.ai sync | < 20 |
+| brightdata-plugin:price-comparison | claude.ai sync | < 20 |
+| brightdata-plugin:brightdata-proxy | claude.ai sync | < 20 |
+| brightdata-plugin:brightdata-sdk | claude.ai sync | ~20 |
+| brightdata-plugin:rag-pipeline | claude.ai sync | < 20 |
+| brightdata-plugin:scrape | claude.ai sync | < 20 |
+| brightdata-plugin:scraper-builder | claude.ai sync | < 20 |
+| brightdata-plugin:scraper-studio | claude.ai sync | < 20 |
+| brightdata-plugin:search | claude.ai sync | < 20 |
+| brightdata-plugin:seo-audit | claude.ai sync | < 20 |
+| nimble:brand-mention-monitor | claude.ai sync | < 20 |
+| nimble:company-deep-dive | claude.ai sync | < 20 |
+| nimble:competitor-intel | claude.ai sync | < 20 |
+| nimble:competitor-positioning | claude.ai sync | < 20 |
+| nimble:healthcare-providers-enrich | claude.ai sync | < 20 |
+| nimble:healthcare-providers-extract | claude.ai sync | < 20 |
+| nimble:healthcare-providers-verify | claude.ai sync | < 20 |
+| nimble:launch-monitor | claude.ai sync | < 20 |
+| nimble:local-places | claude.ai sync | < 20 |
+| nimble:market-finder | claude.ai sync | < 20 |
+| nimble:meeting-prep | claude.ai sync | < 20 |
+| nimble:nimble-databricks-data-products | claude.ai sync | < 20 |
+| nimble:nimble-web-expert | claude.ai sync | < 20 |
+| nimble:seo-intel | claude.ai sync | < 20 |
+| nimble:talent-sourcing | claude.ai sync | < 20 |
+| cloudinary:claimable-cloud | claude.ai sync | < 20 |
+| cloudinary:cloudinary-docs | claude.ai sync | < 20 |
+| cloudinary:cloudinary-transformations | claude.ai sync | < 20 |
+| fastly-agent-toolkit:falco | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastlike | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastly | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastly-cli | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastly-fiddle | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastly-ngwaf | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastly-reference-architectures | claude.ai sync | < 20 |
+| fastly-agent-toolkit:fastly-stats | claude.ai sync | < 20 |
+| fastly-agent-toolkit:viceroy | claude.ai sync | < 20 |
+| fastly-agent-toolkit:xvcl | claude.ai sync | < 20 |
+| cockroachdb:benchmarking-transaction-patterns | claude.ai sync | < 20 |
+| cockroachdb:designing-application-transactions | claude.ai sync | < 20 |
+| cockroachdb:designing-multi-region-applications | claude.ai sync | < 20 |
+| cockroachdb:analyzing-range-distribution | claude.ai sync | < 20 |
+| cockroachdb:analyzing-schema-change-storage-risk | claude.ai sync | < 20 |
+| cockroachdb:auditing-table-statistics | claude.ai sync | < 20 |
+| cockroachdb:monitoring-background-jobs | claude.ai sync | < 20 |
+| cockroachdb:profiling-statement-fingerprints | claude.ai sync | < 20 |
+| cockroachdb:profiling-transaction-fingerprints | claude.ai sync | < 20 |
+| cockroachdb:triaging-live-sql-activity | claude.ai sync | < 20 |
+| cockroachdb:molt-fetch | claude.ai sync | < 20 |
+| cockroachdb:molt-replicator | claude.ai sync | < 20 |
+| cockroachdb:molt-verify | claude.ai sync | < 20 |
+| cockroachdb:setting-up-local-cluster | claude.ai sync | < 20 |
+| cockroachdb:managing-certificates-and-encryption | claude.ai sync | < 20 |
+| cockroachdb:managing-cluster-capacity | claude.ai sync | < 20 |
+| cockroachdb:managing-cluster-settings | claude.ai sync | < 20 |
+| cockroachdb:performing-cluster-maintenance | claude.ai sync | < 20 |
+| cockroachdb:provisioning-cluster-for-production | claude.ai sync | < 20 |
+| cockroachdb:reviewing-cluster-health | claude.ai sync | < 20 |
+| cockroachdb:upgrading-cluster-version | claude.ai sync | < 20 |
+| cockroachdb:cockroachdb-sql | claude.ai sync | < 20 |
+| cockroachdb:auditing-cis-benchmark | claude.ai sync | < 20 |
+| cockroachdb:auditing-cloud-cluster-security | claude.ai sync | < 20 |
+| cockroachdb:configuring-audit-logging | claude.ai sync | < 20 |
+| cockroachdb:configuring-ip-allowlists | claude.ai sync | < 20 |
+| cockroachdb:configuring-log-export | claude.ai sync | < 20 |
+| cockroachdb:configuring-private-connectivity | claude.ai sync | < 20 |
+| cockroachdb:configuring-sso-and-scim | claude.ai sync | < 20 |
+| cockroachdb:enabling-cmek-encryption | claude.ai sync | < 20 |
+| cockroachdb:enforcing-password-policies | claude.ai sync | < 20 |
+| cockroachdb:hardening-user-privileges | claude.ai sync | < 20 |
+| cockroachdb:managing-tls-certificates | claude.ai sync | < 20 |
+| cockroachdb:preparing-compliance-documentation | claude.ai sync | < 20 |
+| daloopa:build-model | claude.ai sync | < 20 |
+| daloopa:bull-bear | claude.ai sync | < 20 |
+| daloopa:capital-allocation | claude.ai sync | < 20 |
+| daloopa:comp-sheet | claude.ai sync | < 20 |
+| daloopa:comps | claude.ai sync | < 20 |
+| daloopa:dcf | claude.ai sync | < 20 |
+| daloopa:earnings-flash | claude.ai sync | < 20 |
+| daloopa:earnings-prep | claude.ai sync | < 20 |
+| daloopa:earnings-review | claude.ai sync | < 20 |
+| daloopa:guidance-tracker | claude.ai sync | < 20 |
+| daloopa:ib-deck | claude.ai sync | < 20 |
+| daloopa:industry | claude.ai sync | < 20 |
+| daloopa:inflection | claude.ai sync | < 20 |
+| daloopa:initiate | claude.ai sync | < 20 |
+| daloopa:precedent-transactions | claude.ai sync | < 20 |
+| daloopa:research-note | claude.ai sync | < 20 |
+| daloopa:setup | claude.ai sync | < 20 |
+| daloopa:supply-chain | claude.ai sync | < 20 |
+| daloopa:tearsheet | claude.ai sync | < 20 |
+| daloopa:unit-economics | claude.ai sync | < 20 |
+| daloopa:working-capital | claude.ai sync | < 20 |
+| intercom:intercom-analysis | claude.ai sync | < 20 |
+| zoominfo:account-health | claude.ai sync | < 20 |
+| zoominfo:account-relationship-recap | claude.ai sync | < 20 |
+| zoominfo:account-research | claude.ai sync | < 20 |
+| zoominfo:ae-cs-handoff | claude.ai sync | < 20 |
+| zoominfo:build-list | claude.ai sync | < 20 |
+| zoominfo:buying-committee | claude.ai sync | < 20 |
+| zoominfo:call-coaching | claude.ai sync | < 20 |
+| zoominfo:call-recap | claude.ai sync | < 20 |
+| zoominfo:commitment-ledger | claude.ai sync | < 20 |
+| zoominfo:company-intent-monitor | claude.ai sync | < 20 |
+| zoominfo:company-news-monitor | claude.ai sync | < 20 |
+| zoominfo:competitor-analysis | claude.ai sync | < 20 |
+| zoominfo:contact-relationship-recap | claude.ai sync | < 20 |
+| zoominfo:daily-brief | claude.ai sync | < 20 |
+| zoominfo:decision-process-mapper | claude.ai sync | < 20 |
+| zoominfo:draft-follow-up | claude.ai sync | < 20 |
+| zoominfo:email-thread-summarizer | claude.ai sync | < 20 |
+| zoominfo:engagement-timeline | claude.ai sync | < 20 |
+| zoominfo:enrich-company | claude.ai sync | < 20 |
+| zoominfo:enrich-contact | claude.ai sync | < 20 |
+| zoominfo:exec-brief | claude.ai sync | < 20 |
+| zoominfo:find-similar | claude.ai sync | < 20 |
+| zoominfo:meeting-prep | claude.ai sync | < 20 |
+| zoominfo:mutual-action-plan | claude.ai sync | < 20 |
+| zoominfo:next-best-action | claude.ai sync | < 20 |
+| zoominfo:objection-blocker-tracker | claude.ai sync | < 20 |
+| zoominfo:personalize-email | claude.ai sync | < 20 |
+| zoominfo:qbr-prep | claude.ai sync | < 20 |
+| zoominfo:recommend-contacts | claude.ai sync | < 20 |
+| zoominfo:renewal-prep | claude.ai sync | < 20 |
+| zoominfo:score-accounts | claude.ai sync | < 20 |
+| zoominfo:score-leads | claude.ai sync | < 20 |
+| zoominfo:tam-sizer | claude.ai sync | < 20 |
+| zoominfo:tech-stack-snapshot | claude.ai sync | < 20 |
+| zoominfo:why-now | claude.ai sync | < 20 |
+| sanity:content-experimentation-best-practices | claude.ai sync | < 20 |
+| sanity:content-modeling-best-practices | claude.ai sync | < 20 |
+| sanity:portable-text-conversion | claude.ai sync | < 20 |
+| sanity:portable-text-serialization | claude.ai sync | < 20 |
+| sanity:sanity-best-practices | claude.ai sync | < 20 |
+| sanity:sanity-migration | claude.ai sync | < 20 |
+| sanity:sanity-studio-upgrade | claude.ai sync | < 20 |
+| sanity:seo-aeo-best-practices | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-agent | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-amazon-ads | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-chatgpt-ads | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-creative | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-docs | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-get-started | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-google-ads | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-launch | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-linkedin-ads | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-mcp | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-meta-ads | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-optimize | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-performance-review | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-setup | claude.ai sync | < 20 |
+| adspirer-ads-agent:adspirer-tiktok-ads | claude.ai sync | < 20 |
+| planetscale:mysql | claude.ai sync | < 20 |
+| planetscale:neki | claude.ai sync | < 20 |
+| planetscale:postgres | claude.ai sync | < 20 |
+| planetscale:vitess | claude.ai sync | < 20 |
+| planetscale:planetscale-readonly-inventory | claude.ai sync | ~20 |
+| planetscale:planetscale-vitess-safety-review | claude.ai sync | ~20 |
+| planetscale:planetscale-postgres-safety-review | claude.ai sync | ~20 |
+| planetscale:planetscale-query-insights-and-tags | claude.ai sync | ~20 |
+| planetscale:planetscale-traffic-control-recommendations | claude.ai sync | ~30 |
+| planetscale:planetscale-webhook-automation-recommendations | claude.ai sync | ~30 |
+| planetscale:planetscale-schema-recommendations-agent-loop | claude.ai sync | ~30 |
+| planetscale:planetscale-codebase-sqlcommenter-instrumentation | claude.ai sync | ~30 |
+| planetscale:planetscale-mcp-agent-operating-model | claude.ai sync | ~20 |
+| planetscale:planetscale-customer-report-template | claude.ai sync | ~20 |
+| planetscale:planetscale-change-gates-and-approval-contract | claude.ai sync | ~30 |
+| planetscale:planetscale-best-practices-matrix | claude.ai sync | ~20 |
+| planetscale:planetscale-autonomous-execution-mode | claude.ai sync | ~20 |
+| planetscale:planetscale-pscale-cli-automation | claude.ai sync | ~20 |
+| miro:miro-code-explain-on-board | claude.ai sync | < 20 |
+| miro:miro-code-review | claude.ai sync | < 20 |
+| miro:miro-code-spec | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-bot | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-meeting-app | claude.ai sync | < 20 |
+| zoom-plugin:choose-zoom-approach | claude.ai sync | < 20 |
+| zoom-plugin:zoom-cobrowse-sdk | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-contact-center-app | claude.ai sync | < 20 |
+| zoom-plugin:debug-zoom | claude.ai sync | < 20 |
+| zoom-plugin:debug-zoom-integration | claude.ai sync | < 20 |
+| zoom-plugin:design-mcp-workflow | claude.ai sync | < 20 |
+| zoom-plugin:zoom-general | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-meeting-sdk-app | claude.ai sync | < 20 |
+| zoom-plugin:zoom-oauth | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-phone-integration | claude.ai sync | < 20 |
+| zoom-plugin:plan-zoom-integration | claude.ai sync | < 20 |
+| zoom-plugin:plan-zoom-product | claude.ai sync | < 20 |
+| zoom-plugin:probe-sdk | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-rest-api-app | claude.ai sync | < 20 |
+| zoom-plugin:rivet-sdk | claude.ai sync | < 20 |
+| zoom-plugin:zoom-rtms | claude.ai sync | < 20 |
+| zoom-plugin:scribe | claude.ai sync | < 20 |
+| zoom-plugin:setup-zoom-mcp | claude.ai sync | < 20 |
+| zoom-plugin:setup-zoom-oauth | claude.ai sync | < 20 |
+| zoom-plugin:start | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-team-chat-app | claude.ai sync | < 20 |
+| zoom-plugin:ui-toolkit/web | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-video-sdk-app | claude.ai sync | < 20 |
+| zoom-plugin:build-zoom-virtual-agent | claude.ai sync | < 20 |
+| zoom-plugin:setup-zoom-webhooks | claude.ai sync | < 20 |
+| zoom-plugin:setup-zoom-websockets | claude.ai sync | < 20 |
+| zoom-plugin:zoom-apps-sdk | claude.ai sync | < 20 |
+| zoom-plugin:zoom-mcp | claude.ai sync | < 20 |
+| bigdata-com:bigdata-catalyst-monitor | claude.ai sync | < 20 |
+| bigdata-com:bigdata-company-brief | claude.ai sync | < 20 |
+| bigdata-com:bigdata-country-analysis | claude.ai sync | < 20 |
+| bigdata-com:bigdata-country-sector-analysis | claude.ai sync | < 20 |
+| bigdata-com:bigdata-cross-sector | claude.ai sync | < 20 |
+| bigdata-com:bigdata-earnings-digest | claude.ai sync | < 20 |
+| bigdata-com:bigdata-earnings-preview | claude.ai sync | < 20 |
+| bigdata-com:bigdata-earnings-quality-screen | claude.ai sync | < 20 |
+| bigdata-com:bigdata-earnings-reaction | claude.ai sync | < 20 |
+| bigdata-com:bigdata-g7-comparison | claude.ai sync | < 20 |
+| bigdata-com:bigdata-investment-memo | claude.ai sync | < 20 |
+| bigdata-com:bigdata-moat-governance-review | claude.ai sync | < 20 |
+| bigdata-com:bigdata-peer-comparables | claude.ai sync | < 20 |
+| bigdata-com:bigdata-post-ipo-day1 | claude.ai sync | < 20 |
+| bigdata-com:bigdata-post-ipo-day14 | claude.ai sync | < 20 |
+| bigdata-com:bigdata-post-ipo-day179 | claude.ai sync | < 20 |
+| bigdata-com:bigdata-post-ipo-day365 | claude.ai sync | < 20 |
+| bigdata-com:bigdata-pre-ipo-analysis | claude.ai sync | < 20 |
+| bigdata-com:bigdata-quick-take | claude.ai sync | < 20 |
+| bigdata-com:bigdata-regional-comparison | claude.ai sync | < 20 |
+| bigdata-com:bigdata-risk-assessment | claude.ai sync | < 20 |
+| bigdata-com:bigdata-scenario-analysis | claude.ai sync | < 20 |
+| bigdata-com:bigdata-sector-analysis | claude.ai sync | < 20 |
+| bigdata-com:bigdata-sector-playbook | claude.ai sync | < 20 |
+| bigdata-com:bigdata-thematic-research | claude.ai sync | < 20 |
+| bigdata-com:bigdata-valuation-snapshot | claude.ai sync | < 20 |
+| bigdata-com:bigdata-variant-perception | claude.ai sync | < 20 |
+| operations:capacity-plan | claude.ai sync | < 20 |
+| operations:change-request | claude.ai sync | < 20 |
+| operations:compliance-tracking | claude.ai sync | < 20 |
+| operations:process-doc | claude.ai sync | < 20 |
+| operations:process-optimization | claude.ai sync | < 20 |
+| operations:risk-assessment | claude.ai sync | < 20 |
+| operations:runbook | claude.ai sync | < 20 |
+| operations:status-report | claude.ai sync | < 20 |
+| operations:vendor-review | claude.ai sync | < 20 |
+| brand-voice:brand-voice-enforcement | claude.ai sync | < 20 |
+| brand-voice:guideline-generation | claude.ai sync | < 20 |
+| human-resources:comp-analysis | claude.ai sync | < 20 |
+| human-resources:draft-offer | claude.ai sync | < 20 |
+| human-resources:interview-prep | claude.ai sync | < 20 |
+| human-resources:onboarding | claude.ai sync | < 20 |
+| human-resources:org-planning | claude.ai sync | < 20 |
+| human-resources:people-report | claude.ai sync | < 20 |
+| human-resources:performance-review | claude.ai sync | < 20 |
+| human-resources:policy-lookup | claude.ai sync | < 20 |
+| human-resources:recruiting-pipeline | claude.ai sync | < 20 |
+| design:accessibility-review | claude.ai sync | < 20 |
+| design:design-critique | claude.ai sync | < 20 |
+| design:design-handoff | claude.ai sync | < 20 |
+| design:design-system | claude.ai sync | < 20 |
+| design:research-synthesis | claude.ai sync | < 20 |
+| design:user-research | claude.ai sync | < 20 |
+| design:ux-copy | claude.ai sync | < 20 |
+| engineering:architecture | claude.ai sync | < 20 |
+| engineering:code-review | claude.ai sync | < 20 |
+| engineering:debug | claude.ai sync | < 20 |
+| engineering:deploy-checklist | claude.ai sync | < 20 |
+| engineering:documentation | claude.ai sync | < 20 |
+| engineering:incident-response | claude.ai sync | < 20 |
+| engineering:standup | claude.ai sync | < 20 |
+| engineering:system-design | claude.ai sync | < 20 |
+| engineering:tech-debt | claude.ai sync | < 20 |
+| engineering:testing-strategy | claude.ai sync | < 20 |
+| common-room:account-research | claude.ai sync | < 20 |
+| common-room:call-prep | claude.ai sync | < 20 |
+| common-room:compose-outreach | claude.ai sync | < 20 |
+| common-room:contact-actions | claude.ai sync | < 20 |
+| common-room:contact-research | claude.ai sync | < 20 |
+| common-room:manager-report | claude.ai sync | < 20 |
+| common-room:prospect | claude.ai sync | < 20 |
+| common-room:roi-attribution | claude.ai sync | < 20 |
+| common-room:watchlist | claude.ai sync | < 20 |
+| common-room:weekly-prep-brief | claude.ai sync | < 20 |
+| apollo:enrich-lead | claude.ai sync | < 20 |
+| apollo:prospect | claude.ai sync | < 20 |
+| apollo:sequence-load | claude.ai sync | < 20 |
+| slack-by-salesforce:slack-messaging | claude.ai sync | < 20 |
+| slack-by-salesforce:slack-search | claude.ai sync | < 20 |
+| bio-research:instrument-data-to-allotrope | claude.ai sync | < 20 |
+| bio-research:nextflow-development | claude.ai sync | < 20 |
+| bio-research:scientific-problem-selection | claude.ai sync | < 20 |
+| bio-research:scvi-tools | claude.ai sync | < 20 |
+| bio-research:single-cell-rna-qc | claude.ai sync | < 20 |
+| bio-research:start | claude.ai sync | < 20 |
+| sales:account-context | claude.ai sync | < 20 |
+| sales:account-plan | claude.ai sync | < 20 |
+| sales:account-research | claude.ai sync | < 20 |
+| sales:account-tiering | claude.ai sync | < 20 |
+| sales:call-prep | claude.ai sync | < 20 |
+| sales:call-summary | claude.ai sync | < 20 |
+| sales:close-plan | claude.ai sync | < 20 |
+| sales:competitive-intelligence | claude.ai sync | < 20 |
+| sales:create-an-asset | claude.ai sync | < 20 |
+| sales:crm-hygiene-check | claude.ai sync | < 20 |
+| sales:customer-health | claude.ai sync | < 20 |
+| sales:customer-voice | claude.ai sync | < 20 |
+| sales:daily-briefing | claude.ai sync | < 20 |
+| sales:deal-advance-gap | claude.ai sync | < 20 |
+| sales:deal-review | claude.ai sync | < 20 |
+| sales:deal-signals | claude.ai sync | < 20 |
+| sales:deal-slip-scenario | claude.ai sync | < 20 |
+| sales:draft-outreach | claude.ai sync | < 20 |
+| sales:end-of-day | claude.ai sync | < 20 |
+| sales:expansion-whitespace | claude.ai sync | < 20 |
+| sales:forecast | claude.ai sync | < 20 |
+| sales:handle-objection | claude.ai sync | < 20 |
+| sales:inbox-sweep | claude.ai sync | < 20 |
+| sales:lead-triage | claude.ai sync | < 20 |
+| sales:log-activity | claude.ai sync | < 20 |
+| sales:pipeline-review | claude.ai sync | < 20 |
+| sales:renewal-radar | claude.ai sync | < 20 |
+| sales:rep-context | claude.ai sync | < 20 |
+| sales:route-lead | claude.ai sync | < 20 |
+| sales:schedule-meeting | claude.ai sync | < 20 |
+| sales:setup | claude.ai sync | < 20 |
+| sales:stakeholder-map | claude.ai sync | < 20 |
+| sales:team-pipeline | claude.ai sync | < 20 |
+| sales:update-opportunity | claude.ai sync | < 20 |
+| sales:weekly-wrap | claude.ai sync | < 20 |
+| sales:win-loss-review | claude.ai sync | < 20 |
+| legal:brief | claude.ai sync | < 20 |
+| legal:compliance-check | claude.ai sync | < 20 |
+| legal:legal-response | claude.ai sync | < 20 |
+| legal:legal-risk-assessment | claude.ai sync | < 20 |
+| legal:meeting-briefing | claude.ai sync | < 20 |
+| legal:review-contract | claude.ai sync | < 20 |
+| legal:signature-request | claude.ai sync | < 20 |
+| legal:triage-nda | claude.ai sync | < 20 |
+| legal:vendor-check | claude.ai sync | < 20 |
+| product-management:competitive-brief | claude.ai sync | < 20 |
+| product-management:metrics-review | claude.ai sync | < 20 |
+| product-management:product-brainstorming | claude.ai sync | < 20 |
+| product-management:roadmap-update | claude.ai sync | < 20 |
+| product-management:sprint-planning | claude.ai sync | < 20 |
+| product-management:stakeholder-update | claude.ai sync | < 20 |
+| product-management:synthesize-research | claude.ai sync | < 20 |
+| product-management:write-spec | claude.ai sync | < 20 |
+| productivity:memory-management | claude.ai sync | < 20 |
+| productivity:start | claude.ai sync | < 20 |
+| productivity:task-management | claude.ai sync | < 20 |
+| productivity:update | claude.ai sync | < 20 |
+| marketing:brand-review | claude.ai sync | < 20 |
+| marketing:campaign-plan | claude.ai sync | < 20 |
+| marketing:competitive-brief | claude.ai sync | < 20 |
+| marketing:content-creation | claude.ai sync | < 20 |
+| marketing:draft-content | claude.ai sync | < 20 |
+| marketing:email-sequence | claude.ai sync | < 20 |
+| marketing:performance-report | claude.ai sync | < 20 |
+| marketing:seo-audit | claude.ai sync | < 20 |
+| finance:audit-support | claude.ai sync | < 20 |
+| finance:close-management | claude.ai sync | < 20 |
+| finance:financial-statements | claude.ai sync | < 20 |
+| finance:journal-entry | claude.ai sync | < 20 |
+| finance:journal-entry-prep | claude.ai sync | < 20 |
+| finance:reconciliation | claude.ai sync | < 20 |
+| finance:sox-testing | claude.ai sync | < 20 |
+| finance:variance-analysis | claude.ai sync | < 20 |
+| enterprise-search:digest | claude.ai sync | < 20 |
+| enterprise-search:knowledge-synthesis | claude.ai sync | < 20 |
+| enterprise-search:search | claude.ai sync | < 20 |
+| enterprise-search:search-strategy | claude.ai sync | < 20 |
+| enterprise-search:source-management | claude.ai sync | < 20 |
+| data:analyze | claude.ai sync | < 20 |
+| data:build-dashboard | claude.ai sync | < 20 |
+| data:create-viz | claude.ai sync | < 20 |
+| data:data-context-extractor | claude.ai sync | < 20 |
+| data:data-visualization | claude.ai sync | < 20 |
+| data:explore-data | claude.ai sync | < 20 |
+| data:sql-queries | claude.ai sync | < 20 |
+| data:statistical-analysis | claude.ai sync | < 20 |
+| data:validate-data | claude.ai sync | < 20 |
+| data:write-query | claude.ai sync | < 20 |
+| customer-support:customer-escalation | claude.ai sync | < 20 |
+| customer-support:customer-research | claude.ai sync | < 20 |
+| customer-support:draft-response | claude.ai sync | < 20 |
+| customer-support:kb-article | claude.ai sync | < 20 |
+| customer-support:ticket-triage | claude.ai sync | < 20 |
+| cowork-plugin-management:cowork-plugin-customizer | claude.ai sync | < 20 |
+| cowork-plugin-management:create-cowork-plugin | claude.ai sync | < 20 |
+| postiz:postiz | claude.ai sync | < 20 |
+| humanizer:humanizer | claude.ai sync | < 20 |
+| dataviz | Built-in | ~360 |
+| update-config | Built-in | ~180 |
+| keybindings-help | Built-in | ~60 |
+| code-review | Built-in | ~230 |
+| simplify | Built-in | ~50 |
+| fewer-permission-prompts | Built-in | ~50 |
+| loop | Built-in | ~90 |
+| claude-api | Built-in | ~300 |
+| workflow-authoring | Built-in | ~60 |
+| run | Built-in | ~90 |
+| plugin-authoring | Built-in | ~70 |
+| init | Built-in | < 20 |
+| security-review | Built-in | < 20 |
+| algorithmic-art | claude.ai sync | < 20 |
+| android-widget-builder | claude.ai sync | < 20 |
+| artifact-emulator | claude.ai sync | < 20 |
+| brand-guidelines | claude.ai sync | < 20 |
+| built-in-browser | claude.ai sync | < 20 |
+| canvas-design | claude.ai sync | < 20 |
+| chrome-browser | claude.ai sync | < 20 |
+| computer-use | claude.ai sync | < 20 |
+| anthropic-skills:deep-research | claude.ai sync | < 20 |
+| doc-coauthoring | claude.ai sync | < 20 |
+| docs | claude.ai sync | < 20 |
+| docx | claude.ai sync | < 20 |
+| google-workspace | claude.ai sync | < 20 |
+| import-memory | claude.ai sync | < 20 |
+| internal-comms | claude.ai sync | < 20 |
+| iphone-widget-builder | claude.ai sync | < 20 |
+| learn | claude.ai sync | < 20 |
+| mcp-builder | claude.ai sync | < 20 |
+| morning | claude.ai sync | < 20 |
+| pdf | claude.ai sync | < 20 |
+| pptx | claude.ai sync | < 20 |
+| anthropic-skills:skill-creator | claude.ai sync | < 20 |
+| slack-gif-creator | claude.ai sync | < 20 |
+| theme-factory | claude.ai sync | < 20 |
+| web-artifacts-builder | claude.ai sync | < 20 |
+| xlsx | claude.ai sync | < 20 |
+

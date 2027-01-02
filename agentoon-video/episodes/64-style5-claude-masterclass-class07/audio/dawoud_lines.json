@@ -1,0 +1,54 @@
+[
+ {
+  "id": "l1",
+  "text": "Running out of Claude usage too quickly? You might be wasting tokens without realizing it."
+ },
+ {
+  "id": "l1b",
+  "text": "Here are six practical ways to stop it."
+ },
+ {
+  "id": "l2",
+  "text": "Claude uses part of its available capacity to process your conversation, attachments and connected tools. Longer conversations can consume more usage."
+ },
+ {
+  "id": "l3",
+  "text": "First, open Claude's settings and select Usage. On supported plans, you can monitor your session and weekly limits."
+ },
+ {
+  "id": "l3b",
+  "text": "You'll also see when each limit resets."
+ },
+ {
+  "id": "l4",
+  "text": "Starting an unrelated task? Open a new conversation instead of carrying unnecessary information from your previous chat."
+ },
+ {
+  "id": "l5",
+  "text": "In Claude Code, type slash context. This shows what's occupying your current context window."
+ },
+ {
+  "id": "l6",
+  "text": "When your coding conversation becomes too long, use slash compact. It summarizes the conversation while keeping important information for your next steps."
+ },
+ {
+  "id": "l6b",
+  "text": "Compaction can lose some detail, and it doesn't restore your usage limits."
+ },
+ {
+  "id": "l7",
+  "text": "Finished one task and starting something completely different? Save your progress, then use slash clear to start with fresh conversational context."
+ },
+ {
+  "id": "l7b",
+  "text": "It doesn't delete your project files, and it doesn't reset your usage allowance."
+ },
+ {
+  "id": "l8",
+  "text": "Finally, use lower effort for simple tasks, and enable research or connected tools only when you actually need them."
+ },
+ {
+  "id": "l9",
+  "text": "Work smarter with Claude, not longer. Save this lesson and follow Agentoon.ai for our final class."
+ }
+]

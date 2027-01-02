@@ -1,0 +1,7 @@
+{
+ "trigger": "manual",
+ "pre_tokens": 59402,
+ "post_tokens": 32395,
+ "cumulative_dropped_tokens": 27007,
+ "duration_ms": 18372
+}

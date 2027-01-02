@@ -1,0 +1,96 @@
+{
+ "total": 75.077,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Running out of Claude usage too quickly? You might be wasting tokens without realizing it.",
+   "show": "STOP WASTING CLAUDE USAGE",
+   "start": 0.15,
+   "end": 3.804
+  },
+  {
+   "id": "l1b",
+   "text": "Here are six practical ways to stop it.",
+   "show": "6 CLAUDE USAGE TIPS",
+   "start": 4.024,
+   "end": 6.356
+  },
+  {
+   "id": "l2",
+   "text": "Claude uses part of its available capacity to process your conversation, attachments and connected tools. Longer conversations can consume more usage.",
+   "show": "CONTEXT = CONVERSATION + FILES + TOOLS",
+   "start": 6.576,
+   "end": 14.085
+  },
+  {
+   "id": "l3",
+   "text": "First, open Claude's settings and select Usage. On supported plans, you can monitor your session and weekly limits.",
+   "show": "01 \u2014 CHECK YOUR USAGE",
+   "start": 14.605,
+   "end": 21.6
+  },
+  {
+   "id": "l3b",
+   "text": "You'll also see when each limit resets.",
+   "show": "SESSION AND WEEKLY RESET TIMES",
+   "start": 22.12,
+   "end": 24.766
+  },
+  {
+   "id": "l4",
+   "text": "Starting an unrelated task? Open a new conversation instead of carrying unnecessary information from your previous chat.",
+   "show": "02 \u2014 NEW TASK, NEW CHAT",
+   "start": 24.986,
+   "end": 31.51
+  },
+  {
+   "id": "l5",
+   "text": "In Claude Code, type slash context. This shows what's occupying your current context window.",
+   "show": "03 \u2014 /context",
+   "start": 32.03,
+   "end": 37.485
+  },
+  {
+   "id": "l6",
+   "text": "When your coding conversation becomes too long, use slash compact. It summarizes the conversation while keeping important information for your next steps.",
+   "show": "04 \u2014 /compact",
+   "start": 38.005,
+   "end": 45.158
+  },
+  {
+   "id": "l6b",
+   "text": "Compaction can lose some detail, and it doesn't restore your usage limits.",
+   "show": "SUMMARIZE YOUR CONTEXT",
+   "start": 45.678,
+   "end": 49.368
+  },
+  {
+   "id": "l7",
+   "text": "Finished one task and starting something completely different? Save your progress, then use slash clear to start with fresh conversational context.",
+   "show": "05 \u2014 /clear",
+   "start": 49.588,
+   "end": 56.203
+  },
+  {
+   "id": "l7b",
+   "text": "It doesn't delete your project files, and it doesn't reset your usage allowance.",
+   "show": "START FRESH",
+   "start": 56.723,
+   "end": 60.678
+  },
+  {
+   "id": "l8",
+   "text": "Finally, use lower effort for simple tasks, and enable research or connected tools only when you actually need them.",
+   "show": "06 \u2014 MATCH EFFORT TO TASK",
+   "start": 60.898,
+   "end": 67.423
+  },
+  {
+   "id": "l9",
+   "text": "Work smarter with Claude, not longer. Save this lesson and follow Agentoon.ai for our final class.",
+   "show": "CLASS 07/08 COMPLETE",
+   "start": 67.943,
+   "end": 74.157
+  }
+ ]
+}
